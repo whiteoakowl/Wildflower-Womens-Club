@@ -12,6 +12,8 @@ Do this once for a **staging** copy, try everything there, then repeat it for **
    supabase db push --include-seed
    ```
    This creates every table, rule, and storage bucket, then loads the starting badges and guides. Use `--include-seed` only the first time. Later updates are `supabase db push`.
+
+   **Without a terminal:** on a new, empty project, paste each file in `supabase/paste` into the SQL Editor and run them in order, once each. The result is the same, and `supabase db push` still works afterwards.
 3. **Authentication > URL Configuration.** Set Site URL to your site address, and add `https://YOUR-SITE/**` to Redirect URLs.
 4. **Authentication > Sign In / Providers > Email.** Keep "Confirm email" on, and set the minimum password length to 10.
 5. **Authentication > Email Templates.** Paste each file from `supabase/templates`: `confirmation.html` into Confirm signup, `recovery.html` into Reset password, and `email_change.html` into Change email address. The links depend on these templates.

@@ -11,7 +11,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "art": "node scripts/art/render.mjs",
-    "seed:build": "node scripts/build-seed.mjs",
+    "seed:build": "node scripts/build-seed.mjs && node scripts/build-paste.mjs",
     "test": "node --test tests/unit/*.test.mjs",
     "test:db": "node --test tests/db/*.test.mjs",
     "test:e2e": "node tests/e2e/run.mjs"
