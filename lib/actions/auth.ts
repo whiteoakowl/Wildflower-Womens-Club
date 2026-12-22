@@ -20,10 +20,12 @@ export const signUp = action(async (f) => {
   if (data.session) redirect('/dashboard');
   return { ok: true, message: `Check ${email} for a link to confirm your account. It can take a minute or two.` };
 });
+/** A refused key or unreachable server is a setup problem. Blaming the password would send people the wrong way. */
+const signInFault = (e: { status?: number; code?: string; message: string }) => { console.error('Sign in failed', e.status, e.code, e.message); return e.code === 'user_banned' ? 'This account cannot sign in. Please contact us.' : 'The site could not reach the sign-in service. Your password may be fine. If you run this site, check its Supabase address and keys.'; };
 export const signIn = action(async (f) => {
   await throttle('signin', 15);
   const { error } = await (await db()).auth.signInWithPassword({ email: need(f, 'email', 'Email', 200), password: String(f.get('password') ?? '') });
-  if (error) throw new UserError(error.code === 'email_not_confirmed' ? 'Please confirm your email first. Check your inbox for our link.' : error.status === 429 ? 'Too many attempts. Please wait a few minutes.' : 'That email and password do not match.');
+  if (error) throw new UserError(error.code === 'email_not_confirmed' ? 'Please confirm your email first. Check your inbox for our link.' : error.status === 429 ? 'Too many attempts. Please wait a few minutes.' : error.code === 'invalid_credentials' ? 'That email and password do not match.' : signInFault(error));
   redirect(safeNext(str(f, 'next')));
 });
 export const signOut = action(async () => { await (await db()).auth.signOut(); revalidatePath('/', 'layout'); redirect('/'); });
