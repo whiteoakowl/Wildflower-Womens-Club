@@ -66,7 +66,7 @@ Access changes only when Stripe's signed message arrives. Card numbers never rea
 
 ## 5. Email
 
-Create a Resend account, verify your domain, and set `RESEND_API_KEY` and `EMAIL_FROM`. Until then, messages wait in Admin > Outbox and are marked as not sent.
+Create a Resend account, verify your domain, and set `RESEND_API_KEY` and `EMAIL_FROM`. Until then, messages wait in the email log in the admin portal, marked as not sent, and expire after two days.
 
 ## 6. Before you open the doors
 
