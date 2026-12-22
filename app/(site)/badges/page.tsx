@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation';
 import Link from 'next/link';
 import { Search } from 'lucide-react';
 import { db } from '@/lib/supabase/server';
@@ -24,7 +25,9 @@ export default async function Library({ searchParams }: { searchParams: Promise<
   if (p.material) q = q.textSearch('search', p.material.slice(0, 60), { type: 'websearch', config: 'english' });
   if (recommended) { const ids = (await supabase.rpc('recommended_badges', { p_limit: 24 })).data?.map((b: any) => b.id) ?? []; q = q.in('id', ids); }
   q = p.sort === 'newest' ? q.order('published_at', { ascending: false }).order('name') : p.sort === 'popular' ? q.order('earned_count', { ascending: false }).order('started_count', { ascending: false }).order('name') : q.order('name');
-  const { data: badges, count } = await q.range((page - 1) * SIZE, page * SIZE - 1);
+  const { data: badges, count, error } = await q.range((page - 1) * SIZE, page * SIZE - 1);
+  if (page > 1 && (error?.code === 'PGRST103' || (!error && !badges?.length))) redirect(`/badges?${new URLSearchParams({ ...p, page: '1' })}`);
+  if (error) throw new Error(`Badge library: ${error.message}`); // never report a failed read as "0 badges"
   const [earned, active] = viewer ? await Promise.all([supabase.from('earned_badges').select('badge_id').eq('user_id', viewer.id), supabase.from('badge_progress').select('badge_id').eq('user_id', viewer.id).neq('status', 'completed')]) : [null, null];
   const E = new Set(earned?.data?.map((x) => x.badge_id)), A = new Set(active?.data?.map((x) => x.badge_id));
   const more = ['interest', 'skill', 'cost', 'season', 'place', 'group', 'material'].filter((k) => p[k]).length, any = Object.entries(p).some(([k, v]) => v && k !== 'page' && k !== 'sort');
