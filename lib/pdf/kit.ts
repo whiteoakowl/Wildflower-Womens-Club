@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { PDFDocument, PDFFont, PDFImage, PDFPage, rgb, type RGB } from 'pdf-lib';
+import { PDFDocument, PDFFont, PDFImage, PDFPage, BlendMode, appendBezierCurve, clip, closePath, endPath, moveTo, popGraphicsState, pushGraphicsState, rgb, type RGB } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit';
 
 /** US Letter in points, with margins wide enough for home printers and hole punching. */
@@ -66,10 +66,14 @@ export class Kit {
     if (!src) return null; if (!this.images.has(src)) { let img: PDFImage | null = null; try { const b = await this.load(src); if (b) img = b[0] === 0x89 ? await this.doc.embedPng(b) : b[0] === 0xff ? await this.doc.embedJpg(b) : null; } catch { img = null; } this.images.set(src, img); } return this.images.get(src)!;
   }
   async picture(src: string | null | undefined, maxW: number, maxH: number) { const i = await this.image(src); if (!i) return this; const k = Math.min(maxW / i.width, maxH / i.height), w = i.width * k, h = i.height * k; this.room(h + 10); this.y -= h; this.page.drawImage(i, { x: (W - w) / 2, y: this.y, width: w, height: h }); this.y -= 14; return this; }
-  async art(src: string | null | undefined, x: number, y: number, size: number, opacity = 1) { const i = await this.image(src); if (!i) return; const k = size / Math.max(i.width, i.height), w = i.width * k, h = i.height * k; this.page.drawImage(i, { x: x + (size - w) / 2, y: y + (size - h) / 2, width: w, height: h, opacity }); }
+  async art(src: string | null | undefined, x: number, y: number, size: number, opacity = 1) { const i = await this.image(src); if (!i) return; const k = size / Math.max(i.width, i.height), w = i.width * k, h = i.height * k; 
+    const round = src!.startsWith('/patches/'); // bundled patches are round on a white square, so trim the corners away
+    if (round) { const cx = x + size / 2, cy = y + size / 2, r = size * 0.493, q = r * 0.5523; this.page.pushOperators(pushGraphicsState(), moveTo(cx + r, cy), appendBezierCurve(cx + r, cy + q, cx + q, cy + r, cx, cy + r), appendBezierCurve(cx - q, cy + r, cx - r, cy + q, cx - r, cy), appendBezierCurve(cx - r, cy - q, cx - q, cy - r, cx, cy - r), appendBezierCurve(cx + q, cy - r, cx + r, cy - q, cx + r, cy), closePath(), clip(), endPath()); }
+    this.page.drawImage(i, { x: x + (size - w) / 2, y: y + (size - h) / 2, width: w, height: h, opacity }); if (round) this.page.pushOperators(popGraphicsState());
+  }
   async save() { return this.doc.save(); }
 }
-export { C };
+export { C, BlendMode };
 /** Lays finished Letter pages two-up on landscape sheets, ordered for folding and stapling. */
 export async function booklet(bytes: Uint8Array) {
   const src = await PDFDocument.load(bytes), out = await PDFDocument.create(), n = src.getPageCount(), total = Math.ceil(n / 4) * 4, em = await out.embedPdf(src, src.getPageIndices()), order: [number, number][] = [];

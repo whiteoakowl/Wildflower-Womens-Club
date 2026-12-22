@@ -4,7 +4,7 @@ grant usage on schema private to anon, authenticated, service_role;
 revoke all on all functions in schema public from public, anon, authenticated;
 revoke all on all functions in schema private from public, anon, authenticated;
 grant execute on all functions in schema public, private to service_role;
-grant execute on function private.is_admin(), private.is_staff(), private.is_active_member(), private.has_feature(text), private.is_blocked_pair(uuid), private.can_view_badges_of(uuid), private.owns_event(uuid), private.is_attending(uuid), private.is_approved_organizer() to anon, authenticated;
+grant execute on function private.is_admin(), private.is_staff(), private.is_active_member(), private.has_feature(text), private.is_blocked_pair(uuid), private.can_view_badges_of(uuid), private.owns_event(uuid), private.is_attending(uuid), private.is_approved_organizer(), private.is_review_file(text) to anon, authenticated;
 grant execute on function public.verify_certificate(text) to anon, authenticated;
 grant execute on function public.start_badge(uuid), public.pause_badge(uuid), public.submit_badge(uuid, text, text, text), public.get_quiz(uuid), public.submit_quiz(uuid, int[]), public.recommended_badges(int), public.toggle_challenge_task(uuid),
   public.moderate_content(text, uuid, text), public.rsvp_event(uuid, boolean), public.event_roster(uuid), public.message_attendees(uuid, text), public.cancel_event(uuid, text),
@@ -25,7 +25,7 @@ revoke select on public.stripe_events, public.email_outbox, public.audit_logs, p
 grant update (display_name, certificate_name, avatar_path, bio, state_code, city, interests, visibility, show_location, show_badges) on public.profiles to authenticated;
 grant update (reflection) on public.badge_progress to authenticated;
 grant update (read_at), delete on public.notifications to authenticated;
-grant update (status, admin_note) on public.orders to authenticated;
+grant update (status) on public.orders to authenticated;
 grant update (status) on public.contact_messages to authenticated;
 grant insert (user_id, state_code, city, experience, agreed_to_guidelines) on public.event_organizers to authenticated;
 revoke insert, update, delete on public.forum_posts, public.forum_comments, public.events, public.badge_requests, public.custom_badge_proposals from authenticated;
@@ -39,7 +39,7 @@ do $$ declare t text; begin for t in select tablename from pg_tables where schem
 
 -- Admin full access to catalogue & configuration tables
 do $$ declare t text; begin
-  foreach t in array array['membership_plans','categories','badges','badge_requirements','badge_quiz_questions','badge_guides','badge_guide_pages','badge_resources','digital_patch_assets','awards','award_rules','seasonal_challenges','challenge_tasks','certificate_templates','forum_categories','forums','city_hubs','products','product_variants','inventory','bundle_items','shipping_rates','shipments','announcements','email_templates','downloads','site_settings'] loop
+  foreach t in array array['membership_plans','categories','badges','badge_requirements','badge_quiz_questions','badge_guides','badge_guide_pages','badge_resources','digital_patch_assets','awards','award_rules','seasonal_challenges','challenge_tasks','certificate_templates','forum_categories','forums','city_hubs','products','product_variants','inventory','bundle_items','shipping_rates','shipments','order_notes','announcements','email_templates','downloads','site_settings'] loop
     execute format('create policy admin_all on public.%I for all to authenticated using ((select private.is_admin())) with check ((select private.is_admin()))', t); end loop;
   foreach t in array array['subscriptions','membership_payments','stripe_events','audit_logs','email_outbox','orders','order_items','contact_messages','guide_versions','user_roles','badge_requests','custom_badge_proposals'] loop
     execute format('create policy admin_read on public.%I for select to authenticated using ((select private.is_admin()))', t); end loop;
@@ -100,7 +100,7 @@ create policy own_read on public.certificates for select to authenticated using 
 create policy own_read on public.challenge_participation for select to authenticated using (user_id = (select auth.uid()));
 create policy own_read on public.challenge_task_completions for select to authenticated using (user_id = (select auth.uid()));
 create policy own on public.journals for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
-create policy own on public.journal_entries for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()) and exists (select 1 from public.journals j where j.id = journal_id and j.user_id = (select auth.uid())));
+create policy own on public.journal_entries for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()) and exists (select 1 from public.journals j where j.id = journal_id and j.user_id = (select auth.uid())) and not exists (select 1 from unnest(photo_paths) p where p not like (select auth.uid())::text || '/%'));
 create policy own_read on public.notifications for select to authenticated using (user_id = (select auth.uid()));
 create policy own_update on public.notifications for update to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 create policy own_delete on public.notifications for delete to authenticated using (user_id = (select auth.uid()));
@@ -113,8 +113,8 @@ create policy own_read on public.badge_requests for select to authenticated usin
 create policy own_insert on public.badge_requests for insert to authenticated with check (user_id = (select auth.uid()) and (select private.is_active_member()));
 create policy own_revise on public.badge_requests for update to authenticated using (user_id = (select auth.uid()) and status in ('pending','needs_revision')) with check (user_id = (select auth.uid()) and status = 'pending');
 create policy own_read on public.custom_badge_proposals for select to authenticated using (user_id = (select auth.uid()));
-create policy own_insert on public.custom_badge_proposals for insert to authenticated with check (user_id = (select auth.uid()) and (select private.is_active_member()) and (select private.has_feature('submit_proposals')));
-create policy own_revise on public.custom_badge_proposals for update to authenticated using (user_id = (select auth.uid()) and status in ('pending','needs_revision')) with check (user_id = (select auth.uid()) and status = 'pending');
+create policy own_insert on public.custom_badge_proposals for insert to authenticated with check (user_id = (select auth.uid()) and (select private.is_active_member()) and (select private.has_feature('submit_proposals')) and (artwork_path is null or artwork_path like (select auth.uid())::text || '/%'));
+create policy own_revise on public.custom_badge_proposals for update to authenticated using (user_id = (select auth.uid()) and status in ('pending','needs_revision')) with check (user_id = (select auth.uid()) and status = 'pending' and (artwork_path is null or artwork_path like (select auth.uid())::text || '/%'));
 
 -- Forums: gated by membership feature, blocks and moderation state
 create policy read_forum on public.forum_posts for select to authenticated using ((select private.is_staff()) or ((select private.has_feature('forums')) and (status = 'visible' or (author_id = (select auth.uid()) and status = 'hidden')) and not private.is_blocked_pair(author_id) and exists (select 1 from public.forums f where f.id = forum_id)));
@@ -128,7 +128,6 @@ create policy own_insert on public.forum_reactions for insert to authenticated w
 create policy own_delete on public.forum_reactions for delete to authenticated using (user_id = (select auth.uid()));
 revoke update on public.forum_reactions from authenticated;
 create policy own_insert on public.forum_reports for insert to authenticated with check (reporter_id = (select auth.uid()) and status = 'open' and handled_by is null);
-create policy own_read on public.forum_reports for select to authenticated using (reporter_id = (select auth.uid()));
 create policy staff_update on public.forum_reports for update to authenticated using ((select private.is_staff())) with check ((select private.is_staff()));
 revoke delete on public.forum_reports from authenticated;
 create policy own on public.blocked_users for all to authenticated using (blocker_id = (select auth.uid())) with check (blocker_id = (select auth.uid()));
@@ -165,5 +164,5 @@ create policy "admins manage club files" on storage.objects for all to authentic
 create policy "members read own files" on storage.objects for select to authenticated using (bucket_id in ('member-uploads','certificates','avatars','event-photos') and (storage.foldername(name))[1] = (select auth.uid())::text);
 create policy "members add own files" on storage.objects for insert to authenticated with check (bucket_id in ('avatars','member-uploads','forum-photos','event-photos') and (storage.foldername(name))[1] = (select auth.uid())::text and (select private.is_active_member()));
 create policy "members remove own files" on storage.objects for delete to authenticated using (bucket_id in ('avatars','member-uploads','forum-photos','event-photos') and (storage.foldername(name))[1] = (select auth.uid())::text);
-create policy "staff read submissions" on storage.objects for select to authenticated using (bucket_id = 'member-uploads' and (select private.is_staff()));
+create policy "staff read submissions" on storage.objects for select to authenticated using (bucket_id = 'member-uploads' and (select private.is_staff()) and private.is_review_file(name));
 create policy "forum members read photos" on storage.objects for select to authenticated using (bucket_id = 'forum-photos' and (select private.has_feature('forums')));

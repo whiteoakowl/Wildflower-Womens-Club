@@ -351,10 +351,13 @@ create table public.orders (
   id uuid primary key default gen_random_uuid(), order_number text not null unique default 'WF-' || nextval('public.order_number_seq'), user_id uuid references public.profiles(id) on delete set null, email text,
   status text not null default 'pending' check (status in ('pending','paid','processing','shipped','delivered','cancelled','expired','refunded','partially_refunded')),
   subtotal_cents int not null default 0, discount_cents int not null default 0, shipping_cents int not null default 0, tax_cents int not null default 0, total_cents int not null default 0, refunded_cents int not null default 0, currency char(3) not null default 'usd',
-  stripe_checkout_session_id text unique, stripe_payment_intent_id text unique, receipt_url text, shipping_name text, shipping_address jsonb, admin_note text,
+  stripe_checkout_session_id text unique, stripe_payment_intent_id text unique, receipt_url text, shipping_name text, shipping_address jsonb,
   created_at timestamptz not null default now(), paid_at timestamptz, updated_at timestamptz not null default now()
 );
 create index on public.orders(user_id); create index on public.orders(status, created_at desc);
+create table public.order_notes ( -- staff only; kept apart so members cannot read it on their own order
+  order_id uuid primary key references public.orders(id) on delete cascade, note text not null default '', updated_at timestamptz not null default now()
+);
 create table public.order_items (
   id uuid primary key default gen_random_uuid(), order_id uuid not null references public.orders(id) on delete cascade, variant_id uuid references public.product_variants(id) on delete set null, product_id uuid references public.products(id) on delete set null,
   product_name text not null, variant_name text, sku text, unit_price_cents int not null, quantity int not null check (quantity between 1 and 50), customization jsonb

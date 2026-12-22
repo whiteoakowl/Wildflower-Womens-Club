@@ -26,6 +26,11 @@ export const startMembership = action(async (f) => {
     redirect('/account/membership?changed=1');
   }
   const customer = await customerFor(v);
+  // A second tab, or a webhook that is still on its way, must never lead to two memberships.
+  const current = await pay(() => stripe().subscriptions.list({ customer, limit: 10 })), live = current.data.find((x) => ['active', 'trialing', 'past_due'].includes(x.status));
+  if (live) { await syncSubscription(live, Date.now()); redirect('/account/membership'); }
+  const waiting = await pay(() => stripe().checkout.sessions.list({ customer, status: 'open', limit: 20 }));
+  for (const x of waiting.data) if (x.mode === 'subscription') await pay(() => stripe().checkout.sessions.expire(x.id));
   const s = await pay(() => stripe().checkout.sessions.create({
     mode: 'subscription', customer, client_reference_id: v.id, line_items: [{ price: plan.stripe_price_id!, quantity: 1 }], allow_promotion_codes: true,
     subscription_data: { metadata: { user_id: v.id } }, automatic_tax: { enabled: process.env.STRIPE_AUTOMATIC_TAX === 'true' }, ...(process.env.STRIPE_AUTOMATIC_TAX === 'true' ? { customer_update: { address: 'auto' as const } } : {}),

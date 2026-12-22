@@ -39,3 +39,6 @@
   .ruled { background-image: repeating-linear-gradient(transparent 0 1.95rem, var(--color-line) 1.95rem 2rem); }
 }
 @media print { header.site, footer.site, nav, .no-print { display: none !important; } body { background: #fff; } .print-page { break-after: page; border: 0 !important; } }
+
+/* Keeps visually hidden labels inside scrolling tables instead of widening the page. */
+.overflow-x-auto { position: relative; }

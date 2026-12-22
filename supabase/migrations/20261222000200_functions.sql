@@ -23,6 +23,9 @@ create function private.is_attending(p_event uuid) returns boolean language sql 
   select exists (select 1 from public.event_rsvps where event_id = p_event and user_id = (select auth.uid()) and status = 'going') $$;
 create function private.is_approved_organizer() returns boolean language sql stable security definer set search_path = '' as $$
   select exists (select 1 from public.event_organizers where user_id = (select auth.uid()) and status = 'approved') $$;
+-- Staff may open files a member sent for review, never the photos in a private journal.
+create function private.is_review_file(p_name text) returns boolean language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.progress_files where file_path = p_name) or exists (select 1 from public.custom_badge_proposals where artwork_path = p_name) $$;
 create function private.require_member() returns uuid language plpgsql stable security definer set search_path = '' as $$
 begin
   if (select auth.uid()) is null then raise exception 'Please sign in to continue.' using errcode = '42501'; end if;

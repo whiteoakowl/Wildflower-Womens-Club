@@ -1,4 +1,4 @@
-import { C, H, Kit, M, W, booklet, hex } from './kit';
+import { BlendMode, C, H, Kit, M, W, booklet, hex } from './kit';
 type Loader = (src: string) => Promise<Uint8Array | null>;
 const CLUB = "Wildflower Women's Club";
 /** Bundled web artwork has a high-resolution print twin. */
@@ -6,8 +6,11 @@ export const printArt = (x?: { print_art_path?: string | null; art_path?: string
 const day = (d: string) => new Date(d.length === 10 ? d + 'T12:00:00Z' : d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: d.length === 10 ? 'UTC' : 'America/New_York' });
 const label = (i: any): string => (typeof i === 'string' ? i : i?.title ?? i?.prompt ?? i?.text ?? '');
 
+const FLOW = new Set(['introduction', 'mission', 'objectives', 'materials', 'preparation', 'steps', 'education', 'activity', 'checklist', 'completion']);
+
 export async function guidePdf(load: Loader, badge: any, guide: any, pages: any[], o: { ink?: boolean; booklet?: boolean } = {}) {
   const k = await Kit.create(load, { title: guide.title, footer: `${badge.name} badge guide, ${CLUB}`, ink: o.ink, text: JSON.stringify([badge.name, guide.title, pages]) });
+  let flowing = false; // short sections share a sheet instead of wasting one each
   for (const p of pages) {
     const items: any[] = Array.isArray(p.items) ? p.items : [], img = p.image_path ? `guide-images:${p.image_path}` : null;
     if (p.kind === 'cover') {
@@ -15,9 +18,10 @@ export async function guidePdf(load: Loader, badge: any, guide: any, pages: any[
       k.page.drawRectangle({ x: 26, y: 26, width: W - 52, height: H - 52, borderWidth: 1.6, borderColor: k.col(C.gold) }); k.page.drawRectangle({ x: 32, y: 32, width: W - 64, height: H - 64, borderWidth: 0.6, borderColor: k.col(C.gold) });
       k.center(CLUB, H - 100, 27, 'script', C.forest); k.center('Badge Guide', H - 126, 15, 'italic', C.soft); await k.art(img ?? printArt(badge), W / 2 - 155, H - 460, 310);
       let y = H - 512; for (const l of k.wrap(p.title || badge.name, W - 150, 37, 'display')) { k.center(l, y, 37, 'display', C.plum); y -= 41; } for (const l of k.wrap(p.body || badge.description, W - 190, 14.5)) { if (y < 110) break; k.center(l, y, 14.5); y -= 20; }
-      k.center('This guide belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) }); continue;
+      flowing = false; k.center('This guide belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) }); continue;
     }
-    k.add(); k.heading(p.title || (p.kind === 'certificate' ? 'Certificate of Achievement' : ''));
+    const flow = FLOW.has(p.kind); if (flow && flowing && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
+    k.heading(p.title || (p.kind === 'certificate' ? 'Certificate of Achievement' : ''));
     if (img) await k.picture(img, W - M * 2, p.kind === 'image' ? 520 : 260);
     if (p.kind === 'certificate') { k.y -= 20; const top = k.y; k.page.drawRectangle({ x: M, y: top - 420, width: W - M * 2, height: 420, borderWidth: 2, borderColor: k.col(C.gold) }); await k.art(printArt(badge), W / 2 - 80, top - 200, 160); k.center(badge.name, top - 240, 28, 'display', C.plum); let y = top - 275; for (const l of k.wrap(p.body, W - M * 2 - 90, 13)) { k.center(l, y, 13); y -= 18; } k.center('Name', top - 385, 10, 'body', C.soft, W / 2 - 110); k.center('Date', top - 385, 10, 'body', C.soft, W / 2 + 130); k.page.drawLine({ start: { x: M + 30, y: top - 370 }, end: { x: W / 2 + 10, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); k.page.drawLine({ start: { x: W / 2 + 60, y: top - 370 }, end: { x: W - M - 30, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); continue; }
     if (p.kind === 'mission' && p.body) { k.text(p.body, { size: 19, face: 'italic', color: C.plum, gap: 16 }); } else if (p.body) k.text(p.body);
@@ -42,7 +46,7 @@ export async function certificatePdf(load: Loader, c: any, t: any) { const k = a
 const COVER: Record<string, [string, string]> = { meadow: ['#dbe9ec', '#23472c'], forest: ['#2f5d3a', '#fbf5e9'], plum: ['#6d3a75', '#fbf5e9'], cream: ['#f3e9d6', '#33302b'] };
 export async function bookPdf(load: Loader, bk: any, certs: any[], templates: any[], only?: string | null) {
   const o = bk.options, k = await Kit.create(load, { title: `${bk.name}: ${o.title || 'My Badge Book'}`, footer: `${bk.name}, ${CLUB}`, text: JSON.stringify([bk.name, o, bk.groups, bk.journal, certs]) });
-  if (!only) { const [bg, fg] = COVER[o.cover] ?? COVER.meadow; k.add({ bare: true }); k.page.drawRectangle({ x: 0, y: 0, width: W, height: H, color: hex(bg) }); const m = await k.image('/art/meadow-print.jpg'); if (m) { const h = (m.height / m.width) * W; k.page.drawImage(m, { x: 0, y: 0, width: W, height: h }); } k.center(CLUB, H - 130, 27, 'script', hex(fg)); let y = H - 250; for (const l of k.wrap(o.title || 'My Badge Book', W - 120, 42, 'display')) { k.center(l, y, 42, 'display', hex(fg)); y -= 47; } k.center(bk.name, y - 12, 22, 'italic', hex(fg)); if (o.subtitle) k.center(o.subtitle, y - 44, 14, 'body', hex(fg), W / 2, W - 120); }
+  if (!only) { const [bg, fg] = COVER[o.cover] ?? COVER.meadow; k.add({ bare: true }); k.page.drawRectangle({ x: 0, y: 0, width: W, height: H, color: hex(bg) }); const m = await k.image('/art/meadow-print.jpg'); if (m) { const h = (m.height / m.width) * W; k.page.drawImage(m, { x: 0, y: 0, width: W, height: h, blendMode: BlendMode.Multiply }); } k.center(CLUB, H - 130, 27, 'script', hex(fg)); let y = H - 250; for (const l of k.wrap(o.title || 'My Badge Book', W - 120, 42, 'display')) { k.center(l, y, 42, 'display', hex(fg)); y -= 47; } k.center(bk.name, y - 12, 22, 'italic', hex(fg)); if (o.subtitle) k.center(o.subtitle, y - 44, 14, 'body', hex(fg), W / 2, W - 120); }
   const grid = async (title: string, xs: { name: string; date: string; art: any }[]) => { for (let i = 0; i < xs.length || i === 0; i += 9) { if (!xs.length) return; k.add(); k.heading(title); const top = k.y; for (let j = 0; j < 9 && i + j < xs.length; j++) { const x = xs[i + j], cx = M + 82 + (j % 3) * 166, yy = top - 130 - Math.floor(j / 3) * 205; await k.art(printArt(x.art), cx - 64, yy, 128); let ty = yy - 17; for (const l of k.wrap(x.name, 150, 12.5, 'bold').slice(0, 2)) { k.center(l, ty, 12.5, 'bold', C.ink, cx); ty -= 15; } k.center(day(x.date), ty, 10.5, 'body', C.soft, cx); } } };
   if (!only || only === 'awards') await grid('Awards and milestones', bk.awards.map((a: any) => ({ name: a.award_name, date: a.earned_at, art: a.award })));
   for (const g of bk.groups) { if (only && only !== g.slug) continue; if (o.layout === 'gallery') { await grid(g.name, g.badges.map((e: any) => ({ name: e.badge_name, date: e.earned_at, art: e.badge }))); continue; }
