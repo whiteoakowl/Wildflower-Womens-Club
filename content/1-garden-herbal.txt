@@ -1,0 +1,361 @@
+@ garden
+# herb-gardener | Herb Gardener | b | 6-12 | both | garden | 15-45 | e | gardening,cooking | planting,plant care | spring,summer | free
+D Discover the world of culinary herbs and grow a small herb garden of your own, on a windowsill or in the ground.
+M Grow, tend, and cook with herbs you raised yourself.
+F You planted and tended an herb garden and brought it to your table.
+O Recognize common culinary herbs by sight and scent; Match each herb to the light, water, and soil it prefers; Harvest without weakening the plant
+T Three herb starts or seed packets; Pots with drainage holes or a garden bed; Potting mix; Scissors or snips; Notebook
+R Identify five culinary herbs: Visit a garden center, market, or friend's garden. Rub a leaf, note the scent, the leaf shape, and the stem. Mint-family herbs have square stems.
+R Research three herbs to grow: For each one, write down sun, water, mature size, and whether it is annual or perennial. Choose herbs you already like to eat.
+R Plant and care for your herbs: Use pots with drainage. Water when the top inch of soil feels dry and give them at least six hours of light. Tend them for four weeks.
+R Harvest and use herbs in a recipe: Cut just above a pair of leaves and never take more than a third of the plant. Add tender herbs at the end of cooking and woody herbs at the start.
+R Document your garden: Take a photo at planting and another four weeks later, and write a few lines about what changed.
+E Basil, parsley, cilantro, and dill are usually grown as annuals. Rosemary, thyme, sage, oregano, chives, and mint are perennials in many regions.
+E Most culinary herbs come from dry Mediterranean hillsides, so overwatering harms more herbs than neglect does.
+E Pinching out flower buds on basil keeps the plant making leaves. Once an herb flowers, leaf flavor often fades.
+A Hold a blind scent test. Put one sprig of each herb in a cup, close your eyes, and name them.
+W Which herbs did you choose, and why?; Sunlight and watering log, week by week; The recipe you made and how the herbs changed it
+# vegetable-gardener | Vegetable Gardener | b | 15-40 | out | garden | 25-100 | e | gardening,cooking | planting,planning | spring,summer
+D Plan, plant, and harvest vegetables from a bed, a border, or a few containers on a sunny step.
+M Take three vegetables from seed or start to supper.
+F You grew three vegetables from planting to plate.
+O Find your frost dates and hardiness zone; Plan a space around sun, spacing, and season; Recognize ripeness and harvest well
+T Seeds or starts for three vegetables; Compost or garden soil; Trowel and watering can; Plant labels; Stakes if needed
+R Find your growing season: Look up your hardiness zone and average last and first frost dates, and count the days between them.
+R Draw a garden plan: Watch the space for a day and mark the hours of sun. Sketch where each crop goes, tallest to the north so nothing is shaded.
+R Plant three vegetables: Follow the depth and spacing on the packet. Good first crops are bush beans, lettuce, radishes, zucchini, and cherry tomatoes.
+R Tend for six weeks: Water deeply about an inch a week, weed while weeds are small, and check under leaves for pests.
+R Harvest and share a meal: Pick at peak size, not maximum size, and cook something that puts your harvest at the center.
+E Cool-season crops such as peas, lettuce, and radishes go in before the last frost. Tomatoes, beans, and squash wait until the soil is warm.
+E Moving plant families to a different spot each year interrupts pests and diseases that live in the soil.
+A Taste-test one homegrown vegetable beside a store-bought one and describe both honestly.
+W Sketch of my garden plan; Planting dates and first harvest dates; What I would change next season
+# flower-gardener | Flower Gardener | b | 8-20 | out | garden | 20-60 | e | gardening,flowers,pollinators | planting,design | spring,summer
+D Create a flower bed or container planting with something in bloom from spring to frost.
+M Design and grow a planting that feeds both people's spirits and pollinators.
+F You grew a flower garden and watched it come into bloom.
+O Tell annuals, perennials, and biennials apart; Plan bloom times across a season; Choose at least one native plant
+T Five kinds of flower seeds, bulbs, or plants; Compost; Trowel; Mulch; Watering can
+R Learn three flower life cycles: Find one annual, one perennial, and one biennial that grow well where you live.
+R Plan for a long season: Choose five flowers with different bloom times, heights, and shapes, and draw them where they will stand.
+R Include a native plant: Ask a native plant society or extension office what belongs in your county and add at least one.
+R Plant and mulch: Loosen the soil, plant at the same depth as the pot, water well, and mulch without burying the stems.
+R Keep a bloom calendar: For six weeks note what opens, what fades, and which insects visit. Deadhead spent blooms.
+E Native plants and local insects developed together, so natives often support far more species than imported ornamentals.
+E Deadheading redirects energy from seed to new flowers, but leaving autumn seed heads feeds birds.
+A Sit beside your flowers for fifteen quiet minutes and count every visitor.
+W Bloom calendar; Pollinator tally; A drawing of my favorite flower
+# seed-saving | Seed Saving | i | 6-15 | both | garden | 5-25 | e | gardening,heritage | seed saving,labeling | summer,autumn
+D Learn how gardeners kept their best plants going for generations, and save seed of your own.
+M Collect, dry, store, and test seed from plants you admire.
+F You saved viable seed and proved it by sprouting it.
+O Explain the difference between open-pollinated and hybrid seed; Harvest dry and wet seed; Test germination
+T A plant ready to set seed; Paper envelopes; Fine sieve; Glass jar; Paper towel
+R Learn which seed comes true: Read about open-pollinated, heirloom, and hybrid plants. Beans, peas, lettuce, and tomatoes are forgiving first choices.
+R Collect dry seed: Let pods or heads dry on the plant until they rattle, then bring them in on a dry day.
+R Process wet seed: Ferment tomato seed in a little water for two to three days, rinse in a sieve, and dry on a plate.
+R Label and store: Write the variety, date, and place. Keep envelopes in a sealed jar somewhere cool and dark.
+R Run a germination test: Roll ten seeds in a damp paper towel, keep warm for a week, and count sprouts.
+E Hybrid seed may sprout but often will not match its parent, because it is a cross of two different lines.
+E Cool and dry matters most. Every step toward warmer or damper storage shortens a seed's life.
+A Trade an envelope of your seed with another gardener or a local seed library.
+W My seed inventory; Germination results out of ten; The story behind one variety I saved
+# composting | Composting | b | 6-20 | both | garden | 0-60 | e | gardening,sustainability | soil care | spring,autumn
+D Turn kitchen scraps and fallen leaves into dark, sweet-smelling soil food.
+M Build and manage a compost system that suits your home.
+F You made compost and returned it to the earth.
+O Balance greens and browns; Diagnose a slow or smelly pile; Know what stays out of home compost
+T Bin, tumbler, worm box, or open pile; Kitchen scrap container; Dry leaves or shredded cardboard; Garden fork
+R Choose a system: Compare an open pile, a tumbler, a worm bin, and a community drop-off. Pick what fits your space and rules.
+R Build with greens and browns: Aim for roughly two to three parts dry browns to one part fresh greens by volume.
+R Keep it damp and airy: It should feel like a wrung-out sponge. Turn it every week or two.
+R Track it for four weeks: Record warmth, smell, and what you added. Fix one problem if it appears.
+R Use or donate the result: Spread finished compost an inch deep around plants, or give it to a community garden.
+E Microbes need carbon for energy and nitrogen for growth. A rotten smell usually means too much green or too little air.
+E Meat, dairy, oils, and pet waste attract pests and can carry pathogens, so leave them out of home piles.
+A Weigh your kitchen scraps for one week to see how much stays out of the trash.
+W Greens and browns I have at home; Four-week pile log; What I fixed
+# greenhouse-basics | Greenhouse Basics | i | 8-20 | both | garden | 20-150 | e | gardening | propagation,climate control | winter,spring
+D Stretch the seasons with a greenhouse, cold frame, or simple row cover.
+M Raise seedlings under cover and learn to manage heat, light, and humidity.
+F You grew healthy plants under cover, ahead of the season.
+O Explain how a covered space warms and cools; Start and harden off seedlings; Prevent common greenhouse problems
+T Access to a greenhouse, cold frame, or clear storage tote; Thermometer; Seed-starting mix; Seeds and trays
+R Visit or study a greenhouse: Look at a working greenhouse at a nursery, school, or botanical garden and note vents, shade, and watering.
+R Set up a covered space: Use a cold frame, mini tunnel, or a lidded clear tote with holes. Put a thermometer inside.
+R Track temperatures: Record inside and outside temperatures morning and afternoon for seven days.
+R Raise a tray of seedlings: Sow, water from below, and give air movement to prevent damping off.
+R Harden off and transplant: Give seedlings one more hour outdoors each day for a week before planting out.
+E Sunlight passes through the cover and warms surfaces inside. The trapped warm air is why venting matters even in winter.
+E Damping off is a fungal disease that topples seedlings. Clean trays, airflow, and restrained watering prevent it.
+S Never use an unvented fuel heater in an enclosed space.
+A Prop your cover open on a sunny day and time how quickly the temperature drops.
+W Seven-day temperature chart; Seedling record; What covered growing would let me do
+# flower-arranging | Flower Arranging | b | 3-6 | in | home | 10-40 | e | flowers,home | design | spring,summer
+D Learn to see line, balance, and color, and make arrangements from garden stems or grocery bunches.
+M Create three arrangements in three different styles.
+F You designed three arrangements and made them last.
+O Condition stems so they last; Use focal, filler, and line flowers; Balance color and height
+T Mixed flowers and greenery; Vase or jar; Sharp snips; Clean water; Tape or a flower frog
+R Condition your stems: Recut each stem at an angle, strip leaves below the waterline, and rest in cool water for two hours.
+R Make a simple hand-tied bouquet: Hold one stem and add others at a slant, turning as you go, then tie where they cross.
+R Make a centerpiece: Start with greenery for shape, add focal flowers in odd numbers, then fill the gaps.
+R Make a foraged or single-color arrangement: Gather only where you have permission and leave most of what you find.
+R Keep one arrangement for a week: Change the water every two days and note what lasts longest.
+E Bacteria in the water block stems, so a clean vase does more than most home remedies.
+E Ikebana, the Japanese art of arranging flowers, treats empty space as part of the design.
+S Lilies are dangerous to cats, and many common flowers are toxic to pets.
+A Give one arrangement away without waiting for an occasion.
+W Sketch each arrangement; Vase-life record; Color combinations I love
+# beekeeping | Beekeeping | a | 20-60 | out | farm | 30-400 | i | gardening,animals,pollinators | hive care,observation | spring,summer
+D Learn how a honey bee colony lives and what it takes to care for one responsibly.
+M Study the hive through a season and work beside an experienced beekeeper.
+F You stood at an open hive, calmly, and understood what you saw.
+O Describe the roles of queen, workers, and drones; Recognize a healthy hive; Know the rules and safety steps before keeping bees
+T Bee veil and gloves (borrowed is fine); Notebook; Local beekeeping club contact; Basic beekeeping book
+X Know whether you or anyone nearby has a sting allergy before visiting a hive.
+R Study the colony: Learn the life of the queen, workers, and drones, and draw the path from egg to adult bee.
+R Learn your local rules: Find out about registration, setbacks, water sources, and neighbor notification where you live.
+R Join a hive inspection: Go with an experienced beekeeper at least twice. Move slowly and ask what they look for.
+R Learn about pests and disease: Read about varroa mites and how beekeepers monitor for them.
+R Support pollinators at home: Plant for three seasons of bloom, add a shallow water source, or avoid spraying open flowers.
+E A strong colony can hold tens of thousands of bees in summer and far fewer in winter.
+E The United States is home to thousands of native bee species. Most live alone and need flowers and undisturbed nesting ground more than hives.
+S Stings can cause life-threatening allergic reactions. Keep a phone nearby, never work alone at first, and call 911 for trouble breathing or swelling of the face.
+A Watch a flower patch and sort visitors into honey bees, native bees, and look-alikes.
+W Labeled drawing of a hive; Inspection notes; Is beekeeping right for my home?
+# canning-and-preserving | Canning and Preserving | i | 6-15 | in | home | 25-80 | q | cooking,heritage,gardening | food preservation | summer,autumn
+D Put up the season's best with tested recipes and careful technique.
+M Safely preserve three foods in three different ways.
+F You filled a shelf with food you preserved safely.
+O Know which foods are safe for a water bath and which need pressure; Follow a tested recipe exactly; Store and label preserved food
+T Canning jars with new lids; Large pot with rack or water-bath canner; Jar lifter; Current tested recipe; Fresh produce
+R Learn the safety rules: Read a current guide from the National Center for Home Food Preservation. Learn why acidity decides the method.
+R Water-bath one high-acid food: Jam, pickles, or fruit are good first projects. Adjust processing time for your altitude.
+R Freeze or dry a second food: Blanch vegetables before freezing, or dry herbs or apple rings until leathery.
+R Make a refrigerator pickle or ferment: Keep vegetables below the brine and follow the recipe's salt amount.
+R Label and check: Test each seal after a day, then label the jar with contents and date.
+E Clostridium botulinum can grow in low-acid food sealed in a jar. Vegetables, meats, and soups need a pressure canner.
+E Old family recipes are treasures, but use a modern tested version for processing times.
+S Never taste food from a jar that is bulging, leaking, spurting, or smells off. Follow current USDA guidance.
+A Open one jar in a different season and write down what it brings back.
+W Batch record with altitude and times; Seal check; Pantry shelf plan
+Q Which food needs a pressure canner rather than a water bath?? Strawberry jam / *Plain green beans / Dill pickles / Applesauce ! Plain vegetables are low in acid, so boiling water does not make them safe.
+Q Why add lemon juice to home-canned tomatoes?? For color / *To make sure they are acidic enough / To thicken them / To speed cooking ! Tomato acidity varies, so tested recipes add acid.
+Q What should you do at higher altitude?? Use smaller jars / *Increase the processing time or pressure / Skip processing / Add sugar ! Water boils at a lower temperature as altitude rises.
+Q A jar did not seal after 24 hours. What now?? Leave it on the shelf / *Refrigerate it and use it soon, or reprocess promptly / Tighten the band / Turn it upside down ! An unsealed jar is a fresh food, not a shelf-stable one.
+# herbal-traditions | Herbal Traditions | b | 5-10 | both | home | 0-30 | s | herbs,heritage | research | autumn,winter
+D Explore how different cultures have grown, named, and used herbs through history.
+M Research herbal traditions with curiosity, respect, and a critical eye.
+F You gathered the stories behind five herbs and told them fairly.
+O Separate history, folklore, and evidence; Credit the cultures traditions come from; Use trustworthy sources
+T Library books or museum resources; Notebook; Index cards
+R Choose five herbs with a past: Pick herbs from at least two parts of the world.
+R Trace each story: Record who used the herb, when, and for what. Note where your information came from.
+R Sort fact from folklore: Mark each claim as history, folklore, or supported by current research.
+R Ask someone about a tradition: Talk with a relative, neighbor, or gardener about an herb used in their family.
+R Share what you found: Make a set of cards, a page in your journal, or a post in the badge forum.
+E A long history of use tells us what people believed and valued. It does not by itself show that a remedy is safe or effective.
+E Many herbal traditions belong to living communities. Name them, and avoid collecting plants they depend on.
+S This badge is about history. It is not medical advice, and it does not qualify anyone to treat illness.
+A Host a small herb-story evening and let each guest bring one tale.
+W Five herb cards; History, folklore, or evidence chart; A family tradition worth recording
+# plant-identification | Plant Identification | b | 5-10 | out | anywhere | 0-25 | e | nature,gardening | observation,identification | spring,summer
+D Learn to name the plants you walk past every day.
+M Identify fifteen plants using features, not guesses.
+F You can name fifteen plants and explain how you know.
+O Use leaf arrangement, shape, and flower structure; Use a field guide or key; Recognize local plants to avoid touching
+T Field guide or identification app; Hand lens; Notebook; Camera
+R Learn the leaf basics: Practice telling opposite from alternate leaves and simple from compound.
+R Learn three plants to avoid: Find out which local plants can burn, blister, or poison, and learn them first.
+R Identify fifteen plants: Include at least three trees, three wildflowers, and three plants people call weeds.
+R Confirm with two sources: Check each app result against a book or a knowledgeable person.
+R Make a record: Photograph or sketch the leaf, the flower or fruit, and the whole plant, with date and place.
+E Only a few North American tree groups have opposite branching, including maples, ashes, and dogwoods.
+E Scientific names stay the same across regions, while one common name can belong to several plants.
+S Never eat a wild plant because an app named it.
+A Walk one block and count how many different leaf shapes you can find.
+W Plant log of fifteen; Leaf shape sketches; Plants to avoid near me
+# mushroom-education | Mushroom Education | i | 5-12 | out | anywhere | 0-30 | q | nature | observation,identification | autumn
+D Meet the fungi: how they grow, how they are studied, and why they matter to a forest.
+M Learn to observe and document mushrooms without foraging for food.
+F You documented fungi like a careful naturalist.
+O Name the parts of a mushroom; Explain what fungi do in an ecosystem; Understand why identification is hard
+T Hand lens; Camera; Regional field guide; Paper for spore prints
+R Learn mushroom anatomy: Label the cap, gills or pores, stem, ring, and volva on a drawing.
+R Learn what fungi do: Read about decomposers, parasites, and the partnerships fungi form with tree roots.
+R Observe five fungi: Photograph the top, the underside, the base, and what each is growing on.
+R Make a spore print: Lay a cap on paper under a glass overnight, using a store-bought mushroom if you prefer.
+R Meet the experts: Read about, or attend a walk with, a mycological society.
+E The mushroom is only the fruit. Most of the organism is a hidden network of threads called mycelium.
+E There is no simple rule that separates edible from poisonous mushrooms.
+S This badge does not teach foraging. Never eat a wild mushroom based on this guide, an app, or a photograph. If someone has eaten one, call Poison Control at 1-800-222-1222.
+A Find a rotting log and look closely for the threads of mycelium.
+W Anatomy drawing; Five field observations; My spore print
+Q What is the main body of most fungi?? The cap / The stem / *A network of threads called mycelium / The spores ! The mushroom is a temporary fruiting body.
+Q Which is a reliable rule for telling an edible mushroom?? Animals have nibbled it / It peels easily / It does not tarnish silver / *There is no simple reliable rule ! Every folk test fails for some deadly species.
+Q Mycorrhizal fungi are best described as? Tree diseases / *Partners that trade nutrients with plant roots / A kind of moss / Seeds ! Many trees depend on these partnerships.
+Q What helps scientists identify a mushroom?? Smell alone / Cap color alone / *Several features together, including a spore print / Its size ! Color and size vary widely within a species.
+@ herbal
+# herbal-tea-maker | Herbal Tea Maker | b | 3-6 | in | home | 10-35 | s | herbs,cooking | blending,tasting | autumn,winter
+D Blend, brew, and taste caffeine-free infusions made from culinary herbs, flowers, and fruit.
+M Create a signature tea blend you are proud to pour.
+F You created and named your own herbal tea.
+O Tell an infusion from a decoction; Balance base, accent, and bright notes; Choose food-grade ingredients
+T Three to five food-grade dried herbs such as peppermint, chamomile, and rose hips; Teapot or jar; Strainer; Kitchen scale or spoon; Labels
+R Taste five herbs on their own: Steep a teaspoon of each in a cup of just-boiled water for five minutes. Write down what you notice.
+R Learn two brewing methods: Steep leaves and flowers. Simmer roots, bark, and dried berries for ten to fifteen minutes.
+R Blend a recipe: Try three parts base, one part accent, and a pinch of something bright like citrus peel.
+R Adjust and record: Change one thing at a time and write the final recipe by weight or spoon.
+R Name, label, and share: List every ingredient on the label so guests can check for allergies.
+E True tea comes from Camellia sinensis. Herbal teas are properly called tisanes or infusions.
+E Covering the cup while steeping keeps in the aromatic oils that carry most of the flavor.
+S Herbs can interact with medicines and may not suit pregnancy, allergies, or some conditions. Ask a pharmacist or clinician if unsure. This badge is about flavor, not treatment.
+A Hold a small tasting with three blends and let guests vote.
+W Tasting notes; My blend recipe; Label design
+# herbal-garden | Herbal Garden | b | 8-20 | out | garden | 20-70 | e | herbs,gardening | design,planting | spring,summer
+D Design a garden organized around fragrance, flavor, and pollinators.
+M Plan and plant a themed garden with at least six herbs.
+F You planted a garden that is as good to smell as it is to see.
+O Group plants by water and light needs; Contain spreading plants; Design with a theme
+T Six herb plants; Garden bed or large containers; Compost; Markers; Graph paper
+R Choose a theme: Ideas include tea, pollinators, fragrance, a dye garden, or a historic kitchen garden.
+R Draw your design: Put tall plants at the back, creeping ones at the edge, and leave room to reach everything.
+R Research each plant: Note its mature size, whether it spreads, and whether it is safe around children and pets.
+R Plant and mark: Keep mint in a pot. Label each plant with its common and scientific name.
+R Tend it for a month: Record growth, visitors, and scents through the day.
+E Medieval monastery gardens often grouped plants in small square beds so each could be tended by hand.
+E Mint, lemon balm, and comfrey spread readily, so a container saves years of weeding.
+A Lead someone on a scent tour with their eyes closed.
+W Garden design; Plant profile for each herb; Month of observations
+# herb-drying | Herb Drying | b | 3-8 | in | home | 0-20 | s | herbs,cooking | drying,storage | summer,autumn
+D Capture summer in a jar by drying herbs at their best.
+M Dry, store, and use at least three herbs.
+F You dried a small apothecary's worth of kitchen herbs.
+O Harvest at the right moment; Compare drying methods; Store for flavor
+T Fresh herbs; String or rubber bands; Paper bags; Airtight jars; Labels
+R Harvest well: Cut on a dry morning after the dew is gone and before flowers open.
+R Air-dry a bundle: Hang small bunches upside down somewhere dark, warm, and airy for one to two weeks.
+R Try a second method: Use a dehydrator, a very low oven, or a screen, and compare color and scent.
+R Test and store: Leaves should crumble and stems should snap. Store whole leaves in a labeled jar away from light.
+R Cook with your herbs: Use about one third as much dried herb as fresh.
+E Light and heat fade dried herbs, so a cupboard beats a sunny shelf.
+E Tender herbs with wet leaves, such as basil, darken easily and often freeze better than they dry.
+S If you see moisture inside the jar or any mold, throw the batch away.
+A Compare the same dish made with fresh and dried herbs.
+W Drying log; Method comparison; My jar labels
+# botanical-identification | Botanical Identification | i | 8-15 | both | anywhere | 5-30 | e | herbs,nature | identification,classification | spring,summer
+D Go beyond common names and learn plants by family.
+M Learn five plant families and find members of each.
+F You can look at an unfamiliar plant and guess its family.
+O Read flower structure; Recognize five major families; Use a dichotomous key
+T Hand lens; Field guide with a key; Notebook; Tweezers
+R Learn the parts of a flower: Dissect a simple flower such as a lily or tulip and label sepals, petals, stamens, and pistil.
+R Study five families: Mint, daisy, rose, carrot, and mustard are good starting points. Write each family's pattern.
+R Find an example of each: Look in gardens, parks, or the produce aisle and record what you see.
+R Use a key: Identify two plants with a dichotomous key rather than by picture.
+R Compare look-alikes: Choose one safe plant and one hazardous look-alike and describe the differences.
+E A daisy is not one flower but many. Each petal-like ray and each dot in the center is a separate floret.
+E The carrot family includes parsley and dill, but also poison hemlock, one of the most dangerous plants in North America.
+S Do not handle or taste unknown members of the carrot family.
+A Sort a bag of groceries into plant families.
+W Flower dissection drawing; Family pattern chart; Look-alike comparison
+# natural-dyeing | Natural Dyeing | i | 6-14 | both | home | 15-50 | e | crafts,herbs,fiber | dyeing,color | summer,autumn | also:craft
+D Coax color out of onion skins, marigolds, walnut hulls, and other plants.
+M Dye natural fiber with three plant materials and record the results.
+F You made a sample card of colors drawn from plants.
+O Prepare fiber so color holds; Understand mordants; Keep repeatable notes
+T Wool, cotton, or silk yarn or cloth; Alum mordant; Dye plants such as onion skins; Pot kept only for dyeing; Gloves; Scale
+R Choose fiber and plants: Animal fibers take color most easily. Collect only plants you can identify.
+R Scour and mordant: Wash the fiber, then simmer it gently with alum by weight, following a trusted recipe.
+R Extract three dyes: Simmer plant material for about an hour, strain, and let the bath cool.
+R Dye and test: Simmer fiber gently, let it cool in the bath, rinse, and dry in shade.
+R Make a sample card: Attach each sample with plant, amount, mordant, and time.
+E A mordant is a mineral salt that helps dye bond to fiber. The word comes from a French word meaning to bite.
+E Before 1856, when William Perkin made mauveine from coal tar, nearly all textile color came from plants, insects, and minerals.
+S Use a dedicated pot, never a cooking pot. Work with ventilation and gloves and do not use toxic mordants such as chrome.
+A Dip half of one sample in a little iron water or vinegar and watch the shade shift.
+W Dye notebook; Sample card; Colors of my own garden
+# traditional-plant-uses | Traditional Plant Uses | b | 5-10 | both | anywhere | 0-25 | s | herbs,heritage,nature | research | spring,autumn
+D Learn how people have used plants for food, fiber, shelter, dye, tools, and ceremony.
+M Research ten plants and the many ways people have relied on them.
+F You see everyday plants as part of human history.
+O Describe non-medical uses of plants; Attribute knowledge to its source; Recognize overharvested species
+T Library or museum resources; Notebook; Map
+R Choose ten useful plants: Include at least one each for food, fiber, dye, building, and craft.
+R Map them: Mark where each one grew and who used it.
+R Learn from a source community: Read or listen to material created by people from that tradition.
+R Check conservation status: Find out whether any of your plants are threatened by collecting.
+R Make something simple: Twist a cord from plant fiber, weave a small mat, or cook a traditional food.
+E Cordage may be one of the oldest human technologies, and it can be made from nettle, dogbane, yucca, and many other plants.
+E American ginseng and white sage are examples of plants under pressure from collecting.
+S Historical medicinal uses are part of the record, not a recommendation. Ask a clinician about health questions.
+A Count the plants that went into the room you are sitting in.
+W Ten plant profiles; My cordage or weaving notes; Whose knowledge is this?
+# botanical-journal | Botanical Journal | b | 6-12 | both | anywhere | 5-25 | s | herbs,art,nature | drawing,observation | spring,summer,autumn
+D Keep an illustrated record of plants through a season.
+M Fill twelve journal pages with plants observed from life.
+F You made a botanical journal that is entirely your own.
+O Draw what you see, not what you expect; Record useful field notes; Follow a plant through time
+T Blank journal; Pencil and eraser; Watercolor or colored pencils; Ruler; Hand lens
+R Set up your journal: Make a title page and decide what every entry will include, such as date, place, and weather.
+R Draw one leaf three ways: Try a contour line, a shaded study, and a close-up of veins.
+R Follow one plant for four weeks: Draw it on the same day each week from the same place.
+R Complete twelve pages: Mix drawings, pressed samples, color swatches, and writing.
+R Write a closing page: Note what you see now that you missed at the start.
+E Maria Sibylla Merian published detailed studies of plants and the insects that live on them in the 1600s and early 1700s, working directly from life.
+E Measuring matters. A quick scale bar makes a sketch useful years later.
+A Mix the exact green of one leaf. It takes longer than you think.
+W Entry template; Four-week plant study; Closing reflection
+# natural-soap-making | Natural Soap Making | b | 3-6 | in | home | 20-50 | e | crafts,herbs | soap making,design | autumn,winter
+D Make gentle, botanical bars from a ready-made melt-and-pour base.
+M Design three soaps using herbs, flowers, or clays.
+F You made a set of botanical soaps to use and to give.
+O Work safely with melt-and-pour base; Choose skin-safe additions; Package and label
+T Melt-and-pour soap base; Silicone mold; Dried calendula or oats; Skin-safe color or clay; Heatproof jug; Spray bottle of alcohol
+R Learn how soap is made: Read about how oils and lye become soap, and why a ready-made base lets beginners skip lye.
+R Melt gently: Use short bursts or a double boiler and never let the base boil.
+R Make three designs: Try a plain bar, one with a botanical, and one with color or layers.
+R Unmold and wrap: Leave bars to set fully, then wrap them so they do not sweat.
+R Label ingredients: List everything in the bar and the date.
+E Calendula petals keep their gold color in soap. Lavender buds and most other petals turn brown.
+E Fresh plant matter spoils. Use thoroughly dried botanicals.
+S Melted base burns. Patch test a finished bar before giving it, and keep soaps away from small children who may mistake them for food.
+A Give a bar to a friend and ask for honest feedback after a week.
+W Three soap designs; Ingredient labels; Feedback notes
+# essential-oil-education | Essential Oil Education | b | 3-5 | in | home | 0-25 | q | herbs | safety,research | winter
+D Understand what essential oils are, how they are made, and how to handle them with care.
+M Learn the facts and the limits of essential oils.
+F You can explain what essential oils are and how to use them cautiously.
+O Describe distillation and expression; Read a label critically; Know key safety rules
+T Notebook; Trustworthy references; One or two oils to examine (optional)
+R Learn how oils are made: Describe steam distillation and cold pressing in your own words.
+R Compare plant to product: Find out how much plant material it takes to make a small bottle of one oil.
+R Read three labels: Look for the botanical name, warnings, and any health claims. Question what you find.
+R Learn the safety rules: Cover dilution, children, pregnancy, pets, sunlight, and storage.
+R Write a one-page fact sheet: Make it something you could hand to a friend.
+E Essential does not mean necessary. It refers to the essence, or scent, of the plant.
+E Terms such as therapeutic grade are marketing language, not a government standard.
+S Do not swallow essential oils or put them undiluted on skin. Several are toxic to pets. Keep out of reach of children. This badge is education, not aromatherapy certification.
+A Compare the scent of a fresh lemon peel, a dried one, and lemon oil.
+W Label review; Safety checklist; My fact sheet
+Q What does the word essential mean in essential oil?? Required for health / *It carries the plant's essence or scent / Government approved / Organic ! It describes aroma, not necessity.
+Q Which practice is safest?? Swallowing a drop in water / Applying undiluted oil to skin / *Diluting properly and patch testing / Using extra near pets ! Undiluted oils can burn or sensitize skin.
+Q What does therapeutic grade tell you?? It passed an FDA test / *Very little, since it is a marketing term / It is safe to drink / It is stronger ! No government body defines the phrase.
+Q Citrus oils on skin before sun can cause? A better tan / *Burns or discoloration / Nothing at all / Faster healing ! Some cold-pressed citrus oils react with sunlight.
+# apothecary-history | Apothecary History | b | 4-8 | in | destination | 0-30 | s | herbs,heritage,reading | research | winter
+D Step behind the counter of the old apothecary shop, where medicine, chemistry, and trade met.
+M Explore the history of apothecaries and present what you learn.
+F You brought a corner of apothecary history back to life.
+O Describe what apothecaries did; Explain how drug regulation changed medicine; Read historical sources critically
+T Library or museum access; Notebook; Craft supplies for labels
+R Read about the trade: Learn how an apothecary trained, what they sold, and how the work became modern pharmacy.
+R Visit a shop or exhibit: Go to an apothecary museum, a historic pharmacy, or an online collection.
+R Study three remedies: Choose three historical remedies and find out what we know about them now.
+R Learn how safety laws began: Read about patent medicines and the 1906 Pure Food and Drug Act.
+R Create a display: Design period labels, write a short talk, or build a small exhibit.
+E Many patent medicines of the 1800s contained alcohol or opium and did not say so on the label.
+E Women often ran household stillrooms, keeping handwritten receipt books of food, remedies, and cleaning recipes.
+S Historical remedies can be dangerous. Study them. Do not try them.
+A Design a label for an honest patent medicine that tells the truth about its contents.
+W Museum notes; Then and now chart; My label design

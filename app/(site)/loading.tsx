@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="wrap py-14" role="status"><span className="sr-only">Loading</span><div className="h-10 w-64 animate-pulse rounded-lg bg-linen" /><div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <div key={i} className="h-52 animate-pulse rounded-[14px] bg-linen" />)}</div></div>; }

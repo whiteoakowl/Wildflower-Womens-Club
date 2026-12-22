@@ -1,0 +1,548 @@
+@ sport
+# archery | Archery | b | 5-12 | both | community | 25-120 | i | sports,outdoors | aim,form | spring,summer,autumn
+D Stand tall, breathe, and let go.
+M Learn safe archery form from a qualified instructor.
+F You shot a full round with safe, steady form.
+O Follow range commands; Build repeatable form; Care for equipment
+T Range or class with loaner equipment; Closed-toe shoes; Fitted clothing; Arm guard and finger tab
+R Learn range safety: Memorize the whistle commands and never pass the line until the range is clear.
+R Find your dominant eye: Learn how it decides which hand draws the bow.
+R Practice the shot sequence: Stance, nock, set, draw, anchor, aim, release, and follow through.
+R Shoot in three sessions: Work with an instructor and record how your groups change.
+R Complete a scored round: Shoot at least thirty arrows and add up your score.
+E Tight groups matter before bullseyes. If your arrows land together, your form is consistent and your aim can be adjusted.
+E Recurve archery is an Olympic sport. Compound bows use cams that reduce the weight held at full draw.
+S Shoot only at an approved range with qualified supervision. Never dry-fire a bow or point one at a person.
+A Shoot one round without keeping score and pay attention only to your breath.
+W Shot sequence notes; Group diagrams; Score sheet
+# tennis | Tennis | b | 6-12 | both | community | 10-60 | s | sports,fitness | racquet skills | spring,summer
+D Rally, serve, and learn a game you can play for life.
+M Learn the basic strokes and play a full set.
+F You played a full set of tennis.
+O Hit forehand, backhand, volley, and serve; Keep score; Practice court etiquette
+T Racquet (borrowed is fine); Tennis balls; Court shoes; Water
+R Learn the court and scoring: Draw the court and explain love, deuce, and advantage.
+R Practice groundstrokes: Rally from the service line, then move back as control improves.
+R Learn a serve: Begin with the toss and build up slowly.
+R Practice four times: Use a partner, a wall, a class, or a ball machine.
+R Play a set: Win or lose, shake hands at the net.
+E Starting with slower low-compression balls helps adults learn proper swings faster.
+E The scoring word love may come from the French l'oeuf, the egg, but no one is certain.
+A Count your longest rally and try to beat it.
+W Practice log; Court diagram; Match notes
+# pickleball | Pickleball | b | 4-10 | both | community | 10-60 | s | sports,fitness,social | racquet skills | spring,summer,autumn
+D Easy to begin and hard to put down.
+M Learn the rules and play three full games.
+F You played three games and learned the kitchen.
+O Serve underhand legally; Understand the non-volley zone; Rotate and score in doubles
+T Paddle; Outdoor or indoor balls; Court shoes; Water
+R Learn the rules: Explain the two-bounce rule and the non-volley zone to someone else.
+R Practice the serve: Land seven out of ten in the correct box.
+R Learn to dink: Rally softly from the kitchen line for at least ten shots.
+R Join open play: Visit a public court or recreation center and introduce yourself.
+R Play three games: Keep score aloud in doubles or singles.
+E Pickleball was invented on Bainbridge Island, Washington, in 1965 with ping-pong paddles and a plastic ball.
+E The softest shot often wins, because a low dink cannot be attacked.
+S Warm up, wear court shoes, and turn to chase lobs. Do not backpedal.
+A Learn the first name of everyone you play with.
+W Rules in my own words; Practice log; Game scores
+# swimming | Swimming | b | 8-20 | both | water | 0-100 | i | sports,fitness | swimming,water safety | summer
+D Find ease in the water, at any age and any starting point.
+M Set a personal swimming goal and reach it with qualified guidance.
+F You met the water on your own terms.
+O Float and recover; Improve one stroke; Follow water safety rules
+T Swimsuit; Goggles; Access to a lifeguarded pool; Instructor or class
+R Set an honest goal: It may be floating without fear, one length, or a mile. Write it down.
+R Learn water safety: Know reach or throw, don't go, and learn what real drowning looks like.
+R Work with an instructor: Take at least four lessons or coached sessions.
+R Practice breathing: Exhale under water and inhale to the side until it feels ordinary.
+R Meet your goal: Complete it with a lifeguard or instructor present.
+E Drowning is often silent. People in trouble may be upright, still, and unable to call out.
+E Body position matters more than effort. Pressing the chest down lifts the hips and cuts drag.
+S Never swim alone. Choose guarded water and talk with a clinician first if you have a heart, seizure, or breathing condition.
+A Float on your back for two minutes and listen.
+W Goal and starting point; Lesson notes; The day I did it
+# bowling | Bowling | b | 3-8 | in | community | 15-50 | s | sports,social | aim | winter
+D Bright shoes, good company, and a satisfying crash.
+M Learn the basics and bowl a series of three games.
+F You bowled a full series and improved your approach.
+O Choose the right ball; Use a four-step approach; Score a game by hand
+T Bowling center; Rental shoes; House ball; Paper for scoring
+R Choose your ball: Look for a snug thumb and a weight you can swing without strain.
+R Learn the approach: Practice four steps and a smooth pendulum swing.
+R Aim at the arrows: Use the marks on the lane, not the pins.
+R Score by hand: Work out one game with strikes and spares on paper.
+R Bowl a series: Play three games and compare your first and last.
+E A perfect game is 300, which takes twelve strikes in a row.
+E Spares, not strikes, raise most beginners' scores fastest.
+A Invite someone who has not bowled in ten years.
+W Score sheet; Approach notes; Series record
+# kayaking | Kayaking | i | 5-12 | out | water | 30-120 | i | outdoors,sports | paddling,water safety | summer
+D See the shoreline from the water side.
+M Learn to paddle safely and complete a calm-water trip.
+F You paddled a calm-water trip with skill.
+O Fit a life jacket; Use basic strokes; Recover from a capsize
+T Kayak and paddle (rental is fine); Properly fitted life jacket; Whistle; Dry bag; Sun protection
+X Be comfortable in the water before you begin.
+R Fit your gear: Adjust the life jacket until it cannot be pulled over your chin.
+R Take a lesson: Learn forward, sweep, draw, and reverse strokes from a qualified instructor.
+R Practice a wet exit: Capsize on purpose in warm, shallow water with help beside you.
+R Plan a trip: Check weather, wind, water temperature, and distance, and tell someone your plan.
+R Paddle at least two miles: Choose calm, protected water and go with others.
+E Power comes from rotating your torso, not pulling with your arms.
+E Kayaks were developed by Inuit, Yup'ik, and Unangan peoples, who built each one to fit its paddler.
+S Wear your life jacket the entire time. Dress for the water temperature, not the air. Cold water can disable a strong swimmer in minutes.
+A Drift for five minutes without paddling and list every sound.
+W Float plan; Stroke notes; Trip map
+# hiking | Hiking | b | 6-15 | out | destination | 0-60 | e | outdoors,nature,fitness | trail skills | spring,summer,autumn
+D Put one foot in front of the other and see where it goes.
+M Complete five hikes and leave each trail as you found it.
+F You hiked five trails and carried what you needed.
+O Pack the ten essentials; Read a trail map; Practice Leave No Trace
+T Comfortable shoes; Daypack; Water; Map; Layers; Snacks; Small first aid kit
+R Learn the ten essentials: Pack them once and weigh your bag.
+R Learn Leave No Trace: Write the seven principles in your own words.
+R Hike five trails: Include one new park. Any distance that suits you counts.
+R Use a map: Follow your position on paper for one full hike.
+R Keep a trail record: Note date, distance, weather, and one thing you noticed.
+E A common estimate is one hour for every three miles plus an extra hour for every 2,000 feet climbed.
+E Cotton holds moisture and chills the body. Wool and synthetics keep insulating when damp.
+S Tell someone where you are going and when you will be back. Turn around early if the weather or your body asks you to.
+A Hike one trail in complete silence.
+W Five trail records; Packing list; Leave No Trace pledge
+# cycling | Cycling | b | 6-15 | out | anywhere | 0-80 | s | outdoors,fitness,sports | cycling,maintenance | spring,summer,autumn
+D Feel twelve years old again, with better brakes.
+M Learn basic bike care and complete four rides.
+F You rode, repaired, and rolled on.
+O Do an ABC quick check; Fix a flat; Ride predictably in traffic or on trails
+T Bicycle; Helmet; Pump; Patch kit or spare tube; Tire levers; Lights
+R Fit your bike and helmet: Set the saddle so your knee keeps a slight bend, and the helmet level and snug.
+R Learn the ABC check: Air, brakes, and chain before every ride.
+R Fix a flat: Change a tube at home, unhurried, before you ever need to.
+R Learn the rules: Know your state's laws and practice hand signals.
+R Ride four times: Include one route you have never tried.
+E Riding with traffic, not against it, makes you far more visible to drivers.
+E By the 1890s the bicycle had given many women new freedom to travel alone. Susan B. Anthony said it had done more to emancipate women than anything else in the world.
+S Wear a helmet and use lights in low light.
+A Ride somewhere you would normally drive.
+W ABC checklist; Ride log; Route map
+# dance | Dance | b | 6-15 | in | community | 0-80 | s | sports,music,social | dance | winter
+D Learn one dance well enough to forget the steps.
+M Study one dance style and share or perform it.
+F You learned a dance and danced it with joy.
+O Move to a beat; Learn the basics of one style; Know where it comes from
+T Comfortable shoes; Space to move; Music; Class or video lessons
+R Choose a style: Contra, swing, salsa, tap, line dance, ballet, and folk dance are all welcome.
+R Learn its history: Find out who created it and where it was first danced.
+R Practice six times: Take a class or follow lessons and note your progress.
+R Learn a full routine: Dance from the opening beat to the last.
+R Dance with others: Attend a social dance, show a friend, or record yourself.
+E Swing dancing grew out of Black communities in Harlem, where the Savoy Ballroom welcomed integrated crowds in the 1920s and 1930s.
+E Counting aloud is not cheating. Professionals do it.
+A Dance to one whole song in your kitchen today.
+W Practice log; History notes; Steps in my own shorthand
+# horseback-riding | Horseback Riding | i | 8-20 | out | farm | 100-400 | i | outdoors,animals,sports | riding | spring,summer,autumn
+D Build a partnership with a thousand-pound teacher.
+M Learn to ride at the walk and trot with a qualified instructor.
+F You rode with balance and kindness.
+O Tack up safely; Balance and steer; Care for the horse after riding
+T Certified riding helmet; Boots with a heel; Long pants; Lessons at a reputable stable
+X Horse Care is recommended before or alongside this badge.
+R Learn to tack up: Name the parts of saddle and bridle and check the girth twice.
+R Mount and find your seat: Practice balance at the walk, on a lead line if you like.
+R Steer and stop: Use your seat and legs before your hands.
+R Take six lessons: Progress at your own pace toward a comfortable trot.
+R Cool down and care: Walk the horse out, untack, groom, and offer water.
+E Posting to the trot, rising and sitting with the beat, protects both your back and the horse's.
+E Side saddles let women ride in skirts. Riding astride became widely accepted only in the twentieth century.
+S Always wear a certified helmet and ride with qualified supervision.
+A Write down one thing your horse taught you.
+W Tack diagram; Lesson log; Goals for my next ride
+# golf | Golf | b | 6-15 | out | community | 25-120 | s | sports,outdoors | swing,course etiquette | spring,summer
+D A long walk with a purpose.
+M Learn the short game, etiquette, and play nine holes.
+F You played nine holes from the first tee to the last putt.
+O Grip, stand, and swing; Know which club to use; Keep pace and etiquette
+T Clubs (rental is fine); Balls and tees; Comfortable shoes; Sun protection
+R Start on the putting green: Make ten putts from three feet before hitting anything longer.
+R Learn the swing: Take a lesson or clinic and practice chips, irons, and one longer club.
+R Visit the range twice: Hit with a target in mind, not just for distance.
+R Learn etiquette: Repair divots and ball marks, rake bunkers, and keep pace.
+R Play nine holes: Choose a par-3 or executive course and play from the forward tees.
+E Around half of all strokes happen near or on the green, so short-game practice pays quickly.
+E Mary, Queen of Scots, is often named among the earliest women known to have played golf.
+A Play one hole using only a single club.
+W Club guide; Practice notes; Nine-hole scorecard
+# fishing-education | Fishing Education | b | 5-10 | out | water | 15-60 | s | outdoors,nature | casting,conservation | spring,summer
+D Learn to read water, tie knots, and fish responsibly.
+M Learn the skills and ethics of freshwater fishing.
+F You fished thoughtfully, whether or not anything bit.
+O Tie two knots; Cast accurately; Follow licenses, limits, and release practices
+T Rod and reel (many parks lend them); Fishing license; Tackle; Pliers; Sun protection
+R Get licensed: Look up your state's rules, seasons, and size limits, and buy a license if you need one.
+R Tie two knots: Learn the improved clinch and one more until you can do them from memory.
+R Practice casting: Aim at a hoop on the lawn before going near water.
+R Learn five local fish: Know how to identify them and where they live.
+R Spend a morning fishing: Go with someone experienced and use wet hands if you release a fish.
+E License fees and excise taxes on tackle fund much of the fish and habitat conservation in the United States.
+E Barbless hooks make release easier on fish and on fingers.
+S Wear eye protection when casting near others, and a life jacket in a boat or on slick banks.
+A Clean up any line you find. It tangles wildlife for years.
+W Rules summary; Knot diagrams; Water notes
+# yoga | Yoga | b | 6-12 | in | home | 0-60 | s | fitness,wellbeing | movement,breath | winter,spring
+D Build strength, balance, and a steadier breath.
+M Practice regularly for four weeks and learn where yoga comes from.
+F You built a steady practice of your own.
+O Learn twelve postures; Adapt with props; Respect the tradition's roots
+T Mat or non-slip surface; Two blocks or books; Comfortable clothes; Class or trusted video
+R Learn the roots: Read about yoga's origins in India and how it includes far more than postures.
+R Learn twelve postures: Include standing, balancing, seated, and resting poses.
+R Practice three times a week: Keep going for four weeks. Fifteen minutes counts.
+R Adapt a pose: Use a chair, wall, or blocks to make three postures suit your body.
+R Create a sequence: Write your own fifteen-minute flow with a proper rest at the end.
+E The word yoga comes from a Sanskrit root meaning to yoke or join.
+E Savasana, the resting pose at the end, is a practice in itself.
+S Work within a comfortable range. Speak with a clinician first if you are pregnant or have an injury, glaucoma, or blood pressure concerns.
+A Practice once outdoors.
+W Posture list; Four-week log; My own sequence
+# outdoor-recreation | Outdoor Recreation | b | 8-20 | out | destination | 0-80 | e | outdoors,nature | planning,trail skills | summer,autumn
+D Try the outdoors in more than one flavor.
+M Take part in four different outdoor activities.
+F You tried four new ways to be outside.
+O Plan for weather; Match an activity to your ability; Look after shared places
+T Weather-ready clothing; Water; Sun protection; Gear suited to each activity
+R Choose four activities: Consider camping, paddling, snowshoeing, disc golf, birding, climbing, or orienteering.
+R Plan each outing: Check conditions, permits, cost, and accessibility before you go.
+R Learn one skill first: Pitch a tent, build a safe campfire, or read a tide chart.
+R Go outside four times: Bring a friend to at least one.
+R Give back: Pick up litter or join a trail workday.
+E Time outdoors is linked with lower stress in many studies, even in small city parks.
+E Many outdoor centers and libraries lend gear, so trying something new need not be expensive.
+S Tell someone your plan and carry water and layers. Obey local fire restrictions.
+A Watch one full sunset from start to dark.
+W Four activity records; Gear list; What I want to do again
+@ travel
+# visit-a-museum | Visit a Museum | b | 2-5 | in | destination | 0-35 | e | travel,heritage,art | observation | autumn,winter
+D Slow down in a building full of stories.
+M Visit a museum and look closely at five objects.
+F You looked long enough to be changed by something.
+O Practice slow looking; Read an exhibit critically; Record a visit
+T Notebook and pencil; Comfortable shoes; Museum map
+R Plan your visit: Check hours, free days, bag rules, and accessibility.
+R Choose five objects: Give each one five full minutes before reading its label.
+R Sketch or describe one: Record details that a photograph would miss.
+R Ask a question: Talk with a docent or guard, or look up something you wondered about.
+R Tell the story: Write a page about the object you would bring home.
+E Visitors usually spend less than thirty seconds with each artwork. Five minutes changes what you see.
+E Many public libraries lend free or reduced-price museum passes.
+A Find an object made by someone whose name was not recorded. Write what you can tell about them.
+W Five-object record; Sketch; The one I would bring home
+# visit-a-botanical-garden | Visit a Botanical Garden | b | 2-5 | out | destination | 0-30 | e | travel,flowers,nature | observation | spring,summer
+D Walk through a living library.
+M Explore a botanical garden or arboretum and learn five new plants.
+F You met five new plants by name.
+O Read plant labels; Notice garden design; Understand conservation work
+T Notebook; Camera; Water; Garden map
+R Choose a garden: Find out what is in bloom before you go.
+R Find five new plants: Copy the common name, scientific name, and place of origin.
+R Study a design idea: Note a color pairing, a path, or a structure you admire.
+R Learn about its science: Find out what the garden does for research or conservation.
+R Bring an idea home: Try one design or plant idea, or draw how you would.
+E A botanical garden keeps documented plant collections for science and teaching, which is what sets it apart from a park.
+E Labels marked with an accession number link each plant to records of where it came from.
+A Sit on one bench for twenty minutes and write down what passes.
+W Five new plants; Design sketch; My favorite corner
+# explore-a-historic-town | Explore a Historic Town | b | 4-10 | out | destination | 0-80 | e | travel,heritage | research,observation | spring,autumn
+D Read a town by its buildings, its signs, and its cemetery.
+M Spend a day in a historic town and learn its story, including the parts not on the plaque.
+F You know how one town came to be.
+O Recognize two building styles; Use local sources; Ask whose story is missing
+T Walking shoes; Town map; Notebook; Camera
+R Read before you go: Learn when and why the town began and who lived there first.
+R Take a walking tour: Use a guide, a map, or your own route.
+R Study three buildings: Note materials, dates, and how their use has changed.
+R Look for missing voices: Find out about Indigenous, enslaved, immigrant, or working people in that place.
+R Support something local: Eat, shop, or give to a preservation group there.
+E Upper stories often keep original details long after the shop fronts below have been modernized.
+E The National Register of Historic Places lists tens of thousands of sites, and its records are free to read.
+A Photograph the oldest and newest thing you can find on one street.
+W Walking map; Three building studies; The story not on the plaque
+# visit-a-lighthouse | Visit a Lighthouse | b | 3-8 | out | destination | 0-50 | e | travel,heritage,outdoors | research | summer,autumn
+D Stand where someone once kept the light.
+M Visit a lighthouse and learn about its keepers.
+F You stood beneath the light and learned who tended it.
+O Explain how a Fresnel lens works; Learn one keeper's story; Record a coastal visit
+T Sturdy shoes; Wind layer; Camera; Notebook
+R Choose a light: Great Lakes and river lights count as well as ocean ones. If you live far away, take a virtual tour of three.
+R Learn its signal: Find its color, pattern, height, and range.
+R Study the lens: Draw how a Fresnel lens bends light into a beam.
+R Meet a keeper: Read about someone who worked there, such as one of the many women who kept lights officially.
+R Record your visit: Sketch, photograph, or write a letter home from the keeper's point of view.
+E Ida Lewis kept Lime Rock Light in Newport, Rhode Island, and was credited with saving at least eighteen lives.
+E Each lighthouse had its own painted pattern by day and flash pattern by night so sailors could tell them apart.
+S Stay back from cliff edges and surf and follow posted closures.
+A Time the light's flash after dark if you can.
+W Lighthouse facts; Lens diagram; Letter from the keeper
+# explore-a-state-park | Explore a State Park | b | 3-8 | out | destination | 0-30 | e | travel,nature,outdoors | trail skills | spring,summer,autumn
+D There is probably one closer than you think.
+M Visit a state park and learn what it protects.
+F You know a state park and what makes it special.
+O Plan a park day; Identify local habitat; Practice stewardship
+T Park map; Water and snack; Layers; Field guide
+R Pick a park: Choose one you have never visited and check fees and conditions.
+R Find out why it exists: Learn what the land was before and who has lived there.
+R Explore for two hours: Walk a trail, paddle, or roll along an accessible path.
+R Identify five living things: Include at least one bird and one tree.
+R Leave it better: Carry out a bag of litter or thank a ranger in writing.
+E State parks together welcome hundreds of millions of visits each year, more than the national parks.
+E Many state library systems lend park passes at no charge.
+A Return in a different season and compare.
+W Park record; Five living things; Seasonal comparison
+# visit-an-art-gallery | Visit an Art Gallery | b | 2-4 | in | destination | 0-20 | s | travel,art | observation | autumn,winter
+D You do not have to be buying to belong there.
+M Visit a gallery or studio and respond to the work.
+F You found a work of art that spoke to you.
+O Describe art with specific words; Meet working artists; Trust your own response
+T Notebook; Comfortable shoes
+R Find a gallery: Look for artist-run spaces, university galleries, or an open studio night.
+R Describe before judging: Write what you see in one work, line, color, material, and scale, before you decide if you like it.
+R Learn about one artist: Read their statement or talk to them.
+R Respond creatively: Write a short poem, make a sketch, or describe the sound the work would make.
+R Compare two works: Explain what one does that the other does not.
+E Most commercial galleries are free and visitors are welcome to simply look.
+E Asking how a piece was made is an easy way to begin a conversation with an artist.
+A Choose the work you like least and spend five minutes finding something in it.
+W Description practice; Artist notes; My response
+# attend-a-cultural-festival | Attend a Cultural Festival | b | 3-8 | out | community | 0-50 | s | travel,heritage,social | cultural learning | spring,summer,autumn
+D Food, music, craft, and welcome.
+M Attend a cultural festival as a thoughtful guest.
+F You were a good guest at someone's celebration.
+O Learn before you attend; Take part respectfully; Support makers
+T Cash for vendors; Comfortable shoes; Notebook
+R Learn the background: Read about the culture and what the celebration means.
+R Learn the etiquette: Find out about dress, photography, and which parts are sacred or private.
+R Attend and take part: Try a food, a dance, a craft, or a language lesson when invited.
+R Talk with someone: Ask a performer or vendor about their work.
+R Reflect: Write what surprised you and what you want to learn next.
+E Many festivals mark a harvest, a new year, or a day of remembrance, and the joy carries deeper meaning.
+E Always ask before photographing people, regalia, or ceremonies.
+A Cook one dish inspired by the day and credit where it comes from.
+W Background notes; Festival record; What I want to learn next
+# visit-a-national-park | Visit a National Park | b | 6-24 | out | destination | 0-200 | e | travel,nature,outdoors | planning,trail skills | spring,summer,autumn
+D More than 400 sites belong to you.
+M Visit a National Park Service site and learn its story.
+F You explored a place held in trust for everyone.
+O Plan a responsible visit; Learn natural and human history; Practice Leave No Trace
+T Park map or app; Water; Layers; Pass or fee; Sturdy shoes
+R Choose any site: Monuments, seashores, trails, and historic sites all count, not only the famous parks.
+R Learn whose homeland it is: Read about the Indigenous peoples connected to the land.
+R Join a ranger program: Attend a talk or walk, or complete a visitor exhibit.
+R Explore on foot or by accessible route: Spend at least three hours.
+R Collect a memory: Stamp a passport, sketch a view, or write about one moment.
+E Yellowstone became the first national park in 1872, and the National Park Service was created in 1916.
+E The free lifetime Access Pass is available to United States residents with permanent disabilities.
+S Stay well back from wildlife, at least 25 yards, and 100 yards from bears and wolves.
+A Find the quietest spot in the park and stay ten minutes.
+W Trip plan; Park story; One moment I will keep
+# explore-local-history | Explore Local History | b | 4-8 | both | community | 0-20 | e | travel,heritage | research,observation | autumn
+D Be a traveler in your own town.
+M Visit five historic places within an hour of home.
+F You can give a tour of your own hometown.
+O Use markers and maps; Visit local archives; Tell a clear story
+T Local map; Notebook; Camera
+R List five places: Use historical markers, a museum, an old cemetery, a mill, or a landmark.
+R Visit each one: Record the date, what happened there, and what stands there now.
+R Compare then and now: Find an old photograph and take one from the same spot.
+R Ask a longtime resident: Record a memory, with permission.
+R Lead a tour: Walk a friend through your five stops or write it as a guide.
+E County historical societies often hold photographs and letters found nowhere else.
+E Fire insurance maps from the late 1800s show the shape and material of nearly every building in many towns.
+A Find out what stood on your street one hundred years ago.
+W Five place records; Then and now pair; My tour script
+# take-a-day-trip | Take a Day Trip | b | 5-12 | both | destination | 10-80 | s | travel | planning | spring,summer,autumn
+D Leave after breakfast and be home by bedtime.
+M Plan and take a day trip to somewhere new.
+F You gave an ordinary day a new horizon.
+O Plan a realistic route; Budget; Leave room for surprise
+T Map; Snacks and water; Small budget; Playlist or audiobook
+R Draw a circle: Mark everything within two hours of home and choose somewhere you have never been.
+R Plan the day: Choose one main stop, one backup, and somewhere to eat.
+R Set a budget: Decide the total before you leave and track it.
+R Go: Take one road or train you have never taken.
+R Make a one-page guide: Write it so a friend could repeat your day.
+E Planning a trip lifts the mood almost as much as taking it, according to research on vacationers.
+E Weekdays and shoulder seasons are cheaper and quieter nearly everywhere.
+A Stop for something you did not plan.
+W Trip plan; Budget; One-page guide
+# nature-photography | Nature Photography | b | 6-12 | out | anywhere | 0-40 | e | photography,nature,art | composition,observation | spring,summer,autumn
+D Use any camera, including the one in your pocket.
+M Make a portfolio of ten nature photographs.
+F You have ten photographs worth printing.
+O Use light and composition; Get close without causing harm; Edit with restraint
+T Camera or phone; Lens cloth; Notebook
+R Learn three composition tools: Practice the rule of thirds, leading lines, and framing.
+R Photograph one subject in three lights: Try early, midday, and late on the same day.
+R Make a series: Take five close-ups of texture, pattern, or pollinators.
+R Practice ethics: Keep your distance, stay on trails, and never move nests or bait animals.
+R Edit and choose ten: Be ruthless. Explain why each one earned its place.
+E The hour after sunrise and before sunset gives soft, warm, directional light.
+E Getting down to eye level with a flower or animal changes a snapshot into a portrait.
+A Set a limit of twelve shots, like a roll of film, and make each one count.
+W Shot list; Light study notes; My ten and why
+@ reading
+# classic-literature | Classic Literature | b | 15-40 | in | home | 0-20 | s | reading | reading,reflection | winter
+D Read the books you always meant to.
+M Read three classics from different times or places.
+F You read three books that have outlived their authors.
+O Read with context; Question what makes a classic; Discuss ideas
+T Three books, borrowed or free online; Journal; Bookmark
+R Choose three: Include at least one by a woman and one first written in another language.
+R Learn the setting: Read a page about each author and period before you begin.
+R Read and mark passages: Copy at least two from each book that you want to remember.
+R Discuss one: Talk it over with a friend, a book club, or the badge forum.
+R Write three short reviews: Say who should read each one, and who should not.
+E The Tale of Genji, written by Murasaki Shikibu in Japan about a thousand years ago, is often called the first novel.
+E Works published before 1931 are generally in the public domain in the United States as of 2026, and many are free to read online.
+A Read one chapter aloud to someone.
+W Reading log; Passages I kept; Three reviews
+# biography-reader | Biography Reader | b | 12-30 | in | home | 0-20 | s | reading,heritage | reading,research | winter
+D Spend time in someone else's life.
+M Read three biographies or memoirs of people unlike you.
+F You walked a while in three other lives.
+O Compare biography and memoir; Check facts; Draw lessons without idolizing
+T Three books; Notebook; Timeline paper
+R Choose three lives: Vary the era, the work, and the background.
+R Build a timeline: Plot each life beside world events.
+R Check one claim: Find a second source for something that surprised you.
+R Compare tellings: Note what a memoir can say that a biography cannot.
+R Write a letter: Address it to one of your subjects.
+E Every biographer chooses what to leave out. Reading two books about one person shows how much that matters.
+E Women's lives are often preserved in letters and diaries because public records left them out.
+A Interview an older relative and write one page of their biography.
+W Timelines; Fact check; My letter
+# mythology-explorer | Mythology Explorer | b | 8-20 | in | home | 0-20 | s | reading,heritage | reading,comparison | autumn,winter
+D Heroes, tricksters, and the reasons for thunder.
+M Explore myths from four cultures.
+F You found the threads that run through the world's stories.
+O Compare themes across cultures; Respect living traditions; Retell a story well
+T Collections of myths; Notebook; Art supplies
+R Read from four cultures: Choose at least two from outside Greece and Rome.
+R Map the characters: Draw a family tree or relationship map for one tradition.
+R Compare one theme: Look at creation, floods, tricksters, or journeys to the underworld.
+R Learn context: Find out which stories belong to living religions or have seasons for telling.
+R Retell one: Write, draw, or perform it, and name its source.
+E Many Indigenous nations tell certain stories only in winter, and some are not meant for outsiders to repeat.
+E Days of the week carry old gods. Wednesday is Woden's day and Thursday is Thor's.
+A Find a constellation and tell its story outdoors.
+W Four myth summaries; Theme comparison; My retelling
+# poetry-appreciation | Poetry Appreciation | b | 5-10 | both | home | 0-15 | s | reading,writing,art | reading,reflection | spring
+D A poem a day, for a while.
+M Read thirty poems and learn one by heart.
+F You carry a poem with you now.
+O Hear rhythm and sound; Read across styles; Memorize and recite
+T Poetry collections or a poem-a-day site; Journal
+R Read thirty poems: Include living poets and at least three countries.
+R Read aloud: Say ten of them out loud and notice where you breathe.
+R Collect your favorites: Copy five by hand.
+R Memorize one: Learn at least twelve lines and recite them to someone.
+R Write one: Imitate a form you enjoyed, such as a sonnet, haiku, or list poem.
+E A poem is meant to be heard. Line breaks work like rests in music.
+E April has been National Poetry Month in the United States since 1996.
+A Leave a poem somewhere for a stranger to find.
+W Poems read; Five by hand; My own poem
+# reading-journal | Reading Journal | b | 10-30 | in | home | 0-20 | s | reading,writing | journaling,reflection | winter
+D Remember what you read, and who you were when you read it.
+M Keep a reading journal for six books.
+F You made a record of your reading life.
+O Take useful notes; Notice patterns in your reading; Reflect
+T Journal; Pen; Six books of your choice
+R Set up your pages: Decide what each entry holds, such as dates, quotes, questions, and a rating.
+R Read six books: Any kind counts, including audiobooks and graphic novels.
+R Write as you go: Add at least one note during the book, not only at the end.
+R Look for patterns: After three books, note what you reach for and what you avoid.
+R Choose your next six: Include one that stretches you.
+E Commonplace books, where readers copied favorite passages, were popular from the Renaissance onward.
+E Giving yourself permission to stop reading a book makes room for a better one.
+A Trade journals, or one entry, with a reading friend.
+W Entry template; Pattern notes; My next six
+# local-history | Local History | i | 8-20 | in | community | 0-20 | r | reading,heritage | research,archives | autumn,winter
+D Go into the archives and come back with a story.
+M Research one local question using primary sources.
+F You added something true to your community's memory.
+O Tell primary from secondary sources; Use archives; Cite what you find
+T Library or historical society access; Notebook and pencil; Camera for documents
+R Ask a question: Make it small, such as who built this house or why the mill closed.
+R Learn the sources: Try newspapers, census records, deeds, maps, and city directories.
+R Visit an archive: Bring a pencil, follow handling rules, and ask the archivist for help.
+R Weigh the evidence: Note where sources disagree and who is missing.
+R Write it up: Produce two pages with sources, and offer a copy to the library.
+E Pens are banned in most archives because a pencil mark can be undone.
+E Married women often appear in old newspapers only under a husband's name, so search both.
+A Record an oral history with someone over seventy-five.
+W Research question and leads; Source log; Findings
+# learn-a-language | Learn a Language | i | 30-60 | both | anywhere | 0-60 | s | reading,travel | language | winter,spring
+D Say good morning to a much bigger world.
+M Study a language for eight weeks and hold a short conversation.
+F You held a conversation in a new language.
+O Build a daily habit; Use the most common words; Speak early
+T App, class, or library course; Notebook; Conversation partner
+R Choose your reason: Write down why this language and who you want to speak with.
+R Study five days a week: Keep it up for eight weeks, even for ten minutes.
+R Learn 300 words: Start with the most frequent ones and label your home.
+R Listen daily: Use songs, children's shows, or podcasts.
+R Hold a five-minute conversation: Speak with a tutor, friend, or neighbor and let it be imperfect.
+E A few hundred of the most common words cover a large share of everyday speech.
+E Spacing practice out over days is far more effective than one long session.
+A Order a meal or write a thank-you note in your new language.
+W My reason; Eight-week log; Conversation notes
+# astronomy | Astronomy | b | 6-15 | out | anywhere | 0-40 | e | nature,reading | observation | winter,summer
+D Look up, and keep looking up.
+M Observe the night sky for a month and learn ten constellations.
+F You can find your way around the night sky.
+O Find constellations; Track the moon; Protect your night vision
+T Star chart or app; Red flashlight; Warm layers; Binoculars (optional)
+R Learn ten constellations: Use a chart for your season and start with the Big Dipper, Orion, or Scorpius.
+R Track the moon for a month: Draw its shape and note the time and place.
+R Find a planet: Use an app or almanac to locate at least one.
+R Look with help: Try binoculars, or attend a public night at an observatory or astronomy club.
+R Share the sky: Show someone else three things you have learned.
+E It takes about twenty minutes for eyes to adjust to the dark, and one white light undoes it.
+E Astronomer Henrietta Swan Leavitt discovered the pattern in variable stars that let scientists measure distances to other galaxies.
+S Never look at the sun through any optical device without a proper solar filter.
+A Turn off your outdoor lights for a week and count the stars you gain.
+W Moon chart; Constellation sketches; Observing log
+# natural-history | Natural History | b | 6-15 | both | destination | 0-30 | e | nature,reading,heritage | observation,research | spring,autumn
+D Rocks, bones, birds, and the long story under your feet.
+M Study the natural history of the place where you live.
+F You can tell the deep story of your home ground.
+O Understand local geology; Identify local species; Connect past and present
+T Field guides; Notebook; Natural history museum or nature center
+R Learn your bedrock: Find out what lies beneath you and how old it is.
+R Visit a collection: Go to a natural history museum, nature center, or online collection.
+R Record twenty species: Include plants, birds, insects, and at least one fungus or lichen.
+R Study one extinction or recovery: Learn what changed in your region and why.
+R Write a place biography: Tell its story from the oldest rock to today.
+E Mary Anning found some of the first complete marine reptile fossils ever studied, though men often published her work without credit.
+E A creek bed or road cut can show millions of years in a few feet.
+S Collecting fossils, feathers, or rocks may be restricted. Know the rules for the land you are on.
+A Keep a nature table that changes with the month.
+W Bedrock notes; Twenty species; Place biography
+# geography-explorer | Geography Explorer | b | 5-12 | in | home | 0-20 | q | reading,travel | maps | winter
+D Know where things are and why they are there.
+M Strengthen your map of the world.
+F The world map feels a little more like home.
+O Read different kinds of maps; Understand projection; Learn one region well
+T Atlas or globe; Blank maps; Colored pencils
+R Draw the world from memory: Do it before you study and keep it.
+R Learn a region: Memorize the countries and capitals of one part of the world.
+R Compare projections: Look at Greenland and Africa on two different maps.
+R Follow a river: Trace one from source to sea and learn who depends on it.
+R Draw the world again: Compare it with your first and celebrate.
+E On a Mercator map Greenland looks as large as Africa. Africa is actually about fourteen times larger.
+E Marie Tharp's maps of the ocean floor helped convince scientists that continents move.
+A Cook a meal from a country you had to look up.
+W Memory map one and two; Region study; River profile
+Q Compared with Greenland, Africa is about? The same size / Twice as large / *Fourteen times larger / Half the size ! Mercator maps stretch areas near the poles.
+Q What does a map's scale tell you?? Its age / *How map distance relates to real distance / Its accuracy / The height of land ! One inch might represent one mile, for example.
+Q Lines close together on a topographic map mean? Flat ground / *Steep ground / Water / A road ! Contour lines join points of equal elevation.
+Q Lines of longitude run? East to west only / *From pole to pole / Around the equator / Along coastlines ! They measure distance east or west of the prime meridian.

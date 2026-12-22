@@ -1,0 +1,20 @@
+import type { NextConfig } from 'next';
+const supabase = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
+const dev = process.env.NODE_ENV !== 'production';
+const csp = [
+  "default-src 'self'", `img-src 'self' data: blob: ${supabase}`, `connect-src 'self' ${supabase} ${dev ? 'ws:' : ''}`,
+  `script-src 'self' 'unsafe-inline' ${dev ? "'unsafe-eval'" : ''}`, "style-src 'self' 'unsafe-inline'", "font-src 'self'", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'",
+  "form-action 'self' https://checkout.stripe.com https://billing.stripe.com",
+].join('; ');
+const config: NextConfig = {
+  poweredByHeader: false,
+  serverExternalPackages: ['@pdf-lib/fontkit'],
+  outputFileTracingIncludes: { '/api/pdf/**': ['./node_modules/@fontsource/*/files/*-latin-*-*.woff'] },
+  async headers() {
+    return [
+      { source: '/(.*)', headers: [{ key: 'Content-Security-Policy', value: csp }, { key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }, { key: 'X-Frame-Options', value: 'DENY' }, { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' }, { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' }] },
+      { source: '/(patches|art)/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' }] },
+    ];
+  },
+};
+export default config;

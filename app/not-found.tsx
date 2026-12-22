@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound() { return <main className="wrap max-w-xl py-20"><img src="/patches/navigation.webp" alt="" width={140} className="patch" /><h1 className="mt-4">This trail ends here</h1><p className="mt-3">We could not find that page. It may have moved, or it may not be published.</p><div className="mt-6 flex gap-3"><Link href="/badges" className="btn btn-primary">Browse badges</Link><Link href="/" className="btn btn-quiet">Go home</Link></div></main>; }

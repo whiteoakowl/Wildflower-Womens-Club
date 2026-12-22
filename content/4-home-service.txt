@@ -1,0 +1,371 @@
+@ home
+# closet-overhaul | Closet Overhaul | b | 4-10 | in | home | 0-30 | e | home,organizing | decluttering,organizing | spring,autumn
+D Open the door and like what you see.
+M Edit and reorganize one closet from top to bottom.
+F You made a closet that works for the life you have now.
+O Decide what stays; Arrange by use; Let go responsibly
+T Bags or boxes for sorting; Cleaning cloth; Tape measure; Hangers you already own
+R Take a before photo: Then empty the closet completely.
+R Sort everything: Keep, mend, give, sell, or recycle. Try on anything you are unsure about.
+R Clean the space: Wipe shelves, vacuum corners, and check for moths or damp.
+R Put back with purpose: Keep what you wear most at eye level and group by type.
+R Move things on: Deliver donations and mending within a week, then take an after photo.
+E Turning every hanger backward and reversing it after wear shows in six months what you never reach for.
+E Buy organizers last, once you know what is left to organize.
+A Create three outfits from things you had forgotten.
+W Before and after; Donation list; What I learned about my style
+# garage-cleanout | Garage Cleanout | b | 6-20 | both | home | 0-60 | e | home,organizing | decluttering,organizing | spring,autumn
+D Find the floor. Maybe even park on it.
+M Clear, clean, and organize a garage or shed.
+F You reclaimed a room you had written off.
+O Sort by zone; Dispose of hazards correctly; Store safely
+T Work gloves; Broom; Boxes and labels; Tarp; Marker
+R Take a before photo and set a goal: Decide what the space is for.
+R Pull everything into zones: Tools, garden, sports, seasonal, and leaving.
+R Deal with hazards: Find your local drop-off for old paint, batteries, oil, and chemicals.
+R Clean and store: Sweep, then get as much off the floor as you safely can.
+R Label and finish: Label every container and take an after photo.
+E Household hazardous waste should never go in the trash or down a drain. Most counties run free collection days.
+E Clear bins with labels on two sides save more time than any shelving system.
+S Lift with your legs, wear gloves, open the door for ventilation, and get help with heavy or high items.
+A Host a one-hour sidewalk giveaway.
+W Zone map; Hazardous waste list; Before and after
+# pantry-makeover | Pantry Makeover | b | 2-6 | in | home | 0-40 | e | home,cooking,organizing | organizing,meal planning | winter,spring
+D See what you have, use what you see.
+M Organize your pantry and cook from it for a week.
+F You run a pantry that feeds you well and wastes little.
+O Read date labels; Rotate stock; Plan from what you own
+T Clean jars or bins; Labels; Marker; Damp cloth
+R Empty and check: Look at dates, seals, and signs of pests.
+R Learn the labels: Find out what best by, sell by, and use by really mean.
+R Clean and group: Arrange by how you cook, with older items in front.
+R Make an inventory: Post a simple list inside the door.
+R Cook from it for a week: Plan five meals that use what you already have.
+E Most date labels describe quality, not safety. Infant formula is the main federally required exception.
+E Food waste is one of the largest things sent to American landfills.
+S Throw away cans that are bulging, leaking, or deeply dented along a seam.
+A Donate unopened, in-date extras to a food pantry.
+W Pantry inventory; Five-meal plan; Money saved
+# organize-a-storage-room | Organize a Storage Room | b | 4-12 | in | home | 0-50 | e | home,organizing | organizing | winter
+D Give everything an address.
+M Turn a storage space into one where anything can be found in two minutes.
+F You can find anything, and so can everyone else.
+O Create zones; Build an index; Protect belongings from damp and pests
+T Boxes or bins; Labels; Marker; Flashlight; Notebook
+R Survey the room: Note damp, pests, lighting, and blocked paths.
+R Sort by how often you need it: Daily, seasonal, rarely, and never.
+R Protect what matters: Lift boxes off the floor and move photos and textiles out of damp.
+R Number and index: Number each box and list its contents on paper or a phone.
+R Run the two-minute test: Ask someone else to find three things.
+E Basements and attics swing in temperature and humidity, so keepsakes are safer in living areas.
+E Heavy boxes belong low and light ones high.
+S Keep three feet clear around furnaces, water heaters, and electrical panels.
+A Open one box you have moved but never unpacked, and decide.
+W Room survey; Box index; Two-minute test results
+# deep-clean-a-room | Deep Clean a Room | b | 3-6 | in | home | 0-25 | e | home | cleaning | spring
+D From ceiling to baseboard, once, properly.
+M Deep clean one room, including the parts nobody sees.
+F You gave one room your full attention.
+O Work top to bottom; Match cleaner to surface; Use fewer, safer products
+T Microfiber cloths; Vacuum; Mild soap; Baking soda; Vinegar; Bucket
+R Clear the room: Remove what does not belong and take down washable textiles.
+R Work from the top: Start with ceiling corners, lights, and vents, then walls and shelves.
+R Do the hidden places: Clean switches, door tops, behind furniture, and under cushions.
+R Finish with glass and floors: Move from the far corner toward the door.
+R Restore with care: Put back only what you want to dust.
+E Cleaning removes dirt and germs, while disinfecting kills germs. Most rooms only need cleaning.
+E Vinegar can damage natural stone and hardwood finishes.
+S Never mix bleach with ammonia, vinegar, or other cleaners. The gas can be deadly.
+A Sit in the finished room with a cup of tea for ten minutes.
+W Top-to-bottom checklist; Products used; How the room feels
+# organize-family-photographs | Organize Family Photographs | b | 8-25 | in | home | 0-60 | e | home,heritage | archiving,organizing | winter
+D Give the faces their names back.
+M Sort, label, and preserve a collection of family photographs.
+F You kept a family's memory safe.
+O Handle and store photos safely; Create a simple system; Capture stories
+T Clean hands or cotton gloves; Soft pencil; Acid-free envelopes or box; Scanner or phone app
+R Gather in one place: Collect loose photos, albums, and phone folders.
+R Sort roughly: Use decades or people first and leave perfection for later.
+R Name names: Ask relatives while you can, and write lightly in soft pencil on the back edge.
+R Scan the best fifty: Use clear file names with year, people, and place.
+R Store and share: Use acid-free storage, keep two backups, and share copies.
+E Sticky magnetic albums can damage prints over time. Digitize them before attempting removal.
+E One copy is no copy. Keep files in at least two places, one of them away from home.
+A Pick one photograph and write the story around its edges.
+W Naming system; Who is who chart; One photograph's story
+# create-a-home-inventory | Create a Home Inventory | b | 3-6 | in | home | 0-10 | s | home,planning | record keeping | winter
+D A dull afternoon that could save you months.
+M Document your belongings for insurance and peace of mind.
+F You are ready for a day you hope never comes.
+O Record what matters; Store it safely; Review your cover
+T Phone camera; Spreadsheet or notebook; Insurance policy
+R Film each room: Open drawers and cupboards and narrate as you go.
+R List valuables: Record make, model, serial number, date, and approximate cost.
+R Gather proof: Photograph receipts, appraisals, and warranties.
+R Store it away from home: Keep a copy in secure cloud storage or with someone you trust.
+R Review your insurance: Check limits, deductibles, and whether flood or earthquake is excluded.
+E Standard homeowners and renters policies generally do not cover flood damage.
+E Replacement cost and actual cash value policies can pay very different amounts for the same item.
+A Set a yearly reminder to update your list on a date you will remember.
+W Room checklist; Valuables list; Questions for my insurer
+# home-improvement-project | Complete a Home Improvement Project | i | 6-30 | both | home | 20-300 | e | home,building | planning,building | spring,summer
+D The one you have been meaning to do.
+M Plan and finish one improvement to your home.
+F You finished it. Truly finished it.
+O Scope a project; Estimate cost and time; Know when to call a professional
+T Tools and materials for your project; Safety glasses; Tape measure; Notebook
+R Choose one project: Paint a room, build a shelf, replace hardware, or refresh a bathroom.
+R Research and plan: Write the steps, a materials list, a budget, and whether you need a permit or landlord approval.
+R Prepare well: Protect surfaces and gather everything before you start.
+R Do the work: Take your time and photograph each stage.
+R Finish the last ten percent: Touch up, clean up, and put tools away.
+E Painters say most of the job is preparation, and the results show it.
+E Add a quarter to your cost estimate and half again to your time estimate.
+S Homes built before 1978 may contain lead paint. Test before sanding. Leave gas, structural, and major electrical work to licensed professionals.
+A Show someone your before and after without apologizing for anything.
+W Project plan; Budget and actual cost; Lessons learned
+# basic-home-maintenance | Learn Basic Home Maintenance | b | 4-10 | both | home | 0-50 | s | home,building | maintenance | autumn,spring
+D Know your home the way you know a friend.
+M Learn the systems of your home and make a maintenance calendar.
+F You know where everything is and what it needs.
+O Shut off water, power, and gas; Do six routine tasks; Plan a year of care
+T Flashlight; Basic tool kit; Furnace filter; Notebook
+R Find your shutoffs: Locate and label water, electricity, and gas, and show everyone in the home.
+R Test your alarms: Check smoke and carbon monoxide alarms and note their expiry dates.
+R Complete six tasks: Choose from filters, dryer vent, gutters, caulk, drains, and refrigerator coils.
+R Learn one repair: Unclog a drain without chemicals or stop a running toilet.
+R Write a yearly calendar: Spread tasks through the seasons.
+E Smoke alarms should be replaced about every ten years, whatever the test button says.
+E Lint in a dryer vent is a leading cause of dryer fires.
+S If you smell gas, leave at once and call from outside. Do not touch switches on the way out.
+A Teach someone else in your home to turn off the water.
+W Home systems map; Task record; Yearly calendar
+# organize-a-craft-room | Organize a Craft Room | b | 4-12 | in | home | 0-60 | e | home,crafts,organizing | organizing | winter
+D Make it easier to begin.
+M Organize your creative supplies so that starting takes one minute.
+F You made a space that invites you to make things.
+O Inventory supplies; Store by project; Reduce duplicates
+T Jars, boxes, or drawers; Labels; Good light; Trash and donation bags
+R Gather every supply: Bring everything from every corner to one table.
+R Sort by craft: Test pens, glues, and paints and discard what has dried.
+R Be honest about unfinished projects: Finish, frog, pass on, or schedule each one.
+R Create a home for each craft: Keep the tools for one craft together in one container.
+R Set up your next project: Leave it ready to pick up, then use the space.
+E Visible supplies get used. Hidden ones get bought again.
+E A shoebox or a single shelf can be a craft room.
+A Host a supply swap with friends.
+W Supply inventory; Unfinished project decisions; My next three projects
+# declutter-a-basement | Declutter a Basement | i | 8-30 | in | home | 0-80 | e | home,organizing | decluttering | winter,spring
+D One stair, one shelf, one box at a time.
+M Clear a basement, attic, or another space that has grown out of hand.
+F You carried out years of weight.
+O Break a big job into sessions; Handle sentimental items kindly; Dispose responsibly
+T Gloves and dust mask; Bags and boxes; Good light; Timer
+R Plan in sessions: Divide the space into sections and schedule at least four sessions.
+R Begin with the obvious: Remove trash, broken items, and empty boxes first.
+R Decide on sentimental items last: Photograph what you want to remember but not keep.
+R Check for problems: Look for damp, mold, pests, and blocked utilities.
+R Clear it out: Deliver, donate, recycle, or haul everything before the final photo.
+E Decision fatigue is real. Two good hours beat one miserable day.
+E Keeping one box per person for keepsakes sets a gentle, clear limit.
+S Large areas of mold, or any material that may contain asbestos, need a professional.
+A Tell the story of one object to someone before letting it go.
+W Session plan; Keepsake decisions; Before and after
+# functional-workspace | Create a Functional Workspace | b | 3-8 | in | home | 0-80 | e | home,organizing | ergonomics,organizing | autumn,winter
+D A corner that is ready when you are.
+M Create a workspace that supports your body and your attention.
+F You built a place to do good work.
+O Set up for comfort; Control light and noise; Keep surfaces clear
+T Table or desk; Chair; Lamp; Boxes for papers; Tape measure
+R Choose your spot: Watch where light and quiet fall through a day.
+R Fit it to your body: Set elbows level with the desk, feet supported, and screen top near eye height.
+R Tame cords and paper: Give every cable and every kind of paper one place.
+R Add what helps you focus: Try a lamp, a plant, or a view.
+R Work there for two weeks: Adjust one thing each week.
+E Looking at something 20 feet away for 20 seconds every 20 minutes eases tired eyes.
+E Changing position often matters more than finding one perfect posture.
+A Close each day by clearing the surface and writing tomorrow's first step.
+W Workspace sketch; Comfort checklist; Two-week adjustments
+@ service
+# community-garden-helper | Community Garden Helper | b | 6-12 | out | community | 0-20 | e | service,gardening | gardening,teamwork | spring,summer,autumn
+D Grow something that belongs to everyone.
+M Give at least six hours to a community garden.
+F You helped a shared garden grow.
+O Learn how shared gardens work; Take direction well; Build relationships
+T Gloves; Water bottle; Sun hat; Sturdy shoes
+R Find a garden: Contact a community, school, or church garden and ask what they need.
+R Learn how it runs: Find out who it serves and how plots or harvests are shared.
+R Give six hours: Spread them across at least two visits.
+R Learn one new skill: Ask an experienced gardener to teach you.
+R Help it last: Donate seeds or tools, spread the word, or sign up for another day.
+E Community gardens surged during both World Wars, when victory gardens supplied much of the country's fresh produce.
+E The most needed volunteers are often the ones who come back in August.
+A Learn the names of five fellow gardeners.
+W Hours log; Garden profile; Skill learned
+# food-pantry-volunteer | Food Pantry Volunteer | b | 6-12 | in | community | 0-20 | e | service | teamwork,hospitality | autumn,winter
+D Help put food on a neighbor's table with dignity.
+M Volunteer at least six hours with a food pantry or food bank.
+F You helped neighbors eat, with respect.
+O Understand local food insecurity; Practice dignity in service; Follow food safety
+T Comfortable closed shoes; Hair tie; Water
+R Learn the need: Read about hunger in your county and who it affects.
+R Sign up and train: Follow the organization's orientation and rules.
+R Give six hours: Sort, pack, stock, drive, or greet.
+R Protect privacy: Never photograph or discuss the people you serve.
+R Ask what helps most: Organize one small thing in response, such as a collection of a needed item.
+E Food banks can often stretch a dollar further than a donated can, so money is a powerful gift.
+E Commonly short items include cooking oil, spices, diapers, and period products.
+A Plan a week of meals from a typical pantry box.
+W Hours log; What I learned; Most-needed list
+# animal-shelter-volunteer | Animal Shelter Volunteer | b | 6-15 | both | community | 0-30 | e | service,animals | animal care | spring,summer
+D For the ones still waiting.
+M Give at least six hours to a shelter or rescue.
+F You made waiting easier for an animal.
+O Follow shelter protocols; Read animal stress signals; Support adoption
+T Closed shoes; Clothes you can wash hot; Volunteer training
+R Complete training: Learn the shelter's handling, cleaning, and disease rules.
+R Give six hours: Walk, clean, read to cats, wash blankets, or work the desk.
+R Learn calming signals: Note how stressed animals look and what helps.
+R Help one animal be seen: With permission, write a profile or take a photograph.
+R Support in another way: Collect supplies, make toys, or share an adoption event.
+E Quiet company, such as reading aloud beside a kennel, can help shy animals settle.
+E Fostering, even for a weekend, frees a space and helps staff learn an animal's true nature.
+S Follow staff direction, wash hands between animals, and report any bite at once.
+A Sew or braid three toys from old T-shirts.
+W Hours log; An animal I met; How to help from home
+# neighborhood-cleanup | Neighborhood Cleanup | b | 3-6 | out | community | 0-20 | e | service,outdoors,sustainability | organizing,teamwork | spring,autumn
+D Leave your street a little lovelier.
+M Clean up a public place and record what you find.
+F You cared for a place you share.
+O Plan safely; Sort waste; Think about causes
+T Gloves; Bags; Grabber (optional); Bright clothing; Hand sanitizer
+R Choose a place: Pick a street, park, creek, or trail and check whether you need permission.
+R Plan for safety: Avoid busy roads, sharp objects, and private land.
+R Clean for two hours: Go alone or invite neighbors.
+R Record what you find: Tally the ten most common items.
+R Address one cause: Ask for a bin, write to the city, or share your tally.
+E Cigarette butts are among the most common litter in the world, and their filters are plastic.
+E Litter tallies help cities decide where bins and laws are needed.
+S Do not handle needles, chemicals, or anything you cannot identify. Report them.
+A Return in a month and see what has changed.
+W Litter tally; Before and after; Letter or request
+# little-free-library | Little Free Library | b | 3-15 | both | community | 0-150 | e | service,reading,building | building,community | spring,summer
+D Take a book, share a book.
+M Support, stock, or build a neighborhood book exchange.
+F You kept good books moving through your neighborhood.
+O Curate for a community; Care for a shared resource; Encourage reading
+T Gently used books; Cleaning cloth; Building materials if you build
+R Visit three book boxes: Notice what is there, what is missing, and how each is cared for.
+R Gather twenty books: Include children's books and more than one language if your neighbors speak them.
+R Choose your part: Build a new box, repair an old one, or adopt one to stock for two months.
+R Check the rules: Confirm permission, sight lines, and registration if you build.
+R Spread the word: Tell neighbors, a school, or a shelter.
+E The first Little Free Library was built in Hudson, Wisconsin, in 2009 as a tribute to a schoolteacher.
+E In many homes there are few or no children's books, so picture books often go first.
+A Tuck a note inside a book you loved.
+W Library visits; Book list; Two-month log
+# community-meal-helper | Community Meal Helper | b | 4-10 | in | community | 0-40 | e | service,cooking | cooking,teamwork | autumn,winter
+D There is always room at the table.
+M Help prepare or serve a shared meal.
+F You fed people and sat down among them.
+O Follow kitchen hygiene; Cook for a crowd; Offer hospitality
+T Apron; Hair tie; Closed shoes; Recipe that scales
+R Find a meal: Look for community suppers, shelters, Meals on Wheels, or a meal train.
+R Learn food safety: Know hand washing, holding temperatures, and allergen care.
+R Help twice: Cook, serve, deliver, or clean.
+R Sit down with someone: Share conversation when it is welcome.
+R Cook one dish for a crowd: Scale a recipe to feed at least ten.
+E Hot food should be held at 135 degrees Fahrenheit or above and cold food at 41 or below under the FDA Food Code.
+E Asking a guest to help is often a greater kindness than waiting on them.
+A Collect one recipe from someone you meet, with their name.
+W Service log; Scaled recipe; A conversation I remember
+# support-a-local-organization | Support a Local Organization | b | 6-15 | both | community | 0-20 | e | service | communication,teamwork | winter,spring
+D Lend what you are good at.
+M Offer a skill to a nonprofit or community group.
+F You put your skills to work for your community.
+O Match skills to needs; Follow through; Reflect on impact
+T Notebook; Tools of your skill
+R List your skills: Include ordinary ones such as driving, sorting, writing, or making people feel welcome.
+R Choose an organization: Read about its mission and how it is funded.
+R Ask what they need: Listen before you offer.
+R Give six hours: Agree on a task with a clear finish and complete it.
+R Follow up: Send a thank you and ask what difference it made.
+E Small nonprofits often need bookkeeping, photography, and translation as much as envelope stuffing.
+E Reliable volunteers are more valuable than enthusiastic ones who disappear.
+A Introduce the organization to one friend.
+W Skills list; Hours log; Impact notes
+# community-beautification | Community Beautification | b | 5-15 | out | community | 0-60 | e | service,gardening,art | design,teamwork | spring,summer
+D Plant it, paint it, polish it.
+M Improve the look and feel of a shared place.
+F You made a shared place more beautiful.
+O Get permission; Plan for upkeep; Include neighbors
+T Plants, paint, or cleaning tools; Gloves; Written permission
+R Find a place: Choose somewhere tired, such as a bus stop bed, a mural wall, or a bench.
+R Get permission: Speak with the owner, city, or association.
+R Plan with neighbors: Ask what people want to see.
+R Do the work: Plant, paint, or repair, alone or with help.
+R Plan the upkeep: Decide who will water or repaint, and check back in a month.
+E Perennials and native plants need less care after the first year, which matters in shared places.
+E Involving the people who use a place is the best protection against neglect.
+A Leave a small sign with the names of the plants.
+W Site sketch; Permission record; Upkeep plan
+# teach-someone-a-skill | Teach Someone a Skill | b | 3-8 | both | community | 0-20 | s | service,social | teaching,communication | autumn,winter
+D You know something someone else is longing to learn.
+M Teach a skill to one person or a small group.
+F You passed something on.
+O Break a skill into steps; Watch and adjust; Encourage
+T Materials for your skill; Simple handout; Patience
+R Choose a skill: Anything counts, from pie crust to spreadsheets to parallel parking.
+R Write a lesson: List the steps and the one mistake every beginner makes.
+R Teach it: Let your learner's hands do the work.
+R Check in: Follow up a week later and help with whatever went wrong.
+R Reflect: Write what teaching showed you about your own skill.
+E People learn a physical skill best by watching once, trying at once, and getting one correction at a time.
+E Explaining something to others strengthens your own understanding, which researchers call the protégé effect.
+A Ask your learner to teach you something in return.
+W Lesson plan; Teaching notes; What I learned
+# organize-a-donation-drive | Organize a Donation Drive | i | 6-15 | both | community | 0-30 | e | service,planning | organizing,communication | autumn,winter
+D Ask clearly, collect kindly, deliver promptly.
+M Run a donation drive for an organization that has asked for help.
+F You gathered what was needed and delivered it.
+O Identify a real need; Communicate a clear ask; Manage logistics
+T Collection boxes; Sign or flyer; Vehicle or helper; List of needed items
+R Ask first: Contact an organization and get its exact wish list and delivery times.
+R Set a goal and dates: Two weeks and one clear number work well.
+R Invite people: Make a flyer and ask in person as well as online.
+R Collect and sort: Check quality and remove anything unusable.
+R Deliver and thank: Report the total to everyone who gave.
+E Specific requests, such as twelve pairs of size 9 boots, get better responses than general ones.
+E After disasters, unrequested goods can overwhelm relief groups. Money or requested items help more.
+A Write thank-you notes by hand.
+W Wish list; Drive plan; Final report
+# volunteer-at-a-local-event | Volunteer at a Local Event | b | 3-8 | both | community | 0-20 | s | service,social | teamwork,hospitality | spring,summer,autumn
+D See the festival from behind the table.
+M Volunteer for a full shift at a community event.
+F You were one of the people who made it happen.
+O Follow a team plan; Welcome people; Solve small problems calmly
+T Comfortable shoes; Water; Volunteer shirt or badge
+R Choose an event: Try a race, fair, library sale, polling place, or concert.
+R Learn your role: Attend the briefing and know who to ask.
+R Work a full shift: Stay until your job is truly done.
+R Welcome someone: Help one person who looks lost or alone.
+R Suggest an improvement: Offer one kind, useful idea to the organizer.
+E Most local events could not run without volunteers, and cleanup is nearly always short of hands.
+E Arriving ten minutes early is the most appreciated volunteer skill.
+A Stay for cleanup.
+W Shift notes; People I met; One improvement
+# community-kindness-challenge | Community Kindness Challenge | b | 5-10 | both | community | 0-25 | s | service,wellbeing | compassion | winter,spring
+D Fourteen days, fourteen kindnesses.
+M Complete fourteen acts of kindness in a month.
+F You made kindness a habit.
+O Notice needs; Give without expecting; Include yourself
+T Notecards; Notebook; Stamps
+R Make a list: Write twenty ideas that cost little or nothing.
+R Do fourteen: Include a neighbor, a stranger, a coworker, and someone you find difficult.
+R Write three letters: Thank people who shaped you.
+R Be kind to yourself: Make two of the fourteen for you.
+R Reflect: Note which felt easy, which felt hard, and what came back.
+E Studies suggest that people underestimate how much a small kindness means to the person receiving it.
+E Kindness is most useful when it answers what someone needs, so ask when you can.
+A Do one kindness that no one will ever know about.
+W Twenty ideas; Kindness log; What changed
