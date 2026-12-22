@@ -1,0 +1,21 @@
+import { Check, Minus } from 'lucide-react';
+import type { Field as F, Resource } from '@/lib/admin/resources';
+import { artUrl, cap, date, isoToLocal, money, productUrl, publicUrl } from '@/lib/format';
+import { CheckField, Field, Select, Status } from './ui';
+import { Uploader } from './uploader';
+export type Refs = Record<string, [string, string][]>;
+export function Cell({ row, col }: { row: any; col: Resource['columns'][number] }) {
+  const [k, , t] = col, v = row[k];
+  if (t === 'art') return <img src={artUrl(v)} alt="" className="h-11 w-11 object-contain" loading="lazy" />; if (t === 'product') return <img src={productUrl(v?.[0])} alt="" className="h-11 w-11 object-contain" loading="lazy" />;
+  if (t === 'money') return <>{v == null ? 'Not set' : money(v)}</>; if (t === 'date') return <>{date(v)}</>; if (t === 'status') return <Status value={v} />; if (t === 'bool') return v ? <Check size={18} className="text-forest" aria-label="Yes" /> : <Minus size={18} className="text-soft" aria-label="No" />;
+  return <>{k === 'rule_type' || k === 'kind' || k === 'category' || k === 'difficulty' || k === 'audience' || k === 'billing_interval' ? cap(String(v)) : v ?? ''}</>;
+}
+export function Input({ f, row, refs, folder }: { f: F; row: any; refs: Refs; folder: string }) {
+  const v = row?.[f.name], dollars = v == null ? '' : (v / 100).toFixed(2), wide = f.wide ? 'sm:col-span-2' : '';
+  if (f.type === 'bool') return <div className={`self-end pb-2 ${wide}`}><CheckField name={f.name} label={<>{f.label}{f.hint && <span className="block text-soft">{f.hint}</span>}</>} defaultChecked={v ?? (['is_active', 'auto_issue', 'requires_shipping', 'track', 'is_current', 'is_enabled'].includes(f.name))} /></div>;
+  if (f.type === 'checks' || f.type === 'refs') { const os = f.options ?? refs[f.ref!] ?? []; return <fieldset className={wide}><legend className="font-bold">{f.label}</legend><div className={`mt-1.5 grid gap-1.5 ${os.length > 6 ? 'max-h-56 overflow-y-auto rounded-[10px] border border-line bg-white p-3 sm:grid-cols-2' : ''}`}>{os.map(([k, l]) => <CheckField key={k} name={f.name} value={k} label={l} defaultChecked={(v ?? []).includes(k)} />)}</div></fieldset>; }
+  if (f.type === 'image' || f.type === 'images' || f.type === 'pdf') { const list: string[] = Array.isArray(v) ? v : v ? [v] : [], url = (p: string) => (p.startsWith('/') ? p : f.type === 'pdf' ? undefined : publicUrl(f.bucket!, p)); return <div className={wide}><p className="mb-1.5 font-bold">{f.label}</p><Uploader bucket={f.bucket!} folder={folder} name={f.name} max={f.type === 'images' ? 8 : 1} raw={f.bucket === 'badge-artwork'} pdf={f.type === 'pdf'} label={f.type === 'pdf' ? 'Choose a PDF' : list.length ? 'Replace or add' : 'Choose an image'} initial={list.map((p) => ({ path: p, name: p.split('/').pop()!, type: f.type === 'pdf' ? 'application/pdf' : 'image/jpeg', preview: url(p) }))} />{f.hint && <p className="mt-1 text-soft">{f.hint}</p>}</div>; }
+  const common = { name: f.name, required: f.required, className: 'input' };
+  return <Field label={f.label} hint={f.hint} className={wide}>{f.type === 'textarea' ? <textarea {...common} defaultValue={v ?? ''} /> : f.type === 'lines' ? <textarea {...common} defaultValue={(v ?? []).join('\n')} placeholder="One per line" /> : f.type === 'links' ? <textarea {...common} defaultValue={(v ?? []).map((x: any) => `${x.title} | ${x.url}`).join('\n')} placeholder="Title | https://address" /> : f.type === 'select' || f.type === 'ref' ? (f.fixed && row ? <input className="input" value={cap(String(v))} disabled /> : <Select name={f.name} required={f.required} value={v ?? (f.name === 'status' ? f.options?.[0][0] : undefined)} placeholder={f.required ? 'Choose' : 'None'} options={f.options ?? refs[f.ref!] ?? []} />)
+    : f.type === 'money' ? <input {...common} inputMode="decimal" defaultValue={dollars} placeholder="0.00" /> : f.type === 'number' ? <input {...common} type="number" step="any" defaultValue={v ?? ''} /> : f.type === 'date' ? <input {...common} type="date" defaultValue={v ?? ''} /> : f.type === 'datetime' ? <input {...common} type="datetime-local" defaultValue={v ? isoToLocal(v, 'America/New_York') : ''} /> : f.type === 'color' ? <input {...common} type="color" defaultValue={v ?? '#2f5d3a'} className="input h-11 w-24 p-1" /> : <input {...common} defaultValue={v ?? ''} />}</Field>;
+}

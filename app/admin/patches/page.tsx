@@ -1,0 +1,8 @@
+import { db } from '@/lib/supabase/server';
+import { requireAdmin } from '@/lib/auth';
+import { Field, PageHeader } from '@/components/ui';
+import { ActionButton, ActionForm, Submit } from '@/components/ui/forms';
+import { activatePatches, createPatches } from '@/lib/actions/admin';
+import { plural } from '@/lib/format';
+export const metadata = { title: 'Badge patches' };
+export default async function Patches() { await requireAdmin(); const s = await db(), [{ count: b }, { count: d }, { count: a }] = await Promise.all([s.from('badges').select('id', { count: 'exact', head: true }).eq('status', 'published'), s.from('products').select('id', { count: 'exact', head: true }).eq('category', 'patches').eq('status', 'draft').not('badge_id', 'is', null), s.from('products').select('id', { count: 'exact', head: true }).eq('category', 'patches').eq('status', 'active').not('badge_id', 'is', null)]); return <><PageHeader title="Badge patches">Create one embroidered patch product for every published badge that does not have one.</PageHeader><p className="mb-6">{plural(b ?? 0, 'published badge')}, {a} patches in the shop, {d} drafts.</p><ActionForm action={createPatches} className="card grid max-w-lg gap-4 p-5"><Field label="Price for each patch (USD)"><input name="price" className="input" inputMode="decimal" required placeholder="0.00" /></Field><Field label="Starting stock for each"><input name="quantity" type="number" min={0} className="input" defaultValue={0} /></Field><Submit className="btn btn-primary w-fit">Create draft patches</Submit></ActionForm>{!!d && <div className="mt-5"><ActionButton action={activatePatches} className="btn btn-forest" confirm={`Put ${d} patches in the shop?`}>Make all draft patches active</ActionButton></div>}</>; }

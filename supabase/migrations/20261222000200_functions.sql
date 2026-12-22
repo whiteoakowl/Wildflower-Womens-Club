@@ -101,6 +101,12 @@ begin
   end if;
 end $$;
 
+-- Email addresses live in auth.users, which the API cannot read. Administrators look them up one at a time.
+create function public.admin_find_member(p_email text) returns uuid language plpgsql stable security definer set search_path = '' as $$
+begin perform private.require_admin(); return (select id from auth.users where lower(email) = lower(trim(p_email)) limit 1); end $$;
+create function public.admin_member_email(p_user uuid) returns text language plpgsql stable security definer set search_path = '' as $$
+begin perform private.require_admin(); return (select email from auth.users where id = p_user); end $$;
+
 -- What members may see of each other. Runs as owner and applies each member's privacy choices.
 create view public.member_directory with (security_barrier = true) as
   select p.id, p.display_name, p.avatar_path, p.visibility, p.created_at as member_since,
