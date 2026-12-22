@@ -66,6 +66,8 @@ Sign in again and open `/admin`. The overview lists what is still to be set up. 
 
 Access changes only when Stripe's signed message arrives. Card numbers never reach this site or its database.
 
+Stuck at any point? Open `/site-check` on your site. It tests each connection and names the setting to fix.
+
 ## 5. Email
 
 Create a Resend account, verify your domain, and set `RESEND_API_KEY` and `EMAIL_FROM`. Until then, messages wait in the email log in the admin portal, marked as not sent, and expire after two days.

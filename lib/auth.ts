@@ -17,6 +17,7 @@ export const getViewer = cache(async () => {
     supabase.from('membership_plans').select('*').eq('billing_interval', 'free').eq('is_active', true).order('position').limit(1),
     supabase.from('notifications').select('id', { count: 'exact', head: true }).eq('user_id', user.id).is('read_at', null),
   ]);
+  if (profile.error) throw new Error(`Profile: ${profile.error.message}`); // signed in, but unreadable: not the same as signed out
   if (!profile.data) return null;
   const isAdmin = !!roles.data?.some((r) => r.role === 'admin');
   const isStaff = !!roles.data?.length;
