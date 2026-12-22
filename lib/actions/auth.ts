@@ -1,19 +1,12 @@
 'use server';
 import { redirect } from 'next/navigation';
-import { headers } from 'next/headers';
 import { revalidatePath } from 'next/cache';
 import { action, bool, need, safeNext, str, UserError } from '@/lib/action';
 import { db } from '@/lib/supabase/server';
-import { serviceDb } from '@/lib/supabase/admin';
+import { throttle } from '@/lib/throttle';
 import { SITE_URL } from '@/lib/env';
 import { requireViewer } from '@/lib/auth';
 
-/** Extra limit on top of Supabase Auth's own, keyed by address. */
-async function throttle(name: string, max = 10) {
-  const ip = (await headers()).get('x-nf-client-connection-ip') ?? (await headers()).get('x-forwarded-for')?.split(',')[0] ?? 'local';
-  const { error } = await serviceDb().rpc('check_rate_limit', { p_bucket: `${name}:${ip}`, p_max: max, p_seconds: 600 });
-  if (error?.code === 'P0001') throw new UserError(error.message);
-}
 const password = (f: FormData) => { const p = f.get('password'); if (typeof p !== 'string' || p.length < 10) throw new UserError('Please use a password of at least 10 characters.'); return p; };
 
 export const signUp = action(async (f) => {

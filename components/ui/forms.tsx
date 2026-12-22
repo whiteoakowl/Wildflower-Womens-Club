@@ -24,7 +24,7 @@ export function ActionForm({ action, children, className = 'grid gap-4', reset }
 export function ActionButton({ action, fields = {}, children, className = 'btn btn-quiet btn-sm', confirm, label }: { action: Act; fields?: Record<string, string>; children: ReactNode; className?: string; confirm?: string; label?: string }) {
   const [state, run, pending] = useActionState(action, null);
   return (
-    <form action={run} className="inline-block" onSubmit={(e) => { if (confirm && !window.confirm(confirm)) e.preventDefault(); }}>
+    <form action={run} className={className.includes("w-full") ? "block" : "inline-block"} onSubmit={(e) => { if (confirm && !window.confirm(confirm)) e.preventDefault(); }}>
       {Object.entries(fields).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
       <button type="submit" disabled={pending} aria-label={label} className={className}>{children}</button>
       {(state?.error || state?.message) && <div className="mt-2 max-w-sm text-left"><Notice state={state} /></div>}

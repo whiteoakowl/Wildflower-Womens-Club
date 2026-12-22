@@ -4,5 +4,5 @@ import { serviceDb } from '@/lib/supabase/admin';
 export async function signMany(bucket: string, paths: (string | null | undefined)[], seconds = 3600): Promise<Record<string, string>> {
   const list = [...new Set(paths.filter((p): p is string => !!p))]; if (!list.length) return {};
   const { data } = await serviceDb().storage.from(bucket).createSignedUrls(list, seconds);
-  return Object.fromEntries((data ?? []).filter((d) => d.signedUrl).map((d) => [d.path!, d.signedUrl]));
+  return Object.fromEntries((data ?? []).filter((d) => d.signedUrl).map((d) => [d.path!, d.signedUrl!]));
 }

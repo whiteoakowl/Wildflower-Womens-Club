@@ -22,9 +22,9 @@ export default async function Home() {
   const h = settings.homepage ?? {}, ch = challenge.data?.[0], b = badges.data ?? [];
   return <>
     {news.data?.[0] && <p className="bg-butter py-2 text-center"><span className="wrap block"><strong>{news.data[0].title}</strong> {news.data[0].body}</span></p>}
-    <section className="relative overflow-hidden border-b border-line">
-      <img src="/art/hero.webp" alt="An embroidered scene of a woman in a sun hat and patch-covered backpack, looking over blue mountains and wildflowers" className="absolute inset-0 h-full w-full object-cover object-[62%_100%] lg:object-[50%_100%]" fetchPriority="high" />
-      <div className="wrap relative flex min-h-[35rem] items-start pb-72 pt-10 sm:min-h-[38rem] sm:pb-44 lg:items-center lg:pb-40 lg:pt-6">
+    <section className="relative overflow-hidden border-b border-line bg-[#dcc199]">
+      <img src="/art/hero.webp" alt="An embroidered scene of a woman in a sun hat and patch-covered backpack, looking over blue mountains and wildflowers" className="absolute inset-x-0 bottom-0 h-[25rem] w-full object-cover object-[64%_100%] sm:h-full lg:object-[50%_100%]" fetchPriority="high" />
+      <div className="wrap relative flex items-start pb-[20.5rem] pt-6 sm:pt-10 sm:min-h-[38rem] sm:pb-44 lg:items-center lg:pb-40 lg:pt-6">
         <div className="card max-w-[33rem] p-6 shadow-[0_14px_40px_rgb(70_45_20/.22)] sm:p-9"><h1 className="text-[clamp(2.1rem,1.6rem+2.2vw,3.1rem)] text-forest">{h.hero_title}</h1><p className="mt-4 text-[1.18rem]">{h.hero_text}</p>
           <div className="mt-6 flex flex-wrap gap-3"><Link href="/badges" className="btn btn-primary">{h.cta_label ?? 'Start exploring'}<ArrowRight size={18} aria-hidden /></Link><Link href={viewer ? '/dashboard' : '/register'} className="btn btn-quiet">{viewer ? 'Your dashboard' : 'Join the club'}</Link></div></div>
       </div>
