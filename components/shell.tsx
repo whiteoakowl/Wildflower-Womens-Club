@@ -35,12 +35,12 @@ export async function Header() {
             <Link href="/notifications" className="relative grid h-11 w-11 place-items-center rounded-lg hover:bg-linen" aria-label={`Notifications, ${viewer.unread} unread`}><Bell size={22} aria-hidden />{viewer.unread > 0 && <span className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-rose-deep px-1 text-[.8rem] font-bold text-white">{viewer.unread > 99 ? '99+' : viewer.unread}</span>}</Link>
             <Menu label="Your account" summary={viewer.profile.avatar_path ? <img src={publicUrl('avatars', viewer.profile.avatar_path)} alt="" className="h-10 w-10 rounded-full border border-line object-cover" /> : <span className="grid h-10 w-10 place-items-center rounded-full bg-lavender font-bold text-plum-dark">{viewer.profile.display_name[0]}</span>}>
               <p className="px-3 pb-1 pt-2 font-bold">{viewer.profile.display_name}</p>
-              {[['/dashboard', 'Dashboard'], ['/my-adventures', 'My adventures'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/downloads', 'Downloads'], ['/account', 'Account and privacy'], ['/account/orders', 'Orders'], ...(viewer.isStaff ? [['/admin', 'Admin portal']] : [])].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}
+              {[['/dashboard', 'Dashboard'], ['/my-adventures', 'My adventures'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/downloads', 'Downloads'], ['/account', 'Account and privacy'], ['/account/orders', 'Orders'], ['/app', 'Get the app'], ...(viewer.isStaff ? [['/admin', 'Admin portal']] : [])].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}
               <ActionButton action={signOut} className={item}>Sign out</ActionButton>
             </Menu>
           </> : <>
             <Link href="/login" className="btn btn-quiet btn-sm hidden sm:inline-flex">Log in</Link><Link href="/register" className="btn btn-primary btn-sm">Join</Link>
-            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[...links, ['/challenges', 'Seasonal challenges'], ['/faq', 'Questions'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</Menu>
+            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[...links, ['/challenges', 'Seasonal challenges'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</Menu>
           </>}
         </div>
       </div>
@@ -54,7 +54,7 @@ export async function MobileTabs() {
 }
 export async function Footer() {
   const viewer = await getViewer(), b = (await getSettings()).branding ?? {};
-  const cols: [string, [string, string][]][] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge library'], ['/challenges', 'Seasonal challenges'], ['/events', 'Events'], ['/hubs', 'City hubs'], ['/shop', 'Shop']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
+  const cols: [string, [string, string][]][] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge library'], ['/challenges', 'Seasonal challenges'], ['/events', 'Events'], ['/hubs', 'City hubs'], ['/shop', 'Shop']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
   return (
     <footer className={`site mt-20 ${viewer ? 'pb-16 lg:pb-0' : ''}`}>
       <div aria-hidden className="h-24 bg-[url(/art/meadow.webp)] bg-[length:auto_100%] bg-bottom bg-repeat-x sm:h-32" />

@@ -1,0 +1,91 @@
+# Putting the club online
+
+Do this once for a **staging** copy, try everything there, then repeat it for **production**. Use separate Supabase projects, separate Netlify sites, and Stripe test keys on staging. Never point staging at the production database.
+
+## 1. Supabase
+
+1. Create a project at supabase.com. Choose a paid plan for production, because it includes daily backups.
+2. From this folder:
+   ```bash
+   supabase login
+   supabase link --project-ref YOUR_PROJECT_REF
+   supabase db push --include-seed
+   ```
+   This creates every table, rule, and storage bucket, then loads the starting badges and guides. Use `--include-seed` only the first time. Later updates are `supabase db push`.
+3. **Authentication > URL Configuration.** Set Site URL to your site address, and add `https://YOUR-SITE/**` to Redirect URLs.
+4. **Authentication > Sign In / Providers > Email.** Keep "Confirm email" on, and set the minimum password length to 10.
+5. **Authentication > Email Templates.** Paste each file from `supabase/templates`: `confirmation.html` into Confirm signup, `recovery.html` into Reset password, and `email_change.html` into Change email address. The links depend on these templates.
+6. **Authentication > SMTP Settings.** Connect your email provider. Supabase's built-in sender only allows a few messages an hour.
+
+## 2. Netlify
+
+1. Add a new site from this GitHub repository. `netlify.toml` already holds the build settings.
+2. Under Site configuration > Environment variables, add the following **before the first build**. The `NEXT_PUBLIC_` values are written into the site when it is built, so changing one means building again.
+
+| Variable | Needed for | Secret |
+| --- | --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Links and redirects, such as `https://yourclub.com` with no slash at the end | No |
+| `NEXT_PUBLIC_SUPABASE_URL` | Everything | No |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Everything. The anon or publishable key | No |
+| `SUPABASE_SERVICE_ROLE_KEY` | Webhooks, scheduled jobs, private file links | **Yes** |
+| `STRIPE_SECRET_KEY` | Memberships and shop | **Yes** |
+| `STRIPE_WEBHOOK_SECRET` | Confirming payments | **Yes** |
+| `STRIPE_AUTOMATIC_TAX` | `true` once Stripe Tax is set up | No |
+| `RESEND_API_KEY` | Club emails | **Yes** |
+| `EMAIL_FROM` | Sender, such as `Wildflower Women's Club <hello@yourclub.com>` | No |
+| `CRON_SECRET` | Scheduled jobs. Any long random string (`openssl rand -hex 32`) | **Yes** |
+
+3. Deploy, then add your domain. Netlify provides HTTPS, which the installable app requires.
+
+A scheduled function runs every 10 minutes. It sends queued email, event reminders, and other timed work.
+
+## 3. Your administrator account
+
+Register on the site and confirm your email. Then run this in the Supabase SQL editor with your own address:
+
+```sql
+insert into public.user_roles (user_id, role)
+select id, 'admin' from auth.users where email = 'you@example.com';
+```
+
+Sign in again and open `/admin`. The overview lists what is still to be set up. Later administrators and moderators are added under Members.
+
+## 4. Stripe
+
+1. In Stripe, open Developers > Webhooks and add `https://YOUR-SITE/api/stripe/webhook` with these events:
+   - `customer.subscription.created`, `.updated`, `.deleted`, `.paused`, `.resumed`
+   - `invoice.paid`, `invoice.payment_failed`
+   - `checkout.session.completed`, `.expired`, `.async_payment_succeeded`, `.async_payment_failed`
+   - `charge.refunded`
+2. Put the signing secret in `STRIPE_WEBHOOK_SECRET` and deploy again.
+3. Under Settings > Billing > Customer portal, turn the portal on. Allow payment method updates, invoices, and cancellation.
+4. In the club's admin portal, open Membership plans, set each price, and open the plan. The site creates the Stripe product and price for you. Plans arrive closed and without prices, because pricing is your decision.
+5. On staging, use test keys and card `4242 4242 4242 4242`. Join, upgrade, cancel, buy something, and refund it before you go live.
+
+Access changes only when Stripe's signed message arrives. Card numbers never reach this site or its database.
+
+## 5. Email
+
+Create a Resend account, verify your domain, and set `RESEND_API_KEY` and `EMAIL_FROM`. Until then, messages wait in Admin > Outbox and are marked as not sent.
+
+## 6. Before you open the doors
+
+- Set the price of each plan, add shipping rates, and review the draft shop products.
+- Read every badge and guide, especially those about safety, plants, food, and first aid.
+- Have a lawyer review the terms, privacy policy, and community guidelines. The supplied text is a starting point, not legal advice.
+- Set the contact address in Admin > Site settings.
+
+## 7. The app
+
+There is nothing to submit. Visitors open `/app` or use their browser's install option, and updates arrive with each deploy. The name comes from Admin > Site settings. Icons and store-style screenshots are in `public/app-icons`.
+
+Listing the club in the Apple App Store or Google Play is a separate project. It needs developer accounts, a wrapper app, and a review of each store's payment rules, because memberships and digital content may have to use the store's own payment system.
+
+## 8. Backups, updates, and recovery
+
+- **Database:** use Supabase's daily backups, and consider point-in-time recovery. Before a large change, run `supabase db dump -f backup.sql` and `supabase db dump --data-only -f data.sql`. Keep both private, since they contain member data.
+- **Uploaded files:** database backups do not include storage. Copy the buckets separately on a schedule.
+- **Bad deploy:** in Netlify, open Deploys and publish an earlier one. This does not undo database migrations.
+- **Changing the database:** add a new file with `supabase migration new NAME`. Do not edit migrations that have already run. Try it on staging first.
+- **A leaked key:** replace it at the provider, update Netlify, and deploy again.
+- **Payments out of step:** resend the event from Stripe's webhook page. Processing the same event twice is safe.

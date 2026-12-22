@@ -42,3 +42,7 @@
 
 /* Keeps visually hidden labels inside scrolling tables instead of widening the page. */
 .overflow-x-auto { position: relative; }
+
+/* Installed app: keep content clear of notches and rounded corners. */
+body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+@media (display-mode: standalone) { header.site { padding-top: env(safe-area-inset-top); } .hide-installed { display: none !important; } }

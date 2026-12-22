@@ -10,3 +10,9 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# The app's service worker must always be fresh, so updates reach installed copies.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
