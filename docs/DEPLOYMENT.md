@@ -28,7 +28,7 @@ Do this once for a **staging** copy, try everything there, then repeat it for **
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Links and redirects, such as `https://yourclub.com` with no slash at the end | No |
 | `NEXT_PUBLIC_SUPABASE_URL` | Everything | No |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Everything. The anon or publishable key | No |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Everything. The anon or publishable key, never the secret one: the build stops if it finds that here | No |
 | `SUPABASE_SERVICE_ROLE_KEY` | Webhooks, scheduled jobs, private file links | **Yes** |
 | `STRIPE_SECRET_KEY` | Memberships and shop | **Yes** |
 | `STRIPE_WEBHOOK_SECRET` | Confirming payments | **Yes** |

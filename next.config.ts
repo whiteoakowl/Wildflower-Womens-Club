@@ -1,5 +1,7 @@
 import type { NextConfig } from 'next';
-const supabase = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
+import { apiKey, isSecret, projectUrl } from './lib/supabase/settings';
+const supabase = projectUrl(process.env.NEXT_PUBLIC_SUPABASE_URL);
+if (isSecret(apiKey(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY))) throw new Error('NEXT_PUBLIC_SUPABASE_ANON_KEY holds a SECRET Supabase key, which would be sent to every visitor. Use the anon or publishable key, and replace the secret key in Supabase if this was ever deployed.');
 const dev = process.env.NODE_ENV !== 'production';
 const csp = [
   "default-src 'self'", `img-src 'self' data: blob: ${supabase}`, `connect-src 'self' ${supabase} ${dev ? 'ws:' : ''}`,

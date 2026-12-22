@@ -4,7 +4,8 @@ import { revalidatePath } from 'next/cache';
 import { action, bool, need, safeNext, str, UserError } from '@/lib/action';
 import { db } from '@/lib/supabase/server';
 import { throttle } from '@/lib/throttle';
-import { SITE_URL } from '@/lib/env';
+import { SITE_URL, SUPABASE_ANON_KEY, SUPABASE_URL } from '@/lib/env';
+import { settingsFault } from '@/lib/supabase/settings';
 import { requireViewer } from '@/lib/auth';
 
 const password = (f: FormData) => { const p = f.get('password'); if (typeof p !== 'string' || p.length < 10) throw new UserError('Please use a password of at least 10 characters.'); return p; };
@@ -21,7 +22,7 @@ export const signUp = action(async (f) => {
   return { ok: true, message: `Check ${email} for a link to confirm your account. It can take a minute or two.` };
 });
 /** A refused key or unreachable server is a setup problem. Blaming the password would send people the wrong way. */
-const signInFault = (e: { status?: number; code?: string; message: string }) => { console.error('Sign in failed', e.status, e.code, e.message); return e.code === 'user_banned' ? 'This account cannot sign in. Please contact us.' : 'The site could not reach the sign-in service. Your password may be fine. If you run this site, check its Supabase address and keys.'; };
+const signInFault = (e: { status?: number; code?: string; message: string }) => { console.error('Sign in failed', e.status, e.code, e.message); return e.code === 'user_banned' ? 'This account cannot sign in. Please contact us.' : `The site could not reach the sign-in service. Your password may be fine. For the site owner: ${settingsFault(SUPABASE_URL, SUPABASE_ANON_KEY, e)}`; };
 export const signIn = action(async (f) => {
   await throttle('signin', 15);
   const { error } = await (await db()).auth.signInWithPassword({ email: need(f, 'email', 'Email', 200), password: String(f.get('password') ?? '') });

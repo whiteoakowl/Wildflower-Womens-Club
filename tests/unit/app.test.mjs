@@ -29,3 +29,11 @@ test('email escapes member text and never links off site', () => {
   const m = render({ subject: 'Hi {{name}}', body: 'Note: {{body}}', is_optional: true }, { name: 'A\r\nBcc: x@example.test', body: '<script>alert(1)</script>', link: '//evil.test' });
   assert.ok(!m.html.includes('<script>')); assert.ok(!/[\r\n]/.test(m.subject)); assert.ok(!m.html.includes('evil.test')); assert.match(m.text, /account\/notifications/);
 });
+
+test('Supabase settings survive the usual copying slips, and faults name the right one', async () => {
+  const { projectUrl, apiKey, isSecret, settingsFault } = await import('../../lib/supabase/settings.ts'), ref = 'abcdefghijklmnopqrst', good = `https://${ref}.supabase.co`;
+  for (const v of [good, good + '/', good + '/rest/v1/', ` "${good}" `, `${ref}.supabase.co`, ref, `https://supabase.com/dashboard/project/${ref}/settings/api`]) assert.equal(projectUrl(v), good, v);
+  assert.equal(projectUrl('http://127.0.0.1:54321'), 'http://127.0.0.1:54321'); assert.equal(projectUrl(undefined), ''); assert.equal(apiKey(' sb_publishable_a\nb '), 'sb_publishable_ab');
+  const jwt = (c) => 'x.' + Buffer.from(JSON.stringify(c)).toString('base64url') + '.y'; assert.ok(isSecret('sb_secret_1') && isSecret(jwt({ role: 'service_role' }))); assert.ok(!isSecret('sb_publishable_1') && !isSecret(jwt({ role: 'anon', ref })) && !isSecret(''));
+  assert.match(settingsFault(good, jwt({ role: 'anon', ref: 'other' }), { status: 401 }), /two different/); assert.match(settingsFault(good, jwt({ role: 'anon', ref }), { status: 401 }), /refused/); assert.match(settingsFault(good, 'sb_publishable_1', {}), /Nothing answered/);
+});
