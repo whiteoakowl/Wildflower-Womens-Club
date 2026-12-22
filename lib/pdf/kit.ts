@@ -17,7 +17,7 @@ type Face1 = { font: PDFFont; has: Set<number> };
 
 export class Kit {
   doc!: PDFDocument; page!: PDFPage; y = 0; ink = false; footer = ''; number = false; private n = 0; private fonts = new Map<Face, Face1[]>(); private images = new Map<string, PDFImage | null>();
-  constructor(private load: Loader) {}
+  private load: Loader; constructor(load: Loader) { this.load = load; }
   static async create(load: Loader, o: { title: string; footer?: string; ink?: boolean; text?: string }) {
     const k = new Kit(load); k.doc = await PDFDocument.create(); k.doc.registerFontkit(fontkit as any); k.ink = Boolean(o.ink); k.footer = o.footer ?? '';
     k.doc.setTitle(o.title, { showInWindowTitleBar: true }); k.doc.setAuthor("Wildflower Women's Club"); k.doc.setCreator("Wildflower Women's Club"); k.doc.setLanguage('en-US');

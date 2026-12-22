@@ -5,7 +5,7 @@ import { BuyForm } from '@/components/buy-form';
 import { Text } from '@/components/ui';
 import { productUrl } from '@/lib/format';
 type P = { params: Promise<{ slug: string }> };
-const load = async (slug: string) => (await (await db()).from('products').select('*, variants:product_variants(*, inventory(*)), badge:badges(slug, name), bundle:bundle_items(quantity, variant:product_variants(name, product:products(name)))').eq('slug', slug).eq('status', 'active').maybeSingle()).data;
+const load = async (slug: string) => (await (await db()).from('products').select('*, variants:product_variants!product_variants_product_id_fkey(*, inventory(*)), badge:badges(slug, name), bundle:bundle_items(quantity, variant:product_variants(name, product:products!product_variants_product_id_fkey(name)))').eq('slug', slug).eq('status', 'active').maybeSingle()).data;
 export async function generateMetadata({ params }: P) { const p = await load((await params).slug); return p ? { title: p.name, description: p.description } : {}; }
 export default async function Product({ params }: P) {
   const p = await load((await params).slug); if (!p) notFound();

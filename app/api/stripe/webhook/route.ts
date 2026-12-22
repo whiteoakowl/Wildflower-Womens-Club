@@ -24,7 +24,7 @@ async function handle(event: Stripe.Event) {
     case 'invoice.paid': case 'invoice.payment_failed': {
       const i = event.data.object, sub = idOf(i.parent?.subscription_details?.subscription as any); if (!sub) return;
       if (event.type === 'invoice.paid') await syncSubscription(await stripe().subscriptions.retrieve(sub), Date.now());
-      return rpc('record_membership_invoice', { p_customer: idOf(i.customer as any), p_invoice: i.id, p_sub: sub, p_amount: event.type === 'invoice.paid' ? i.amount_paid : i.amount_due, p_currency: i.currency, p_status: event.type === 'invoice.paid' ? 'paid' : 'failed', p_url: i.hosted_invoice_url ?? null, p_reason: i.billing_reason });
+      return rpc('record_membership_invoice', { p_customer: idOf(i.customer as any), p_invoice: i.id, p_sub: sub, p_amount: event.type === 'invoice.paid' ? i.amount_paid : i.amount_due, p_currency: i.currency, p_status: event.type === 'invoice.paid' ? 'paid' : 'failed', p_url: i.hosted_invoice_url ?? null, p_reason: i.billing_reason ?? null });
     }
     case 'checkout.session.completed': case 'checkout.session.async_payment_succeeded': {
       const order = event.data.object.metadata?.order_id; if (event.data.object.mode !== 'payment' || !order || event.data.object.payment_status === 'unpaid') return;

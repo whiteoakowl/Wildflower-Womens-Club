@@ -4,7 +4,7 @@ grant usage on schema private to anon, authenticated, service_role;
 revoke all on all functions in schema public from public, anon, authenticated;
 revoke all on all functions in schema private from public, anon, authenticated;
 grant execute on all functions in schema public, private to service_role;
-grant execute on function private.is_admin(), private.is_staff(), private.is_active_member(), private.has_feature(text), private.is_blocked_pair(uuid), private.can_view_badges_of(uuid), private.owns_event(uuid), private.is_attending(uuid), private.is_approved_organizer(), private.is_review_file(text) to anon, authenticated;
+grant execute on function private.is_admin(), private.is_staff(), private.is_active_member(), private.has_feature(text), private.is_blocked_pair(uuid), private.can_view_badges_of(uuid), private.owns_event(uuid), private.is_attending(uuid), private.is_approved_organizer(), private.is_review_file(text), private.has_plan(uuid) to anon, authenticated;
 grant execute on function public.verify_certificate(text) to anon, authenticated;
 grant execute on function public.start_badge(uuid), public.pause_badge(uuid), public.submit_badge(uuid, text, text, text), public.get_quiz(uuid), public.submit_quiz(uuid, int[]), public.recommended_badges(int), public.toggle_challenge_task(uuid),
   public.moderate_content(text, uuid, text), public.rsvp_event(uuid, boolean), public.event_roster(uuid), public.message_attendees(uuid, text), public.cancel_event(uuid, text),
@@ -49,7 +49,7 @@ end $$;
 
 -- Public catalogue
 create policy read_all on public.states for select to anon, authenticated using (true);
-create policy read_active on public.membership_plans for select to anon, authenticated using (is_active);
+create policy read_active on public.membership_plans for select to anon, authenticated using (is_active or private.has_plan(id)); -- closing a plan to newcomers must not affect its members
 create policy read_active on public.categories for select to anon, authenticated using (is_active);
 create policy read_published on public.badges for select to anon, authenticated using (status = 'published' or (status = 'archived' and exists (select 1 from public.earned_badges e where e.badge_id = badges.id and e.user_id = (select auth.uid()))));
 create policy read_published on public.badge_requirements for select to anon, authenticated using (exists (select 1 from public.badges b where b.id = badge_id));

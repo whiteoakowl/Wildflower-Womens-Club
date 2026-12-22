@@ -15,7 +15,7 @@ export default async function Home() {
     supabase.from('events').select('*').eq('status', 'published').gte('starts_at', new Date().toISOString()).order('starts_at').limit(3),
     supabase.from('seasonal_challenges').select('*, tasks:challenge_tasks(id, title, position)').eq('status', 'published').lte('starts_on', today).gte('ends_on', today).limit(1),
     supabase.from('earned_badges').select('id, user_id, earned_at, badge:badges(name, slug, art_path)').order('earned_at', { ascending: false }).limit(6),
-    supabase.from('products').select('*, variants:product_variants(price_cents)').eq('status', 'active').order('is_featured', { ascending: false }).limit(4),
+    supabase.from('products').select('*, variants:product_variants!product_variants_product_id_fkey(price_cents)').eq('status', 'active').order('is_featured', { ascending: false }).limit(4),
     supabase.from('announcements').select('*').eq('audience', 'public').order('starts_at', { ascending: false }).limit(1),
   ]);
   const names = earned.data?.length ? await supabase.from('member_directory').select('id, display_name').in('id', earned.data.map((e) => e.user_id)) : null;

@@ -53,7 +53,7 @@ export const setCancellation = action(async (f) => {
 
 export const addToCart = action(async (f) => {
   const variant = uuid(f, 'variant'), qty = Math.min(50, Math.max(1, parseInt(str(f, 'quantity') || '1', 10) || 1));
-  const { data } = await (await db()).from('product_variants').select('id, price_cents, product:products(status), inventory(quantity, track_quantity)').eq('id', variant).maybeSingle();
+  const { data } = await (await db()).from('product_variants').select('id, price_cents, product:products!product_variants_product_id_fkey(status), inventory(quantity, track_quantity)').eq('id', variant).maybeSingle();
   if (!data?.price_cents) throw new UserError('That item is not available right now.');
   const cart = await readCart(), line = cart.find((l) => l.v === variant), want = (line?.q ?? 0) + qty;
   const inv: any = Array.isArray(data.inventory) ? data.inventory[0] : data.inventory;
@@ -70,7 +70,7 @@ export const checkout = action(async () => {
   const cart = await readCart(); if (!cart.length) throw new UserError('Your cart is empty.');
   stripe(); // fail before reserving stock when payments are off
   const supabase = await db(), admin = serviceDb();
-  const { data: vars } = await supabase.from('product_variants').select('id, product:products(is_personalized, requires_shipping)').in('id', cart.map((l) => l.v));
+  const { data: vars } = await supabase.from('product_variants').select('id, product:products!product_variants_product_id_fkey(is_personalized, requires_shipping)').in('id', cart.map((l) => l.v));
   const personal = new Set((vars ?? []).filter((x: any) => x.product?.is_personalized).map((x) => x.id)), ships = (vars ?? []).some((x: any) => x.product?.requires_shipping);
   const book = personal.size ? (await supabase.from('user_preferences').select('badge_book').eq('user_id', v.id).single()).data?.badge_book : null;
   // The database looks up every price and reserves the stock.

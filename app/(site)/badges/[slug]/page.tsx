@@ -16,7 +16,7 @@ export default async function Badge({ params }: P) {
   const [progress, earned, patch, related, forum] = await Promise.all([
     viewer ? supabase.from('badge_progress').select('id, status, done:badge_requirement_completions(requirement_id)').eq('badge_id', b.id).eq('user_id', viewer.id).maybeSingle() : null,
     viewer ? supabase.from('earned_badges').select('earned_at').eq('badge_id', b.id).eq('user_id', viewer.id).maybeSingle() : null,
-    supabase.from('products').select('slug, name, variants:product_variants(price_cents)').eq('badge_id', b.id).eq('status', 'active').limit(1).maybeSingle(),
+    supabase.from('products').select('slug, name, variants:product_variants!product_variants_product_id_fkey(price_cents)').eq('badge_id', b.id).eq('status', 'active').limit(1).maybeSingle(),
     supabase.from('badges').select('id, slug, name, art_path, difficulty, hours_min').eq('category_id', b.category_id).eq('status', 'published').neq('id', b.id).order('earned_count', { ascending: false }).order('name').limit(5),
     supabase.from('forums').select('slug, post_count').eq('badge_id', b.id).maybeSingle(),
   ]);

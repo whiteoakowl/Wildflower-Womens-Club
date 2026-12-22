@@ -15,10 +15,10 @@ export function Notice({ state }: { state: ActionState }) {
 /** A form bound to a server action, with inline errors and success messages. */
 export function ActionForm({ action, children, className = 'grid gap-4', reset }: { action: Act; children: ReactNode; className?: string; reset?: boolean }) {
   const [state, run] = useActionState(action, null);
-  const ref = useRef<HTMLFormElement>(null);
-  useEffect(() => { if (state?.ok && reset) ref.current?.reset(); }, [state, reset]);
-  // Submitting through onSubmit keeps typed values in place when the server reports an error.
-  return <form ref={ref} action={run} className={className}>{children}<Notice state={state} /></form>;
+  const ref = useRef<HTMLFormElement>(null), allow = useRef(false);
+  useEffect(() => { if (state?.ok && reset) { allow.current = true; ref.current?.reset(); allow.current = false; } }, [state, reset]);
+  // React clears a form after every submission. Refusing that keeps what was typed when the server reports an error.
+  return <form ref={ref} action={run} onReset={(e) => { if (!allow.current) e.preventDefault(); }} className={className}>{children}<Notice state={state} /></form>;
 }
 /** One-button action, with an optional confirmation. */
 export function ActionButton({ action, fields = {}, children, className = 'btn btn-quiet btn-sm', confirm, label }: { action: Act; fields?: Record<string, string>; children: ReactNode; className?: string; confirm?: string; label?: string }) {
