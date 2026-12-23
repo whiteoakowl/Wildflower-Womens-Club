@@ -1,0 +1,122 @@
+@ arts-culture-and-entertainment | Arts, Culture and Entertainment | Curtains up. Find a seat, find a song, find something that gives you goosebumps.
+# Attend a Broadway Show
+D Feel the overture start and the whole room lean in.
+W Theater happens once, right in front of you, and never exactly the same way again.
+H See a show in New York; Catch a national tour near you; Try for same-day or lottery tickets
+S Listen to the cast album afterward, not before; Save your program; Dress up just because
+P Broadway in New York; A touring house in your state; A theater that streams filmed stage shows
+R See a Broadway show, a touring production, or a filmed Broadway performance; Learn who made it; Record your favorite scene or song
+N Many libraries lend or stream filmed Broadway productions. A local musical is a fine stand-in.
+# Attend a Live Concert
+D Feel the bass in your ribs and sing with strangers.
+W Music heard in a crowd lands differently. For one evening, everyone knows the same words.
+H See a favorite artist; Choose a band you have never heard of; Go to a free concert in a park
+S Learn one song well beforehand; Buy the shirt if you love the shirt; Write down the last song
+P An amphitheater; A small club; A town bandstand; A church or school hall
+R Attend live music of any kind; Hear at least one full set; Record the song that stayed with you
+N Street musicians, open mics, and school concerts all count, and many are free.
+G Bring ear protection for loud shows.
+# Visit an Outdoor Theater
+D Watch a play with the stars for a ceiling.
+W Birds interrupt, the light fades on cue, and a play feels as old as it really is.
+H See Shakespeare in the park; Visit a historic amphitheater; Volunteer as an usher
+S Pack a proper picnic; Bring a shawl for the second act; Read the plot summary at supper
+P A summer Shakespeare festival; An outdoor drama; A park band shell
+R Attend a performance at an outdoor theater; Learn about the play or the venue; Record how being outdoors changed it
+N Read a scene aloud with friends in a garden or park.
+# Attend a Ballet Performance
+D Watch people make the impossible look like breathing.
+W Ballet tells a story without a single word. You may be surprised how much you follow.
+H See a classic such as Swan Lake; Watch a regional company; Attend an open rehearsal
+S Read the story first; Watch only the dancers' feet for one minute; Clap when the crowd claps
+P A city ballet; A university dance program; A holiday Nutcracker
+R Watch a full ballet; Learn its story or composer; Record the moment you held your breath
+N Watch a filmed ballet, or attend a local dance school's recital.
+# Attend an Opera
+D Hear a human voice fill a hall with no microphone at all.
+W Opera is big feeling, beautifully sung. Translated text is often shown above the stage, so you will not be lost.
+H Choose a short or famous first opera, such as Carmen; See a cinema broadcast; Attend a student production
+S Read the plot over dinner; Dress however you like; Pick one voice to follow
+P A city opera house; A university; A cinema showing live broadcasts
+R Attend or watch a full opera; Learn the story and composer; Record the aria that moved you
+N The Metropolitan Opera has offered free radio broadcasts for generations. Listen with the story in hand.
+# Visit a Renaissance Faire
+D Pass through the gate and into a world of banners, bodices, and turkey legs.
+W Everyone there has agreed to play. Joining in is half the fun.
+H Go in costume, even a simple one; Watch a joust; Take a craft demonstration
+S Choose a faire name; Learn a proper curtsy; Buy from a maker and ask how it is made
+P A weekend faire near you; A small-town version with local makers; A theater company's faire day
+R Visit a Renaissance faire; Watch at least two performances or crafts; Record your faire name and favorite character
+N Host a small Renaissance supper with candles, bread, stew, and no forks.
+# Attend a Medieval Festival
+D Step back past the Renaissance to knights, scribes, and plainsong.
+W The Middle Ages were brighter, busier, and stranger than the movies suggest.
+H Watch armored combat or falconry; Try calligraphy or archery; Attend a banquet
+S Learn one true thing that surprises you; Draw your own coat of arms; Listen for a hurdy-gurdy
+P The Medieval Festival at Fort Tryon Park in New York; A museum's medieval day; A reenactment group's open event
+R Attend a medieval festival, event, or exhibition; Learn one craft or custom of the period; Design a small coat of arms
+N Illuminate the first letter of your name in the style of an old manuscript.
+# Visit an Art Fair
+D Wander the booths and find one thing you cannot stop looking at.
+W You can meet the person who made the art, which rarely happens in a museum.
+H Attend a juried fair; Go on opening morning; Visit open studios
+S Walk the whole fair once before you stop; Ask an artist what is hardest about the work; Collect cards from three favorites
+P A town art fair; A gallery weekend; A student art sale
+R Visit an art fair or open studio event; Talk with at least one artist; Describe the piece you would take home
+N You never need to buy. Many fairs are free, and student shows are a joy.
+# Attend a Craft Fair
+D Spend a day among people who make things by hand.
+W Handwork tells you what a town values. You will come home wanting to make something.
+H Visit a guild fair or holiday market; Look for live demonstrations; Volunteer at a church bazaar
+S Buy one gift early; Touch the wool, where invited; Trade ideas with a maker
+P A guild fair; A school or church bazaar; A county heritage craft day
+R Attend a craft fair or makers market; Watch a craft being made or ask how it is done; Record one skill you want to learn
+N Hold a tiny craft swap with friends, one handmade item each.
+# Visit a Film Festival
+D See stories that may never reach your local screen.
+W Festivals are full of first films, short films, and people who love to talk about them.
+H Buy a single ticket or a shorts program; Stay for the question time; Volunteer in exchange for tickets
+S Choose one film by title alone; Vote for the audience award; Talk with a stranger in line
+P A regional festival; A library or university series; An online festival
+R Watch at least two festival films, or one shorts program; Note who made them; Write a short review
+N Hold a festival at home with four short films from four countries, and give out paper awards.
+# Attend a Symphony
+D Sit among eighty musicians breathing together.
+W A full orchestra is one of the largest things people do in perfect cooperation.
+H Choose a family or matinee concert; Go to an open rehearsal; Hear a summer pops program
+S Pick one instrument and follow it; Listen to the piece once beforehand; Notice the silence before the first note
+P A city symphony; A community or youth orchestra; An outdoor summer series
+R Attend an orchestra concert; Learn about one piece on the program; Record which instrument you followed
+N Community and student orchestras often play free concerts. Radio broadcasts count too.
+# Visit a Cultural Exhibition
+D Let another culture introduce itself in its own words and works.
+W Objects made with care carry a whole way of seeing. A good exhibition lets you borrow it for an hour.
+H See a visiting exhibition; Join a curator's talk; Visit a cultural center
+S Choose three objects and spend five minutes with each; Read who tells the story; Follow it with a meal from the same place
+P An art or history museum; A cultural center; A university gallery
+R Visit an exhibition about a culture that is not your own; Study three objects closely; Write what you understood better afterward
+N Many museums offer free days and full online exhibitions.
+# Attend a Poetry Reading
+D Hear words the way they were meant to be heard.
+W A poem read aloud goes in through a different door. Someone in the room will say the thing you needed.
+H Visit an open mic; Hear a poet at a library or bookshop; Read one of your own
+S Write down one line that stops you; Snap or clap, whatever the room does; Thank a poet
+P A library; A bookshop; A coffee house; A college
+R Attend a reading in person or online; Record a line or image that stayed with you; Read one poem aloud yourself, to anyone
+N Host a kitchen-table reading where everyone brings one favorite poem.
+# Visit a Historic Reenactment
+D Smell the campfire and see history move.
+W Reenactors often know their subject deeply and love a good question.
+H Visit the camp as well as the main event; Watch the daily-life demonstrations; Ask about women's work in the period
+S Ask what the clothes weigh; Taste period food if it is offered; Compare the story with a book
+P A fort or battlefield; A frontier or colonial site; A living history weekend
+R Attend a reenactment or living history event; Talk with a reenactor or interpreter; Record something the event taught, and something it left out
+N Watch a recorded demonstration from a museum, then try one historic household task by hand.
+# Experience a Drive-In Movie
+D Tune the radio, pass the popcorn, and watch the screen glow against the dusk.
+W Drive-ins peaked in the 1950s, and only a few hundred remain. Every ticket helps keep one alive.
+H Go for a double feature; Bring lawn chairs and blankets; Choose an old favorite
+S Wear pajamas; Make themed snacks; Arrive early to watch the sun go down behind the screen
+P A surviving drive-in theater; A pop-up drive-in; A movie night in a park
+R Watch a movie at a drive-in or outdoor screening; Learn a little of the venue's history; Record the film, the snacks, and the company
+N Hang a sheet in the yard or living room and make your own.

@@ -1,0 +1,3953 @@
+[
+ {
+  "slug": "travel-and-exploration",
+  "name": "Travel and Exploration",
+  "intro": "Pack light and stay curious. Near or far, every road has something to show you.",
+  "position": 1,
+  "list": [
+   {
+    "title": "Take a Weekend Getaway",
+    "slug": "take-a-weekend-getaway",
+    "description": "Slip away for a night or two and let the ordinary week fall behind you.",
+    "why": "A short trip can feel surprisingly long. New rooms, new food, and no laundry give your mind a real rest.",
+    "ways": [
+     "Book one night in a town within two hours of home",
+     "Trade houses with a friend for the weekend",
+     "Camp or stay with family somewhere you rarely explore"
+    ],
+    "special": [
+     "Choose one theme, such as gardens or old bookshops",
+     "Bring a small notebook for overheard lines and good meals",
+     "Send yourself a postcard"
+    ],
+    "places": [
+     "A lake or river town",
+     "A small city with a museum",
+     "A cabin or state park lodge"
+    ],
+    "requirements": [
+     "Spend at least one night, or two full days, away from your usual routine",
+     "Explore somewhere new to you while you are there",
+     "Record one meal, one place, and one surprise"
+    ],
+    "alternative": "Plan a getaway at home. Pack a bag, sleep in another room or the garden, put your phone away, and explore your own area like a visitor.",
+    "number": 1
+   },
+   {
+    "title": "Visit a New State",
+    "slug": "visit-a-new-state",
+    "description": "Cross a state line you have never crossed and meet the place on its own terms.",
+    "why": "Every state has its own landscape, food, and way of talking. Seeing one yourself replaces the picture in your head.",
+    "ways": [
+     "Add a side trip to travel you already have planned",
+     "Drive to a neighboring state for the day",
+     "Go with a friend who grew up there"
+    ],
+    "special": [
+     "Learn the state flower and look for it",
+     "Try the dish the locals argue about",
+     "Collect a free map at the welcome center"
+    ],
+    "places": [
+     "A state park near the border",
+     "The capital city",
+     "A welcome center and the first small town beyond it"
+    ],
+    "requirements": [
+     "Set foot in a state that is new to you",
+     "Visit at least one place that tells its story",
+     "Learn three facts you did not know before"
+    ],
+    "alternative": "Choose a state you cannot reach yet. Read a book set there, cook one of its dishes, and take a virtual tour of a museum or park.",
+    "number": 2
+   },
+   {
+    "title": "Take a Road Trip",
+    "slug": "take-a-road-trip",
+    "description": "Load the car, make a playlist, and let the road be the point.",
+    "why": "Road trips give you time to talk, think, and stop for whatever looks interesting.",
+    "ways": [
+     "Follow a scenic byway from end to end",
+     "Plan a loop with three stops you have never made",
+     "Travel by bus or train with stopovers"
+    ],
+    "special": [
+     "Give each person one stop to choose",
+     "Keep a list of the best town names you pass",
+     "Pack a real picnic instead of drive-through food"
+    ],
+    "places": [
+     "A national scenic byway",
+     "A string of roadside landmarks",
+     "Old Route 66 or another historic road"
+    ],
+    "requirements": [
+     "Plan a route with at least three stops",
+     "Take the trip by any safe form of travel",
+     "Mark your route and your favorite stop"
+    ],
+    "alternative": "Take a two-hour road trip. Pick a compass direction, follow back roads, and stop three times.",
+    "number": 3
+   },
+   {
+    "title": "Visit a Small Town",
+    "slug": "visit-a-small-town",
+    "description": "Spend a slow day in a town where the main street still matters.",
+    "why": "Small towns keep stories that big places lose. An hour of listening can teach you more than a guidebook.",
+    "ways": [
+     "Walk main street from one end to the other",
+     "Eat where the locals eat",
+     "Visit the town library, museum, or historical society"
+    ],
+    "special": [
+     "Ask a shopkeeper what visitors always miss",
+     "Buy one thing made in town",
+     "Read every historical marker you find"
+    ],
+    "places": [
+     "A courthouse square",
+     "A former mill or railroad town",
+     "A town known for one craft or crop"
+    ],
+    "requirements": [
+     "Visit a small town you do not know well",
+     "Talk with at least one person who lives or works there",
+     "Record something the town is proud of"
+    ],
+    "alternative": "Explore the small town, village, or neighborhood nearest to you as if you were writing its travel guide.",
+    "number": 4
+   },
+   {
+    "title": "Explore a Mountain Town",
+    "slug": "explore-a-mountain-town",
+    "description": "Breathe thinner air in a town tucked under big ridges.",
+    "why": "Mountains shape everything around them, from the weather to the bread recipes. A mountain town lets you feel that up close.",
+    "ways": [
+     "Walk the town, then ride or drive to a viewpoint",
+     "Visit in the quiet season between crowds",
+     "Take an easy trail that leaves from the edge of town"
+    ],
+    "special": [
+     "Watch the light change on the slopes at dusk",
+     "Learn the names of three peaks",
+     "Warm up with something hot at a window seat"
+    ],
+    "places": [
+     "The Blue Ridge, Rockies, Ozarks, or Green Mountains",
+     "A former mining town",
+     "A town with a ski lift that runs in summer"
+    ],
+    "requirements": [
+     "Spend a day or longer in a mountain or hill town",
+     "Reach one viewpoint by foot, car, or lift",
+     "Learn how the mountains shaped the town"
+    ],
+    "alternative": "No mountains nearby? Find the highest public spot in your county, enjoy the view, and learn how the land was formed.",
+    "safety_note": "Mountain weather changes fast. Bring layers and water, and rest while you adjust to the altitude.",
+    "number": 5
+   },
+   {
+    "title": "Visit a Coastal Village",
+    "slug": "visit-a-coastal-village",
+    "description": "Follow the smell of salt to a village that lives by the tide.",
+    "why": "Working harbors have their own rhythm of boats, bells, and weather talk. It is a fine place to slow down.",
+    "ways": [
+     "Walk the harbor early, when the boats go out",
+     "Eat something caught or grown nearby",
+     "Visit the maritime museum"
+    ],
+    "special": [
+     "Learn to read a tide table",
+     "Sketch the shape of one boat",
+     "Collect sounds instead of shells"
+    ],
+    "places": [
+     "Coastal New England",
+     "The Outer Banks",
+     "The Pacific Northwest",
+     "A Great Lakes harbor"
+    ],
+    "requirements": [
+     "Visit a village or town on a coast or large lake",
+     "Learn how people there make a living from the water",
+     "Record what you saw, heard, and smelled"
+    ],
+    "alternative": "Visit a river landing or lake marina, or explore a coastal village through a novel, film, and a map.",
+    "number": 6
+   },
+   {
+    "title": "Take a Scenic Train Ride",
+    "slug": "take-a-scenic-train-ride",
+    "description": "Settle beside a wide window and let the landscape come to you.",
+    "why": "Trains go where roads do not, through gorges, farmland, and the backs of towns. Nobody has to drive, so everyone can look.",
+    "ways": [
+     "Ride a heritage steam or diesel line",
+     "Take a daytime regional train and return the same day",
+     "Choose a dinner or seasonal excursion"
+    ],
+    "special": [
+     "Dress a little vintage",
+     "Bring a thermos and a mystery novel",
+     "Wave at everyone who waves"
+    ],
+    "places": [
+     "A heritage railway",
+     "An Amtrak route with a river or coast view",
+     "A mountain cog railway"
+    ],
+    "requirements": [
+     "Ride a train for the view and not just to get somewhere",
+     "Follow the route on a map as you go",
+     "Record the best thing you saw from the window"
+    ],
+    "alternative": "Ride a city train or trolley to the end of its line, or visit a railway museum and sit in a carriage.",
+    "number": 7
+   },
+   {
+    "title": "Take a Ferry Ride",
+    "slug": "take-a-ferry-ride",
+    "description": "Trade the bridge for the boat and arrive by water.",
+    "why": "Even a ten-minute crossing changes how a place looks. The shore pulls away, and the day feels new.",
+    "ways": [
+     "Ride a commuter ferry both ways",
+     "Take your bicycle to an island",
+     "Cross at sunrise or sunset"
+    ],
+    "special": [
+     "Stand outside for the whole crossing",
+     "Learn the name of the boat",
+     "Bring a snack to share, but not with the gulls"
+    ],
+    "places": [
+     "The Staten Island Ferry, which is free",
+     "Puget Sound",
+     "Lake Champlain",
+     "A small river ferry"
+    ],
+    "requirements": [
+     "Cross water on a ferry or public boat",
+     "Spend part of the trip on deck if it is safe",
+     "Note the name of the boat and what you saw from the water"
+    ],
+    "alternative": "If there is no ferry near you, watch the boats at a river or lake and learn who once carried people across it.",
+    "number": 8
+   },
+   {
+    "title": "Visit a National Landmark",
+    "slug": "visit-a-national-landmark",
+    "description": "Stand in front of a place the whole country agreed to remember.",
+    "why": "A landmark looks different when you know why it was chosen, and what was left out of the story.",
+    "ways": [
+     "Take a ranger-led or guided tour",
+     "Read about it before you go",
+     "Visit on an ordinary weekday"
+    ],
+    "special": [
+     "Look for the smallest detail on the biggest thing",
+     "Ask what the site was before it was famous",
+     "Write the plaque you would have written"
+    ],
+    "places": [
+     "Any of the more than 2,500 National Historic Landmarks",
+     "A national monument",
+     "A memorial in your state capital"
+    ],
+    "requirements": [
+     "Visit a nationally recognized landmark",
+     "Learn why it was chosen",
+     "Record one part of its story you had not heard"
+    ],
+    "alternative": "Look up the National Register of Historic Places for your county. There is very likely a listed building near you.",
+    "number": 9
+   },
+   {
+    "title": "Explore a Historic District",
+    "slug": "explore-a-historic-district",
+    "description": "Wander streets where the doorways are older than anyone you know.",
+    "why": "Old districts show how people really lived, block by block, in brick, porch rails, and shop signs.",
+    "ways": [
+     "Follow a self-guided walking tour",
+     "Look up above the shop windows",
+     "Visit once by day and once at lantern light"
+    ],
+    "special": [
+     "Choose a favorite door",
+     "Match an old photograph to the same corner today",
+     "Find the oldest date carved in stone"
+    ],
+    "places": [
+     "Savannah, Charleston, or Santa Fe",
+     "A mill district",
+     "The old town nearest to you"
+    ],
+    "requirements": [
+     "Walk through a historic district",
+     "Identify at least three building styles or details",
+     "Learn who lived or worked there, including people often left out"
+    ],
+    "alternative": "Take an online walking tour, or map the oldest buildings within a mile of home.",
+    "number": 10
+   },
+   {
+    "title": "Visit a Castle",
+    "slug": "visit-a-castle",
+    "description": "Climb the stairs, touch the cool stone, and imagine the drafts.",
+    "why": "Castles were homes, offices, and warnings all at once. Real or romantic, they are wonderful places to let your imagination loose.",
+    "ways": [
+     "Tour a castle or castle-style house",
+     "Attend a concert or garden day there",
+     "Visit one while traveling abroad"
+    ],
+    "special": [
+     "Find the kitchen first",
+     "Choose the window you would write letters at",
+     "Learn one real resident's name"
+    ],
+    "places": [
+     "Biltmore and Hearst Castle are palatial American examples",
+     "Boldt Castle in New York",
+     "A castle hotel or winery",
+     "A European ruin"
+    ],
+    "requirements": [
+     "Visit a castle, ruin, or castle-style building",
+     "Find out who built it and why",
+     "Draw or photograph your favorite detail"
+    ],
+    "alternative": "Take a virtual tour of a castle, then draw the floor plan of your own.",
+    "number": 11
+   },
+   {
+    "title": "Visit a Famous Bridge",
+    "slug": "visit-a-famous-bridge",
+    "description": "Walk, ride, or gaze at a bridge that changed how people cross.",
+    "why": "A bridge is engineering you can feel hum beneath your feet, and nearly every famous one has a remarkable human story.",
+    "ways": [
+     "Walk or cycle across it",
+     "View it from a boat or the shore",
+     "See it lit at night"
+    ],
+    "special": [
+     "Cross at sunrise",
+     "Learn who built it as well as who designed it",
+     "Photograph its pattern of cables or stones"
+    ],
+    "places": [
+     "Brooklyn Bridge",
+     "Golden Gate Bridge",
+     "Mackinac Bridge",
+     "New River Gorge Bridge",
+     "Natural Bridge in Virginia"
+    ],
+    "requirements": [
+     "See a well-known bridge in person",
+     "Cross it or find a good viewpoint",
+     "Learn how it stands up and who made it"
+    ],
+    "alternative": "Visit the most notable bridge near home. Every covered, railroad, or footbridge is famous to someone.",
+    "number": 12
+   },
+   {
+    "title": "Take a Lighthouse Tour",
+    "slug": "take-a-lighthouse-tour",
+    "description": "Climb the spiral, meet the lens, and look out where keepers once kept watch.",
+    "why": "Lighthouses hold stories of storms, loneliness, and courage. Quite a few were kept by women.",
+    "ways": [
+     "Climb on an open day",
+     "Tour the keeper's house and garden",
+     "Follow a coastal route with several lights"
+    ],
+    "special": [
+     "Count the steps out loud",
+     "Learn the light's flash pattern",
+     "Look up a woman keeper such as Ida Lewis"
+    ],
+    "places": [
+     "The Maine coast",
+     "Cape Hatteras",
+     "The Great Lakes",
+     "Oregon's headlands"
+    ],
+    "requirements": [
+     "Tour a lighthouse or its grounds",
+     "Learn about one keeper and the kind of light used",
+     "Record its height, year, and view"
+    ],
+    "alternative": "If climbing is not for you, many keeper's houses and museums are on ground level. You can also watch a lighthouse webcam and learn its signal.",
+    "number": 13
+   },
+   {
+    "title": "Visit a World Heritage Site",
+    "slug": "visit-a-world-heritage-site",
+    "description": "Visit a place chosen as part of the inheritance of all people.",
+    "why": "World Heritage Sites are picked for their value to everyone, everywhere. It is moving to stand in one and know that.",
+    "ways": [
+     "Visit one of the sites in the United States",
+     "Add one to a trip abroad",
+     "Go with a guide who knows it well"
+    ],
+    "special": [
+     "Read the official reason it was listed",
+     "Go early or late for quiet",
+     "Leave it exactly as you found it"
+    ],
+    "places": [
+     "Independence Hall",
+     "Mammoth Cave",
+     "Mesa Verde",
+     "Great Smoky Mountains",
+     "Cahokia Mounds",
+     "Yellowstone"
+    ],
+    "requirements": [
+     "Visit a site on the UNESCO World Heritage List",
+     "Find out why it was chosen",
+     "Reflect on what should be protected for the next century"
+    ],
+    "alternative": "Explore a site online. UNESCO and many parks offer images and virtual walks. Then name one place near home you would nominate, and why.",
+    "number": 14
+   },
+   {
+    "title": "Explore a New City",
+    "slug": "explore-a-new-city",
+    "description": "Arrive somewhere big and unfamiliar and learn its streets by foot.",
+    "why": "A new city wakes you up. You notice signs, smells, and kindness that you would walk right past at home.",
+    "ways": [
+     "Spend a day in just two neighborhoods",
+     "Take public transit the way locals do",
+     "Join a free walking tour"
+    ],
+    "special": [
+     "Start the day in a bakery",
+     "Find the best public bench",
+     "Ask three people for their favorite spot and choose one"
+    ],
+    "places": [
+     "A city museum district",
+     "A riverfront",
+     "A neighborhood market",
+     "A university campus"
+    ],
+    "requirements": [
+     "Visit a city you do not know well",
+     "Explore at least two neighborhoods",
+     "Record one place you would send a friend to"
+    ],
+    "alternative": "Explore a part of your nearest city or town that you have never walked before.",
+    "number": 15
+   },
+   {
+    "title": "Take a Spontaneous Day Trip",
+    "slug": "take-a-spontaneous-day-trip",
+    "description": "Wake up, look at the sky, and go.",
+    "why": "Unplanned days have a lightness that planned ones rarely do. Deciding on the spot is a skill worth practicing.",
+    "ways": [
+     "Draw a destination from a jar",
+     "Turn left, then right, until something catches your eye",
+     "Let someone else choose"
+    ],
+    "special": [
+     "Say yes to the first roadside sign that makes you smile",
+     "Take only one photo an hour",
+     "Be home by a time you choose"
+    ],
+    "places": [
+     "A town with an odd name",
+     "A park you always drive past",
+     "Wherever the next bus goes"
+    ],
+    "requirements": [
+     "Decide on the day itself, or the evening before",
+     "Spend at least half a day out",
+     "Record how you chose and what you found"
+    ],
+    "alternative": "Take a spontaneous walk with no route. Let a coin toss choose each turn.",
+    "safety_note": "Tell someone where you are headed, and keep a charged phone and enough fuel or fare to get home.",
+    "number": 16
+   },
+   {
+    "title": "Visit a Hidden Gem",
+    "slug": "visit-a-hidden-gem",
+    "description": "Find a place most people walk right past.",
+    "why": "Small places have room for you. Without the crowds, you can look closely and stay a while.",
+    "ways": [
+     "Ask a librarian, park ranger, or shop owner",
+     "Search for the smallest museum in your county",
+     "Follow a hand-painted sign"
+    ],
+    "special": [
+     "Go alone or with one friend",
+     "Learn who looks after it",
+     "Leave a kind note or donation"
+    ],
+    "places": [
+     "A tiny museum",
+     "A pocket garden",
+     "A quiet overlook",
+     "A chapel, library, or workshop"
+    ],
+    "requirements": [
+     "Visit a lesser-known place",
+     "Learn why it matters to the people who care for it",
+     "Record how you found it"
+    ],
+    "alternative": "This one is best done close to home. Many hidden gems are free.",
+    "safety_note": "Some places are little known because they are fragile or private. Ask first and think twice before sharing an exact location.",
+    "number": 17
+   },
+   {
+    "title": "Take a Scenic Drive",
+    "slug": "take-a-scenic-drive",
+    "description": "Choose the pretty road and take all the time you want.",
+    "why": "The slow road shows you barns, valleys, and weather that the highway hides.",
+    "ways": [
+     "Drive a byway in its best season",
+     "Pull over at every overlook",
+     "Ride as a passenger and simply look"
+    ],
+    "special": [
+     "Make a playlist that lasts the whole route",
+     "Bring binoculars",
+     "Turn around at sunset and see it all again"
+    ],
+    "places": [
+     "The Blue Ridge Parkway",
+     "The Natchez Trace",
+     "Great River Road",
+     "Highway 12 in Utah",
+     "A lake road near you"
+    ],
+    "requirements": [
+     "Follow a scenic route for at least an hour",
+     "Stop at three or more viewpoints",
+     "Mark the route and the best view"
+    ],
+    "alternative": "Cycle, take a bus, or ride with a friend on the prettiest road close to home.",
+    "number": 18
+   },
+   {
+    "title": "Visit a Place You've Always Wanted to See",
+    "slug": "visit-a-place-youve-always-wanted-to-see",
+    "description": "You know the one. It has been in the back of your mind for years.",
+    "why": "Longing tells you something about yourself. Going at last is a way of keeping a promise.",
+    "ways": [
+     "Go this season, even briefly",
+     "Save a little each month toward it",
+     "Ask someone to go with you"
+    ],
+    "special": [
+     "Bring an old photo or clipping that started the dream",
+     "Sit quietly there for ten minutes",
+     "Write to your younger self"
+    ],
+    "places": [
+     "A place from a book you loved",
+     "A family homeplace",
+     "A view from a childhood calendar"
+    ],
+    "requirements": [
+     "Name the place and how long you have wanted to see it",
+     "Visit it",
+     "Write about how it compared with the dream"
+    ],
+    "alternative": "If it is out of reach for now, make a full plan for it and visit something closely related, such as a garden in the same style.",
+    "number": 19
+   },
+   {
+    "title": "Plan a Dream Vacation",
+    "slug": "plan-a-dream-vacation",
+    "description": "Plan the trip in delicious detail, whether or not you ever buy the ticket.",
+    "why": "Looking forward is half the pleasure of travel. A good plan can turn someday into a date.",
+    "ways": [
+     "Make a day-by-day plan with maps",
+     "Interview someone who has been",
+     "Research costs and start a small travel fund"
+    ],
+    "special": [
+     "Build a box or board of pictures and menus",
+     "Learn ten phrases in the language",
+     "Hold a dream-trip dinner with matching food"
+    ],
+    "places": [
+     "Anywhere at all",
+     "A place from your family history",
+     "A journey by train, trail, or canal"
+    ],
+    "requirements": [
+     "Choose a destination and say why",
+     "Plan at least five days with sights, lodging, food, and a budget",
+     "Write down one step you can take this month"
+    ],
+    "alternative": "This experience costs nothing. Library travel guides and online maps are all you need.",
+    "number": 20
+   }
+  ]
+ },
+ {
+  "slug": "seasonal-and-nature",
+  "name": "Seasonal and Nature Experiences",
+  "intro": "The year turns whether we notice or not. Come outside and notice.",
+  "position": 2,
+  "list": [
+   {
+    "title": "Watch a Sunrise",
+    "slug": "watch-a-sunrise",
+    "description": "Get up in the blue dark and be there when the day begins.",
+    "why": "The world is quiet, the colors last only minutes, and you have already done something lovely before breakfast.",
+    "ways": [
+     "Watch from a hill, beach, rooftop, or kitchen window",
+     "Go with a friend and a thermos",
+     "Watch one in each season"
+    ],
+    "special": [
+     "Arrive thirty minutes early for the first color",
+     "Listen for the first bird",
+     "Write one line before you speak"
+    ],
+    "places": [
+     "An east-facing hill",
+     "A lake shore",
+     "Your own front step"
+    ],
+    "requirements": [
+     "Watch the sky from first color until the sun is fully up",
+     "Note the time, the weather, and the colors",
+     "Write how you felt before and after"
+    ],
+    "alternative": "An east-facing window works beautifully.",
+    "safety_note": "Never look straight at the sun, and tell someone if you are going out alone in the dark.",
+    "number": 21
+   },
+   {
+    "title": "Watch a Sunset",
+    "slug": "watch-a-sunset",
+    "description": "Give the end of the day your full attention.",
+    "why": "Sunset is free, daily, and different every time. Ten quiet minutes can change an evening.",
+    "ways": [
+     "Take supper outside",
+     "Climb to a westward view",
+     "Watch from a boat, porch, or parked car"
+    ],
+    "special": [
+     "Stay for the afterglow, when the best color often comes",
+     "Name the colors like paint chips",
+     "Leave your phone in your pocket"
+    ],
+    "places": [
+     "A west-facing beach or field",
+     "An overlook",
+     "A city rooftop"
+    ],
+    "requirements": [
+     "Watch until the color fades, not just until the sun is gone",
+     "Record the time, the clouds, and the colors",
+     "Name one good thing from the day"
+    ],
+    "alternative": "A west-facing window or doorstep is enough.",
+    "safety_note": "Never look straight at the sun, even when it is low.",
+    "number": 22
+   },
+   {
+    "title": "Experience a Meteor Shower",
+    "slug": "experience-a-meteor-shower",
+    "description": "Lie back in the dark and wait for the sky to surprise you.",
+    "why": "A meteor is often no bigger than a grain of sand, yet it can cross half the sky. Seeing one is a small thrill every time.",
+    "ways": [
+     "Choose a peak night with little moonlight",
+     "Bring blankets and a reclining chair",
+     "Join an astronomy club's viewing night"
+    ],
+    "special": [
+     "Give your eyes twenty to thirty minutes to adjust",
+     "Keep a tally",
+     "Make a wish, just in case"
+    ],
+    "places": [
+     "The Perseids in August",
+     "The Geminids in December",
+     "A dark field or campground"
+    ],
+    "requirements": [
+     "Choose a shower and look up its peak",
+     "Watch the sky for at least an hour",
+     "Record how many meteors you saw, even if it was none"
+    ],
+    "alternative": "Cloudy or bright sky? Learn how meteor showers work and watch on another night from the darkest safe place nearby.",
+    "number": 23
+   },
+   {
+    "title": "See the Northern Lights",
+    "slug": "see-the-northern-lights",
+    "description": "Watch green and rose curtains ripple across a cold, dark sky.",
+    "why": "The aurora is the sun's wind meeting our air. Knowing the science does not make it any less like magic.",
+    "ways": [
+     "Watch forecasts for a strong solar storm",
+     "Travel north in the dark months",
+     "Sign up for aurora alerts"
+    ],
+    "special": [
+     "Dress warmer than you think you need",
+     "Turn off every light",
+     "Let your camera take a long exposure, then put it away"
+    ],
+    "places": [
+     "Alaska",
+     "Northern Minnesota, Michigan, or Maine",
+     "Canada, Iceland, or Norway",
+     "Farther south in strong storms"
+    ],
+    "requirements": [
+     "See an aurora in person, or complete the alternative below",
+     "Learn what causes the colors",
+     "Record the place, time, and shapes"
+    ],
+    "alternative": "The lights cannot be ordered. Watch a live aurora camera on an active night, learn the science, and paint what you saw.",
+    "number": 24
+   },
+   {
+    "title": "Visit a Sunflower Field",
+    "slug": "visit-a-sunflower-field",
+    "description": "Walk between flowers that are taller than you.",
+    "why": "Few things lift a mood like thousands of golden faces at once.",
+    "ways": [
+     "Visit a farm during peak bloom",
+     "Go early for soft light and bees",
+     "Pick a bouquet where it is allowed"
+    ],
+    "special": [
+     "Wear a color that sings against yellow",
+     "Look closely at the spiral of seeds",
+     "Take home one stem to dry"
+    ],
+    "places": [
+     "A pick-your-own farm",
+     "A sunflower festival",
+     "Kansas, the Sunflower State"
+    ],
+    "requirements": [
+     "Visit sunflowers in bloom",
+     "Look closely at one flower and its visitors",
+     "Record the date so you can come again next year"
+    ],
+    "alternative": "Grow a pot or row of sunflowers and follow one from seed to seedhead.",
+    "safety_note": "Farms are workplaces. Stay on the paths and ask before picking.",
+    "number": 25
+   },
+   {
+    "title": "Walk Through a Lavender Field",
+    "slug": "walk-through-a-lavender-field",
+    "description": "Breathe in, slow down, and listen to the bees.",
+    "why": "The scent alone is worth the trip, and long purple rows seem made for wandering.",
+    "ways": [
+     "Visit a lavender farm in early to midsummer",
+     "Take a wreath or harvest class",
+     "Go near the end of the day"
+    ],
+    "special": [
+     "Rub one bud between your fingers",
+     "Try lavender in lemonade or shortbread",
+     "Press a sprig in your passport"
+    ],
+    "places": [
+     "Sequim, Washington",
+     "The Texas Hill Country",
+     "Michigan and Virginia farms",
+     "Provence"
+    ],
+    "requirements": [
+     "Visit lavender in bloom at a farm or garden",
+     "Learn how it is harvested or used",
+     "Record its scent in your own words"
+    ],
+    "alternative": "Visit a garden with a lavender bed, or grow a plant in a sunny pot.",
+    "safety_note": "Bees love lavender. Move gently, and take care if you are allergic to stings.",
+    "number": 26
+   },
+   {
+    "title": "Go Apple Picking",
+    "slug": "go-apple-picking",
+    "description": "Fill a basket straight from the branch.",
+    "why": "An apple still cool from the tree tastes like a different fruit from the one in the store.",
+    "ways": [
+     "Go midweek for a quiet orchard",
+     "Pick three varieties and compare them",
+     "Take a wagon ride"
+    ],
+    "special": [
+     "Twist, do not yank",
+     "Buy a bag of seconds for sauce",
+     "Bake something the same day"
+    ],
+    "places": [
+     "A family orchard",
+     "An heirloom orchard",
+     "A gleaning day that picks for a food bank"
+    ],
+    "requirements": [
+     "Pick or gather apples at an orchard",
+     "Taste at least two varieties",
+     "Make or share something with them"
+    ],
+    "alternative": "Hold an apple tasting at home with four market varieties, and learn where each one came from.",
+    "number": 27
+   },
+   {
+    "title": "Visit a Pumpkin Patch",
+    "slug": "visit-a-pumpkin-patch",
+    "description": "Search the vines for the one that was meant to be yours.",
+    "why": "It smells of straw and cider, and nobody is too old for it.",
+    "ways": [
+     "Choose a working farm",
+     "Go on a weekday or near closing time",
+     "Try a corn maze"
+    ],
+    "special": [
+     "Pick the oddest pumpkin",
+     "Learn the name of an heirloom variety",
+     "Save and roast the seeds"
+    ],
+    "places": [
+     "A local farm",
+     "A church or school pumpkin sale",
+     "A community garden"
+    ],
+    "requirements": [
+     "Visit a patch or farm stand and choose a pumpkin or squash",
+     "Learn one variety's name and use",
+     "Carve, cook, or decorate with it"
+    ],
+    "alternative": "Choose a pumpkin at a market and spend an evening carving or baking with someone.",
+    "number": 28
+   },
+   {
+    "title": "Experience Fall Foliage",
+    "slug": "experience-fall-foliage",
+    "description": "Go and see the trees at their most extravagant.",
+    "why": "The show lasts only a week or two in any one place, which makes it precious.",
+    "ways": [
+     "Follow a foliage map",
+     "Take a train or canoe through the color",
+     "Walk the same path weekly to see it change"
+    ],
+    "special": [
+     "Collect one leaf of every color",
+     "Learn which tree makes which red",
+     "Bring hot cider"
+    ],
+    "places": [
+     "New England",
+     "The Smokies",
+     "The Ozarks",
+     "Aspen groves in the Rockies",
+     "A leafy cemetery or campus"
+    ],
+    "requirements": [
+     "Spend at least an hour among autumn trees",
+     "Identify three trees by their leaves",
+     "Record the date and place of best color"
+    ],
+    "alternative": "Watch one tree near home for four weeks and record it with photos or paint.",
+    "number": 29
+   },
+   {
+    "title": "Walk Through a Snow-Covered Forest",
+    "slug": "walk-through-a-snow-covered-forest",
+    "description": "Step into the hush that only fresh snow can make.",
+    "why": "Snow absorbs sound. A winter wood is one of the quietest places you will ever stand.",
+    "ways": [
+     "Go the morning after a snowfall",
+     "Borrow or rent snowshoes",
+     "Follow animal tracks for a while"
+    ],
+    "special": [
+     "Stop and listen for one full minute",
+     "Read the tracks like a story",
+     "Finish with cocoa"
+    ],
+    "places": [
+     "A state park or nature center",
+     "A mountain trail",
+     "A town park after a storm"
+    ],
+    "requirements": [
+     "Walk in a wooded place with snow on the ground",
+     "Find and identify at least one set of tracks",
+     "Describe the silence"
+    ],
+    "alternative": "No snow where you live? Take a winter woodland walk and look for bark, buds, and evergreen color.",
+    "safety_note": "Dress in layers, tell someone your route, turn back early, and stay off frozen water.",
+    "number": 30
+   },
+   {
+    "title": "Visit a Waterfall",
+    "slug": "visit-a-waterfall",
+    "description": "Follow the sound until you feel the mist.",
+    "why": "Falling water cools the air and drowns out every worry you walked in with.",
+    "ways": [
+     "Hike a short trail to a cascade",
+     "Visit after rain for full flow",
+     "See the same fall in two seasons"
+    ],
+    "special": [
+     "Close your eyes and find the lowest note in the sound",
+     "Look for a rainbow in the mist",
+     "Learn how the rock made the fall"
+    ],
+    "places": [
+     "The Columbia River Gorge",
+     "Niagara Falls",
+     "The Finger Lakes",
+     "North Carolina's waterfall country"
+    ],
+    "requirements": [
+     "Visit a natural waterfall",
+     "Learn its name and height, or how it formed",
+     "Record the sound and the spray"
+    ],
+    "alternative": "Many falls have paved or roadside viewpoints. A dam spillway or a city park cascade counts too.",
+    "safety_note": "Wet rock is very slippery. Stay on marked paths and never climb beside or above a fall.",
+    "number": 31
+   },
+   {
+    "title": "Swim in a Natural Waterway",
+    "slug": "swim-in-a-natural-waterway",
+    "description": "Trade the pool for a lake, river, or sea.",
+    "why": "Swimming under open sky wakes up every sense and makes lunch taste better.",
+    "ways": [
+     "Swim at a lifeguarded lake beach",
+     "Float in a calm spring-fed pool",
+     "Wade in and sit in the shallows"
+    ],
+    "special": [
+     "Go early, while the water is glass",
+     "Bring a proper towel and dry clothes",
+     "Look up while you float"
+    ],
+    "places": [
+     "A state park swimming beach",
+     "A spring in Florida or Texas",
+     "A Great Lakes shore"
+    ],
+    "requirements": [
+     "Swim, float, or wade in a safe natural body of water",
+     "Check conditions and water quality first",
+     "Describe the feeling"
+    ],
+    "alternative": "Wading with rolled-up trousers counts. Swimming is not required.",
+    "safety_note": "Swim only where it is allowed, never alone, and never in strong current. Cold water can shock the body, so go in slowly. A life jacket is always a good idea.",
+    "number": 32
+   },
+   {
+    "title": "Explore a Tide Pool",
+    "slug": "explore-a-tide-pool",
+    "description": "Kneel at the edge of a rocky pool and meet an entire world.",
+    "why": "Sea stars, anemones, and hermit crabs live their whole drama in a puddle the size of a table.",
+    "ways": [
+     "Go at low tide with a field guide",
+     "Join a ranger or aquarium walk",
+     "Sit by one pool for twenty minutes"
+    ],
+    "special": [
+     "Let your shadow fall behind you",
+     "Count the kinds of creatures",
+     "Draw the pool from above"
+    ],
+    "places": [
+     "The Oregon and California coasts",
+     "Acadia in Maine",
+     "A nature center touch tank"
+    ],
+    "requirements": [
+     "Explore a tide pool at low tide, or a shoreline at a lake",
+     "Identify at least five living things",
+     "Leave everything where you found it"
+    ],
+    "alternative": "Visit an aquarium touch pool, or explore pond life with a clear jar and a hand lens.",
+    "safety_note": "Check the tide table, watch for sneaker waves, and wear shoes that grip. Never pry an animal from a rock.",
+    "number": 33
+   },
+   {
+    "title": "Watch a Butterfly Migration",
+    "slug": "watch-a-butterfly-migration",
+    "description": "Stand still while thousands of small travelers pass over.",
+    "why": "A monarch weighs less than a paper clip, yet some fly as far as three thousand miles.",
+    "ways": [
+     "Visit a known stopover in fall",
+     "Volunteer for a tagging day",
+     "Watch the garden for passing monarchs"
+    ],
+    "special": [
+     "Bring binoculars",
+     "Report what you see to a community science project",
+     "Plant milkweed or asters native to your area"
+    ],
+    "places": [
+     "Cape May, New Jersey",
+     "Point Pelee, Ontario",
+     "The Texas Hill Country",
+     "Pacific Grove, California"
+    ],
+    "requirements": [
+     "See migrating butterflies, or watch a pollinator garden in season",
+     "Learn the route and season of one species",
+     "Record your sighting"
+    ],
+    "alternative": "Watch a patch of late-summer flowers for thirty minutes and list every butterfly and bee.",
+    "number": 34
+   },
+   {
+    "title": "Experience a Spring Wildflower Bloom",
+    "slug": "experience-a-spring-wildflower-bloom",
+    "description": "Go and find us in the wild.",
+    "why": "Some of these flowers last only days, on the forest floor, before the trees leaf out. You have to show up.",
+    "ways": [
+     "Join a wildflower walk",
+     "Visit a desert after a wet winter",
+     "Follow a bloom report"
+    ],
+    "special": [
+     "Learn five names",
+     "Lie down and look from the height of a bee",
+     "Draw one in your passport"
+    ],
+    "places": [
+     "The Great Smoky Mountains",
+     "Texas bluebonnet country",
+     "California's Antelope Valley",
+     "A local woodland preserve"
+    ],
+    "requirements": [
+     "Visit wildflowers in spring",
+     "Identify at least five kinds",
+     "Record where and when, so you can return"
+    ],
+    "alternative": "Find five wildflowers in your own neighborhood. Dandelions and violets count.",
+    "safety_note": "Stay on the path and leave every flower for the bees and the next visitor.",
+    "number": 35
+   }
+  ]
+ },
+ {
+  "slug": "arts-culture-and-entertainment",
+  "name": "Arts, Culture and Entertainment",
+  "intro": "Curtains up. Find a seat, find a song, find something that gives you goosebumps.",
+  "position": 3,
+  "list": [
+   {
+    "title": "Attend a Broadway Show",
+    "slug": "attend-a-broadway-show",
+    "description": "Feel the overture start and the whole room lean in.",
+    "why": "Theater happens once, right in front of you, and never exactly the same way again.",
+    "ways": [
+     "See a show in New York",
+     "Catch a national tour near you",
+     "Try for same-day or lottery tickets"
+    ],
+    "special": [
+     "Listen to the cast album afterward, not before",
+     "Save your program",
+     "Dress up just because"
+    ],
+    "places": [
+     "Broadway in New York",
+     "A touring house in your state",
+     "A theater that streams filmed stage shows"
+    ],
+    "requirements": [
+     "See a Broadway show, a touring production, or a filmed Broadway performance",
+     "Learn who made it",
+     "Record your favorite scene or song"
+    ],
+    "alternative": "Many libraries lend or stream filmed Broadway productions. A local musical is a fine stand-in.",
+    "number": 36
+   },
+   {
+    "title": "Attend a Live Concert",
+    "slug": "attend-a-live-concert",
+    "description": "Feel the bass in your ribs and sing with strangers.",
+    "why": "Music heard in a crowd lands differently. For one evening, everyone knows the same words.",
+    "ways": [
+     "See a favorite artist",
+     "Choose a band you have never heard of",
+     "Go to a free concert in a park"
+    ],
+    "special": [
+     "Learn one song well beforehand",
+     "Buy the shirt if you love the shirt",
+     "Write down the last song"
+    ],
+    "places": [
+     "An amphitheater",
+     "A small club",
+     "A town bandstand",
+     "A church or school hall"
+    ],
+    "requirements": [
+     "Attend live music of any kind",
+     "Hear at least one full set",
+     "Record the song that stayed with you"
+    ],
+    "alternative": "Street musicians, open mics, and school concerts all count, and many are free.",
+    "safety_note": "Bring ear protection for loud shows.",
+    "number": 37
+   },
+   {
+    "title": "Visit an Outdoor Theater",
+    "slug": "visit-an-outdoor-theater",
+    "description": "Watch a play with the stars for a ceiling.",
+    "why": "Birds interrupt, the light fades on cue, and a play feels as old as it really is.",
+    "ways": [
+     "See Shakespeare in the park",
+     "Visit a historic amphitheater",
+     "Volunteer as an usher"
+    ],
+    "special": [
+     "Pack a proper picnic",
+     "Bring a shawl for the second act",
+     "Read the plot summary at supper"
+    ],
+    "places": [
+     "A summer Shakespeare festival",
+     "An outdoor drama",
+     "A park band shell"
+    ],
+    "requirements": [
+     "Attend a performance at an outdoor theater",
+     "Learn about the play or the venue",
+     "Record how being outdoors changed it"
+    ],
+    "alternative": "Read a scene aloud with friends in a garden or park.",
+    "number": 38
+   },
+   {
+    "title": "Attend a Ballet Performance",
+    "slug": "attend-a-ballet-performance",
+    "description": "Watch people make the impossible look like breathing.",
+    "why": "Ballet tells a story without a single word. You may be surprised how much you follow.",
+    "ways": [
+     "See a classic such as Swan Lake",
+     "Watch a regional company",
+     "Attend an open rehearsal"
+    ],
+    "special": [
+     "Read the story first",
+     "Watch only the dancers' feet for one minute",
+     "Clap when the crowd claps"
+    ],
+    "places": [
+     "A city ballet",
+     "A university dance program",
+     "A holiday Nutcracker"
+    ],
+    "requirements": [
+     "Watch a full ballet",
+     "Learn its story or composer",
+     "Record the moment you held your breath"
+    ],
+    "alternative": "Watch a filmed ballet, or attend a local dance school's recital.",
+    "number": 39
+   },
+   {
+    "title": "Attend an Opera",
+    "slug": "attend-an-opera",
+    "description": "Hear a human voice fill a hall with no microphone at all.",
+    "why": "Opera is big feeling, beautifully sung. Translated text is often shown above the stage, so you will not be lost.",
+    "ways": [
+     "Choose a short or famous first opera, such as Carmen",
+     "See a cinema broadcast",
+     "Attend a student production"
+    ],
+    "special": [
+     "Read the plot over dinner",
+     "Dress however you like",
+     "Pick one voice to follow"
+    ],
+    "places": [
+     "A city opera house",
+     "A university",
+     "A cinema showing live broadcasts"
+    ],
+    "requirements": [
+     "Attend or watch a full opera",
+     "Learn the story and composer",
+     "Record the aria that moved you"
+    ],
+    "alternative": "The Metropolitan Opera has offered free radio broadcasts for generations. Listen with the story in hand.",
+    "number": 40
+   },
+   {
+    "title": "Visit a Renaissance Faire",
+    "slug": "visit-a-renaissance-faire",
+    "description": "Pass through the gate and into a world of banners, bodices, and turkey legs.",
+    "why": "Everyone there has agreed to play. Joining in is half the fun.",
+    "ways": [
+     "Go in costume, even a simple one",
+     "Watch a joust",
+     "Take a craft demonstration"
+    ],
+    "special": [
+     "Choose a faire name",
+     "Learn a proper curtsy",
+     "Buy from a maker and ask how it is made"
+    ],
+    "places": [
+     "A weekend faire near you",
+     "A small-town version with local makers",
+     "A theater company's faire day"
+    ],
+    "requirements": [
+     "Visit a Renaissance faire",
+     "Watch at least two performances or crafts",
+     "Record your faire name and favorite character"
+    ],
+    "alternative": "Host a small Renaissance supper with candles, bread, stew, and no forks.",
+    "number": 41
+   },
+   {
+    "title": "Attend a Medieval Festival",
+    "slug": "attend-a-medieval-festival",
+    "description": "Step back past the Renaissance to knights, scribes, and plainsong.",
+    "why": "The Middle Ages were brighter, busier, and stranger than the movies suggest.",
+    "ways": [
+     "Watch armored combat or falconry",
+     "Try calligraphy or archery",
+     "Attend a banquet"
+    ],
+    "special": [
+     "Learn one true thing that surprises you",
+     "Draw your own coat of arms",
+     "Listen for a hurdy-gurdy"
+    ],
+    "places": [
+     "The Medieval Festival at Fort Tryon Park in New York",
+     "A museum's medieval day",
+     "A reenactment group's open event"
+    ],
+    "requirements": [
+     "Attend a medieval festival, event, or exhibition",
+     "Learn one craft or custom of the period",
+     "Design a small coat of arms"
+    ],
+    "alternative": "Illuminate the first letter of your name in the style of an old manuscript.",
+    "number": 42
+   },
+   {
+    "title": "Visit an Art Fair",
+    "slug": "visit-an-art-fair",
+    "description": "Wander the booths and find one thing you cannot stop looking at.",
+    "why": "You can meet the person who made the art, which rarely happens in a museum.",
+    "ways": [
+     "Attend a juried fair",
+     "Go on opening morning",
+     "Visit open studios"
+    ],
+    "special": [
+     "Walk the whole fair once before you stop",
+     "Ask an artist what is hardest about the work",
+     "Collect cards from three favorites"
+    ],
+    "places": [
+     "A town art fair",
+     "A gallery weekend",
+     "A student art sale"
+    ],
+    "requirements": [
+     "Visit an art fair or open studio event",
+     "Talk with at least one artist",
+     "Describe the piece you would take home"
+    ],
+    "alternative": "You never need to buy. Many fairs are free, and student shows are a joy.",
+    "number": 43
+   },
+   {
+    "title": "Attend a Craft Fair",
+    "slug": "attend-a-craft-fair",
+    "description": "Spend a day among people who make things by hand.",
+    "why": "Handwork tells you what a town values. You will come home wanting to make something.",
+    "ways": [
+     "Visit a guild fair or holiday market",
+     "Look for live demonstrations",
+     "Volunteer at a church bazaar"
+    ],
+    "special": [
+     "Buy one gift early",
+     "Touch the wool, where invited",
+     "Trade ideas with a maker"
+    ],
+    "places": [
+     "A guild fair",
+     "A school or church bazaar",
+     "A county heritage craft day"
+    ],
+    "requirements": [
+     "Attend a craft fair or makers market",
+     "Watch a craft being made or ask how it is done",
+     "Record one skill you want to learn"
+    ],
+    "alternative": "Hold a tiny craft swap with friends, one handmade item each.",
+    "number": 44
+   },
+   {
+    "title": "Visit a Film Festival",
+    "slug": "visit-a-film-festival",
+    "description": "See stories that may never reach your local screen.",
+    "why": "Festivals are full of first films, short films, and people who love to talk about them.",
+    "ways": [
+     "Buy a single ticket or a shorts program",
+     "Stay for the question time",
+     "Volunteer in exchange for tickets"
+    ],
+    "special": [
+     "Choose one film by title alone",
+     "Vote for the audience award",
+     "Talk with a stranger in line"
+    ],
+    "places": [
+     "A regional festival",
+     "A library or university series",
+     "An online festival"
+    ],
+    "requirements": [
+     "Watch at least two festival films, or one shorts program",
+     "Note who made them",
+     "Write a short review"
+    ],
+    "alternative": "Hold a festival at home with four short films from four countries, and give out paper awards.",
+    "number": 45
+   },
+   {
+    "title": "Attend a Symphony",
+    "slug": "attend-a-symphony",
+    "description": "Sit among eighty musicians breathing together.",
+    "why": "A full orchestra is one of the largest things people do in perfect cooperation.",
+    "ways": [
+     "Choose a family or matinee concert",
+     "Go to an open rehearsal",
+     "Hear a summer pops program"
+    ],
+    "special": [
+     "Pick one instrument and follow it",
+     "Listen to the piece once beforehand",
+     "Notice the silence before the first note"
+    ],
+    "places": [
+     "A city symphony",
+     "A community or youth orchestra",
+     "An outdoor summer series"
+    ],
+    "requirements": [
+     "Attend an orchestra concert",
+     "Learn about one piece on the program",
+     "Record which instrument you followed"
+    ],
+    "alternative": "Community and student orchestras often play free concerts. Radio broadcasts count too.",
+    "number": 46
+   },
+   {
+    "title": "Visit a Cultural Exhibition",
+    "slug": "visit-a-cultural-exhibition",
+    "description": "Let another culture introduce itself in its own words and works.",
+    "why": "Objects made with care carry a whole way of seeing. A good exhibition lets you borrow it for an hour.",
+    "ways": [
+     "See a visiting exhibition",
+     "Join a curator's talk",
+     "Visit a cultural center"
+    ],
+    "special": [
+     "Choose three objects and spend five minutes with each",
+     "Read who tells the story",
+     "Follow it with a meal from the same place"
+    ],
+    "places": [
+     "An art or history museum",
+     "A cultural center",
+     "A university gallery"
+    ],
+    "requirements": [
+     "Visit an exhibition about a culture that is not your own",
+     "Study three objects closely",
+     "Write what you understood better afterward"
+    ],
+    "alternative": "Many museums offer free days and full online exhibitions.",
+    "number": 47
+   },
+   {
+    "title": "Attend a Poetry Reading",
+    "slug": "attend-a-poetry-reading",
+    "description": "Hear words the way they were meant to be heard.",
+    "why": "A poem read aloud goes in through a different door. Someone in the room will say the thing you needed.",
+    "ways": [
+     "Visit an open mic",
+     "Hear a poet at a library or bookshop",
+     "Read one of your own"
+    ],
+    "special": [
+     "Write down one line that stops you",
+     "Snap or clap, whatever the room does",
+     "Thank a poet"
+    ],
+    "places": [
+     "A library",
+     "A bookshop",
+     "A coffee house",
+     "A college"
+    ],
+    "requirements": [
+     "Attend a reading in person or online",
+     "Record a line or image that stayed with you",
+     "Read one poem aloud yourself, to anyone"
+    ],
+    "alternative": "Host a kitchen-table reading where everyone brings one favorite poem.",
+    "number": 48
+   },
+   {
+    "title": "Visit a Historic Reenactment",
+    "slug": "visit-a-historic-reenactment",
+    "description": "Smell the campfire and see history move.",
+    "why": "Reenactors often know their subject deeply and love a good question.",
+    "ways": [
+     "Visit the camp as well as the main event",
+     "Watch the daily-life demonstrations",
+     "Ask about women's work in the period"
+    ],
+    "special": [
+     "Ask what the clothes weigh",
+     "Taste period food if it is offered",
+     "Compare the story with a book"
+    ],
+    "places": [
+     "A fort or battlefield",
+     "A frontier or colonial site",
+     "A living history weekend"
+    ],
+    "requirements": [
+     "Attend a reenactment or living history event",
+     "Talk with a reenactor or interpreter",
+     "Record something the event taught, and something it left out"
+    ],
+    "alternative": "Watch a recorded demonstration from a museum, then try one historic household task by hand.",
+    "number": 49
+   },
+   {
+    "title": "Experience a Drive-In Movie",
+    "slug": "experience-a-drive-in-movie",
+    "description": "Tune the radio, pass the popcorn, and watch the screen glow against the dusk.",
+    "why": "Drive-ins peaked in the 1950s, and only a few hundred remain. Every ticket helps keep one alive.",
+    "ways": [
+     "Go for a double feature",
+     "Bring lawn chairs and blankets",
+     "Choose an old favorite"
+    ],
+    "special": [
+     "Wear pajamas",
+     "Make themed snacks",
+     "Arrive early to watch the sun go down behind the screen"
+    ],
+    "places": [
+     "A surviving drive-in theater",
+     "A pop-up drive-in",
+     "A movie night in a park"
+    ],
+    "requirements": [
+     "Watch a movie at a drive-in or outdoor screening",
+     "Learn a little of the venue's history",
+     "Record the film, the snacks, and the company"
+    ],
+    "alternative": "Hang a sheet in the yard or living room and make your own.",
+    "number": 50
+   }
+  ]
+ },
+ {
+  "slug": "food-and-culinary",
+  "name": "Food and Culinary Experiences",
+  "intro": "Pull up a chair. The best stories are told with something warm on the table.",
+  "position": 4,
+  "list": [
+   {
+    "title": "Attend a Food Festival",
+    "slug": "attend-a-food-festival",
+    "description": "Come hungry and share everything.",
+    "why": "One afternoon and a handful of small plates can take you further than a year of the same lunch.",
+    "ways": [
+     "Go with friends and split each dish",
+     "Choose a festival for a single food",
+     "Volunteer for a shift"
+    ],
+    "special": [
+     "Try one thing you cannot pronounce",
+     "Ask a cook for one tip",
+     "Rate your bites like a judge"
+    ],
+    "places": [
+     "A town's strawberry, garlic, or chili festival",
+     "A cultural food fair",
+     "A street food weekend"
+    ],
+    "requirements": [
+     "Attend a food festival or tasting event",
+     "Try at least three foods, one of them new",
+     "Record your favorite bite and who made it"
+    ],
+    "alternative": "Hold a tasting at home where each guest brings one small dish built around the same ingredient.",
+    "safety_note": "Ask about ingredients if you have allergies.",
+    "number": 51
+   },
+   {
+    "title": "Visit a Vineyard",
+    "slug": "visit-a-vineyard",
+    "description": "Walk the rows and see how much weather is in a grape.",
+    "why": "A vineyard is a farm first. The soil, slope, and season all show up later in the glass or the jelly jar.",
+    "ways": [
+     "Tour the rows with the grower",
+     "Visit at harvest",
+     "Go in winter to see the vines being pruned"
+    ],
+    "special": [
+     "Taste a grape straight from the vine if invited",
+     "Ask what kind of year it has been",
+     "Sketch the lines of the rows"
+    ],
+    "places": [
+     "Finger Lakes",
+     "Virginia's Piedmont",
+     "Texas Hill Country",
+     "A table-grape or juice-grape farm"
+    ],
+    "requirements": [
+     "Visit a vineyard and see the vines",
+     "Learn how grapes are grown through one year",
+     "Record the variety and the view"
+    ],
+    "alternative": "No alcohol is needed. Grape farms that make juice or jelly count, and so does tending one vine at home.",
+    "number": 52
+   },
+   {
+    "title": "Visit a Local Winery",
+    "slug": "visit-a-local-winery",
+    "description": "Meet the people and the process behind a local bottle.",
+    "why": "Fermentation is a craft and a science. Hearing a maker explain it is a pleasure, with or without a glass.",
+    "ways": [
+     "Take a production tour",
+     "Attend a music or picnic day",
+     "Try a flight and share it"
+    ],
+    "special": [
+     "Ask what makes this place different",
+     "Smell before you sip",
+     "Bring home a bottle or a jar as a memento"
+    ],
+    "places": [
+     "A small family winery",
+     "A cider or fruit-wine maker",
+     "An alcohol-free wine or juice maker"
+    ],
+    "requirements": [
+     "Visit a winery, cidery, or juice maker",
+     "Learn the steps from fruit to bottle",
+     "Record what you noticed by scent"
+    ],
+    "alternative": "Every part of this can be done without drinking. Tours, food, and grape juice tastings all count.",
+    "safety_note": "Adults of legal drinking age only for tastings. Arrange a driver who is not drinking, and skip alcohol if it is not right for your health.",
+    "number": 53
+   },
+   {
+    "title": "Take a Cooking Class",
+    "slug": "take-a-cooking-class",
+    "description": "Learn a dish from someone who really knows it.",
+    "why": "A teacher can fix in ten seconds what a recipe cannot explain in a page.",
+    "ways": [
+     "Join a class at a shop, college, or community center",
+     "Take a class while traveling",
+     "Ask a relative to teach you"
+    ],
+    "special": [
+     "Choose a cuisine you order but never cook",
+     "Bring a friend",
+     "Make the dish again within a week"
+    ],
+    "places": [
+     "A cooking school",
+     "A cultural center",
+     "An Extension office",
+     "A neighbor's kitchen"
+    ],
+    "requirements": [
+     "Take a class of at least one hour, in person or live online",
+     "Learn a technique that is new to you",
+     "Make the dish again at home"
+    ],
+    "alternative": "Many libraries and Extension offices offer free classes. A lesson from a grandmother may be the best of all.",
+    "number": 54
+   },
+   {
+    "title": "Attend a Farm-to-Table Dinner",
+    "slug": "attend-a-farm-to-table-dinner",
+    "description": "Eat a few steps from where dinner was grown.",
+    "why": "The meal tastes of the place, and you may be sitting beside the person who pulled the carrots.",
+    "ways": [
+     "Book a supper in a field",
+     "Choose a restaurant that names its farms",
+     "Help with setup or harvest"
+    ],
+    "special": [
+     "Read the menu for farm names",
+     "Ask what is just coming into season",
+     "Thank the grower"
+    ],
+    "places": [
+     "A farm supper",
+     "A harvest dinner",
+     "A restaurant garden"
+    ],
+    "requirements": [
+     "Eat a meal built around local, seasonal ingredients",
+     "Learn where at least three of them came from",
+     "Save or copy the menu"
+    ],
+    "alternative": "Cook your own from a farm stand and write the growers' names on the menu.",
+    "number": 55
+   },
+   {
+    "title": "Experience Afternoon Tea",
+    "slug": "experience-afternoon-tea",
+    "description": "Sit down at the slow hour to tiny sandwiches and a proper pot.",
+    "why": "Tea asks you to stay put and talk. Very little else does.",
+    "ways": [
+     "Visit a tea room",
+     "Wear a hat",
+     "Try a tea from another country's tradition"
+    ],
+    "special": [
+     "Scones first, then argue about whether jam or cream goes on top",
+     "Bring a friend you have been meaning to call",
+     "Press a flower from the table"
+    ],
+    "places": [
+     "A tea room",
+     "A historic hotel",
+     "A museum cafe",
+     "Your own best table"
+    ],
+    "requirements": [
+     "Enjoy a full tea with something savory, a scone, and something sweet",
+     "Learn one bit of tea history",
+     "Record the tea, the table, and the talk"
+    ],
+    "alternative": "Thrifted cups, boiled water, and toast cut into fingers make a perfectly good tea.",
+    "number": 56
+   },
+   {
+    "title": "Visit a Chocolate Factory",
+    "slug": "visit-a-chocolate-factory",
+    "description": "Follow the bean from bitter to beautiful.",
+    "why": "Chocolate begins as a fruit, is fermented like bread, and is roasted like coffee. Few foods go through so much.",
+    "ways": [
+     "Tour a small bean-to-bar maker",
+     "Take a truffle class",
+     "Visit a large factory or chocolate museum"
+    ],
+    "special": [
+     "Taste from lightest to darkest",
+     "Let it melt, do not chew",
+     "Ask where the beans were grown"
+    ],
+    "places": [
+     "A bean-to-bar workshop",
+     "Hershey, Pennsylvania",
+     "A candy maker with a viewing window"
+    ],
+    "requirements": [
+     "Visit a chocolate maker or take a chocolate class",
+     "Learn the steps from cacao to bar",
+     "Record tasting notes for three chocolates"
+    ],
+    "alternative": "Hold a home tasting with three bars and read about the farmers who grow cacao.",
+    "number": 57
+   },
+   {
+    "title": "Take a Food Tour",
+    "slug": "take-a-food-tour",
+    "description": "Let a local lead you from bite to bite.",
+    "why": "Food opens doors. You will learn a neighborhood's history and leave full.",
+    "ways": [
+     "Join a guided walking tour",
+     "Follow a published taco, pie, or barbecue trail",
+     "Ask a friend to lead you through her favorites"
+    ],
+    "special": [
+     "Skip breakfast",
+     "Ask each cook what they eat at home",
+     "Save room for the last stop"
+    ],
+    "places": [
+     "A city's market district",
+     "A pie or barbecue trail",
+     "An immigrant neighborhood"
+    ],
+    "requirements": [
+     "Visit at least four food stops in one trip",
+     "Learn the story behind two of them",
+     "Map your route and mark your favorite"
+    ],
+    "alternative": "Design your own tour of four inexpensive places near home and share one small item at each.",
+    "number": 58
+   },
+   {
+    "title": "Visit a Specialty Bakery",
+    "slug": "visit-a-specialty-bakery",
+    "description": "Follow your nose to someone who does one thing extraordinarily well.",
+    "why": "A baker who has made the same loaf ten thousand times has something to teach about patience.",
+    "ways": [
+     "Go early, when the ovens open",
+     "Try a bakery from another culture",
+     "Ask for the baker's own favorite"
+    ],
+    "special": [
+     "Buy one for now and one for a neighbor",
+     "Learn the word for bread in the bakery's language",
+     "Listen to the crust crackle"
+    ],
+    "places": [
+     "A sourdough bakery",
+     "A panaderia",
+     "A Jewish, Italian, or Middle Eastern bakery",
+     "A pie shop"
+    ],
+    "requirements": [
+     "Visit a bakery with a specialty",
+     "Taste something you have never had",
+     "Record its name, its origin, and how it is made"
+    ],
+    "alternative": "Bake one traditional bread or pastry at home from a trusted recipe.",
+    "number": 59
+   },
+   {
+    "title": "Try Cuisine From Five Countries",
+    "slug": "try-cuisine-from-five-countries",
+    "description": "Travel five countries by fork.",
+    "why": "Food is often the first gift a culture offers. Accept five of them.",
+    "ways": [
+     "Visit family-run restaurants",
+     "Cook some dishes yourself",
+     "Host a five-country potluck"
+    ],
+    "special": [
+     "Learn to say thank you in each language",
+     "Mark each country on a map",
+     "Ask what is eaten on holidays"
+    ],
+    "places": [
+     "Restaurants",
+     "Festivals",
+     "International grocers",
+     "Your own stove"
+    ],
+    "requirements": [
+     "Try food from five countries that are not part of your usual cooking",
+     "Learn the story of at least one dish from each",
+     "Record all five"
+    ],
+    "alternative": "Library cookbooks and an international grocery make this an inexpensive adventure.",
+    "once": "once",
+    "number": 60
+   },
+   {
+    "title": "Attend a Harvest Festival",
+    "slug": "attend-a-harvest-festival",
+    "description": "Celebrate the gathered-in crops with cider, straw, and fiddle tunes.",
+    "why": "People have marked the harvest for as long as they have planted. It feels right to join in.",
+    "ways": [
+     "Visit a farm or village festival",
+     "Enter a pie or a pumpkin",
+     "Learn a harvest custom from another culture"
+    ],
+    "special": [
+     "Wear something woolly",
+     "Dance at least one dance",
+     "Bring home seed for next year"
+    ],
+    "places": [
+     "A farm festival",
+     "A Native, Asian, or European harvest celebration that welcomes visitors",
+     "A church supper"
+    ],
+    "requirements": [
+     "Attend a harvest celebration",
+     "Take part in one activity",
+     "Learn one harvest tradition and its meaning"
+    ],
+    "alternative": "Hold a small harvest supper and have each guest name something they gathered this year.",
+    "number": 61
+   },
+   {
+    "title": "Visit a Farmers Market in Five Towns",
+    "slug": "visit-a-farmers-market-in-five-towns",
+    "description": "Five towns, five Saturday mornings, and one very well-traveled basket.",
+    "why": "No two markets are alike. Together they show you a region's soil, seasons, and people.",
+    "ways": [
+     "Visit one a month",
+     "Pair each market with a walk around town",
+     "Bring a different friend each time"
+    ],
+    "special": [
+     "Buy one unfamiliar thing at every market",
+     "Ask each grower how the season is going",
+     "Cook a five-market supper at the end"
+    ],
+    "places": [
+     "Town squares",
+     "Courthouse lawns",
+     "Roadside markets",
+     "Winter indoor markets"
+    ],
+    "requirements": [
+     "Visit farmers markets in five different towns or neighborhoods",
+     "Talk with a grower at each",
+     "Record all five with a favorite find"
+    ],
+    "alternative": "Browsing counts and costs nothing. Different neighborhoods in one city are fine.",
+    "once": "once",
+    "number": 62
+   },
+   {
+    "title": "Enjoy a Traditional Country Breakfast",
+    "slug": "enjoy-a-traditional-country-breakfast",
+    "description": "Biscuits, eggs, something fried, and no hurry at all.",
+    "why": "A big breakfast was once fuel for a morning of hard work. Now it is a reason to sit down together.",
+    "ways": [
+     "Find a diner the farmers use",
+     "Stay at a farm",
+     "Cook it for a crowd"
+    ],
+    "special": [
+     "Eat before nine",
+     "Ask about the biscuit recipe",
+     "Leave a generous tip"
+    ],
+    "places": [
+     "A country diner",
+     "A grange or firehouse breakfast",
+     "A farm stay"
+    ],
+    "requirements": [
+     "Enjoy a traditional country breakfast from any region or culture",
+     "Learn how one dish is made",
+     "Record who was at the table"
+    ],
+    "alternative": "Make it at home, with beans or tofu in place of anything you do not eat.",
+    "number": 63
+   },
+   {
+    "title": "Attend a Cheese-Making Workshop",
+    "slug": "attend-a-cheese-making-workshop",
+    "description": "Watch milk change its mind.",
+    "why": "Milk, warmth, a little acid, and patience are the whole secret. It feels like a magic trick you can eat.",
+    "ways": [
+     "Take a class at a creamery or farm",
+     "Make ricotta or mozzarella",
+     "Visit an aging cave"
+    ],
+    "special": [
+     "Taste the curd while it is warm",
+     "Bring good bread",
+     "Name your cheese"
+    ],
+    "places": [
+     "A dairy farm",
+     "A cooking school",
+     "An Extension class"
+    ],
+    "requirements": [
+     "Take a workshop or visit a working cheesemaker",
+     "Learn how curds form",
+     "Make or taste two cheeses and compare them"
+    ],
+    "alternative": "Make a simple lemon and milk cheese at home from a trusted recipe. A plant-based version counts.",
+    "safety_note": "Use pasteurized milk, and avoid raw-milk soft cheeses if you are pregnant or have a weakened immune system.",
+    "number": 64
+   },
+   {
+    "title": "Experience a Progressive Dinner",
+    "slug": "experience-a-progressive-dinner",
+    "description": "Eat one course, put on your coat, and walk to the next house.",
+    "why": "Nobody cooks a whole meal, everybody hosts a little, and the walk between courses is half the fun.",
+    "ways": [
+     "Organize one with neighbors",
+     "Visit three restaurants for three courses",
+     "Do it by bicycle or trolley"
+    ],
+    "special": [
+     "Give the evening a theme",
+     "Print a map as a menu",
+     "End with dessert around a fire"
+    ],
+    "places": [
+     "A single street",
+     "A downtown",
+     "An apartment building, floor by floor"
+    ],
+    "requirements": [
+     "Take part in a dinner served in at least three places",
+     "Bring or choose one course",
+     "Record the menu and the route"
+    ],
+    "alternative": "Hold it in one home. Serve each course in a different room or part of the garden.",
+    "number": 65
+   }
+  ]
+ },
+ {
+  "slug": "outdoor-adventures",
+  "name": "Outdoor Adventures",
+  "intro": "Lace up, zip up, look up. The wide outdoors has been waiting for you.",
+  "position": 5,
+  "list": [
+   {
+    "title": "Go Camping",
+    "slug": "go-camping",
+    "description": "Sleep with only a layer of cloth between you and the stars.",
+    "why": "Everything takes longer outdoors, and that is the gift. By the second morning you will hear things you missed on the first.",
+    "ways": [
+     "Reserve a site with facilities",
+     "Borrow gear and go with an experienced friend",
+     "Camp in the backyard first"
+    ],
+    "special": [
+     "Cook one thing over a flame",
+     "Tell a story with the lights out",
+     "Wake up for the dawn chorus"
+    ],
+    "places": [
+     "A state park",
+     "A national forest campground",
+     "A friend's field"
+    ],
+    "requirements": [
+     "Spend at least one night camping",
+     "Set up, or help set up, your own sleeping place",
+     "Follow Leave No Trace principles"
+    ],
+    "alternative": "The backyard or a living-room tent counts, as long as you turn off the screens.",
+    "safety_note": "Check weather and fire rules, store food safely, and never use a stove or heater inside a tent.",
+    "number": 66
+   },
+   {
+    "title": "Sleep in a Treehouse",
+    "slug": "sleep-in-a-treehouse",
+    "description": "Go to bed among the branches.",
+    "why": "It is a childhood wish with a proper mattress. The wind rocks you, and the birds are your alarm.",
+    "ways": [
+     "Book a treehouse stay",
+     "Borrow a sturdy family treehouse",
+     "Go with a childhood friend"
+    ],
+    "special": [
+     "Bring a lantern and a book you loved at ten",
+     "Draw up treehouse rules",
+     "Listen for owls"
+    ],
+    "places": [
+     "A treehouse inn",
+     "A forest retreat",
+     "A well-built backyard treehouse"
+    ],
+    "requirements": [
+     "Spend a night, or a long evening, in a treehouse",
+     "Learn what kind of tree or structure holds it",
+     "Record the sounds after dark"
+    ],
+    "alternative": "Visit a public treehouse or canopy walk, or spend an evening reading beneath your favorite tree.",
+    "safety_note": "Use only treehouses that are sound, with railings and a safe way up and down.",
+    "number": 67
+   },
+   {
+    "title": "Stay in a Tiny House",
+    "slug": "stay-in-a-tiny-house",
+    "description": "Find out how little you really need.",
+    "why": "Living small for a night shows you which comforts matter and which are only habit.",
+    "ways": [
+     "Rent one for a night or two",
+     "Tour a tiny house community",
+     "Stay in a small cabin or caravan"
+    ],
+    "special": [
+     "Bring one bag",
+     "Cook a one-pot supper",
+     "Sketch the cleverest storage idea"
+    ],
+    "places": [
+     "A tiny house rental",
+     "A state park cabin",
+     "A vintage camper"
+    ],
+    "requirements": [
+     "Stay at least one night in a tiny house, cabin, or caravan",
+     "Note three clever uses of space",
+     "Record what you did not miss"
+    ],
+    "alternative": "Tour a tiny house online or in person, then live for one day out of a single room.",
+    "number": 68
+   },
+   {
+    "title": "Go Glamping",
+    "slug": "go-glamping",
+    "description": "Camp under canvas, but with sheets.",
+    "why": "You get the owls and the stars, and you also get a bed.",
+    "ways": [
+     "Book a safari tent, yurt, or dome",
+     "Dress up your own campsite",
+     "Go with a group of friends"
+    ],
+    "special": [
+     "String up lights",
+     "Bring real mugs",
+     "Eat dessert first, under the stars"
+    ],
+    "places": [
+     "A canvas-tent retreat",
+     "A yurt in a state park",
+     "A farm stay"
+    ],
+    "requirements": [
+     "Spend a night in a furnished tent, yurt, or similar shelter",
+     "Spend time outdoors by day and after dark",
+     "Record the most charming detail"
+    ],
+    "alternative": "Make a backyard version with a borrowed tent, quilts, and every pillow in the house.",
+    "number": 69
+   },
+   {
+    "title": "Take a Hot Air Balloon Ride",
+    "slug": "take-a-hot-air-balloon-ride",
+    "description": "Rise without a sound and drift over the fields at dawn.",
+    "why": "There is no engine hum and almost no wind, because you are moving with it. The world gets quiet and wide.",
+    "ways": [
+     "Fly at sunrise, when the air is calm",
+     "Help the crew inflate the balloon",
+     "Take a tethered ride at a festival"
+    ],
+    "special": [
+     "Wave at people in their gardens",
+     "Ask about the traditional toast after landing",
+     "Note the pattern of the envelope"
+    ],
+    "places": [
+     "Albuquerque, New Mexico",
+     "Napa Valley",
+     "A regional balloon festival"
+    ],
+    "requirements": [
+     "Take a balloon flight or tethered ride, or complete the alternative below",
+     "Learn how a pilot steers",
+     "Record what the land looked like from above"
+    ],
+    "alternative": "Watch a mass launch at a balloon festival, or build a tissue-paper balloon and learn why warm air rises.",
+    "safety_note": "Fly with a licensed, insured pilot. Ask about weight, height, mobility, and pregnancy rules before you book.",
+    "number": 70
+   },
+   {
+    "title": "Go Horseback Trail Riding",
+    "slug": "go-horseback-trail-riding",
+    "description": "See the trail from between two ears.",
+    "why": "A horse notices everything. Riding one teaches you to pay attention too.",
+    "ways": [
+     "Book a guided beginner ride",
+     "Take a lesson first",
+     "Ride in the off season"
+    ],
+    "special": [
+     "Learn your horse's name and favorite scratch",
+     "Breathe slowly and feel the horse slow too",
+     "Bring a carrot, and ask before giving it"
+    ],
+    "places": [
+     "A state park stable",
+     "A ranch",
+     "A beach or forest trail"
+    ],
+    "requirements": [
+     "Take a guided trail ride",
+     "Learn to greet, mount, and stop safely",
+     "Record your horse's name and character"
+    ],
+    "alternative": "Spend an hour at a stable grooming or watching, or volunteer with a therapeutic riding program.",
+    "safety_note": "Wear a riding helmet and boots with a small heel, and be honest about your experience.",
+    "number": 71
+   },
+   {
+    "title": "Go Whitewater Rafting",
+    "slug": "go-whitewater-rafting",
+    "description": "Paddle hard, hold on, and laugh the whole way down.",
+    "why": "A raft only works when everyone pulls together. You will come off the river soaked and grinning.",
+    "ways": [
+     "Choose a gentle beginner river",
+     "Go with a licensed outfitter",
+     "Pick a float trip for the views"
+    ],
+    "special": [
+     "Volunteer for the front seat",
+     "Learn the name of one rapid",
+     "Bring dry socks for the ride home"
+    ],
+    "places": [
+     "The New River",
+     "The Nantahala",
+     "The Arkansas River",
+     "The Deschutes"
+    ],
+    "requirements": [
+     "Go rafting, or take a calm guided float",
+     "Learn the paddle commands and the safe swimming position",
+     "Record the river and the wildest moment"
+    ],
+    "alternative": "A lazy tube float or a canoe on flat water counts, or watch paddlers from a safe riverside spot.",
+    "safety_note": "Wear a fitted life jacket and helmet, follow your guide, and choose a river that matches your ability.",
+    "number": 72
+   },
+   {
+    "title": "Take a Guided Cave Tour",
+    "slug": "take-a-guided-cave-tour",
+    "description": "Go under the hill, where it is always the same season.",
+    "why": "Stalactites grow so slowly that some took longer than all of recorded history.",
+    "ways": [
+     "Choose a walking tour with lighting",
+     "Take a lantern tour",
+     "Visit a cave with an underground river"
+    ],
+    "special": [
+     "Stand in total darkness for a minute when the guide offers",
+     "Remember which is which, stalactites hold tight to the ceiling",
+     "Bring a sweater"
+    ],
+    "places": [
+     "Mammoth Cave",
+     "Luray Caverns",
+     "Carlsbad Caverns",
+     "A local show cave"
+    ],
+    "requirements": [
+     "Tour a cave with a qualified guide",
+     "Learn how it formed and what lives there",
+     "Record the temperature and your favorite formation"
+    ],
+    "alternative": "Many caves have accessible routes or films. A virtual tour of Mammoth Cave or Carlsbad is a good second choice.",
+    "safety_note": "Never enter a wild cave alone or untrained. Follow the site's shoe-cleaning rules, which protect bats from disease.",
+    "number": 73
+   },
+   {
+    "title": "Go Ziplining",
+    "slug": "go-ziplining",
+    "description": "Step off the platform and fly.",
+    "why": "The first step is the hard part. After that it is all treetops and wind.",
+    "ways": [
+     "Start with a short, low line",
+     "Take a canopy tour with nature guides",
+     "Go with someone who cheers loudly"
+    ],
+    "special": [
+     "Shout something splendid",
+     "Look around, not just down",
+     "Keep your ticket for the scrapbook"
+    ],
+    "places": [
+     "An adventure park",
+     "A forest canopy tour",
+     "A ski area in summer"
+    ],
+    "requirements": [
+     "Ride a zipline at a professional course, or complete the alternative below",
+     "Learn how the harness and brake work",
+     "Record how you felt before and after"
+    ],
+    "alternative": "Walk a canopy bridge or ropes course, or go to a playground zipline or swing and really let yourself fly.",
+    "safety_note": "Choose an accredited operator, check weight and health limits, and tie back hair and scarves.",
+    "number": 74
+   },
+   {
+    "title": "Take a Wildlife Safari",
+    "slug": "take-a-wildlife-safari",
+    "description": "Go quietly and see who is out there.",
+    "why": "Watching an animal live its own life is a rare privilege. Patience is the whole price.",
+    "ways": [
+     "Visit a wildlife refuge drive",
+     "Go with a naturalist at dawn",
+     "Take a true safari abroad"
+    ],
+    "special": [
+     "Keep a species list",
+     "Bring binoculars for sharing",
+     "Whisper all day"
+    ],
+    "places": [
+     "A national wildlife refuge",
+     "The elk of Pennsylvania or the bison of the Badlands",
+     "An accredited safari park"
+    ],
+    "requirements": [
+     "Spend at least two hours watching wild animals",
+     "Identify five or more species",
+     "Record one behavior you watched"
+    ],
+    "alternative": "Hold a backyard or park safari with binoculars and a list of ten common animals to find.",
+    "safety_note": "Keep the distance the site requires, never feed wildlife, and stay in the vehicle where told to.",
+    "number": 75
+   },
+   {
+    "title": "Go Whale Watching",
+    "slug": "go-whale-watching",
+    "description": "Scan the water for a breath.",
+    "why": "Nothing prepares you for the size of them, or for how gently they move.",
+    "ways": [
+     "Take a boat with a naturalist",
+     "Watch from a headland",
+     "Go at the peak of a migration"
+    ],
+    "special": [
+     "Learn to tell species by their spouts",
+     "Listen for the exhale",
+     "Bring layers and ginger candy"
+    ],
+    "places": [
+     "Cape Cod",
+     "Monterey Bay",
+     "Maui in winter",
+     "Oregon headlands",
+     "Puget Sound"
+    ],
+    "requirements": [
+     "Look for whales by boat or from shore for at least an hour",
+     "Learn about one species and its journey",
+     "Record what you saw, even if it was only sea and sky"
+    ],
+    "alternative": "Watch a live ocean camera or listen to recorded whale song while following a migration map.",
+    "safety_note": "Choose an operator that follows responsible viewing distances. Take care with seasickness medicines and read the label.",
+    "number": 76
+   },
+   {
+    "title": "Take a Dolphin-Watching Tour",
+    "slug": "take-a-dolphin-watching-tour",
+    "description": "Look for the fins, then the grins.",
+    "why": "Dolphins often seem as curious about boats as we are about them.",
+    "ways": [
+     "Choose a small boat with a naturalist",
+     "Watch from a pier at dawn",
+     "Paddle a calm bay with a guide"
+    ],
+    "special": [
+     "Count the calves",
+     "Watch how the group stays together",
+     "Bring polarized sunglasses"
+    ],
+    "places": [
+     "The Gulf Coast",
+     "The Outer Banks",
+     "Southern California",
+     "Chesapeake Bay"
+    ],
+    "requirements": [
+     "Look for wild dolphins by boat or from shore",
+     "Learn how a pod lives and communicates",
+     "Record the number, place, and behavior"
+    ],
+    "alternative": "Watch from a public pier for free, or follow a dolphin research project online.",
+    "safety_note": "Choose tours that keep their distance. Feeding, touching, or chasing wild dolphins is harmful and illegal in the United States.",
+    "number": 77
+   },
+   {
+    "title": "Go on a Guided Nature Expedition",
+    "slug": "go-on-a-guided-nature-expedition",
+    "description": "Follow someone who can read the woods like a page.",
+    "why": "A good naturalist will show you ten things on a path you thought you knew.",
+    "ways": [
+     "Join a birding, mushroom, or geology walk",
+     "Take a multi-hour ranger hike",
+     "Go out at night to hear owls"
+    ],
+    "special": [
+     "Ask what the guide still wonders about",
+     "Learn to use a hand lens",
+     "Write three names on your hand"
+    ],
+    "places": [
+     "A nature center",
+     "A national park",
+     "A birding or native plant society"
+    ],
+    "requirements": [
+     "Take a guided outing of an hour or more",
+     "Learn to identify at least five things",
+     "Record one question you want to follow up"
+    ],
+    "alternative": "Many ranger and nature society walks are free, and some offer accessible trails.",
+    "safety_note": "Never eat anything foraged on a walk unless a qualified expert has confirmed it.",
+    "number": 78
+   },
+   {
+    "title": "Visit a Natural Spring",
+    "slug": "visit-a-natural-spring",
+    "description": "See water arrive from underground, clear as glass.",
+    "why": "A spring stays close to the same temperature all year. It is rain that fell long ago, coming back to say hello.",
+    "ways": [
+     "Visit a spring-fed park",
+     "Look for wildlife in winter",
+     "Soak at a developed hot spring"
+    ],
+    "special": [
+     "Watch the sand dance where the water rises",
+     "Learn the old name of the spring",
+     "Sit until you see a fish"
+    ],
+    "places": [
+     "Florida's springs",
+     "Hot Springs, Arkansas",
+     "Missouri's Big Spring",
+     "Barton Springs in Austin"
+    ],
+    "requirements": [
+     "Visit a natural spring",
+     "Learn where its water comes from",
+     "Record its color, temperature, and wildlife"
+    ],
+    "alternative": "Visit any creek, find out where it begins, and trace it on a map.",
+    "safety_note": "Do not drink untreated spring water. Test the heat of hot springs, keep your head above the water, and check with a clinician first if you are pregnant or have a heart condition.",
+    "number": 79
+   },
+   {
+    "title": "Spend a Day at the Lake",
+    "slug": "spend-a-day-at-the-lake",
+    "description": "Bring a towel, a sandwich, and no plans.",
+    "why": "A lake day has its own clock. Swim, eat, nap, repeat.",
+    "ways": [
+     "Rent a canoe or pedal boat",
+     "Fish from the dock",
+     "Walk the whole shoreline"
+    ],
+    "special": [
+     "Arrive early and stay for sunset",
+     "Skip stones and keep score",
+     "Read a paperback cover to cover"
+    ],
+    "places": [
+     "A state park beach",
+     "A reservoir",
+     "A friend's dock"
+    ],
+    "requirements": [
+     "Spend at least half a day at a lake",
+     "Do one thing in or on the water, or right beside it",
+     "Record the best hour of the day"
+    ],
+    "alternative": "A pond in a city park with a blanket and a book counts completely.",
+    "safety_note": "Wear a life jacket in boats, bring shade and water, and watch for storms.",
+    "number": 80
+   }
+  ]
+ },
+ {
+  "slug": "historic-and-educational",
+  "name": "Historic and Educational Experiences",
+  "intro": "Other people have lived here before us. Go and hear what they left behind.",
+  "position": 6,
+  "list": [
+   {
+    "title": "Tour a Historic Plantation or Estate",
+    "slug": "tour-a-historic-plantation-or-estate",
+    "description": "Walk the rooms and the grounds, and ask whose hands built them.",
+    "why": "Grand houses were never kept by one family alone. The best tours tell the whole truth, including the lives of enslaved people, servants, and laborers.",
+    "ways": [
+     "Choose a site that centers the lives of the people who worked there",
+     "Visit the gardens, kitchens, and quarters as well as the house",
+     "Take a descendant-led or history-focused tour"
+    ],
+    "special": [
+     "Learn the name of one person who was not the owner",
+     "Read a first-person account beforehand",
+     "Leave time for quiet"
+    ],
+    "places": [
+     "The Whitney Plantation in Louisiana",
+     "McLeod Plantation in South Carolina",
+     "Monticello's Mountaintop Project",
+     "A Gilded Age estate"
+    ],
+    "requirements": [
+     "Tour a historic plantation or estate",
+     "Learn about the lives of the people who labored there",
+     "Write thoughtfully about what the site told, and what it did not"
+    ],
+    "alternative": "Read or listen to a first-person narrative from the Library of Congress collections, or take a museum's virtual tour.",
+    "number": 81
+   },
+   {
+    "title": "Visit a Presidential Library",
+    "slug": "visit-a-presidential-library",
+    "description": "Look over a president's shoulder at the papers on the desk.",
+    "why": "These are archives as well as museums. You can see drafts, doubts, and handwriting behind the big moments.",
+    "ways": [
+     "Tour the museum",
+     "Explore the online archive",
+     "Attend a public talk"
+    ],
+    "special": [
+     "Find a letter from an ordinary citizen",
+     "Look for the first lady's papers and projects",
+     "Compare two presidents' desks"
+    ],
+    "places": [
+     "Any of the National Archives presidential libraries",
+     "A birthplace or home of a president"
+    ],
+    "requirements": [
+     "Visit a presidential library, home, or museum",
+     "Study one document or object closely",
+     "Record something that surprised you about the person or the time"
+    ],
+    "alternative": "The libraries put many papers and photographs online. Choose one letter and learn the story around it.",
+    "number": 82
+   },
+   {
+    "title": "Tour a Historic Ship",
+    "slug": "tour-a-historic-ship",
+    "description": "Duck through the hatch and imagine three months of this.",
+    "why": "A ship is a whole small town in a very tight space. Every hook and hammock had a reason.",
+    "ways": [
+     "Climb aboard a museum ship",
+     "Take a tall ship sail",
+     "Visit during a maritime festival"
+    ],
+    "special": [
+     "Lie in a bunk if allowed",
+     "Learn to tie one knot",
+     "Ask what they ate"
+    ],
+    "places": [
+     "The USS Constitution in Boston",
+     "Mystic Seaport",
+     "San Francisco Maritime",
+     "A Great Lakes freighter museum"
+    ],
+    "requirements": [
+     "Tour a historic ship",
+     "Learn about daily life for its crew",
+     "Record its name, year, and purpose"
+    ],
+    "alternative": "Older ships can have steep ladders. Many offer deck-level or virtual tours, and maritime museums count.",
+    "number": 83
+   },
+   {
+    "title": "Visit a Living History Museum",
+    "slug": "visit-a-living-history-museum",
+    "description": "Step into a year that is not this one.",
+    "why": "You learn differently when someone hands you the butter churn.",
+    "ways": [
+     "Watch the trades at work",
+     "Go on a hands-on day",
+     "Talk with interpreters about ordinary life"
+    ],
+    "special": [
+     "Choose one person's job and follow it",
+     "Ask what children did all day",
+     "Smell the bread"
+    ],
+    "places": [
+     "Colonial Williamsburg",
+     "Old Sturbridge Village",
+     "Conner Prairie",
+     "Plimoth Patuxet"
+    ],
+    "requirements": [
+     "Visit a living history museum or farm",
+     "Try or closely watch one historic task",
+     "Compare one part of daily life then and now"
+    ],
+    "alternative": "Many small county museums hold free demonstration days.",
+    "number": 84
+   },
+   {
+    "title": "Attend a Historical Lecture",
+    "slug": "attend-a-historical-lecture",
+    "description": "Give an evening to someone who has spent years on one question.",
+    "why": "An hour with a real expert is one of the great bargains of adult life.",
+    "ways": [
+     "Visit a library or historical society talk",
+     "Attend a university lecture",
+     "Join one online"
+    ],
+    "special": [
+     "Sit near the front",
+     "Write down one question and ask it",
+     "Borrow a book on the subject that same week"
+    ],
+    "places": [
+     "A public library",
+     "A historical society",
+     "A museum",
+     "A college"
+    ],
+    "requirements": [
+     "Attend a history talk in person or online",
+     "Take notes on three key ideas",
+     "Look up one thing you want to know more about"
+    ],
+    "alternative": "Museums and libraries share many free recorded talks.",
+    "number": 85
+   },
+   {
+    "title": "Visit an Archaeological Site",
+    "slug": "visit-an-archaeological-site",
+    "description": "Stand where someone knelt with a brush and found a whole lost life.",
+    "why": "Broken pots and post holes can tell you what was for supper a thousand years ago.",
+    "ways": [
+     "Visit an open excavation or public dig day",
+     "Tour an ancient settlement",
+     "See the lab where finds are cleaned"
+    ],
+    "special": [
+     "Learn what the soil layers show",
+     "Ask who the descendants are",
+     "Sketch one object"
+    ],
+    "places": [
+     "Cahokia Mounds",
+     "Mesa Verde",
+     "Jamestown",
+     "Poverty Point",
+     "A state archaeology day"
+    ],
+    "requirements": [
+     "Visit an archaeological site or a museum of finds",
+     "Learn how archaeologists dated or explained it",
+     "Record one object and what it reveals"
+    ],
+    "alternative": "Tour a site online, or practice by describing one item from your kitchen as a future archaeologist might.",
+    "safety_note": "Never dig, climb on ruins, or take objects. It is harmful, and often illegal.",
+    "number": 86
+   },
+   {
+    "title": "Tour a Historic Battlefield",
+    "slug": "tour-a-historic-battlefield",
+    "description": "Walk quiet ground that was once anything but quiet.",
+    "why": "Maps make sense at last when you see the hill. So does the cost.",
+    "ways": [
+     "Take a ranger walk",
+     "Follow a driving tour",
+     "Visit the field hospital and the town as well"
+    ],
+    "special": [
+     "Read one letter from someone who was there",
+     "Look for the civilians in the story",
+     "Go at an hour when it is still"
+    ],
+    "places": [
+     "Gettysburg",
+     "Antietam",
+     "Saratoga",
+     "Little Bighorn",
+     "San Juan Island, where the Pig War ended without a battle"
+    ],
+    "requirements": [
+     "Visit a battlefield or related historic site",
+     "Learn what led to it and who was affected",
+     "Write a short reflection"
+    ],
+    "alternative": "Study one battle through letters and maps in an online archive.",
+    "number": 87
+   },
+   {
+    "title": "Visit an Indigenous Cultural Center",
+    "slug": "visit-an-indigenous-cultural-center",
+    "description": "Come as a guest and listen first.",
+    "why": "Native nations are living communities with their own governments, languages, and art. A center run by the nation is the best place to learn from them directly.",
+    "ways": [
+     "Visit a tribal museum or cultural center",
+     "Attend a public event when visitors are invited",
+     "Learn whose land you live on, and who they are today"
+    ],
+    "special": [
+     "Learn a greeting if it is offered",
+     "Buy directly from Native artists",
+     "Ask permission before taking any photograph"
+    ],
+    "places": [
+     "The National Museum of the American Indian",
+     "The Indian Pueblo Cultural Center in Albuquerque",
+     "The Museum at Warm Springs",
+     "A tribal center near you"
+    ],
+    "requirements": [
+     "Visit an Indigenous cultural center or exhibition led by Native people",
+     "Learn about one nation's present as well as its past",
+     "Record what you learned with care and respect"
+    ],
+    "alternative": "Many nations share exhibitions, films, and language lessons online.",
+    "safety_note": "Follow the community's guidance on photographs, sacred places, and dress.",
+    "number": 88
+   },
+   {
+    "title": "Attend a Cultural Demonstration",
+    "slug": "attend-a-cultural-demonstration",
+    "description": "Watch a tradition pass from hand to hand.",
+    "why": "A demonstration shows you the skill and the reason behind it, which no photograph can.",
+    "ways": [
+     "Watch dance, weaving, cooking, or music",
+     "Go to a heritage festival",
+     "Invite a neighbor to teach"
+    ],
+    "special": [
+     "Ask how the demonstrator learned",
+     "Try it if you are invited to",
+     "Say thank you by name"
+    ],
+    "places": [
+     "A cultural center",
+     "A folk festival",
+     "A museum",
+     "A library program"
+    ],
+    "requirements": [
+     "Attend a demonstration of a living tradition",
+     "Learn who practices it and what it means",
+     "Record what you saw"
+    ],
+    "alternative": "Many libraries host free demonstrations, and museums share them on video.",
+    "number": 89
+   },
+   {
+    "title": "Visit a Historic Mill",
+    "slug": "visit-a-historic-mill",
+    "description": "Stand by the wheel and feel the floor tremble.",
+    "why": "One stream once ground a whole valley's bread. Mills were where neighbors met and news was traded.",
+    "ways": [
+     "Go on a grinding day",
+     "Follow the water from pond to wheel",
+     "Visit a textile mill to learn about the women who worked there"
+    ],
+    "special": [
+     "Buy a bag of stone-ground flour and bake with it",
+     "Listen to the gears",
+     "Find the miller's marks on the stone"
+    ],
+    "places": [
+     "Mabry Mill in Virginia",
+     "Lowell National Historical Park",
+     "A county gristmill or sawmill"
+    ],
+    "requirements": [
+     "Visit a historic mill",
+     "Learn how its power reached the stones, saws, or looms",
+     "Record who worked there and what they made"
+    ],
+    "alternative": "If no mill is open nearby, look for mill streets and ponds on a local map and learn what stood there.",
+    "number": 90
+   },
+   {
+    "title": "Tour a Working Farm",
+    "slug": "tour-a-working-farm",
+    "description": "Visit the people who feed you.",
+    "why": "Farming is weather, science, and stubbornness. An hour on a farm will change how you shop.",
+    "ways": [
+     "Go on an open farm day",
+     "Help with a chore",
+     "Visit a farm that raises something new to you"
+    ],
+    "special": [
+     "Wear real boots",
+     "Ask what the hardest season is",
+     "Buy something on the way out"
+    ],
+    "places": [
+     "A dairy or vegetable farm",
+     "An urban farm",
+     "An alpaca, lavender, or flower farm"
+    ],
+    "requirements": [
+     "Tour a working farm",
+     "Learn what a day and a year look like there",
+     "Record one thing you will think about at the grocery store"
+    ],
+    "alternative": "City farms and community gardens count, and many tours are free.",
+    "safety_note": "Wash your hands after touching animals, and close every gate you open.",
+    "number": 91
+   },
+   {
+    "title": "Visit a Historic Village",
+    "slug": "visit-a-historic-village",
+    "description": "Wander between the smithy, the schoolhouse, and the store.",
+    "why": "A preserved village shows how much people relied on each other.",
+    "ways": [
+     "Visit on a festival day",
+     "Follow one trade from shop to shop",
+     "Go in the off season for a quiet look"
+    ],
+    "special": [
+     "Choose which house you would live in",
+     "Send a letter from the old post office",
+     "Find out what happened to the village"
+    ],
+    "places": [
+     "A restored canal, mining, or Shaker village",
+     "An open-air museum",
+     "A preserved ghost town"
+    ],
+    "requirements": [
+     "Visit a historic village",
+     "Explore at least three buildings",
+     "Record how the people there depended on one another"
+    ],
+    "alternative": "Draw the village your own street would make, with every neighbor's skill written on a house.",
+    "number": 92
+   },
+   {
+    "title": "Attend a Genealogy Workshop",
+    "slug": "attend-a-genealogy-workshop",
+    "description": "Learn how to find the people you came from.",
+    "why": "Family stories change as they are handed down. Records help you find out what really happened.",
+    "ways": [
+     "Take a library or society class",
+     "Bring one family mystery",
+     "Learn about records for enslaved, immigrant, or Native ancestors"
+    ],
+    "special": [
+     "Interview your oldest relative that same week",
+     "Make a copy of one old photograph",
+     "Start a chart with what you know"
+    ],
+    "places": [
+     "A public library",
+     "A FamilySearch center",
+     "A county historical society"
+    ],
+    "requirements": [
+     "Attend a workshop in person or online",
+     "Learn to use at least two kinds of record",
+     "Discover or confirm one fact about a family, yours or a chosen one"
+    ],
+    "alternative": "Libraries often provide free access to family history databases. If your own family is a tender subject, research the history of your house or street instead.",
+    "number": 93
+   },
+   {
+    "title": "Visit a Science Center",
+    "slug": "visit-a-science-center",
+    "description": "Push the buttons. All of them.",
+    "why": "Science centers are built for wonder, and adults need that at least as much as children do.",
+    "ways": [
+     "Go to an adults-only evening",
+     "See a planetarium or giant-screen film",
+     "Volunteer as a guide"
+    ],
+    "special": [
+     "Repeat one experiment until you understand it",
+     "Ask a staff member for their favorite exhibit",
+     "Build something in the workshop"
+    ],
+    "places": [
+     "A city science center",
+     "A natural history museum",
+     "A university open lab"
+    ],
+    "requirements": [
+     "Visit a science center or museum",
+     "Try at least three hands-on exhibits",
+     "Explain one idea to someone else afterward"
+    ],
+    "alternative": "Try three simple kitchen experiments from a museum's website.",
+    "number": 94
+   },
+   {
+    "title": "Attend a Stargazing Event",
+    "slug": "attend-a-stargazing-event",
+    "description": "Put your eye to the glass and see Saturn's rings for real.",
+    "why": "Everyone gasps at the first look, including people who have seen it a hundred times.",
+    "ways": [
+     "Join an astronomy club's star party",
+     "Visit an observatory's public night",
+     "Go on a full or new moon walk"
+    ],
+    "special": [
+     "Ask to see something very old and very far",
+     "Learn one constellation well enough to teach it",
+     "Bring a red light, not a white one"
+    ],
+    "places": [
+     "An observatory",
+     "A state park star party",
+     "A college telescope night"
+    ],
+    "requirements": [
+     "Attend a public stargazing event",
+     "Look through a telescope or binoculars",
+     "Record three things you saw"
+    ],
+    "alternative": "Spend an hour outside with a free star map and find five constellations or planets.",
+    "number": 95
+   }
+  ]
+ },
+ {
+  "slug": "social-and-community",
+  "name": "Social and Community Experiences",
+  "intro": "Good company is an adventure too. Send the invitation, or say yes to one.",
+  "position": 7,
+  "list": [
+   {
+    "title": "Host a Garden Party",
+    "slug": "host-a-garden-party",
+    "description": "Set a table under a tree and let the garden do the decorating.",
+    "why": "Guests relax outdoors. The food can be simple, because the setting does the work.",
+    "ways": [
+     "Hold it in a yard, park, or rooftop",
+     "Ask each guest to bring a stem for the table",
+     "Keep the menu cold and easy"
+    ],
+    "special": [
+     "Hang paper lanterns",
+     "Set up a croquet or badminton net",
+     "Send everyone home with a cutting"
+    ],
+    "places": [
+     "Your garden",
+     "A community garden",
+     "A picnic shelter with borrowed vases"
+    ],
+    "requirements": [
+     "Host at least three guests outdoors",
+     "Plan simple food, seating, and shade",
+     "Record the guest list, the flowers, and a favorite moment"
+    ],
+    "alternative": "Three folding chairs and a jar of wildflowers make a garden party.",
+    "number": 96
+   },
+   {
+    "title": "Host a Themed Dinner",
+    "slug": "host-a-themed-dinner",
+    "description": "Pick a theme and follow it all the way to dessert.",
+    "why": "A theme gives shy guests something to talk about before the soup arrives.",
+    "ways": [
+     "Choose a decade, a book, or a country",
+     "Give every guest a small role",
+     "Hold a mystery dinner"
+    ],
+    "special": [
+     "Write place cards in character",
+     "Make a playlist to match",
+     "End with a toast on the theme"
+    ],
+    "places": [
+     "Your dining room",
+     "A community hall",
+     "A shared kitchen"
+    ],
+    "requirements": [
+     "Host a dinner with a clear theme",
+     "Carry the theme into the food, the table, and one activity",
+     "Record the menu and the best costume or story"
+    ],
+    "alternative": "Make it a potluck, so the theme is shared and the cost is too.",
+    "number": 97
+   },
+   {
+    "title": "Organize a Picnic",
+    "slug": "organize-a-picnic",
+    "description": "Gather people, a blanket, and something in a basket.",
+    "why": "A picnic turns any patch of grass into a destination.",
+    "ways": [
+     "Invite one friend or twenty",
+     "Hold it at sunrise or by moonlight",
+     "Ask each person to bring one dish"
+    ],
+    "special": [
+     "Pack one dish that is a little too fancy",
+     "Bring a kite or a book of poems",
+     "Leave the spot cleaner than you found it"
+    ],
+    "places": [
+     "A park",
+     "A riverbank",
+     "A concert lawn",
+     "An orchard"
+    ],
+    "requirements": [
+     "Plan and hold a picnic with at least one other person",
+     "Prepare or gather the food",
+     "Record the menu, the place, and the weather"
+    ],
+    "alternative": "If it rains, spread the blanket on the living-room floor.",
+    "safety_note": "Keep cold food cold, and do not leave it out longer than two hours, or one hour in hot weather.",
+    "number": 98
+   },
+   {
+    "title": "Attend a Masquerade Ball",
+    "slug": "attend-a-masquerade-ball",
+    "description": "Put on a mask and be somebody slightly more mysterious.",
+    "why": "A mask makes people braver. Even the quiet ones dance.",
+    "ways": [
+     "Attend a charity or theater ball",
+     "Host a small masked party",
+     "Make your own mask"
+    ],
+    "special": [
+     "Keep your identity secret until midnight",
+     "Learn one simple waltz step",
+     "Save the mask for your wall"
+    ],
+    "places": [
+     "A Mardi Gras event",
+     "A theater fundraiser",
+     "A friend's candlelit living room"
+    ],
+    "requirements": [
+     "Attend or host a masked event",
+     "Make or decorate your mask",
+     "Record who you pretended to be"
+    ],
+    "alternative": "Hold a masquerade supper at home with paper masks and one good playlist.",
+    "number": 99
+   },
+   {
+    "title": "Attend a Costume Party",
+    "slug": "attend-a-costume-party",
+    "description": "Become somebody else until the cake is gone.",
+    "why": "Dressing up is play, and grown women do not get nearly enough of it.",
+    "ways": [
+     "Go to a party or costume event",
+     "Build the outfit from what you own",
+     "Go as a group"
+    ],
+    "special": [
+     "Stay in character for ten minutes",
+     "Choose a woman from history",
+     "Take one formal portrait"
+    ],
+    "places": [
+     "A friend's house",
+     "A museum or library event",
+     "A fan convention"
+    ],
+    "requirements": [
+     "Attend a costume party or event",
+     "Make or put together your own costume",
+     "Record your character and the best costume you saw"
+    ],
+    "alternative": "Closet costumes only. A hat, a scarf, and a confident expression will do it.",
+    "safety_note": "Choose characters rather than other people's cultures or ethnicities.",
+    "number": 100
+   },
+   {
+    "title": "Host a Holiday Gathering",
+    "slug": "host-a-holiday-gathering",
+    "description": "Open your door and light every candle you have.",
+    "why": "Someone you know will be glad to be asked. Hospitality matters more than a tidy house.",
+    "ways": [
+     "Host any holiday that means something to you",
+     "Hold a friends' gathering before the family one",
+     "Invite a neighbor who might be alone"
+    ],
+    "special": [
+     "Ask each guest for a family tradition",
+     "Cook one recipe from someone you miss",
+     "Take a photo at the table"
+    ],
+    "places": [
+     "Your home",
+     "A community room",
+     "A video call across time zones"
+    ],
+    "requirements": [
+     "Host a gathering for a holiday or season",
+     "Include one tradition, old or new",
+     "Record who came and what you shared"
+    ],
+    "alternative": "Cocoa and one string of lights for two people is a gathering.",
+    "number": 101
+   },
+   {
+    "title": "Attend a Community Dance",
+    "slug": "attend-a-community-dance",
+    "description": "Find the beat, or at least the general area of it.",
+    "why": "At a good community dance, someone will teach you the steps and nobody will mind your feet.",
+    "ways": [
+     "Try contra, square, swing, line, or salsa",
+     "Arrive for the beginners' lesson",
+     "Go alone and say yes when asked"
+    ],
+    "special": [
+     "Wear a skirt or shoes that spin",
+     "Learn three partners' names",
+     "Thank the band"
+    ],
+    "places": [
+     "A grange hall",
+     "A community center",
+     "A street dance",
+     "A cultural club"
+    ],
+    "requirements": [
+     "Attend a dance that welcomes beginners",
+     "Try at least two dances, standing or seated",
+     "Record the steps you learned"
+    ],
+    "alternative": "Many dances have a small suggested donation. Kitchen dancing with a video lesson counts too.",
+    "number": 102
+   },
+   {
+    "title": "Participate in a Parade",
+    "slug": "participate-in-a-parade",
+    "description": "This time, be in it.",
+    "why": "The view from inside a parade is all waving and candy and children on shoulders.",
+    "ways": [
+     "Walk with a club or cause",
+     "Decorate a bicycle or wagon",
+     "Help build a float or marshal the route"
+    ],
+    "special": [
+     "Practice your wave",
+     "Wear comfortable shoes and something ridiculous",
+     "Bring a friend to photograph you going by"
+    ],
+    "places": [
+     "A holiday or homecoming parade",
+     "A garden club float",
+     "A pet or bicycle parade"
+    ],
+    "requirements": [
+     "Take part in a parade, or help behind the scenes",
+     "Help prepare something for it",
+     "Record the route and the crowd"
+    ],
+    "alternative": "Organize a tiny neighborhood parade with bikes, pets, and pots to bang.",
+    "number": 103
+   },
+   {
+    "title": "Attend a County Fair",
+    "slug": "attend-a-county-fair",
+    "description": "See the prize pickles, the sleepy pigs, and the lights of the midway.",
+    "why": "The county fair is a report card for a whole county's skill and care.",
+    "ways": [
+     "Visit the exhibit halls first",
+     "Watch a livestock show",
+     "Enter something of your own"
+    ],
+    "special": [
+     "Read the judges' comments",
+     "Ask a young exhibitor about their animal",
+     "Ride the Ferris wheel at dusk"
+    ],
+    "places": [
+     "Your own county fair",
+     "A neighboring county's fair"
+    ],
+    "requirements": [
+     "Attend a county fair",
+     "Visit the exhibits and at least one show",
+     "Record your favorite prizewinner"
+    ],
+    "alternative": "Many fairs have a free or reduced-price day, or free entry for exhibitors.",
+    "number": 104
+   },
+   {
+    "title": "Attend a State Fair",
+    "slug": "attend-a-state-fair",
+    "description": "Everything the county fair is, only three times larger and on a stick.",
+    "why": "Quilts, cattle, and champion pies from every corner of a state gather in one place.",
+    "ways": [
+     "Plan a day by themes such as crafts, animals, and music",
+     "Go on opening morning",
+     "Enter a contest"
+    ],
+    "special": [
+     "Find the butter sculpture",
+     "Try the strangest food with a friend",
+     "Look for work by someone from your county"
+    ],
+    "places": [
+     "Iowa, Minnesota, Texas, and New York hold famous ones",
+     "Your own state fair"
+    ],
+    "requirements": [
+     "Attend a state fair or large regional fair",
+     "Explore at least three areas",
+     "Record the most impressive thing made by hand"
+    ],
+    "alternative": "Follow a state fair online and enter the same contest at home. Judge your own pie with a stern face.",
+    "number": 105
+   },
+   {
+    "title": "Join a Book Club Gathering",
+    "slug": "join-a-book-club-gathering",
+    "description": "Read the book, or most of it, and come talk.",
+    "why": "You will hear five different books, all with the same cover.",
+    "ways": [
+     "Visit a library group",
+     "Start a small club",
+     "Join one online"
+    ],
+    "special": [
+     "Bring one question nobody can answer with yes or no",
+     "Mark your favorite sentence",
+     "Match the snacks to the story"
+    ],
+    "places": [
+     "A library",
+     "A bookshop",
+     "The club's own forums",
+     "A friend's kitchen"
+    ],
+    "requirements": [
+     "Read the chosen book",
+     "Take part in a discussion",
+     "Record what someone else helped you see"
+    ],
+    "alternative": "Libraries lend book club sets for free, and audiobooks count as reading.",
+    "number": 106
+   },
+   {
+    "title": "Attend a Community Festival",
+    "slug": "attend-a-community-festival",
+    "description": "Stroll down the middle of the street, for once.",
+    "why": "Festivals are how a town throws itself a party. You are invited.",
+    "ways": [
+     "Go for the music, the food, or the crafts",
+     "Volunteer for an hour",
+     "Visit a festival from a culture that is new to you"
+    ],
+    "special": [
+     "Talk with a volunteer about why they do it",
+     "Buy lunch from a local group",
+     "Stay for the last song"
+    ],
+    "places": [
+     "A street fair",
+     "A heritage festival",
+     "A block party",
+     "A river or maple festival"
+    ],
+    "requirements": [
+     "Attend a community festival",
+     "Join in at least one activity",
+     "Record what the festival celebrates"
+    ],
+    "alternative": "Most community festivals are free to enter.",
+    "number": 107
+   },
+   {
+    "title": "Organize a Neighborhood Gathering",
+    "slug": "organize-a-neighborhood-gathering",
+    "description": "Meet the people behind the porch lights.",
+    "why": "Knowing your neighbors makes a street safer, kinder, and more fun. Someone has to go first.",
+    "ways": [
+     "Host a front-yard coffee",
+     "Plan a block potluck",
+     "Set up a chair circle at a playground"
+    ],
+    "special": [
+     "Use name tags with house numbers",
+     "Ask what each person would teach",
+     "Make a sign-up for snow or pet help"
+    ],
+    "places": [
+     "A driveway",
+     "A lobby",
+     "A shared lawn",
+     "A nearby park"
+    ],
+    "requirements": [
+     "Invite at least four neighbors",
+     "Host something simple for an hour or more",
+     "Record a name and a story you learned"
+    ],
+    "alternative": "Coffee on the steps with one flyer in the lobby is enough.",
+    "safety_note": "Check local rules before closing a street or using a park shelter.",
+    "number": 108
+   },
+   {
+    "title": "Attend a Charity Gala",
+    "slug": "attend-a-charity-gala",
+    "description": "Dress up for a good cause.",
+    "why": "It is a lovely evening, and it does some good after the music stops.",
+    "ways": [
+     "Buy a ticket or fill a seat at a friend's table",
+     "Volunteer at the event",
+     "Choose a cause close to your heart"
+    ],
+    "special": [
+     "Wear something with a story",
+     "Bid on one small thing",
+     "Ask what the money will do"
+    ],
+    "places": [
+     "A hospital, library, arts, or animal rescue benefit",
+     "A community fundraiser"
+    ],
+    "requirements": [
+     "Attend or volunteer at a benefit event",
+     "Learn what the charity does",
+     "Record how the evening helped"
+    ],
+    "alternative": "Volunteering is usually free and gives you the best view. You can also host a dress-up supper and collect for a food pantry.",
+    "number": 109
+   },
+   {
+    "title": "Host a Traditional Tea Party",
+    "slug": "host-a-traditional-tea-party",
+    "description": "Warm the pot, set out the good cups, and invite someone you love.",
+    "why": "Hosting tea is small enough to manage on a weekday and special enough to remember.",
+    "ways": [
+     "Serve a classic English tea",
+     "Learn another tea tradition from someone who knows it",
+     "Hold a tea for all ages"
+    ],
+    "special": [
+     "Send paper invitations",
+     "Use mismatched cups and let guests choose",
+     "Read a page aloud"
+    ],
+    "places": [
+     "Your table",
+     "A garden",
+     "A library or care home, by arrangement"
+    ],
+    "requirements": [
+     "Host tea for at least two guests",
+     "Brew the tea properly and serve something homemade or chosen with care",
+     "Record the menu and the conversation"
+    ],
+    "alternative": "Two mugs, a teapot, and buttered toast are plenty.",
+    "number": 110
+   }
+  ]
+ },
+ {
+  "slug": "unique-and-once-in-a-lifetime",
+  "name": "Unique and Once-in-a-Lifetime Experiences",
+  "intro": "Rare, dazzling, or a little bit daring. Keep one of these up your sleeve.",
+  "position": 8,
+  "list": [
+   {
+    "title": "Ride in a Hot Air Balloon",
+    "slug": "ride-in-a-hot-air-balloon",
+    "description": "Return to the sky for the flight you will tell people about for years.",
+    "why": "Some rides are about the view. This one marks an occasion, a promise kept, or a fear outgrown.",
+    "ways": [
+     "Fly for a birthday or milestone",
+     "Ride at a mass ascension with hundreds of balloons",
+     "Share the basket with someone dear"
+    ],
+    "special": [
+     "Write a note to read once you are aloft",
+     "Follow your flight path on a map afterward",
+     "Keep something from the day under glass"
+    ],
+    "places": [
+     "The Albuquerque International Balloon Fiesta",
+     "A flight over a landscape you love",
+     "A tethered ride at a local fair"
+    ],
+    "requirements": [
+     "Ride in a balloon to mark something that matters to you, or complete the alternative below",
+     "Say what the flight was for",
+     "Record the moment you left the ground"
+    ],
+    "alternative": "Watch a sunrise launch and write about what you are ready to let go of. You can also fly a kite in honor of the same milestone.",
+    "safety_note": "Fly with a licensed, insured pilot, and check weather, health, and mobility guidance before you book.",
+    "number": 111
+   },
+   {
+    "title": "Take a Helicopter Tour",
+    "slug": "take-a-helicopter-tour",
+    "description": "Lift straight up and see the map come to life.",
+    "why": "From a helicopter you can see how a city, canyon, or coastline fits together.",
+    "ways": [
+     "Choose a short introductory flight",
+     "Fly over a natural wonder",
+     "Give it as a shared gift"
+    ],
+    "special": [
+     "Ask for a window seat",
+     "Learn the pilot's name",
+     "Match your photos to a map later"
+    ],
+    "places": [
+     "The Grand Canyon",
+     "Hawaii's coasts",
+     "Niagara",
+     "A city skyline"
+    ],
+    "requirements": [
+     "Take a scenic flight, or complete the alternative below",
+     "Learn what you flew over",
+     "Record the view in words or a sketch"
+    ],
+    "alternative": "Use satellite maps to fly over the same route, then visit the highest public viewpoint near you.",
+    "safety_note": "Choose a certified operator with a strong safety record, and listen closely to the briefing.",
+    "number": 112
+   },
+   {
+    "title": "Go on a Sailing Excursion",
+    "slug": "go-on-a-sailing-excursion",
+    "description": "Turn off the engine and let the wind take over.",
+    "why": "When the sails fill, everything goes quiet except the water. It is an old and lovely kind of travel.",
+    "ways": [
+     "Join a tall ship day sail",
+     "Take a beginner's lesson",
+     "Crew for a friend"
+    ],
+    "special": [
+     "Take the tiller for a minute",
+     "Learn port, starboard, and one knot",
+     "Watch for the green flash at sunset"
+    ],
+    "places": [
+     "Chesapeake Bay",
+     "Newport",
+     "San Francisco Bay",
+     "A lake sailing club"
+    ],
+    "requirements": [
+     "Go sailing on any body of water",
+     "Learn the names of three parts of the boat",
+     "Record the wind, the water, and the course"
+    ],
+    "alternative": "Many community sailing centers offer free or low-cost introduction days. Building and sailing a model boat counts too.",
+    "safety_note": "Wear a life jacket, mind the boom, and bring sun protection.",
+    "number": 113
+   },
+   {
+    "title": "Ride in a Horse-Drawn Carriage",
+    "slug": "ride-in-a-horse-drawn-carriage",
+    "description": "Travel at the speed of a trot.",
+    "why": "At eight miles an hour, you notice window boxes. So did everyone, once.",
+    "ways": [
+     "Ride through a historic district",
+     "Take a wagon or sleigh ride at a farm",
+     "Visit a carriage museum"
+    ],
+    "special": [
+     "Meet the horse first and learn its name",
+     "Bring a lap blanket",
+     "Ride at lamplight"
+    ],
+    "places": [
+     "Mackinac Island, where cars are not allowed",
+     "A living history museum",
+     "A farm hayride"
+    ],
+    "requirements": [
+     "Ride in a horse-drawn carriage, wagon, or sleigh",
+     "Meet the horse and driver",
+     "Record what you noticed at that pace"
+    ],
+    "alternative": "Visit a carriage museum, or take a slow evening walk along the same kind of street.",
+    "safety_note": "Choose drivers whose horses are healthy, shaded, watered, and rested, and skip the ride in extreme heat.",
+    "number": 114
+   },
+   {
+    "title": "Visit a Bioluminescent Beach",
+    "slug": "visit-a-bioluminescent-beach",
+    "description": "Stir the dark water and watch it answer with light.",
+    "why": "Tiny plankton flash when they are disturbed. You can write your name in living light.",
+    "ways": [
+     "Visit on a moonless night",
+     "Take a guided clear-kayak tour",
+     "Look for fireflies or glowing fungi inland"
+    ],
+    "special": [
+     "Trail your fingers and go quiet",
+     "Skip the flash photography",
+     "Learn what makes the light"
+    ],
+    "places": [
+     "Mosquito Bay in Vieques, Puerto Rico",
+     "Florida's Space Coast in summer",
+     "San Juan Island",
+     "San Diego during a bloom"
+    ],
+    "requirements": [
+     "See natural bioluminescence, or complete the alternative below",
+     "Learn how living things make light",
+     "Describe the color in your own words"
+    ],
+    "alternative": "Fireflies are bioluminescent too. A summer evening in a dark meadow counts beautifully.",
+    "safety_note": "Go with a guide on the water at night. Skip insect repellent and sunscreen before touching a bay, since they harm the plankton.",
+    "number": 115
+   },
+   {
+    "title": "Stay in a Historic Inn",
+    "slug": "stay-in-a-historic-inn",
+    "description": "Sleep where a hundred years of travelers have slept.",
+    "why": "The floor slopes, the stairs creak, and someone will certainly mention a ghost.",
+    "ways": [
+     "Book a midweek night",
+     "Choose an inn with a story you care about",
+     "Have dinner by the fire without staying over"
+    ],
+    "special": [
+     "Read the old guest book",
+     "Write a letter at the desk",
+     "Ask to see the oldest part of the building"
+    ],
+    "places": [
+     "A stagecoach inn",
+     "A railway hotel",
+     "A historic bed and breakfast"
+    ],
+    "requirements": [
+     "Spend a night or an evening at a historic inn",
+     "Learn who built it and who has stayed there",
+     "Record your room or table and its story"
+    ],
+    "alternative": "Tour a historic hotel lobby or have tea there. Many offer history brochures for free.",
+    "number": 116
+   },
+   {
+    "title": "Visit a Glass-Blowing Studio",
+    "slug": "visit-a-glass-blowing-studio",
+    "description": "Watch a glowing blob of sand turn into something delicate.",
+    "why": "Glass is only soft for seconds at a time. The makers move like dancers because they have to.",
+    "ways": [
+     "Watch a demonstration",
+     "Make a paperweight or ornament with a teacher",
+     "Visit a glass museum"
+    ],
+    "special": [
+     "Ask which color is hardest",
+     "Hold your breath at the final tap",
+     "Hang your piece in a window"
+    ],
+    "places": [
+     "The Corning Museum of Glass",
+     "Seattle and Tacoma studios",
+     "A university or community glass shop"
+    ],
+    "requirements": [
+     "Visit a glass studio or demonstration",
+     "Learn the steps from furnace to finished piece",
+     "Record the colors and shapes you saw"
+    ],
+    "alternative": "Museums share full demonstrations online. Watch one, then hunt for beautiful glass in a thrift shop.",
+    "safety_note": "Stay behind the line, wear closed shoes, and never touch glass that only looks cool.",
+    "number": 117
+   },
+   {
+    "title": "Watch a Rocket Launch",
+    "slug": "watch-a-rocket-launch",
+    "description": "Count down out loud with a crowd of strangers.",
+    "why": "First comes the light, then the silence, then a sound you feel in your chest.",
+    "ways": [
+     "Watch from a public beach or viewing site",
+     "Attend a small research or student launch",
+     "Join a live broadcast"
+    ],
+    "special": [
+     "Learn what is on board and why",
+     "Bring a radio or stream for the countdown",
+     "Watch the faces around you"
+    ],
+    "places": [
+     "Florida's Space Coast",
+     "Wallops Island, Virginia",
+     "Vandenberg on the California coast",
+     "A model rocket club field"
+    ],
+    "requirements": [
+     "Watch a rocket launch in person or live online",
+     "Learn the mission's purpose",
+     "Record the countdown, the delay, or the roar"
+    ],
+    "alternative": "Watch a live launch with friends, or launch a model rocket at a club event.",
+    "number": 118
+   },
+   {
+    "title": "Attend a Major Sporting Event",
+    "slug": "attend-a-major-sporting-event",
+    "description": "Join the wave, even if you are not sure who is winning.",
+    "why": "Tens of thousands of people caring about the same thing at the same second is quite a feeling.",
+    "ways": [
+     "Go to a professional, college, or national championship event",
+     "Choose a women's team",
+     "Pick a sport you have never watched"
+    ],
+    "special": [
+     "Learn three rules beforehand",
+     "Wear the colors",
+     "Sing whatever they sing"
+    ],
+    "places": [
+     "A women's soccer or basketball league",
+     "A college stadium",
+     "A marathon route",
+     "A tennis open"
+    ],
+    "requirements": [
+     "Attend a large sporting event in person, or complete the alternative below",
+     "Learn the basic rules",
+     "Record the best play and the crowd"
+    ],
+    "alternative": "Marathons, parades of athletes, and many college games are free. A proper watch party at home counts too.",
+    "number": 119
+   },
+   {
+    "title": "Visit a Famous Botanical Conservatory",
+    "slug": "visit-a-famous-botanical-conservatory",
+    "description": "Walk out of winter and into a glass jungle.",
+    "why": "A conservatory is a palace built for plants. Your glasses will fog, and you will not mind.",
+    "ways": [
+     "Go on the coldest day you can",
+     "Visit for an orchid or holiday show",
+     "Take a behind-the-scenes tour"
+    ],
+    "special": [
+     "Find a plant older than you",
+     "Sit under a palm",
+     "Learn one plant's native home"
+    ],
+    "places": [
+     "Longwood Gardens",
+     "The New York Botanical Garden",
+     "Phipps in Pittsburgh",
+     "The Missouri Botanical Garden",
+     "Garfield Park in Chicago"
+    ],
+    "requirements": [
+     "Visit a notable conservatory or glasshouse",
+     "Learn about three plants and where they come from",
+     "Record the scent and warmth"
+    ],
+    "alternative": "Garfield Park Conservatory and others offer free entry. A local college greenhouse is a gem too.",
+    "number": 120
+   },
+   {
+    "title": "Take a Wildlife Photography Excursion",
+    "slug": "take-a-wildlife-photography-excursion",
+    "description": "Go out with a camera and patience, and come back with one good picture.",
+    "why": "Looking for a photograph teaches you to look. The animal is the reward, and the picture is extra.",
+    "ways": [
+     "Join a guided photo walk",
+     "Sit in a blind at dawn",
+     "Use the camera you already own"
+    ],
+    "special": [
+     "Photograph behavior, not just portraits",
+     "Get down to eye level",
+     "Print your favorite"
+    ],
+    "places": [
+     "A wildlife refuge",
+     "A wetland boardwalk",
+     "A bird feeder by a window"
+    ],
+    "requirements": [
+     "Spend at least two hours photographing wild animals",
+     "Learn one skill, such as using light or shutter speed",
+     "Choose and share or print your best image"
+    ],
+    "alternative": "A phone and a park full of squirrels are enough to begin.",
+    "safety_note": "Never bait, chase, or crowd an animal for a photograph, and keep nests secret.",
+    "number": 121
+   },
+   {
+    "title": "Experience a Dark Sky Park",
+    "slug": "experience-a-dark-sky-park",
+    "description": "See the sky your great-great-grandmother saw.",
+    "why": "Most people in the United States cannot see the Milky Way from home. In a true dark place it can look bright enough to touch.",
+    "ways": [
+     "Visit a certified Dark Sky place at new moon",
+     "Join a ranger night program",
+     "Camp and look up at two in the morning"
+    ],
+    "special": [
+     "Leave the flashlight off, or use red",
+     "Find the Milky Way",
+     "Lie down and let your eyes adjust"
+    ],
+    "places": [
+     "Cherry Springs, Pennsylvania",
+     "Big Bend, Texas",
+     "Headlands, Michigan",
+     "Great Basin, Nevada"
+    ],
+    "requirements": [
+     "Spend at least an hour under a very dark sky",
+     "Find the Milky Way or five constellations",
+     "Record how many stars you could see in one small patch"
+    ],
+    "alternative": "Find the darkest safe place near home, count the stars in Orion or the Big Dipper, and swap one outdoor bulb for a shielded one.",
+    "number": 122
+   },
+   {
+    "title": "Attend a Flower Show",
+    "slug": "attend-a-flower-show",
+    "description": "Step through the door and into a wall of scent.",
+    "why": "Growers bring their very best to a flower show. You will leave with a list.",
+    "ways": [
+     "Visit a major show or a garden club's",
+     "Go early on a weekday",
+     "Enter a stem of your own"
+    ],
+    "special": [
+     "Choose a best in show",
+     "Ask an exhibitor for one secret",
+     "Buy one bulb"
+    ],
+    "places": [
+     "The Philadelphia Flower Show",
+     "Northwest Flower and Garden Festival",
+     "A local dahlia, iris, or orchid society"
+    ],
+    "requirements": [
+     "Attend a flower show",
+     "Study at least three entries and what makes them good",
+     "Record the bloom you want to grow"
+    ],
+    "alternative": "Local plant society shows are often free, and the growers love to talk.",
+    "number": 123
+   },
+   {
+    "title": "Visit a Floating Market",
+    "slug": "visit-a-floating-market",
+    "description": "Shop by boat, or right beside one.",
+    "why": "Before roads, rivers were the main street. In some places they still are.",
+    "ways": [
+     "Visit a floating market while traveling",
+     "Find a dockside farm or fish market",
+     "Buy from a boat"
+    ],
+    "special": [
+     "Learn to greet the seller",
+     "Try a fruit you cannot name",
+     "Draw one boat's cargo"
+    ],
+    "places": [
+     "Damnoen Saduak in Thailand",
+     "Dal Lake in Kashmir",
+     "Buffalo's Canalside",
+     "The Wharf in Washington, D.C., where a floating fish market has traded for generations"
+    ],
+    "requirements": [
+     "Visit a market on or beside the water, or complete the alternative below",
+     "Learn how goods arrive there",
+     "Record the sounds, colors, and one purchase or taste"
+    ],
+    "alternative": "Visit a waterfront or farmers market and learn how goods once came to your town by river, canal, or rail.",
+    "number": 124
+   },
+   {
+    "title": "Take a Scenic Gondola Ride",
+    "slug": "take-a-scenic-gondola-ride",
+    "description": "Glide, either over the water or over the treetops.",
+    "why": "The word covers a boat and a cable car, and both are a delightful way to do nothing but look.",
+    "ways": [
+     "Ride a mountain gondola in summer or fall",
+     "Take a Venetian-style boat ride",
+     "Go at sunset"
+    ],
+    "special": [
+     "Learn how it moves",
+     "Bring a scarf for the breeze",
+     "Hum something Italian"
+    ],
+    "places": [
+     "Telluride's free gondola",
+     "Stowe and Jackson Hole",
+     "Boat gondolas in Providence or Venice",
+     "Oakland's Lake Merritt"
+    ],
+    "requirements": [
+     "Ride a gondola boat or cable car, or complete the alternative below",
+     "Learn a little of its history",
+     "Record the view at the highest or quietest point"
+    ],
+    "alternative": "Any slow boat, aerial tram, or scenic city lift works. A pedal boat on a park pond has its own charm.",
+    "number": 125
+   }
+  ]
+ },
+ {
+  "slug": "personal-milestones",
+  "name": "Personal Milestones and Memory Making",
+  "intro": "The adventures only you can choose. These pages will be the ones you turn back to.",
+  "position": 9,
+  "list": [
+   {
+    "title": "Complete a Personal Bucket List Item",
+    "slug": "complete-a-personal-bucket-list-item",
+    "description": "Choose one thing from the list and stop waiting.",
+    "why": "A finished wish makes the next one feel possible.",
+    "ways": [
+     "Pick the easiest item and do it this month",
+     "Break a big one into steps",
+     "Ask someone to help you"
+    ],
+    "special": [
+     "Tell one person before you begin",
+     "Mark the day with something small",
+     "Write what you will add in its place"
+    ],
+    "places": [
+     "Anywhere the list takes you"
+    ],
+    "requirements": [
+     "Write down an item from your own list",
+     "Do it",
+     "Record how long you had been waiting and how it felt"
+    ],
+    "alternative": "The best items are often free, such as writing the letter, learning the song, or seeing the sunrise.",
+    "number": 126
+   },
+   {
+    "title": "Celebrate a Milestone Birthday",
+    "slug": "celebrate-a-milestone-birthday",
+    "description": "Mark the number with joy, whether it is yours or somebody else's.",
+    "why": "Another year is not a small thing. Let people celebrate it properly.",
+    "ways": [
+     "Plan a day built around favorite things",
+     "Collect letters or photos from friends",
+     "Celebrate a relative's milestone"
+    ],
+    "special": [
+     "Do the number of something, such as fifty kind acts or forty photos",
+     "Repeat a childhood party game",
+     "Write to yourself at the next milestone"
+    ],
+    "places": [
+     "A favorite place",
+     "A full kitchen table",
+     "A trail, spa, or bookshop"
+    ],
+    "requirements": [
+     "Celebrate a birthday that feels like a milestone",
+     "Include one thing with real meaning",
+     "Record a hope for the next chapter"
+    ],
+    "alternative": "Ten friends writing one memory each costs nothing and is worth keeping forever.",
+    "number": 127
+   },
+   {
+    "title": "Take a Solo Adventure",
+    "slug": "take-a-solo-adventure",
+    "description": "Go by yourself and enjoy the company.",
+    "why": "Alone, you choose the pace, the lunch, and the turning-around point. Many women say it changes them.",
+    "ways": [
+     "Start with a museum or matinee",
+     "Take a day trip",
+     "Try a weekend once you are ready"
+    ],
+    "special": [
+     "Eat at a table for one without your phone",
+     "Talk to one stranger",
+     "Buy yourself a postcard"
+    ],
+    "places": [
+     "A town you have wondered about",
+     "A garden or gallery",
+     "A well-used trail"
+    ],
+    "requirements": [
+     "Do something adventurous on your own for at least half a day",
+     "Make every choice yourself",
+     "Record what you learned about your own company"
+    ],
+    "alternative": "A solo hour in a cafe or park is a brave beginning, and it counts.",
+    "safety_note": "Share your plan and your return time with someone you trust, keep your phone charged, and change course if something feels wrong.",
+    "number": 128
+   },
+   {
+    "title": "Plan a Surprise Outing",
+    "slug": "plan-a-surprise-outing",
+    "description": "Blindfolds optional, delight required.",
+    "why": "Planning a surprise means paying attention to someone, and that is the real present.",
+    "ways": [
+     "Surprise a friend with a small mystery trip",
+     "Leave clues through the day",
+     "Give only a packing list"
+    ],
+    "special": [
+     "Hide a note in a pocket",
+     "Choose something they mentioned once and forgot",
+     "Keep a straight face"
+    ],
+    "places": [
+     "A place from an old story of theirs",
+     "A picnic spot",
+     "A show or garden"
+    ],
+    "requirements": [
+     "Plan an outing in secret for someone else",
+     "Think through their comfort, health, and schedule",
+     "Record their reaction"
+    ],
+    "alternative": "A surprise breakfast on the porch or a walk to a hidden view is perfect.",
+    "safety_note": "Make sure the person enjoys surprises, and check on allergies, mobility, and time off first.",
+    "number": 129
+   },
+   {
+    "title": "Revisit a Childhood Favorite Place",
+    "slug": "revisit-a-childhood-favorite-place",
+    "description": "Go back and see whether the hill is as big as you remember.",
+    "why": "Places hold on to our younger selves. Visiting is a way of checking in with her.",
+    "ways": [
+     "Walk your old route to school",
+     "Visit a park, library, or lake",
+     "Take someone who has never seen it"
+    ],
+    "special": [
+     "Bring an old photograph and stand in the same spot",
+     "Eat the same treat",
+     "Tell its story aloud"
+    ],
+    "places": [
+     "An old neighborhood",
+     "A grandparent's town",
+     "A school, camp, or shop"
+    ],
+    "requirements": [
+     "Return to a place you loved as a child",
+     "Notice what has changed and what has not",
+     "Write a letter to yourself at that age"
+    ],
+    "alternative": "If it is far away, gone, or hard to return to, visit through old photos, maps, or street views. You could also visit a place you wish you had known.",
+    "number": 130
+   },
+   {
+    "title": "Create a New Holiday Tradition",
+    "slug": "create-a-new-holiday-tradition",
+    "description": "Start something this year that people will ask for next year.",
+    "why": "Every tradition was somebody's new idea once.",
+    "ways": [
+     "Invent a dish, a walk, or a silly award",
+     "Borrow a custom respectfully from your own heritage",
+     "Mark a small holiday that nobody else celebrates"
+    ],
+    "special": [
+     "Give it a name",
+     "Write the rules on a card",
+     "Choose who starts it off next year"
+    ],
+    "places": [
+     "Your kitchen",
+     "A hillside",
+     "A video call"
+    ],
+    "requirements": [
+     "Create a tradition for any holiday or season",
+     "Hold it for the first time",
+     "Write it down so it can be repeated"
+    ],
+    "alternative": "The strongest traditions are simple ones, such as the same song, the same soup, or the same walk.",
+    "number": 131
+   },
+   {
+    "title": "Take a Memory-Making Trip With Family",
+    "slug": "take-a-memory-making-trip-with-family",
+    "description": "Go somewhere together, with the family you were born to or the one you chose.",
+    "why": "Years from now nobody will remember the traffic. They will remember the rainstorm and the pie.",
+    "ways": [
+     "Visit relatives",
+     "Rent one big house",
+     "Take a day trip with three generations"
+    ],
+    "special": [
+     "Give each person one hour to plan",
+     "Record an elder telling a story",
+     "Take the same silly photo at every stop"
+    ],
+    "places": [
+     "A family homeplace",
+     "A lake cabin",
+     "A nearby city"
+    ],
+    "requirements": [
+     "Take a trip or day out with family or chosen family",
+     "Do one thing together that is new to everyone",
+     "Record a story from each person"
+    ],
+    "alternative": "A single afternoon at a park with a shared lunch is a trip worth remembering.",
+    "number": 132
+   },
+   {
+    "title": "Complete a Month of New Experiences",
+    "slug": "complete-a-month-of-new-experiences",
+    "description": "Do one new thing every day for a month. Tiny ones count.",
+    "why": "Days blur when they are all the same. New ones stand apart, so the month feels wonderfully long.",
+    "ways": [
+     "Make a list of thirty small ideas",
+     "Draw one from a jar each day",
+     "Do it with a friend"
+    ],
+    "special": [
+     "Alternate small days with bigger ones",
+     "Keep a one-line diary",
+     "Celebrate day thirty"
+    ],
+    "places": [
+     "Your own kitchen, street, library, and town"
+    ],
+    "requirements": [
+     "Try something new on at least twenty-eight days in a row, or across two months if you need rest days",
+     "Keep a daily log",
+     "Choose your three favorites"
+    ],
+    "alternative": "A new tea, a new route, and a new word all count. This one can cost nothing.",
+    "number": 133
+   },
+   {
+    "title": "Create an Adventure Scrapbook",
+    "slug": "create-an-adventure-scrapbook",
+    "description": "Gather up the ticket stubs and give them a home.",
+    "why": "Making the book lets you have the adventure twice.",
+    "ways": [
+     "Fill a book for one trip or one year",
+     "Use your passport entries as a guide",
+     "Hold a scrapbook evening with friends"
+    ],
+    "special": [
+     "Include something flat from nature",
+     "Write captions the way you talk",
+     "Leave the last page for next time"
+    ],
+    "places": [
+     "Your table",
+     "A library craft night",
+     "A friend's floor"
+    ],
+    "requirements": [
+     "Make a scrapbook of at least ten pages, on paper or on screen",
+     "Include photos, words, and one keepsake",
+     "Share it with someone"
+    ],
+    "alternative": "A plain notebook, glue, and scissors are all you need.",
+    "number": 134
+   },
+   {
+    "title": "Experience Something That Challenges You",
+    "slug": "experience-something-that-challenges-you",
+    "description": "Choose something that makes you a little nervous, and do it anyway.",
+    "why": "Courage grows with use. You do not need to be good at it, only willing.",
+    "ways": [
+     "Speak in public, take a class, or try a climb",
+     "Have a conversation you have been putting off",
+     "Learn a skill you once decided you could not"
+    ],
+    "special": [
+     "Name the fear out loud",
+     "Bring a cheerleader",
+     "Plan a reward for trying, not for winning"
+    ],
+    "places": [
+     "A stage",
+     "A trail",
+     "A classroom",
+     "A telephone call"
+    ],
+    "requirements": [
+     "Choose a challenge that is hard for you",
+     "Prepare safely, then try it",
+     "Record what you were afraid of and what really happened"
+    ],
+    "alternative": "The bravest challenges are often free and invisible to everyone else.",
+    "safety_note": "Challenge is not the same as danger. Get proper training and supervision for risky activities, and choose support over pressure when something is painful.",
+    "number": 135
+   }
+  ]
+ }
+]

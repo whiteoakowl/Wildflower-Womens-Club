@@ -17,12 +17,13 @@ function stitch(x,src,S,R,o={}){const H=src.height,d=src.getContext('2d').getIma
   x.strokeStyle=shade(...q,v);x.lineWidth=W*.86;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke();
   if(f+b>5*u){x.strokeStyle=shade(...q,1.26*v);x.globalAlpha=.55;x.lineWidth=W*.3;const m=.25;x.beginPath();x.moveTo(x1+(x2-x1)*m,y1+(y2-y1)*m-W*.18);x.lineTo(x2-(x2-x1)*m,y2-(y2-y1)*m-W*.18);x.stroke();x.globalAlpha=1}
  }}}
-async function patch({svg,bg,border,accent,seed,S=900}){const k=document.getElementById('k');k.width=k.height=S;const x=k.getContext('2d'),R=rng(seed),u=S/900,c=S/2;x.clearRect(0,0,S,S);
+async function patch({svg,bg,border,accent,seed,S=900,top,bottom}){const k=document.getElementById('k');k.width=k.height=S;const x=k.getContext('2d'),R=rng(seed),u=S/900,c=S/2;x.clearRect(0,0,S,S);
  // drop shadow + twill ground
  x.save();x.shadowColor='rgba(60,40,20,.45)';x.shadowBlur=16*u;x.shadowOffsetY=7*u;x.fillStyle=bg;x.beginPath();x.arc(c,c,424*u,0,7);x.fill();x.restore();
  x.save();x.beginPath();x.arc(c,c,400*u,0,7);x.clip();const B=hex(bg);x.lineCap='butt';
  for(let i=-S;i<S;i+=6*u){x.strokeStyle=shade(...B,.86);x.lineWidth=2*u;x.beginPath();x.moveTo(i,0);x.lineTo(i+S,S);x.stroke();x.strokeStyle=shade(...B,1.07);x.lineWidth=1.6*u;x.beginPath();x.moveTo(i+2.6*u,0);x.lineTo(i+S+2.6*u,S);x.stroke()}
  for(let i=0;i<9000;i++){const X=R()*S,Y=R()*S;x.strokeStyle=shade(...B,R()>.5?1.12:.82);x.globalAlpha=.35;x.lineWidth=1.4*u;x.beginPath();x.moveTo(X,Y);x.lineTo(X+5*u,Y-5*u);x.stroke()}x.globalAlpha=1;
+ if(top)band(x,c,u,hex(border),R);
  const flat=await raster(svg,S),em=new OffscreenCanvas(S,S);stitch(em.getContext('2d'),flat,S,R);
  x.shadowColor='rgba(40,25,10,.5)';x.shadowBlur=7*u;x.shadowOffsetX=2*u;x.shadowOffsetY=5*u;x.drawImage(em,0,0);x.restore();
  // inner accent ring: running rope
@@ -33,7 +34,39 @@ async function patch({svg,bg,border,accent,seed,S=900}){const k=document.getElem
   x.strokeStyle=shade(...col,1.35*l);x.globalAlpha=.7;x.lineWidth=w*.34;x.beginPath();x.moveTo((ax+mx)/2,(ay+my)/2);x.lineTo((bx+mx)/2,(by+my)/2);x.stroke();x.globalAlpha=1}};
  x.save();x.shadowColor='rgba(40,25,10,.45)';x.shadowBlur=2*u;ring(386*u,230,13*u,.012,A,8*u);x.restore();
  ring(415*u,310,46*u,.018,hex(border),8.6*u);
+ if(top){x.save();x.shadowColor='rgba(40,25,10,.45)';x.shadowBlur=2*u;ring(291*u,176,11*u,.014,A,7.4*u);x.restore();letters(x,c,u,top,bottom,R,S,A)}
  const g=x.createRadialGradient(c-120*u,c-160*u,60*u,c,c,440*u);g.addColorStop(0,'rgba(255,250,235,.10)');g.addColorStop(.7,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(40,20,0,.14)');x.globalCompositeOperation='source-atop';x.fillStyle=g;x.fillRect(0,0,S,S);x.globalCompositeOperation='source-over';}
+// Woven band behind the lettering, a deeper shade of the border thread.
+function band(x,c,u,col,R){x.save();x.beginPath();x.arc(c,c,392*u,0,Math.PI*2);x.closePath();x.moveTo(c+288*u,c);x.arc(c,c,288*u,0,Math.PI*2,true);x.closePath();x.clip();x.fillStyle=shade(...col,.8);x.fillRect(0,0,900*u,900*u);for(let i=0;i<520;i++){const t=i/520*Math.PI*2;x.strokeStyle=shade(...col,i%2?.92:.7);x.lineWidth=2.4*u;x.beginPath();x.moveTo(c+Math.cos(t)*286*u,c+Math.sin(t)*286*u);x.lineTo(c+Math.cos(t+.05)*394*u,c+Math.sin(t+.05)*394*u);x.stroke()}x.restore()}
+// Titles run along the top arc, then along the bottom arc when they are long. Letters are solid underneath and stitched on top, so they stay readable.
+function arcText(g,t,cx,cy,r,mid,up,font,gap,ry){g.font=font;g.textAlign='center';g.textBaseline='middle';const w=[...t].map(ch=>g.measureText(ch).width+gap),tot=w.reduce((a,b)=>a+b,0);let s=-tot/2;[...t].forEach((ch,i)=>{const a=mid+(up?1:-1)*(s+w[i]/2)/r;s+=w[i];g.save();g.translate(cx+Math.cos(a)*r,cy+Math.sin(a)*(ry||r));g.rotate(up?a+Math.PI/2:a-Math.PI/2);g.fillText(ch,0,0);g.restore()});return tot/r}
+function fit(g,t,r,face,max,arc,gap){let z=max;for(;z>12;z--){g.font=`${face.replace('SZ',z+'px')}`;if([...t].reduce((n,ch)=>n+g.measureText(ch).width+gap,0)<arc*r)break}return z}
+function letters(x,c,u,top,bottom,R,S,A){const face="800 SZ Alegreya Sans",k=new OffscreenCanvas(S,S),g=k.getContext('2d',{willReadFrequently:true}),r=338*u,arc=bottom?2.62:3.9,gap=3.4*u;
+ const z=Math.min(fit(g,top,r,face,Math.round(66*u),arc,gap),bottom?fit(g,bottom,r,face,Math.round(66*u),arc,gap):99);g.fillStyle='#fdf3d8';const f=face.replace('SZ',z+'px');
+ const a=arcText(g,top,c,c,r-2*u,-Math.PI/2,true,f,gap),b=bottom?arcText(g,bottom,c,c,r+2*u,Math.PI/2,false,f,gap):0;
+ const dot=t=>{g.beginPath();for(let i=0;i<10;i++){const q=(i%2?7:17)*u,w=i*Math.PI/5+t;g.lineTo(c+Math.cos(t)*r+Math.cos(w)*q,c+Math.sin(t)*r+Math.sin(w)*q)}g.fill()};g.fillStyle=shade(...A,1.25);
+ if(bottom){dot(0);dot(Math.PI)}else{for(const o of [-.42,-.21,0,.21,.42])dot(Math.PI/2+o)}
+ x.save();x.shadowColor='rgba(20,10,5,.6)';x.shadowBlur=3*u;x.shadowOffsetY=2.4*u;x.drawImage(k,0,0);x.restore();const em=new OffscreenCanvas(S,S);stitch(em.getContext('2d'),k,S,R,{u:u*.62,w:3.6*u*.8,len:15*u});x.globalAlpha=.8;x.drawImage(em,0,0);x.globalAlpha=1}
+// Vintage two-ink rubber stamp. The drawing becomes solid outlines with engraved shading, then wears unevenly like a real impression.
+async function inkStamp({svg,shape,ink,ink2,top,bottom,no,seed,S=960}){const k=document.getElementById('k');k.width=k.height=S;const x=k.getContext('2d',{willReadFrequently:true}),R=rng(seed),c=S/2;x.clearRect(0,0,S,S);const I=hex(ink),J=hex(ink2),oval=shape==='oval',post=shape==='postage';
+ const art=post?{x:184,y:140,s:592}:oval?{x:196,y:206,s:568}:{x:182,y:182,s:596},src=await raster(svg,art.s),sd=src.getContext('2d').getImageData(0,0,art.s,art.s).data,o=x.createImageData(art.s,art.s),d=o.data,P=9;
+ const inside=(X,Y)=>{const a=(X-art.s/2)/(art.s/2),b=(Y-art.s/2)/(art.s/2);return post?1:oval?a*a+(b/.79)*(b/.79)<.985:a*a+b*b<.985};
+ for(let Y=0;Y<art.s;Y++)for(let X=0;X<art.s;X++){const i=(Y*art.s+X)*4;if(sd[i+3]<120||!inside(X,Y))continue;const r=sd[i],g=sd[i+1],b=sd[i+2],l=(r*.3+g*.59+b*.11)/255;let on=0,q=J;
+  if(l<.27){on=1;q=I}else{const key=((r>>5)*3+(g>>5)*5+(b>>5)*7)%4,t=(1-l)*1.02-.1,v=[(X+Y)*.7071,Y+Math.sin(X/26)*3,(X-Y)*.7071,Y*.94+X*.34][key]%P;on=((v+P)%P)/P<t?1:0}
+  if(on){d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}}
+ const tmp=new OffscreenCanvas(art.s,art.s);tmp.getContext('2d').putImageData(o,0,0);x.drawImage(tmp,art.x,art.y);x.strokeStyle=x.fillStyle=ink;const face="800 SZ Alegreya Sans",el=(rx,ry,w)=>{x.lineWidth=w;x.beginPath();x.ellipse(c,c,rx,ry,0,0,7);x.stroke()};
+ const sprig=(X,Y,a,s=1)=>{x.save();x.translate(X,Y);x.rotate(a);x.scale(s,s);x.lineWidth=4;x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(30,-8,66,0);x.stroke();for(let i=0;i<4;i++)for(const e of[-1,1]){x.save();x.translate(12+i*15,-3);x.rotate(e*.85);x.beginPath();x.ellipse(11,0,12-i,4.6,0,0,7);x.fill();x.restore()}x.beginPath();x.arc(70,0,6,0,7);x.fill();x.restore()};
+ if(post){ // perforated edge, frame, number and title lines
+  const w=720,h=880,X=c-w/2,Y=c-h/2;x.lineWidth=5;x.beginPath();const st=(ax,ay,bx,by,n)=>{for(let i=0;i<n;i++){const t0=(i+.24)/n,t1=(i+.76)/n,px=ax+(bx-ax)*t0,py=ay+(by-ay)*t0,qx=ax+(bx-ax)*t1,qy=ay+(by-ay)*t1;x.lineTo(px,py);const an=Math.atan2(by-ay,bx-ax);x.arc((px+qx)/2,(py+qy)/2,Math.hypot(qx-px,qy-py)/2,an+Math.PI,an,true)}x.lineTo(bx,by)};st(X,Y,X+w,Y,18);st(X+w,Y,X+w,Y+h,22);st(X+w,Y+h,X,Y+h,18);st(X,Y+h,X,Y,22);x.closePath();x.stroke();
+  x.lineWidth=7;x.strokeRect(X+38,Y+38,w-76,h-76);x.lineWidth=2.6;x.strokeRect(X+50,Y+50,w-100,h-100);x.textAlign='center';x.textBaseline='middle';x.font=face.replace('SZ','42px');x.fillText('W I L D E R W Y N   C L U B',c,Y+92,w-150);x.lineWidth=3;x.beginPath();x.moveTo(X+62,Y+124);x.lineTo(X+w-62,Y+124);x.stroke();
+  const ty=Y+h-206;x.beginPath();x.moveTo(X+62,ty);x.lineTo(X+w-62,ty);x.stroke();const ls=bottom?[top,bottom]:[top];const z=Math.min(...ls.map(t=>{let q=ls.length>1?56:72;for(;q>18;q--){x.font=face.replace('SZ',q+'px');if(x.measureText(t).width<w-(ls.length>1?140:190))break}return q}));x.font=face.replace('SZ',z+'px');ls.forEach((t,i)=>x.fillText(t,c,ty+(ls.length>1?36+i*(z*.98):56)));x.font=face.replace('SZ','30px');x.fillText('No. '+no,c,Y+h-70);sprig(c-60,Y+h-70,Math.PI,.8);sprig(c+60,Y+h-70,0,.8);
+ }else{const ry=oval?.78:1;x.save();if(oval){x.translate(0,c*(1-ry));x.scale(1,ry)}
+  el(462,462,9);el(446,446,3);x.setLineDash([3,12]);x.lineCap='round';el(431,431,7);x.setLineDash([]);el(oval?300:312,oval?300:312,4);el(oval?290:303,oval?290:303,2);
+  const t2=bottom||'WILDERWYN CLUB',r=oval?362:368,m=Math.round(oval?84:80),z=Math.min(fit(x,top,r,face,m,2.5,5),fit(x,t2,r,face,bottom?m:58,2.5,5)),za=bottom?z:fit(x,top,r,face,m,2.6,5);arcText(x,top,c,c,r-3,-Math.PI/2,true,face.replace('SZ',za+'px'),5);arcText(x,t2,c,c,r+5,Math.PI/2,false,face.replace('SZ',(bottom?z:Math.min(58,za))+'px'),5);
+  sprig(c-r-2,c+34,-Math.PI/2,1);sprig(c+r+2,c+34,-Math.PI/2,1);x.restore()}
+ // uneven pressure: missing specks, faded patches, and a little spread at the edge
+ const id=x.getImageData(0,0,S,S),D=id.data,gw=24,G=Array.from({length:gw*gw},()=>R()),nz=(X,Y)=>{const fx=X/S*(gw-1.01),fy=Y/S*(gw-1.01),a=fx|0,b=fy|0,u=fx-a,v=fy-b;return(G[b*gw+a]*(1-u)+G[b*gw+a+1]*u)*(1-v)+(G[(b+1)*gw+a]*(1-u)+G[(b+1)*gw+a+1]*u)*v};
+ for(let Y=0;Y<S;Y++)for(let X=0;X<S;X++){const i=(Y*S+X)*4;if(!D[i+3])continue;const p=nz(X,Y),s=R();D[i+3]*=s<.02+.16*Math.max(0,p-.62)*2.2?.25:.84+.16*Math.min(1,(1-p)*1.6)}x.putImageData(id,0,0)}
 async function scene({svg,w,h,u,seed,back,len}){const k=document.getElementById('k');k.width=w;k.height=h;const x=k.getContext('2d');x.clearRect(0,0,w,h);if(back){x.fillStyle=back;x.fillRect(0,0,w,h)}
  const flat=await raster(svg,w,h),em=new OffscreenCanvas(w,h);stitch(em.getContext('2d'),flat,w,rng(seed),{u,len});if(back!=='flat'){x.shadowColor='rgba(40,25,10,.4)';x.shadowBlur=4*u;x.shadowOffsetY=3*u}x.drawImage(em,0,0)}
 const dump=(t,q)=>document.getElementById('k').toDataURL(t,q);

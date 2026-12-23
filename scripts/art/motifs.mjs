@@ -214,3 +214,5 @@ export const motifs = {
   'herbal-traditions-collection': m('award', wreath(T(42, 38, .58, 0, jar(leaf(100, 146, 40, -90) + leaf(100, 140, 28, -40) + leaf(100, 140, 28, 220))) + lavender(100, 78, 24))),
   // The seasonal and badge challenge patches are the club's own pictures: see import.mjs.
 };
+// Shared with the Adventure Passport and the badge expansion.
+export { base, ground, frame, flask, hen, horseHead, goat, hoop, yarn, camera, palette5, compass, tote, pan, box, shelf, canJar, hanger, mushroom, moon, wheel, thread, scissors, note, mug, steam, sampler, quilt, fish, tag, check, page, lines, figure, wreath };

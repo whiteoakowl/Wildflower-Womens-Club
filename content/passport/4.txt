@@ -1,0 +1,126 @@
+@ food-and-culinary | Food and Culinary Experiences | Pull up a chair. The best stories are told with something warm on the table.
+# Attend a Food Festival
+D Come hungry and share everything.
+W One afternoon and a handful of small plates can take you further than a year of the same lunch.
+H Go with friends and split each dish; Choose a festival for a single food; Volunteer for a shift
+S Try one thing you cannot pronounce; Ask a cook for one tip; Rate your bites like a judge
+P A town's strawberry, garlic, or chili festival; A cultural food fair; A street food weekend
+R Attend a food festival or tasting event; Try at least three foods, one of them new; Record your favorite bite and who made it
+N Hold a tasting at home where each guest brings one small dish built around the same ingredient.
+G Ask about ingredients if you have allergies.
+# Visit a Vineyard
+D Walk the rows and see how much weather is in a grape.
+W A vineyard is a farm first. The soil, slope, and season all show up later in the glass or the jelly jar.
+H Tour the rows with the grower; Visit at harvest; Go in winter to see the vines being pruned
+S Taste a grape straight from the vine if invited; Ask what kind of year it has been; Sketch the lines of the rows
+P Finger Lakes; Virginia's Piedmont; Texas Hill Country; A table-grape or juice-grape farm
+R Visit a vineyard and see the vines; Learn how grapes are grown through one year; Record the variety and the view
+N No alcohol is needed. Grape farms that make juice or jelly count, and so does tending one vine at home.
+# Visit a Local Winery
+D Meet the people and the process behind a local bottle.
+W Fermentation is a craft and a science. Hearing a maker explain it is a pleasure, with or without a glass.
+H Take a production tour; Attend a music or picnic day; Try a flight and share it
+S Ask what makes this place different; Smell before you sip; Bring home a bottle or a jar as a memento
+P A small family winery; A cider or fruit-wine maker; An alcohol-free wine or juice maker
+R Visit a winery, cidery, or juice maker; Learn the steps from fruit to bottle; Record what you noticed by scent
+N Every part of this can be done without drinking. Tours, food, and grape juice tastings all count.
+G Adults of legal drinking age only for tastings. Arrange a driver who is not drinking, and skip alcohol if it is not right for your health.
+# Take a Cooking Class
+D Learn a dish from someone who really knows it.
+W A teacher can fix in ten seconds what a recipe cannot explain in a page.
+H Join a class at a shop, college, or community center; Take a class while traveling; Ask a relative to teach you
+S Choose a cuisine you order but never cook; Bring a friend; Make the dish again within a week
+P A cooking school; A cultural center; An Extension office; A neighbor's kitchen
+R Take a class of at least one hour, in person or live online; Learn a technique that is new to you; Make the dish again at home
+N Many libraries and Extension offices offer free classes. A lesson from a grandmother may be the best of all.
+# Attend a Farm-to-Table Dinner
+D Eat a few steps from where dinner was grown.
+W The meal tastes of the place, and you may be sitting beside the person who pulled the carrots.
+H Book a supper in a field; Choose a restaurant that names its farms; Help with setup or harvest
+S Read the menu for farm names; Ask what is just coming into season; Thank the grower
+P A farm supper; A harvest dinner; A restaurant garden
+R Eat a meal built around local, seasonal ingredients; Learn where at least three of them came from; Save or copy the menu
+N Cook your own from a farm stand and write the growers' names on the menu.
+# Experience Afternoon Tea
+D Sit down at the slow hour to tiny sandwiches and a proper pot.
+W Tea asks you to stay put and talk. Very little else does.
+H Visit a tea room; Wear a hat; Try a tea from another country's tradition
+S Scones first, then argue about whether jam or cream goes on top; Bring a friend you have been meaning to call; Press a flower from the table
+P A tea room; A historic hotel; A museum cafe; Your own best table
+R Enjoy a full tea with something savory, a scone, and something sweet; Learn one bit of tea history; Record the tea, the table, and the talk
+N Thrifted cups, boiled water, and toast cut into fingers make a perfectly good tea.
+# Visit a Chocolate Factory
+D Follow the bean from bitter to beautiful.
+W Chocolate begins as a fruit, is fermented like bread, and is roasted like coffee. Few foods go through so much.
+H Tour a small bean-to-bar maker; Take a truffle class; Visit a large factory or chocolate museum
+S Taste from lightest to darkest; Let it melt, do not chew; Ask where the beans were grown
+P A bean-to-bar workshop; Hershey, Pennsylvania; A candy maker with a viewing window
+R Visit a chocolate maker or take a chocolate class; Learn the steps from cacao to bar; Record tasting notes for three chocolates
+N Hold a home tasting with three bars and read about the farmers who grow cacao.
+# Take a Food Tour
+D Let a local lead you from bite to bite.
+W Food opens doors. You will learn a neighborhood's history and leave full.
+H Join a guided walking tour; Follow a published taco, pie, or barbecue trail; Ask a friend to lead you through her favorites
+S Skip breakfast; Ask each cook what they eat at home; Save room for the last stop
+P A city's market district; A pie or barbecue trail; An immigrant neighborhood
+R Visit at least four food stops in one trip; Learn the story behind two of them; Map your route and mark your favorite
+N Design your own tour of four inexpensive places near home and share one small item at each.
+# Visit a Specialty Bakery
+D Follow your nose to someone who does one thing extraordinarily well.
+W A baker who has made the same loaf ten thousand times has something to teach about patience.
+H Go early, when the ovens open; Try a bakery from another culture; Ask for the baker's own favorite
+S Buy one for now and one for a neighbor; Learn the word for bread in the bakery's language; Listen to the crust crackle
+P A sourdough bakery; A panaderia; A Jewish, Italian, or Middle Eastern bakery; A pie shop
+R Visit a bakery with a specialty; Taste something you have never had; Record its name, its origin, and how it is made
+N Bake one traditional bread or pastry at home from a trusted recipe.
+# Try Cuisine From Five Countries
+D Travel five countries by fork.
+W Food is often the first gift a culture offers. Accept five of them.
+H Visit family-run restaurants; Cook some dishes yourself; Host a five-country potluck
+S Learn to say thank you in each language; Mark each country on a map; Ask what is eaten on holidays
+P Restaurants; Festivals; International grocers; Your own stove
+R Try food from five countries that are not part of your usual cooking; Learn the story of at least one dish from each; Record all five
+N Library cookbooks and an international grocery make this an inexpensive adventure.
+O once
+# Attend a Harvest Festival
+D Celebrate the gathered-in crops with cider, straw, and fiddle tunes.
+W People have marked the harvest for as long as they have planted. It feels right to join in.
+H Visit a farm or village festival; Enter a pie or a pumpkin; Learn a harvest custom from another culture
+S Wear something woolly; Dance at least one dance; Bring home seed for next year
+P A farm festival; A Native, Asian, or European harvest celebration that welcomes visitors; A church supper
+R Attend a harvest celebration; Take part in one activity; Learn one harvest tradition and its meaning
+N Hold a small harvest supper and have each guest name something they gathered this year.
+# Visit a Farmers Market in Five Towns
+D Five towns, five Saturday mornings, and one very well-traveled basket.
+W No two markets are alike. Together they show you a region's soil, seasons, and people.
+H Visit one a month; Pair each market with a walk around town; Bring a different friend each time
+S Buy one unfamiliar thing at every market; Ask each grower how the season is going; Cook a five-market supper at the end
+P Town squares; Courthouse lawns; Roadside markets; Winter indoor markets
+R Visit farmers markets in five different towns or neighborhoods; Talk with a grower at each; Record all five with a favorite find
+N Browsing counts and costs nothing. Different neighborhoods in one city are fine.
+O once
+# Enjoy a Traditional Country Breakfast
+D Biscuits, eggs, something fried, and no hurry at all.
+W A big breakfast was once fuel for a morning of hard work. Now it is a reason to sit down together.
+H Find a diner the farmers use; Stay at a farm; Cook it for a crowd
+S Eat before nine; Ask about the biscuit recipe; Leave a generous tip
+P A country diner; A grange or firehouse breakfast; A farm stay
+R Enjoy a traditional country breakfast from any region or culture; Learn how one dish is made; Record who was at the table
+N Make it at home, with beans or tofu in place of anything you do not eat.
+# Attend a Cheese-Making Workshop
+D Watch milk change its mind.
+W Milk, warmth, a little acid, and patience are the whole secret. It feels like a magic trick you can eat.
+H Take a class at a creamery or farm; Make ricotta or mozzarella; Visit an aging cave
+S Taste the curd while it is warm; Bring good bread; Name your cheese
+P A dairy farm; A cooking school; An Extension class
+R Take a workshop or visit a working cheesemaker; Learn how curds form; Make or taste two cheeses and compare them
+N Make a simple lemon and milk cheese at home from a trusted recipe. A plant-based version counts.
+G Use pasteurized milk, and avoid raw-milk soft cheeses if you are pregnant or have a weakened immune system.
+# Experience a Progressive Dinner
+D Eat one course, put on your coat, and walk to the next house.
+W Nobody cooks a whole meal, everybody hosts a little, and the walk between courses is half the fun.
+H Organize one with neighbors; Visit three restaurants for three courses; Do it by bicycle or trolley
+S Give the evening a theme; Print a map as a menu; End with dessert around a fire
+P A single street; A downtown; An apartment building, floor by floor
+R Take part in a dinner served in at least three places; Bring or choose one course; Record the menu and the route
+N Hold it in one home. Serve each course in a different room or part of the garden.
