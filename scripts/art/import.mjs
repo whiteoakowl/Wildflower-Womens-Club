@@ -7,11 +7,24 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const root = fileURLToPath(new URL('../../', import.meta.url));
 // Listed the way they appear on the sheet: left to right, then top to bottom.
 const sheets = { challenges: ['the-collector', 'the-explorer', 'the-maker', 'the-homesteader', 'the-community-heart', 'the-well-rounded-wildflower'], seasonal: ['winter-wonders', 'spring-awakening', 'summer-adventures', 'autumn-traditions'] };
+// The sheet says 2026, but spring, summer, and autumn run in 2027. Where each 6 sits (x, y, tilt).
+const years = { seasonal: [[681, 335, .2], [1057, 332, .2], [1433, 332, .2]] };
 const browser = await chromium.launch();
 await Promise.all(Object.entries(sheets).map(async ([sheet, slugs]) => {
   const page = await browser.newPage(); page.on('pageerror', (e) => { throw e; }); await page.goto(new URL('./engine.html', import.meta.url).href);
-  const files = await page.evaluate(async ({ src, slugs }) => {
-    const img = new Image(); img.src = src; await img.decode(); const w = img.width, h = img.height, k0 = new OffscreenCanvas(w, h), x0 = k0.getContext('2d'); x0.drawImage(img, 0, 0); const d = x0.getImageData(0, 0, w, h).data;
+  const files = await page.evaluate(async ({ src, slugs, years }) => {
+    // Turns the 6 of "2026" into a 7 in the same thread: the 6 is unpicked by letting the cloth around it close in, then the 7 is drawn at the same tilt.
+    const nextYear = (x, [cx, cy, tilt]) => {
+      const X0 = cx - 17, Y0 = cy - 26, W = 34, H = 52, im = x.getImageData(X0, Y0, W, H), D = im.data, hole = new Uint8Array(W * H), c = Math.cos(tilt), s = Math.sin(tilt);
+      for (let Y = 0; Y < H; Y++) for (let X = 0; X < W; X++) { const a = X - 17, b = Y - 26; if (a * c + b * s > -11.5 && a * c + b * s < 13 && Math.abs(-a * s + b * c) < 21) hole[Y * W + X] = 1; }
+      // Only cloth-colored neighbors count, so the purple of the 2 next door does not bleed in.
+      const cloth = (i) => hole[i] || (D[i * 4 + 1] > 165 && D[i * 4 + 2] > 110), K = [...hole.keys()].filter((i) => hole[i]); for (const i of K) D.set([238, 217, 180], i * 4);
+      for (let pass = 0; pass < 700; pass++) for (const i of K) { const q = [i - 1, i + 1, i - W, i + W].filter((j) => j >= 0 && j < W * H && cloth(j)); for (let k = 0; k < 3; k++) D[i * 4 + k] = Math.round(q.reduce((a, j) => a + D[j * 4 + k], 0) / q.length); }
+      x.putImageData(im, X0, Y0); x.save(); x.translate(cx + 1.5, cy); x.rotate(tilt); x.lineCap = x.lineJoin = 'round';
+      const seven = (w, col) => { x.strokeStyle = col; x.lineWidth = w; x.beginPath(); x.moveTo(-7.6, -10.6); x.quadraticCurveTo(-7.4, -13.4, -4.5, -13.2); x.lineTo(7.4, -13.4); x.bezierCurveTo(3.4, -5, -1, 3, -2.6, 13.6); x.stroke(); };
+      seven(6.8, '#2a0f40'); seven(4.4, '#451763'); x.restore();
+    };
+    const img = new Image(); img.src = src; await img.decode(); const w = img.width, h = img.height, k0 = new OffscreenCanvas(w, h), x0 = k0.getContext('2d'); x0.drawImage(img, 0, 0); for (const r of years) nextYear(x0, r); const d = x0.getImageData(0, 0, w, h).data;
     // Paper and its soft shadow: pale, colorless, and reachable from the edge of the sheet.
     const paper = (i) => { const r = d[i * 4], g = d[i * 4 + 1], b = d[i * 4 + 2]; return Math.max(r, g, b) - Math.min(r, g, b) < 75 && Math.max(r, g, b) > 165; };
     const lab = new Int32Array(w * h), fill = (s, id, ok) => { const q = [s]; lab[s] = id; let n = 0, box = [w, h, 0, 0]; while (q.length) { const i = q.pop(), X = i % w, Y = (i / w) | 0; n++; box = [Math.min(box[0], X), Math.min(box[1], Y), Math.max(box[2], X), Math.max(box[3], Y)]; for (const [a, b] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const x = X + a, y = Y + b, j = y * w + x; if (x >= 0 && y >= 0 && x < w && y < h && !lab[j] && ok(j)) { lab[j] = id; q.push(j); } } } return { id, n, box }; };
@@ -48,7 +61,7 @@ await Promise.all(Object.entries(sheets).map(async ([sheet, slugs]) => {
         for (const [col, w, m, al] of [[.5, 9.6, 0, 1], [1, 6.6, 0, 1], [1.35, 2.7, .22, .7]]) { x.globalAlpha = al; x.strokeStyle = shade(...G, col * l); x.lineWidth = w; x.beginPath(); x.moveTo(P[0] + (Q[0] - P[0]) * m, P[1] + (Q[1] - P[1]) * m); x.lineTo(Q[0] - (Q[0] - P[0]) * m, Q[1] - (Q[1] - P[1]) * m); x.stroke(); } x.globalAlpha = 1; } };
       pass(0); res.push([out(560, 'image/webp', .84), out(800, 'image/jpeg', .85, '#ffffff'), out(800, 'image/png')]);
     } return res;
-  }, { src: 'data:image/png;base64,' + readFileSync(new URL(`./source/${sheet}.png`, import.meta.url)).toString('base64'), slugs });
+  }, { src: 'data:image/png;base64,' + readFileSync(new URL(`./source/${sheet}.png`, import.meta.url)).toString('base64'), slugs, years: years[sheet] ?? [] });
   files.forEach((f, i) => ['.webp', '.jpg', '.png'].forEach((e, j) => writeFileSync(`${root}public/patches/${j ? 'print/' : ''}${slugs[i]}${e}`, Buffer.from(f[j].split(',')[1], 'base64'))));
 }));
 await browser.close();
