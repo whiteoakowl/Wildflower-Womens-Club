@@ -1,0 +1,423 @@
+@ garden
+# cottage-garden-designer | Cottage Garden Designer | i | 10-25 | out | garden | 20-120 | e | gardening,creative | garden design,planting | spring,summer,autumn
+D Plan a generous, tumbling garden where flowers, herbs, and vegetables grow side by side.
+M Design a cottage garden bed on paper, then plant at least one part of it.
+F You designed a cottage garden and gave it its first season of growth.
+O Read your site for light, soil, and wind; Layer plants by height and bloom time; Draw a garden plan to scale; Plant and settle a new bed
+T Graph paper and pencil; Tape measure; Garden spade and trowel; Compost; Seeds, starts, or divisions from friends; Mulch
+B Cottage gardens began as working plots around modest rural homes. Vegetables, herbs for the kitchen and sickroom, and a few flowers shared whatever ground there was. The crowded, informal look came from need: every inch was used, and plants were passed over the fence for free.
+B In the late 1800s, writers and designers such as Gertrude Jekyll and William Robinson praised this relaxed style over stiff formal bedding. The look they loved still rests on simple rules: dense planting, repeated colors, soft edges, and something in bloom from spring to frost.
+V Drift = a loose group of the same plant that flows into its neighbors; Self-seeder = a plant that drops seed and returns on its own; Perennial = a plant that lives for several years; Biennial = a plant that grows leaves one year and flowers the next; Hardscape = paths, fences, and other built parts of a garden; Succession = planting so that one bloom follows another
+K Reading your site: Watch the bed in morning, midday, and late afternoon. Six or more hours of direct sun is full sun, three to six is part shade. Dig a hole a foot deep and fill it with water. If it still stands after a few hours, choose plants that like damp feet or raise the bed.
+K Layering by height: Put tall plants such as hollyhock and delphinium at the back, or in the middle if the bed is seen from both sides. Medium plants fill the center, and low edgers such as catmint or thyme spill over the path. Let a few airy tall plants wander forward so it does not look like a class photo.
+K Repeating and linking: Choose three to five main plants and repeat each in drifts of three, five, or seven. Repetition is what makes a crowded bed look planned. Pick two or three flower colors, then add white or silver leaves to rest the eye.
+K Planting for every season: List what blooms in spring, early summer, late summer, and autumn. Fill the empty season first. Bulbs, then peonies and foxgloves, then roses and daisies, then asters makes a classic chain.
+R Study your space: Measure the area, note hours of sun, and test drainage and soil texture.
+R Draw the plan: Sketch the bed to scale with paths, drifts, heights, and bloom times. Use at least eight kinds of plant.
+R Prepare the ground: Clear weeds and work two to three inches of compost into the top of the soil.
+R Plant one section: Set plants at the depth they grew in their pots, water deeply, and mulch.
+R Tend and record: Water through the first dry weeks and keep notes or photos for at least a month.
+G A three-pot cottage garden: Group one tall, one bushy, and one trailing plant in mismatched pots by a door. Use one repeated color to tie them together.
+G An edible border: Tuck chives, curly parsley, and rainbow chard among flowers in one stretch of an existing bed. Harvest lightly so it stays full.
+C Grow it for free: Fill part of the bed using only seed you saved, cuttings, or divisions from other gardeners.
+E Foxglove is a classic cottage flower and every part of it is poisonous. Many gardens skip it where children or pets play.
+E Hollyhocks were often planted beside privies in rural America, so a guest could find the spot without asking.
+L A well-planned dense bed shades its own soil, so it needs less weeding and watering once established, and it feeds pollinators for most of the year.
+S Call 811 a few days before digging deep, so buried utility lines can be marked. Learn which plants are poisonous before you plant around children or pets. Wear gloves and wash up after handling foxglove, monkshood, or euphorbia.
+Q What makes a crowded planting look planned? using every color / *repeating a few plants in drifts / keeping plants far apart ! Repetition gives the eye something to follow.
+Q How much direct sun counts as full sun? two hours / four hours / *six hours or more ! Most cottage favorites bloom best with at least six.
+Q When does a biennial usually flower? *in its second year / every year / only once in ten years ! Foxglove and hollyhock often follow this pattern.
+W My site study > Visit the same spot three times in one day.
++ table: Time, Sun or shade, Wind, What I notice | Morning; Midday; Late afternoon
++ My soil feels (sandy, sticky, crumbly) and drains | 3
++ What I must work around | 3
+W Garden plan to scale > Let each square stand for one foot. Mark north, paths, and drifts.
++ draw: My cottage garden from above | 16
+W Bloom calendar > Write at least two plants for every season so there is never a bare month.
++ table: Plant, Height, Color, Spring, Summer, Autumn | 10
+W Plants passed along > Keep the story of each gift plant.
++ card: Plant; Who gave it to me; Date planted; Its story | 4
+# raised-bed-builder | Raised Bed Builder | i | 6-15 | out | garden | 40-180 | e | gardening,home | building,soil | spring,autumn
+D Build a sturdy raised bed, fill it well, and grow your first crop in it.
+M Build or assemble a raised bed, fill it with a sound soil mix, and plant it.
+F You built a raised bed from the ground up and filled it with growing things.
+O Choose a size and material that suit you; Work out how much soil a bed needs; Assemble a square, level frame; Plant with sensible spacing
+T Untreated or ground-contact-rated boards, stone, or a metal kit; Exterior screws; Drill and driver; Level and square; Cardboard; Topsoil and compost
+B Gardeners have mounded soil above ground for thousands of years, from the chinampas of central Mexico to the deep beds of French market gardens. Lifting the soil helps it drain and warm early, and keeps feet from packing it down.
+V Board foot = a measure of lumber one foot square and one inch thick; Cubic yard = 27 cubic feet, the unit bulk soil is sold in; Compaction = soil pressed so tight that air and roots cannot move; Loam = soil with a balance of sand, silt, and clay; Tilth = the crumbly quality of good soil; Drainage = how freely water moves down through soil
+K Choosing size: Keep the bed no wider than four feet so you can reach the middle from either side, or two feet against a wall. Six to twelve inches deep suits salad greens. Allow twelve to eighteen for tomatoes and carrots. If bending is hard, build to twenty-four inches or higher.
+K Choosing materials: Cedar and redwood resist rot. Modern ground-contact lumber is not treated with arsenic, as some older wood was. Never use railroad ties or old painted boards. Stone, brick, and galvanized metal also work well.
+K Calculating soil: Multiply length by width by depth, all in feet, to get cubic feet. A 4 by 8 bed one foot deep needs 32 cubic feet, a bit more than one cubic yard. Order about ten percent extra for settling.
+K Mixing the fill: A simple blend is about half topsoil and half finished compost, or two parts topsoil to one part compost with some coarse material for drainage. Straight compost shrinks and dries out. Fluffy bagged potting mix is fine for small beds but costly for big ones.
+R Choose the spot: Find a level place with six or more hours of sun, near water, and easy to walk around.
+R Plan and measure: Draw the bed, list materials, and calculate the soil.
+R Build the frame: Assemble it square and level. Equal diagonals mean the corners are true.
+R Fill the bed: Lay cardboard over grass, then fill, water, and top up after it settles.
+R Plant and tend: Plant a crop suited to the season and look after it for four weeks.
+G No-tools bed: Stack concrete blocks on edge in a rectangle, line up the corners, and plant herbs in the holes.
+G Add a trellis: Fix two uprights and netting to the north side and grow peas, beans, or cucumbers up it.
+C Reuse a frame: Build with safe salvaged material, such as stone or untreated boards, and explain how you checked that it was safe.
+E Raised soil can warm sooner in spring than the ground beside it, which may give you an earlier start.
+E Raised beds dry out faster too, so a layer of mulch does as much good as an extra watering.
+L Measuring, squaring, and leveling a frame are the same skills behind shelves, decks, and picture frames.
+S Wear eye protection when cutting or drilling, and gloves when handling lumber or metal edges. Lift soil in small loads with bent knees. Ask your Extension office about a lead test if you garden near an old house or road.
+Q Why keep a bed four feet wide or less? *so you can reach the middle without stepping in / because wood only comes in that size / so it uses less water ! Staying off the soil keeps it loose.
+Q How do you check that a frame is square? count the screws / *measure both diagonals / fill it with water ! Equal diagonals mean square corners.
+Q How many cubic feet are in a cubic yard? 9 / 12 / *27 ! Three feet by three feet by three feet.
+W Bed planner > Decide the size before you shop.
++ draw: My bed from above, with measurements and a north arrow | 9
++ table: Material, Size, How many, Cost | 7
+W Soil calculator > Work in feet. Six inches is 0.5 foot.
++ table: Step, My numbers | Length in feet; Width in feet; Depth in feet; Length x width x depth = cubic feet; Divide by 27 = cubic yards; Add ten percent
++ fill: Soil in a raised bed ____ in the first months, so order a little extra | settles
++ fill: Laying ____ under the bed smothers the grass | cardboard
++ fill: Two equal ____ show that the frame is square | diagonals
+W First season log
++ table: Date, Planted or done, Weather, What I see | 12
+# root-cellar-keeper | Root Cellar Keeper | i | 8-20 | both | home | 0-60 | e | gardening,cooking,home | food storage | autumn,winter
+D Keep the harvest through winter the quiet way, with cool air, dark, and damp.
+M Set up a small cold-storage space and keep three crops in it for at least four weeks.
+F You kept the harvest fresh by reading temperature, humidity, and air.
+O Match crops to the right storage conditions; Cure and sort produce; Track temperature and humidity; Spot spoilage early
+T Thermometer with humidity reading; Crates, baskets, or bins; Clean damp sand or sawdust; Newspaper; Storage crops from a garden or market
+B Before refrigerators, families stored roots, cabbages, and apples in cellars dug into hillsides or under the house. The earth stays cool and steady a few feet down, and its dampness keeps vegetables from shriveling. A cool basement corner, an unheated porch, or a buried bin works on the same idea.
+V Curing = resting a crop in warm air so its skin toughens; Humidity = the amount of water vapor in the air; Ethylene = a natural gas from ripening fruit that ages other produce; Respiration = the slow breathing of a living vegetable after harvest; Vent = an opening that lets cool air in and stale air out; Sprouting = new growth that uses up stored food
+K Reading conditions: Most roots, cabbages, and apples keep best just above freezing, about 32 to 40 degrees Fahrenheit, with very moist air. Cured onions and garlic like cold, dry air. Winter squash, pumpkins, and sweet potatoes prefer about 50 to 60 degrees and drier air.
+K Curing and sorting: Cure potatoes for about two weeks in a dark place near 50 to 60 degrees with moist air. Cure onions in a dry, airy place until the necks are papery. Store only sound produce. Eat bruised or cut pieces first.
+K Packing: Layer carrots and beets in damp sand with the leaves trimmed off. Wrap apples singly in newspaper. Set squash on shelves with space between them. Keep apples away from potatoes and cabbages, because ethylene speeds sprouting and bitterness.
+K Moving air: Cold air sinks and warm air rises, so a low inlet and a high outlet draw a gentle current. Open vents on cool nights and close them in a hard freeze.
+R Find a cold spot: Compare two or three places at home and log the temperature and humidity for a week.
+R Set up storage: Clean the space, add shelves or bins, and plan for darkness and air.
+R Choose three crops: Match each one to conditions you can really provide.
+R Cure, sort, and pack: Prepare each crop properly and label it with the date.
+R Check it weekly: For four weeks, remove anything soft or moldy and record what you find.
+G Sand-packed carrots: Fill a lidded bucket with carrots and damp sand, set it in a cold place, and pull what you need.
+G A cooler cellar: Bury an old picnic cooler to its lid in a shady, well-drained spot, cover it with straw, and store a few pounds of roots.
+C Cook from the cellar: Make a full winter meal in which every vegetable came from storage.
+E In good conditions some apples and cabbages keep for months, and winter squash can last until spring.
+E People in Newfoundland built so many hillside cellars that the town of Elliston calls itself the root cellar capital of the world.
+L Cold storage needs little or no electricity and lets you buy or grow in season, when food is best and cheapest.
+S Never eat green or badly sprouted potatoes, which can hold harmful glycoalkaloids. Throw out moldy or slimy produce. Do not store home-canned foods in a damp place where lids rust. Check any underground space for stable walls and fresh air before you go in.
+Q Which crop prefers dry storage? carrots / *cured onions / cabbage ! Moist air makes onions rot and sprout.
+Q Why keep apples away from potatoes? *apples give off ethylene / potatoes smell strong / apples need light ! Ethylene ages nearby produce.
+Q What does curing do? cools the crop / washes the crop / *toughens the skin ! Tough skin seals out rot and holds in water.
+W Cold spot survey > Read the thermometer at the same time each day.
++ table: Day, Place 1 temp and humidity, Place 2 temp and humidity, Outside | 7
++ The best place in my home is, because | 3
+W Who stores with whom > Fill in the best conditions for each crop from the guidebook.
++ table: Crop, Temperature, Moist or dry, Keep away from | Carrots; Potatoes; Onions; Apples; Winter squash; Cabbage
+W Weekly cellar check
++ table: Week, Crop, Temp, Humidity, Spoiled, Notes | 12
+# orchard-keeper | Orchard Keeper | i | 12-40 | out | garden | 0-100 | e | gardening,outdoors | pruning,fruit growing | winter,spring,summer,autumn
+D Learn the yearly care of fruit trees, from winter pruning to a basket of fruit.
+M Care for a fruit tree, your own or one you have permission to tend, through at least two seasonal tasks.
+F You learned to read a fruit tree and gave it a season of good care.
+O Name the parts of a fruit tree; Make a clean pruning cut; Understand pollination and thinning; Notice pests and disease early
+T Bypass pruners and loppers; Pruning saw; Rubbing alcohol for cleaning blades; Ladder made for uneven ground; Notebook; A tree to care for
+B People have grown apples from central Asia to every temperate corner of the world. A named variety cannot be grown from its seed, because each seed is a new mix of parents. Growers graft a cutting of the tree they want onto a rootstock, which also sets how tall the tree will grow.
+V Rootstock = the root system a fruit tree is grafted onto; Scion = the cutting that becomes the fruiting top; Spur = a short stub that bears flowers and fruit year after year; Dormant = resting, with no active growth; Thinning = removing some young fruit so the rest grow well; Branch collar = the swollen ring where a branch joins the trunk
+K Pruning in winter: Work while the tree is dormant. First remove dead, damaged, and diseased wood, then branches that cross or grow straight up. Cut just outside the branch collar and leave no stub. Take no more than about a quarter of the tree in one year.
+K Shaping: Apples and pears often do well with one central trunk and tiers of branches. Peaches and plums are often opened into a vase shape. In both, light should reach every branch.
+K Helping pollination: Many apples, pears, and sweet cherries need a different variety blooming nearby. Most peaches and sour cherries set fruit alone. Never spray insecticide on open blossom, because it kills the bees that make the crop.
+K Thinning fruit: When young apples are the size of a marble, leave the best one in each cluster, about a hand apart along the branch. The tree will hold fewer, larger fruit and is less likely to skip a year.
+R Meet the tree: Identify the kind of tree, its shape, its spurs, and the graft union if you can see it.
+R Learn a clean cut: Practice on twigs with a skilled gardener, a workshop, or an Extension guide.
+R Do two seasonal tasks: Choose from pruning, mulching, thinning, harvesting, or autumn cleanup.
+R Watch for trouble: Inspect leaves, bark, and fruit monthly and look up anything odd before acting.
+R Keep an orchard log: Record dates of bud break, bloom, fruit set, and harvest.
+G Ring of mulch: Spread two to four inches of wood chips in a wide ring under the tree, keeping a bare gap around the trunk.
+G Taste an orchard: Collect five apple varieties from a market, taste them side by side, and rate them for eating, baking, and sauce.
+C Join a graft day: Attend a workshop and make a graft of your own with supervision.
+E The Bramley apple tree that grew from a pip in Nottinghamshire about 1809 is the source of every Bramley since.
+E Apples float because about a quarter of an apple is air.
+L Pruning well teaches you to look before you cut, which helps with roses, shrubs, and shade trees too.
+S Never prune near power lines. Keep three points of contact on a ladder and have someone nearby. Wear eye protection and gloves. Read the whole label before using any garden product, and leave large limbs to a certified arborist.
+Q When is the main pruning of an apple tree usually done? in full bloom / *while it is dormant / at harvest ! With no leaves the shape is easy to see.
+Q Where should you cut a branch? flush with the trunk / six inches out / *just outside the branch collar ! The collar holds the tissue that closes the wound.
+Q Why thin young fruit? *the rest grow larger and branches break less / it stops pollination / it makes the tree taller ! It also helps the tree bear every year.
+W Portrait of a tree > Draw it in winter if you can, when its bones show.
++ draw: My tree. Label the trunk, main branches, spurs, and graft union | 13
++ card: Kind of tree; Variety; Age or guess; Where it grows | 1
+W Orchard year > Fill in the dates as they happen.
++ table: Stage, Date, Weather, Notes | Dormant pruning; Bud break; First blossom; Full bloom; Fruit set; Thinning; First ripe fruit; Leaf fall
+W Variety tasting
++ table: Variety, Crisp, Sweet, Tart, Best use, My rating | 8
+# berry-patch-gardener | Berry Patch Gardener | b | 8-20 | out | garden | 20-80 | e | gardening,cooking | planting,pruning | spring,summer
+D Grow strawberries, raspberries, or blueberries worth staining your fingers for.
+M Plant and care for one kind of berry through its first season.
+F You planted a berry patch and learned what it asks for each season.
+O Choose a berry for your soil and space; Test and adjust soil acidity; Plant at the right depth; Prune and protect the patch
+T Berry plants from a reputable nursery; Soil test kit; Compost; Mulch such as straw or pine bark; Bird netting; Trowel
+B Strawberries, raspberries, and blueberries all grow wild in North America, and Indigenous peoples have gathered, dried, and tended them for thousands of years. The garden blueberry is young by comparison. Elizabeth White, a New Jersey farmer's daughter, worked with botanist Frederick Coville to sell the first cultivated crop in 1916.
+V Cane = a woody stem of a raspberry or blackberry; Crown = the point where roots meet leaves; Runner = a creeping stem that makes a new strawberry plant; pH = a scale that shows how acid or alkaline soil is; Everbearing = fruiting more than once in a season; Primocane = a cane in its first year of growth
+K Matching berry to soil: Blueberries need acid soil, about pH 4.5 to 5.5, so a pot of acid mix is often easier than changing the ground. Strawberries and raspberries like it only slightly acid, about 5.5 to 6.5. All of them want sun and good drainage.
+K Planting depth: Set a strawberry so the middle of the crown is level with the soil. Too deep and it rots, too high and it dries. Spread the roots like a skirt. Plant raspberry canes just a little deeper than they grew before.
+K Pruning canes: Summer raspberries fruit on last year's canes. Cut those to the ground after harvest and tie in the new ones. Autumn types fruit on new canes, so you can cut the whole patch down in late winter.
+K Keeping the crop: Lay straw under strawberries so the fruit stays clean. Stretch netting over a frame, pulled tight, and check it daily so birds and snakes are never trapped.
+R Test the soil: Check pH and drainage, then choose a berry that fits.
+R Prepare the bed or pot: Clear weeds and add what the test suggests.
+R Plant with care: Set the plants at the right depth and spacing, then water and mulch.
+R Tend for eight weeks: Water about an inch a week, weed gently, and pinch the first-year strawberry blossoms if your guide suggests it.
+R Protect and record: Put up netting or straw as needed and note flowers, fruit, and visitors.
+G Strawberry pocket pot: Plant a jar with side pockets, turning it each week so all sides get sun.
+G Freeze a tray of summer: Spread clean dry berries on a tray, freeze until hard, then bag and date them.
+C Make new plants: Root three strawberry runners in small pots and give them away.
+E A strawberry's seeds sit on the outside. Each one is really a tiny dry fruit.
+E Raspberries come off the plant with a hollow center. Blackberries keep their core.
+L One small patch can give fruit for many years, and berries are among the costliest things in the produce aisle.
+S Wear long sleeves and gloves around thorny canes. Eat only berries you can identify with certainty. Wash fruit before eating. Follow soil product labels, and wear a dust mask when handling dusty amendments.
+Q Which berry needs strongly acid soil? strawberry / raspberry / *blueberry ! About pH 4.5 to 5.5.
+Q How deep should a strawberry crown sit? two inches down / *level with the soil / well above the soil ! Buried crowns rot.
+Q What do you cut after a summer raspberry harvest? *the canes that just fruited / all new canes / nothing ! Those canes will not fruit again.
+W Which berry fits me?
++ table: Berry, Soil it wants, Space, First harvest, Would I eat it? | Strawberry; Raspberry; Blueberry; Blackberry
++ My soil pH is, and so I will grow | 3
+W Patch map and planting record
++ draw: My patch, with spacing marked | 8
++ card: Variety; Where I bought it; Date planted; Depth and spacing | 2
+W Picking log
++ table: Date, Berry, Amount, Taste, Used for | 11
+# companion-planting | Companion Planting | b | 8-20 | out | garden | 10-50 | e | gardening | garden planning,observation | spring,summer
+D Find out which plants make good neighbors, and test the old advice for yourself.
+M Plan and grow a small bed that uses at least two companion pairings, and record the results.
+F You put plants to work as neighbors and tested what truly helps.
+O Explain several ways plants help each other; Tell tested ideas from garden lore; Plan a mixed bed; Run a simple side-by-side trial
+T Garden bed or large containers; Seeds or starts; Plant labels; Notebook; Measuring tape
+B The best-known companion planting is the Three Sisters: corn, beans, and squash grown together by the Haudenosaunee and many other Native peoples. Corn gives the beans a pole, beans host bacteria that fix nitrogen, and squash leaves shade the soil. The three also make a nourishing meal together.
+B Garden books are full of friend and foe lists, and many have never been tested. Spacing, light, and flowers for helpful insects have good evidence behind them. Other claims are worth a friendly experiment.
+V Nitrogen fixation = turning nitrogen from air into a form plants use, done by bacteria on roots; Trap crop = a plant grown to draw pests away; Intercropping = growing two or more crops in the same space; Beneficial insect = one that pollinates or eats pests; Canopy = the leafy top layer that shades the ground; Control = the untreated group in an experiment
+K Sharing space: Pair a fast crop with a slow one, such as radishes among carrots. Pair deep roots with shallow ones, and tall with low. Leave each enough light and air, because crowding invites mildew.
+K Calling in helpers: Small open flowers such as dill, alyssum, and yarrow feed tiny wasps and hoverflies whose young eat aphids. Keep something in bloom all season.
+K Planting the Three Sisters: Mound soil about a foot high. Sow several corn seeds in the center. When the corn is about six inches tall, sow climbing beans around it, and a week later sow squash at the edge.
+K Testing a claim: Grow the same crop in two places, one with the companion and one without. Keep sun, water, and soil the same. Count something you can measure, such as leaves with holes.
+R Study five pairings: For each, note what it claims to do and whether you can find evidence from a university or Extension source.
+R Plan the bed: Draw a plan with two or more pairings and correct spacing.
+R Plant it: Sow or set out the plants and label them.
+R Compare: Keep a small area without the companion so you have a control.
+R Record for six weeks: Count, measure, and photograph, then write what you concluded.
+G Salad pot trio: Grow lettuce, chives, and alyssum in one wide pot and harvest a leaf at a time.
+G Pest patrol: Plant nasturtiums a few feet from your beans or cabbages and record which plant the aphids choose.
+C Grow the Three Sisters: Plant a full mound and cook a dish that uses all three.
+E Beans add little nitrogen to neighbors while they grow. Most of it is released when the roots and leaves break down.
+E Black walnut trees make a substance called juglone that can harm tomatoes and some other plants.
+L Mixed planting spreads your risk. If one crop fails, another is there to fill the space.
+S Wash hands after gardening and rinse produce. Learn which companions are not edible, and label them. Use tools with care around roots and neighbors' plants.
+Q What does corn give the beans in a Three Sisters bed? nitrogen / *a pole to climb / shade ! The squash gives the shade.
+Q Why keep a control patch? *to see what happens without the companion / to grow more food / to feed insects ! Without it you cannot tell what made the difference.
+Q What is a trap crop for? catching rain / *drawing pests away / feeding the soil ! Nasturtiums are often tried this way.
+W Fact or folklore? > Look for a university or Extension source.
++ table: Pairing, What people say it does, Evidence I found, Tested or lore | 6
+W Neighborhood plan
++ draw: My mixed bed. Show heights and spacing | 11
++ table: Plant, Partner, Reason | 5
+W Side-by-side trial > Count the same thing on the same day in both patches.
++ table: Week, With companion, Without companion, Weather | 6
++ What I conclude, and what I would change | 6
+# permaculture-explorer | Permaculture Explorer | i | 10-25 | both | garden | 0-50 | s | gardening,outdoors,learning | observation,design | winter,spring,summer,autumn
+D Learn to design a garden or home the way a woodland works, with every part helping another.
+M Observe a place you know well and put one permaculture idea to work there.
+F You watched a place closely and made one lasting improvement that works with nature.
+O Describe the three ethics of permaculture; Map zones and sectors; See waste as a resource; Design one small system
+T Notebook and pencil; Printed map or sketch of your place; Compass or phone; Materials for one small project
+B Bill Mollison and David Holmgren named permaculture in Australia in the 1970s, joining the words permanent and agriculture. They drew openly on forests and on the long practice of Indigenous land stewards. Its three ethics are often given as earth care, people care, and fair share.
+V Zone = an area planned by how often you visit it; Sector = an outside energy crossing a site, such as sun, wind, or noise; Guild = a group of plants that support one another; Swale = a shallow level ditch that slows and soaks in rain; Polyculture = many kinds of plants grown together; Closed loop = a system where one part's waste feeds another
+K Observing first: Spend time before you spend money. Watch where frost lingers, water pools, animals cross, and people really walk. Even a week of notes will change your plan.
+K Mapping zones: Put what you need daily, such as salad herbs, by the door. Things you check weekly go farther out, and wild corners farthest. Zone 0 is the home itself.
+K Mapping sectors: Mark summer and winter sun, prevailing wind, runoff, views, and noise. Then block, welcome, or redirect each one with planting or placement.
+K Stacking functions: Ask that each element do several jobs. A hedge may give privacy, berries, birds, and a windbreak. Ask too that each important need, such as water, be met in more than one way.
+R Watch your place: Record sun, wind, water, wildlife, and people over at least seven days.
+R Draw the map: Mark zones and sectors on a simple base map.
+R Find a waste stream: Choose something thrown away and plan a use for it.
+R Build one small system: Try a guild, a compost loop, a rain-soaking bed, or a door-side herb garden.
+R Look back: After four weeks, note what worked and what the place taught you.
+G Balcony zones: Redraw a balcony or kitchen using zones, then move three things to suit how often you use them.
+G A mini guild: Around a shrub or young tree, plant something that feeds soil life, something that covers the ground, and something for pollinators.
+C Visit a working site: Tour a permaculture garden, food forest, or community plot and interview the person who tends it.
+E One of the first principles taught is simply observe and interact.
+E An old forest needs no weeding, watering, or fertilizer, which is what made it such an attractive teacher.
+L Zones and sectors are just as handy for arranging a kitchen, a workshop, or a move to a new house.
+S Do not redirect water toward a neighbor or a foundation, and call 811 before digging. Check local rules on greywater, ponds, and livestock. Learn which plants are invasive in your state before you plant.
+Q What belongs in zone 1? wild woodland / *things you use every day / a pasture ! Close things get cared for.
+Q Which of these is a sector? *winter wind / a tomato / a compost bin ! Sectors come from outside the site.
+Q What does stacking functions mean? piling up tools / planting tall crops / *getting several uses from one element ! A hedge can do four jobs at once.
+W Seven days of noticing
++ table: Day, Sun, Wind, Water, Wildlife, People | 7
+W Zones and sectors map
++ draw: My place from above. Shade the zones and draw arrows for sun, wind, water, and noise | 16
+W One element, many jobs > Aim for three jobs each.
++ table: Element, Job 1, Job 2, Job 3 | 7
++ My waste stream and what it could feed | 4
+# rainwater-harvesting | Rainwater Harvesting | i | 6-15 | out | garden | 30-150 | e | gardening,home | water planning,simple building | spring,summer,autumn
+D Catch the rain that falls on your roof and put it to work in the garden.
+M Work out how much rain your roof sheds, then set up a safe way to catch or soak in some of it.
+F You learned your rain, caught some, and gave it back to the garden.
+O Calculate a roof's harvest; Set up and care for a rain barrel or rain garden; Prevent mosquitoes and overflow; Know local rules
+T Rain gauge; Rain barrel or food-safe drum with spigot; Fine metal screen; Downspout diverter or elbow; Level base blocks; Tape measure
+B Cisterns more than three thousand years old have been found around the Mediterranean, and many American farmhouses kept one under the kitchen. Interest has returned because roof runoff can carry pollution to streams and because garden watering is a large share of summer water use in many homes.
+V Catchment = the surface that collects rain; Runoff = rain that flows away instead of soaking in; First flush = the dirtiest water at the start of a rain; Cistern = a large storage tank; Overflow = the outlet for extra water; Rain garden = a shallow planted basin that soaks up runoff
+K Doing the sum: One inch of rain on one square foot of roof gives about 0.62 gallons. Multiply roof length by width as seen from above, then by inches of rain, then by 0.62. A 20 by 25 foot section sheds about 310 gallons in a one-inch rain.
+K Setting a barrel: A full 55-gallon barrel weighs more than 450 pounds, so the base must be level and solid. Raise it for water pressure. Screen every opening and point the overflow away from foundations.
+K Using the water well: Use it on soil, not leaves. Use it within a couple of weeks and empty the barrel before a big storm so there is room.
+K Closing for winter: Where it freezes, drain the barrel, disconnect it, store it upside down, and reconnect the downspout.
+R Check the rules: Look up your state, city, or homeowners' rules on collecting rain.
+R Measure rain and roof: Read a rain gauge for four weeks and calculate your harvest.
+R Choose a method: Decide on a barrel, a redirected downspout, or a rain garden.
+R Set it up safely: Level the base, screen the openings, and plan the overflow.
+R Use and maintain it: Water with it and clean the screens for one month.
+G A simple rain gauge: Fix a ruler inside a straight-sided jar, set it in the open, and compare it with the weather report.
+G Downspout to bed: Turn one downspout into a mulched bed at least ten feet from the house, with stones where the water lands.
+C Plant a rain garden: Dig a shallow basin, fill it with native plants that take both wet and dry, and watch how fast it drains.
+E An ordinary summer storm can fill a barrel from one downspout in minutes.
+E Some places in the western United States limit rain collection because of old water rights laws.
+L Even without a barrel, moving one downspout can protect a foundation and feed a thirsty bed.
+S Roof water is not safe to drink and should not go on food plants' leaves close to harvest. Keep lids locked so children and animals cannot fall in. Screen openings and never leave standing water, which breeds mosquitoes. Do not collect from roofs treated with moss killer.
+Q About how much water does an inch of rain on 100 square feet give? 6 gallons / *62 gallons / 620 gallons ! 100 times 0.62.
+Q Why must the base be solid? *a full barrel is very heavy / so it looks tidy / to warm the water ! More than 450 pounds when full.
+Q What keeps mosquitoes out? sunlight / *a fine screen on every opening / a taller barrel ! No opening, no eggs.
+W My rain harvest > As seen from above, not along the slope.
++ table: Step, My numbers | Roof section length; Roof section width; Length x width; Inches of rain; Multiply by 0.62 = gallons
++ table: Week, Rain in inches, Gallons from my roof | 5
+W Setup sketch
++ draw: Downspout, base, screens, spigot, and overflow | 12
++ check: Local rules checked; Base is level; Openings are screened; Overflow points away; Lid is secure; Label says not for drinking
+W Where the water went
++ table: Date, Gallons used, Plants watered, Notes | 10
+# worm-farm-keeper | Worm Farm Keeper | b | 6-12 | in | home | 15-70 | e | gardening,home | composting | winter,spring,summer,autumn
+D Keep a quiet bin of red worms that turns kitchen scraps into rich castings.
+M Set up a worm bin, keep it healthy for eight weeks, and use the castings.
+F You kept a thriving worm bin and turned scraps into garden gold.
+O Set up suitable bedding and moisture; Feed worms the right things; Solve common bin problems; Harvest castings
+T Lidded opaque bin with small air holes; Shredded newspaper or cardboard; Handful of soil; Red wigglers, about one pound for a family bin; Spray bottle; Tray
+B Charles Darwin spent decades watching earthworms and wrote his last book about them in 1881. He showed how they turn over soil a little at a time. Home worm bins became popular a century later through Mary Appelhof, a Michigan biology teacher who wrote Worms Eat My Garbage.
+V Castings = worm droppings rich in plant food; Red wiggler = the surface-dwelling worm best suited to bins; Bedding = damp shredded paper where worms live; Vermicompost = finished mix of castings and broken-down scraps; Cocoon = the tiny lemon-shaped case that holds worm eggs; Aerobic = with air
+K Making the bed: Shred paper into strips, soak it, and squeeze until it feels like a wrung-out sponge. Fluff it to about eight inches deep, add a handful of soil for grit, and let it rest a day before the worms go in.
+K Feeding: Start with a small cup of chopped scraps twice a week and bury it in a different spot each time. Add more only when the last meal is nearly gone. Worms like vegetable peels, coffee grounds, and crushed eggshell. Leave out meat, dairy, oil, and much citrus or onion.
+K Fixing problems: Bad smell means too much food or water, so stop feeding and add dry paper. Fruit flies mean food is uncovered. Worms climbing the walls means the bin is too wet, too acid, or too new.
+K Harvesting: Push finished compost to one side and put fresh bedding and food on the other. In a few weeks most worms move over, and you can lift out the castings.
+R Build the bin: Drill air holes, set a tray under it, and make bedding.
+R Welcome the worms: Add them under gentle light so they burrow down, then leave them a day.
+R Feed and log: Feed small amounts for eight weeks and record what vanishes and what does not.
+R Solve one problem: Notice something off, or research a common one, and correct it.
+R Harvest and use: Collect castings and mix a little into potting soil or around a plant.
+G Worm hotel in a jar: For one week, layer damp soil, sand, and leaves in a large jar with two garden worms, keep it dark, and draw the tunnels. Then let them go.
+G Castings test: Grow the same seedling in plain mix and in mix with one part in five castings, and compare.
+C Divide and share: When the bin is crowded, give a friend a starter handful with written instructions.
+E Red wigglers can eat roughly half their weight in scraps each day in good conditions.
+E Worms have no eyes, but their skin senses light and they move away from it.
+L A bin under the sink means less trash, fewer smells in the bin outside, and free plant food through winter.
+S Wash your hands after tending the bin. Keep it between about 55 and 77 degrees Fahrenheit and out of direct sun. Do not release red wigglers or jumping worms into woodland, where some worms harm the forest floor.
+Q How damp should bedding be? dry as toast / *like a wrung-out sponge / soaking ! Worms breathe through moist skin.
+Q What should you leave out? coffee grounds / *meat and dairy / apple peel ! They smell and draw pests.
+Q What should you do if the bin smells bad? feed more / add water / *add dry paper and pause feeding ! Smell means too little air.
+W Bin setup checklist
++ check: Air holes drilled; Tray underneath; Bedding is damp, not dripping; Handful of soil added; Bin is in a cool, dim place; Worms counted or weighed
++ draw: My bin from the side, with each layer labeled | 7
+W Feeding diary
++ table: Date, Food and amount, Gone by, Smell and moisture | 12
+W Seedling trial
++ table: Day, Height in plain mix, Height with castings, Leaf color | 7
++ What the trial showed me | 4
+# food-dehydration | Food Dehydration | b | 6-15 | in | home | 10-80 | e | cooking,home | food preservation | summer,autumn
+D Dry fruit, vegetables, and herbs so they keep for months and weigh almost nothing.
+M Dry three different foods safely, test them for dryness, and use at least one in a recipe.
+F You dried the season's best and stored it well.
+O Explain how drying preserves food; Prepare produce for drying; Judge when food is dry; Condition and store it
+T Dehydrator or oven that holds 140 degrees Fahrenheit; Sharp knife or mandoline with guard; Trays or racks; Lemon juice; Airtight jars; Labels
+B Drying is among the oldest ways to keep food. Sun and wind dried figs in the ancient Near East, chilies in Mexico, and salmon on the Pacific coast. Mold, yeast, and bacteria need water to grow, so food with very little water stays sound. Drying slows them but does not kill them all, which is why clean hands and dry jars matter.
+V Water activity = how much water in food is available to microbes; Pretreatment = a dip or blanch before drying; Blanching = a short boil or steam, then a quick chill; Case hardening = a dry skin that traps moisture inside; Conditioning = evening out moisture among dried pieces; Leather = pureed fruit dried in a sheet
+K Preparing: Choose ripe, sound produce and slice it evenly, about a quarter inch thick. Dip apples and peaches in lemon water to hold their color. Blanch most vegetables, which keeps flavor and speeds drying. Onions, peppers, and herbs need no blanching.
+K Drying: Most fruit and vegetables dry near 130 to 140 degrees Fahrenheit. Herbs do better near 95 to 115. Leave space between pieces, turn or rotate trays, and do not raise the heat to hurry, or the outside will seal.
+K Testing for dryness: Cool a piece first, since warm food feels softer. Fruit should bend without sticking and show no moisture when torn. Vegetables should be brittle or tough. Herbs should crumble.
+K Conditioning and storing: Fill jars two-thirds full with cooled dried fruit and shake them daily for a week. If you see droplets, dry it again. Store in the dark, airtight and labeled. Most dried fruit keeps best quality six to twelve months.
+R Learn the method: Read a tested guide, such as one from the National Center for Home Food Preservation.
+R Dry one fruit: Prepare, dry, and test it, then condition it for a week.
+R Dry one vegetable: Blanch if needed, and note time and temperature.
+R Dry one herb: Dry it gently and compare the scent before and after.
+R Cook with it: Use at least one dried food in a meal or snack.
+G Trail mix of your own: Combine two dried fruits with nuts and seeds, bag single portions, and take them on a walk.
+G Soup in a jar: Layer dried vegetables, lentils, and herbs in a jar and write the cooking directions on the label.
+C Fruit leather: Puree ripe fruit, spread it a quarter inch thick, dry it until no spot is sticky, and roll it in paper.
+E About twenty pounds of tomatoes dry down to little more than one pound.
+E Raisins are simply grapes left to dry, and people have eaten them for thousands of years.
+L Dried food needs no freezer, travels well, and saves the half bag of apples that would have gone soft.
+S Do not dry meat for jerky without a tested recipe that heats it to a safe temperature first. Sun drying fruit needs hot, dry, breezy weather, and vegetables are not safe to sun dry. Use the guard on a mandoline. Discard any jar that shows mold.
+Q Why does drying keep food? *microbes need water to grow / it adds salt / it removes sugar ! Low moisture stops them growing.
+Q How do you avoid case hardening? use high heat / *dry steadily at the right heat / cut thicker slices ! A hard skin traps water inside.
+Q Why shake jars daily at first? to mix the colors / *to even out moisture and spot dampness / to cool the food ! That is conditioning.
+W Drying log
++ table: Food, Pretreatment, Slice, Temperature, Hours, Dryness test | 9
+W Before and after
++ table: Food, Fresh weight, Dried weight, Color change, Flavor change | 5
++ draw: One slice, fresh and dried, side by side | 6
+W Pantry labels > Cut these out or copy them onto your jars.
++ card: Food; Dried on; Use by; How to use | 6
+# fermentation-explorer | Fermentation Explorer | i | 6-20 | in | home | 10-40 | e | cooking,learning | fermenting | winter,spring,summer,autumn
+D Meet the friendly microbes behind sauerkraut, pickles, yogurt, and sourdough.
+M Make two fermented foods from tested recipes and explain what happened in the jar.
+F You put wild microbes to work and tasted the result.
+O Explain lactic fermentation; Measure salt by weight; Keep a safe, clean ferment; Recognize a good batch and a bad one
+T Kitchen scale; Clean glass jars; Canning salt or other salt without additives; Weights to hold food under brine; Fresh cabbage or cucumbers; pH strips, if you like
+B Fermentation is older than writing. Korean kimchi, German sauerkraut, Ethiopian injera, and Japanese miso all rely on microbes that eat sugars and leave acid, gas, or alcohol behind. In a crock of cabbage, salt holds back spoilers while lactic acid bacteria, already living on the leaves, make the jar steadily more sour and more safe.
+V Brine = salty water that covers food; Lactic acid bacteria = microbes that turn sugar into lactic acid; Starter = a culture added to begin a ferment; Anaerobic = without air; Culture = a living community of microbes; Kahm yeast = a harmless but unpleasant white film
+K Salting by weight: For sauerkraut, use about 2 to 2.5 percent salt by weight. One kilogram of cabbage takes 20 to 25 grams. Weigh it, since spoonfuls of different salts vary a great deal. Too little salt invites spoilage and too much stops the good bacteria.
+K Keeping it under: Pack firmly and hold everything below the brine with a clean weight. Leave headspace, set the jar on a plate, and loosen the lid daily to let gas escape.
+K Watching the change: At about 70 to 75 degrees Fahrenheit, kraut often takes three to four weeks. Bubbles come first, then cloudiness, then a clean sour smell. Finished sauerkraut should be at pH 4.6 or lower.
+K Judging a batch: Sour, tangy, and cloudy is normal. Pink, black, or fuzzy growth, slime, or a rotten smell means throw it all out. Do not scrape off mold and eat the rest.
+R Study a tested recipe: Use one from an Extension service or the National Center for Home Food Preservation.
+R Make a vegetable ferment: Weigh the salt, pack the jar, and date it.
+R Make a second kind: Try yogurt, sourdough starter, or another tested recipe.
+R Keep daily notes: Record smell, bubbles, temperature, and look.
+R Taste and store: Chill the finished food and share or cook with it.
+G Jar of ginger carrots: Pack carrot sticks and ginger in a measured brine from a tested recipe and taste over two weeks.
+G Yogurt overnight: Heat milk to 180 degrees Fahrenheit, cool it to about 110, stir in live yogurt, and hold it warm until set.
+C Taste around the world: Try five fermented foods from different countries and trace the microbe behind each.
+E Coffee and chocolate beans are both fermented before roasting.
+E Captain James Cook carried barrels of sauerkraut to protect his crews from scurvy.
+L Fermenting trains you to use your senses, trust a scale, and keep patient notes, which will improve any kind of cooking.
+S Start with clean jars and hands. Follow tested recipes and never reduce the salt. Discard anything moldy, slimy, or foul. People who are pregnant or have a weakened immune system should ask a clinician about unpasteurized foods. Open jars slowly, since pressure builds.
+Q Why weigh the salt? *different salts fill a spoon differently / it dissolves faster / scales are cheaper ! Grain size changes the amount.
+Q What makes a ferment safe over time? sugar / *rising acidity / light ! Lactic acid lowers the pH.
+Q What should you do with a fuzzy, moldy jar? scoop and eat / add more salt / *throw it out ! Mold can reach below what you see.
+W Salt math > Weigh the vegetables after trimming.
++ table: Batch, Vegetable weight in grams, Percent salt, Salt in grams | 4
++ fill: Food must stay ____ the brine | below
++ fill: Bacteria eat the ____ in the vegetable | sugar
++ fill: They give off lactic ____ and gas | acid
+W Jar diary
++ table: Day, Room temp, Bubbles, Smell, Look | 14
+W Tasting notes
++ card: Ferment; Days; Sour from 1 to 5; Texture; I would change | 4
+# garden-to-table | Garden to Table | b | 8-25 | both | garden | 10-60 | e | gardening,cooking,social | harvesting,cooking | spring,summer,autumn
+D Follow a vegetable all the way from soil to supper.
+M Plan, harvest, and serve a meal in which at least three ingredients were grown by you or by someone you met.
+F You brought food from the garden to the table and shared it.
+O Harvest crops at their best; Handle fresh produce safely; Cook simply to show off flavor; Plan a menu around what is ripe
+T Garden, balcony pots, community plot, or farm stand; Harvest basket; Garden snips; Kitchen basics; Produce brush
+B For most of history everyone ate garden to table. Long-distance shipping and freezing changed that during the twentieth century. School gardens, farmers markets, and restaurants such as Chez Panisse, opened by Alice Waters in Berkeley in 1971, helped people remember how good a just-picked vegetable can be.
+V Seasonal = at its natural peak right now; Field heat = warmth a crop holds when picked; Bolt = to send up a flower stalk, often turning bitter; Blanch = to boil briefly and chill; Mise en place = having everything ready before you cook; Heirloom = an older variety passed down by seed
+K Harvesting at the peak: Pick in the cool morning. Take zucchini when they are six to eight inches long, beans before the seeds bulge, and tomatoes when fully colored. Frequent picking keeps many plants producing.
+K Handling: Shade the basket and cool greens quickly. Wash under running water just before use, not before storing. Keep raw meat, its board, and its knife away from salad.
+K Cooking simply: High heat browns zucchini and beans fast. Gentle steaming suits tender peas. Salt early on tomatoes to draw out juice. Finish with something bright, such as lemon or fresh herbs.
+K Building a menu: Begin with what is ripe, then choose the dish. Aim for something crisp, something rich, and something sharp on the same plate.
+R See what is ready: Walk a garden or market and list what is at its peak.
+R Harvest or collect: Gather at least three ingredients and learn how each was grown.
+R Plan the menu: Choose recipes that let them lead.
+R Cook and serve: Make the meal and share it with someone.
+R Tell its story: Write a menu card that names the grower of each ingredient.
+G Ten-minute garden supper: Toss hot pasta or beans with chopped raw tomato, garlic, oil, and herbs. Let it stand five minutes.
+G Whole-plant challenge: Use the parts often thrown away, such as beet greens, carrot tops in pesto, or broccoli stems.
+C Host a harvest table: Invite others to bring one homegrown or local dish each and swap recipes.
+E Sweet corn begins turning its sugar into starch soon after picking, which is why old cooks put the pot on first.
+E Tomatoes lose aroma in a cold refrigerator, so many cooks ripen them on the counter.
+L Cooking from what is ripe cuts waste and grocery bills and makes weeknight decisions easier.
+S Wash hands and produce. Leave out plants recently sprayed and check the harvest waiting time on any label. Ask guests about allergies. Refrigerate leftovers within two hours, or one hour above 90 degrees Fahrenheit. Never use wild plants you cannot identify with certainty.
+Q When is the best time to harvest greens? noon / *cool morning / after a frost melts at midday ! They are crisp and full of water.
+Q When should you wash most produce? as soon as you pick it / *just before you use it / never ! Damp storage speeds rot.
+Q What should a seasonal menu start with? a cookbook / *what is ripe / a shopping list from last month ! The garden sets the menu.
+W Ripe right now
++ table: Crop, Where it grew, How I know it is ripe, What I could make | 9
+W Menu planner
++ card: Starter; Main; Side; Something sweet; Grown by | 1
++ table: Dish, Ingredients, Start at, Done at | 5
+W Recipe card collection
++ card: Recipe; Ingredients; Steps; Notes for next time | 2
