@@ -26,7 +26,7 @@ const item = 'rounded-lg px-3 py-2 font-medium hover:bg-linen block w-full text-
 export async function Header() {
   const [viewer, cart] = await Promise.all([getViewer(), readCart()]);
   const count = cart.reduce((n, l) => n + l.q, 0);
-  const links: [string, string][] = viewer ? [['/dashboard', 'Dashboard'], ['/badges', 'Badges'], ['/collection', 'My collection'], ['/passport', 'Adventure Passport'], ['/community', 'Community'], ['/events', 'Events'], ['/shop', 'Shop']] : [['/about', 'About'], ['/how-it-works', 'How it works'], ['/badges', 'Badges'], ['/events', 'Events'], ['/shop', 'Shop'], ['/membership', 'Membership']];
+  const links: [string, string][] = viewer ? [['/dashboard', 'Home'], ['/badges', 'Badges'], ['/collection', 'My collection'], ['/passport', 'Adventure Passport'], ['/community', 'Community'], ['/events', 'Events'], ['/shop', 'Shop']] : [['/about', 'About'], ['/how-it-works', 'How it works'], ['/badges', 'Badges'], ['/events', 'Events'], ['/shop', 'Shop'], ['/membership', 'Membership']];
   return (
     <header className="site sticky top-0 z-30 border-b border-line bg-cream">
       <a href="#main" className="btn btn-primary absolute left-2 top-2 -translate-y-20 focus:translate-y-0">Skip to content</a>
