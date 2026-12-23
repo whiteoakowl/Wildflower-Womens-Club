@@ -35,7 +35,7 @@ export function BadgeCard({ badge, state }: { badge: any; state?: 'earned' | 'ac
     <Link href={`/badges/${badge.slug}`} className="group card flex flex-col items-center gap-2 px-3 pb-4 pt-5 text-center transition-colors hover:border-plum">
       <Patch src={badge.art_path} name={badge.name} size={150} className="w-[8.5rem] max-w-full transition-transform duration-200 group-hover:-rotate-3" />
       <h3 className="text-[1.15rem] group-hover:text-plum">{badge.name}</h3>
-      <p className="text-[.97rem] text-soft">{cap(badge.difficulty)}, {badge.hours_min != null ? `${+badge.hours_min} hr+` : 'any pace'}</p>
+      <p className="text-[.97rem] text-soft">{badge.is_challenge ? badge.description : <>{cap(badge.difficulty)}, {badge.hours_min != null ? `${+badge.hours_min} hr+` : 'any pace'}</>}</p>
       {state && <span className={`pill ${state === 'earned' ? 'bg-sage text-forest-dark' : 'bg-lavender text-plum-dark'}`}>{state === 'earned' ? <><Check size={14} aria-hidden /> Earned</> : 'In progress'}</span>}
     </Link>
   );

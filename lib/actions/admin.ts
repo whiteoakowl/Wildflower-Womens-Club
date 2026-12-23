@@ -28,12 +28,14 @@ export const saveRecord = action(async (f) => {
   }
   if ('slug' in row) { row.slug = slugify(row.slug || row.name || [row.city, row.state_code].join(' ')); if (!row.slug) throw new UserError('Add a web address using letters or numbers.'); }
   if (r.table === 'badge_quiz_questions') { row.correct_index -= 1; if (row.correct_index < 0 || row.correct_index >= row.options.length) throw new UserError('The correct answer needs to match one of the lines.'); }
+  if (r.where) Object.assign(row, r.where);
+  if ('goal_count' in row && (!Number.isInteger(row.goal_count) || row.goal_count < 1)) throw new UserError('How many needs to be a whole number, 1 or more.');
   const stock = row.stock, track = row.track; if (r.table === 'product_variants') { delete row.stock; delete row.track; }
   if (r.table === 'membership_plans' && row.is_active && row.billing_interval !== 'free') { const cur = id ? (await s.from('membership_plans').select('stripe_price_id, billing_interval').eq('id', id).single()).data : null; if (cur?.billing_interval !== 'free' && !cur?.stripe_price_id) throw new UserError('Set a price for this plan before opening it.'); }
   if (r.table === 'products' && row.status === 'active') { const { count } = id ? await s.from('product_variants').select('id', { count: 'exact', head: true }).eq('product_id', id).eq('is_active', true).not('price_cents', 'is', null) : { count: 0 }; if (!count) throw new UserError('Add a variant with a price before making this product active. Save it as a draft first.'); }
   if (r.parent) row[r.parent.fk] = uuid(f, 'parent');
   let saved: any;
-  if (id) { saved = (must(await s.from(r.table).update(row).eq(pk, id).select(pk)) as any[])[0]; if (!saved) throw new UserError('That record could not be changed.'); } else { if (r.create === false) throw new UserError('These are fixed.'); saved = must(await s.from(r.table).insert(row).select(pk).single()); }
+  if (id) { saved = (must(await s.from(r.table).update(row).eq(pk, id).match(r.where ?? {}).select(pk)) as any[])[0]; if (!saved) throw new UserError('That record could not be changed.'); } else { if (r.create === false) throw new UserError('These are fixed.'); saved = must(await s.from(r.table).insert(row).select(pk).single()); }
   if (r.table === 'product_variants') must(await s.from('inventory').update({ quantity: Math.max(0, Math.round(stock ?? 0)), track_quantity: track }).eq('variant_id', saved[pk]));
   refresh(); redirect(r.parent ? `/admin/${r.parent.slug}/${row[r.parent.fk]}?saved=1#${r.slug}` : `/admin/${r.slug}/${encodeURIComponent(saved[pk])}?saved=1`);
 });

@@ -4,13 +4,14 @@ import { requireViewer } from '@/lib/auth';
 import { Field, PageHeader, Select, Status, Tabs, Text } from '@/components/ui';
 import { ActionForm, Submit } from '@/components/ui/forms';
 import { Uploader } from '@/components/uploader';
+import { CHALLENGE_CATEGORY } from '@/lib/challenges';
 import { date } from '@/lib/format';
 import { proposeBadge, requestBadge } from '@/lib/actions/member';
 export const metadata = { title: 'Suggest a badge' };
 const LEVEL: [string, string][] = [['beginner', 'Beginner'], ['intermediate', 'Intermediate'], ['advanced', 'Advanced']];
 export default async function Suggest({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
   const v = await requireViewer('/suggest'), q = await searchParams, s = await db(), full = q.form === 'proposal';
-  const [{ data: cats }, { data: reqs }, { data: props }] = await Promise.all([s.from('categories').select('id, name').order('position'), s.from('badge_requests').select('*, badge:badges(slug, status)').eq('user_id', v.id).order('created_at', { ascending: false }), s.from('custom_badge_proposals').select('*, badge:badges(slug, status)').eq('user_id', v.id).order('created_at', { ascending: false })]);
+  const [{ data: cats }, { data: reqs }, { data: props }] = await Promise.all([s.from('categories').select('id, name').neq('id', CHALLENGE_CATEGORY).order('position'), s.from('badge_requests').select('*, badge:badges(slug, status)').eq('user_id', v.id).order('created_at', { ascending: false }), s.from('custom_badge_proposals').select('*, badge:badges(slug, status)').eq('user_id', v.id).order('created_at', { ascending: false })]);
   const e: any = (full ? props : reqs)?.find((x) => x.id === q.edit && ['pending', 'needs_revision'].includes(x.status)), mine = [...(reqs ?? []).map((x) => ({ ...x, kind: 'request', label: x.name })), ...(props ?? []).map((x) => ({ ...x, kind: 'proposal', label: x.title }))].sort((a, b) => (a.created_at < b.created_at ? 1 : -1));
   const ta = (name: string, label: string, hint?: string, required?: boolean, value?: any) => <Field label={label} hint={hint}><textarea name={name} className="input" defaultValue={value ?? (Array.isArray(e?.[name]) ? e[name].join('\n') : e?.[name] ?? '')} required={required} maxLength={name === 'guide_content' ? 20000 : 4000} /></Field>;
   const pick = <div className="grid gap-5 sm:grid-cols-2"><Field label="Category"><Select name="category_id" value={e?.category_id} placeholder="Not sure" options={(cats ?? []).map((c) => [c.id, c.name])} /></Field><Field label="Difficulty"><Select name="difficulty" value={e?.difficulty} placeholder="Not sure" options={LEVEL} /></Field></div>;

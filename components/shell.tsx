@@ -54,7 +54,7 @@ export async function Header() {
 /** Every member page in sections, behind one button, like the admin portal's menu. */
 export function MemberMenu({ staff }: { staff: boolean }) {
   const groups: Group[] = [
-    ['My Wildflower pages', [['/dashboard', 'Dashboard'], ['/my-adventures', 'Adventures Planning'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/certificates', 'Certificates'], ['/downloads', 'Downloads']]], COLS[1],
+    ['My Wildflower pages', [['/dashboard', 'Dashboard'], ['/my-adventures', 'Adventure Planning'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/certificates', 'Certificates'], ['/downloads', 'Downloads']]], COLS[1],
     [COLS[2][0], [...COLS[2][1], ['/suggest', 'Suggest a badge'], ['/events/organize', 'Host a meetup']]],
     ['Account', [['/account', 'Account and privacy'], ['/account/membership', 'My membership'], ['/account/orders', 'Orders'], ['/cart', 'Cart'], ['/notifications', 'Notifications'], ['/account/notifications', 'Notification settings'], ['/account/security', 'Sign-in and security'], ['/account/dashboard', 'Customize dashboard']]],
     COLS[0], COLS[3], ...(staff ? [['Admin', [['/admin', 'Admin portal']]] as Group] : [])];

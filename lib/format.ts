@@ -11,6 +11,8 @@ export const plural = (n: number, one: string, many = one + 's') => `${n.toLocal
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1).replace(/_/g, ' ');
 export const cost = (b: { cost_min_cents?: number | null; cost_max_cents?: number | null }) => (b.cost_max_cents == null ? 'Varies' : b.cost_max_cents === 0 ? 'Free' : !b.cost_min_cents ? `Free to ${money(b.cost_max_cents)}` : `${money(b.cost_min_cents)} to ${money(b.cost_max_cents)}`);
 export const hours = (b: { hours_min?: number | null; hours_max?: number | null }) => (b.hours_min == null ? 'Varies' : b.hours_min === b.hours_max || !b.hours_max ? `${+b.hours_min} hours` : `${+b.hours_min} to ${+b.hours_max} hours`);
+/** Drops a leading "The", for sentences such as "You earned the Collector badge". */
+export const bare = (name: string) => name.replace(/^The /, '');
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
 export const VERIFY: Record<string, string> = { self: 'You confirm it yourself', evidence: 'Photo or document', review: 'Reviewed by our team', quiz: 'Short quiz', instructor: 'Instructor confirmed' };
 export const EVENT_KINDS: Record<string, string> = { crafting: 'Crafting meetup', gardening: 'Gardening meetup', nature_walk: 'Nature walk', book_club: 'Book club', museum: 'Museum visit', historical_tour: 'Historical tour', outdoor: 'Outdoor adventure', service: 'Community service', seasonal: 'Seasonal celebration', workshop: 'Workshop', social: 'Social meetup' };

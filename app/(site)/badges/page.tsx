@@ -5,15 +5,16 @@ import { db } from '@/lib/supabase/server';
 import { getViewer } from '@/lib/auth';
 import { BadgeCard, BadgeGrid, Empty, PageHeader, Pager, Select } from '@/components/ui';
 import { AutoForm } from '@/components/auto-form';
+import { CHALLENGE_CATEGORY } from '@/lib/challenges';
 import { cap, plural } from '@/lib/format';
 export const metadata = { title: 'The Wilderwyn Badge Collection', description: 'Explore the Wilderwyn Badge Collection and discover your next adventure.' };
 const SIZE = 30;
 export default async function Library({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
   const p = await searchParams, supabase = await db(), viewer = await getViewer(), page = Math.max(1, +p.page || 1);
-  const [{ data: cats }, { data: facets }] = await Promise.all([supabase.from('categories').select('*').eq('is_active', true).order('position'), supabase.from('badges').select('interests, skills').eq('status', 'published')]);
+  const [{ data: cats }, { data: facets }] = await Promise.all([supabase.from('categories').select('*').eq('is_active', true).neq('id', CHALLENGE_CATEGORY).order('position'), supabase.from('badges').select('interests, skills').eq('status', 'published').eq('is_challenge', false)]);
   const uniq = (k: 'interests' | 'skills') => [...new Set((facets ?? []).flatMap((b) => b[k]))].sort().map((x) => [x, cap(x)] as [string, string]);
   const cat = cats?.find((c) => c.slug === p.category), recommended = p.sort === 'recommended' && viewer;
-  let q = supabase.from('badges').select('id, slug, name, art_path, difficulty, hours_min', { count: 'exact' }).eq('status', 'published');
+  let q = supabase.from('badges').select('id, slug, name, art_path, difficulty, hours_min', { count: 'exact' }).eq('status', 'published').eq('is_challenge', false);
   if (cat) q = q.or(`category_id.eq.${cat.id},also_in.cs.{${cat.id}}`);
   if (p.q) q = q.textSearch('search', p.q.slice(0, 80), { type: 'websearch', config: 'english' });
   if (p.difficulty) q = q.eq('difficulty', p.difficulty === 'advanced' || p.difficulty === 'intermediate' ? p.difficulty : 'beginner');
@@ -42,5 +43,5 @@ export default async function Library({ searchParams }: { searchParams: Promise<
     {cat?.safety_note && <p className="mb-6 rounded-[10px] bg-butter px-4 py-3">{cat.safety_note}</p>}
     {badges?.length ? <BadgeGrid>{badges.map((b) => <BadgeCard key={b.id} badge={b} state={E.has(b.id) ? 'earned' : A.has(b.id) ? 'active' : undefined} />)}</BadgeGrid> : <Empty title="No badges match all of that" art="/patches/mushroom-education.webp" action={<Link href="/badges" className="btn btn-primary">Clear filters</Link>}>Try removing a filter. If the badge you want does not exist, you can suggest it.</Empty>}
     <Pager page={page} total={count ?? 0} size={SIZE} href={href} />
-    <p className="mt-10 text-center">Have an idea for a badge? <Link className="link" href="/suggest">Suggest it</Link></p></div>;
+    <p className="mt-10 text-center">Have an idea for a badge? <Link className="link" href="/suggest">Suggest it</Link>. Ready for something bigger? <Link className="link" href="/challenges">See the Wildflower Challenges</Link></p></div>;
 }

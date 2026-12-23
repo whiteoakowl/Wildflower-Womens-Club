@@ -212,9 +212,5 @@ export const motifs = {
   'community-champion': m('award', wreath(T(36, 34, .64, 0, hands()) + heart(100, 88, .9))),
   'animal-care-advocate': m('award', wreath(E(100, 112, 19, 15, c.brown) + E(77, 94, 8, 11, c.brown) + E(92, 80, 8, 11, c.brown) + E(108, 80, 8, 11, c.brown) + E(123, 94, 8, 11, c.brown))),
   'herbal-traditions-collection': m('award', wreath(T(42, 38, .58, 0, jar(leaf(100, 146, 40, -90) + leaf(100, 140, 28, -40) + leaf(100, 140, 28, 220))) + lavender(100, 78, 24))),
-  // Awards: seasons
-  'spring-awakening': m('award', ground(148) + stem(100, 156, 100, 92) + stem(68, 156, 64, 106) + stem(132, 156, 136, 106) + leaf(100, 140, 36, -60) + leaf(100, 140, 36, 240) + tulip(100, 80, 1.9, c.rose) + tulip(64, 98, 1.4, c.sun) + tulip(136, 98, 1.4, c.violet), { bg: '#dcebd2' }),
-  'summer-adventures': m('award', sun(100, 82, 28) + waves(124, c.teal) + P('M84 118H122L114 132H92Z', c.brown) + P('M102 78V116H128Z', c.white) + P('M98 84V116H80Z', c.red), { bg: '#cfe5ec' }),
-  'autumn-traditions': m('award', E(76, 118, 20, 30, '#d9752b') + E(124, 118, 20, 30, '#d9752b') + E(100, 118, 22, 34, '#e58a3a') + P('M96 86C94 72 100 66 110 64L112 70C104 74 106 80 106 86Z', c.forest) + leaf(116, 84, 30, -20) + leaf(56, 76, 32, -130, c.red) + leaf(60, 72, 28, -80, c.amber) + leaf(146, 78, 28, -70, c.rust) + leaf(66, 162, 26, 10, c.amber) + leaf(134, 160, 26, 170, c.red), { bg: '#f2ddb4' }),
-  'winter-wonders': m('award', rep(6, (i) => Rot(i * 60, 100, 98, L('M100 98V44M100 60L88 50M100 60L112 50M100 74L90 66M100 74L110 66', c.white, 5))) + C(100, 98, 8, c.gold) + leaf(66, 158, 28, -10) + leaf(134, 158, 28, 190) + C(94, 156, 6, c.red) + C(106, 156, 6, c.red) + C(100, 148, 6, c.red), { bg: '#4a6b8f' }),
+  // The seasonal and badge challenge patches are the club's own pictures: see import.mjs.
 };

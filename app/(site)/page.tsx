@@ -12,7 +12,7 @@ export default async function Home() {
   const supabase = await db(), today = new Date().toISOString().slice(0, 10);
   const [settings, viewer, badges, plans, events, challenge, earned, shop, news, pins] = await Promise.all([
     getSettings(), getViewer(),
-    supabase.from('badges').select('id, slug, name, art_path, difficulty, hours_min').eq('status', 'published').eq('is_featured', true).order('name').limit(10),
+    supabase.from('badges').select('id, slug, name, art_path, difficulty, hours_min').eq('status', 'published').eq('is_challenge', false).eq('is_featured', true).order('name').limit(10),
     supabase.from('membership_plans').select('*').eq('is_active', true).order('position'),
     supabase.from('events').select('*').eq('status', 'published').gte('starts_at', new Date().toISOString()).order('starts_at').limit(3),
     supabase.from('seasonal_challenges').select('*, tasks:challenge_tasks(id, title, position)').eq('status', 'published').lte('starts_on', today).gte('ends_on', today).limit(1),

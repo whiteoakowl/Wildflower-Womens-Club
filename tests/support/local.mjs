@@ -29,8 +29,8 @@ export async function refused(q) { const r = await q; return Boolean(r.error) ||
 const madeBadges = [];
 export const badge = async (verification, extra = {}) => { const b = await ok(service.from('badges').insert({ slug: `t-${randomUUID().slice(0, 8)}`, name: `Test ${randomUUID().slice(0, 6)}`, category_id: undefined, description: 'For tests', verification, status: 'published', ...extra }).select('*').single()); madeBadges.push(b.id); return b; };
 export async function newBadge(verification, extra = {}) {
-  const c = await ok(service.from('categories').select('id').limit(1).single()), b = await badge(verification, { category_id: c.id, ...extra });
-  const r = await ok(service.from('badge_requirements').insert([{ badge_id: b.id, position: 1, title: 'First step' }, { badge_id: b.id, position: 2, title: 'Second step' }]).select('id')); return { ...b, reqs: r.map((x) => x.id) };
+  const c = await ok(service.from('categories').select('id').neq('slug', 'wildflower-challenges').limit(1).single()), b = await badge(verification, { category_id: c.id, ...extra });
+  const r = await ok(service.from('badge_requirements').insert([{ badge_id: b.id, position: 1, title: 'First step', is_optional: !!extra.is_challenge }, { badge_id: b.id, position: 2, title: 'Second step', is_optional: !!extra.is_challenge }]).select('id')); return { ...b, reqs: r.map((x) => x.id) };
 }
 export async function doSteps(m, b) { const pid = await ok(m.db.rpc('start_badge', { p_badge: b.id })); await ok(m.db.from('badge_requirement_completions').insert(b.reqs.map((r) => ({ progress_id: pid, requirement_id: r, user_id: m.id })))); return pid; }
 export async function cleanup() { for (const id of made.splice(0)) await service.auth.admin.deleteUser(id); const mine = madeBadges.splice(0); /* only this file's: others run at the same time */ await service.from('forums').delete().in('badge_id', mine); await service.from('badges').delete().in('id', mine); }
