@@ -44,7 +44,7 @@ insert into public.product_variants(product_id, sku, name, size, position) selec
 -- Records what has run, so "supabase db push" can carry on from here later.
 create schema if not exists supabase_migrations;
 create table if not exists supabase_migrations.schema_migrations (version text not null primary key, statements text[], name text);
-insert into supabase_migrations.schema_migrations(version, name) values ('20261222000100', 'schema'), ('20261222000200', 'functions'), ('20261222000300', 'security'), ('20261223000100', 'wilderwyn'), ('20261224000100', 'badge_challenges') on conflict do nothing;
+insert into supabase_migrations.schema_migrations(version, name) values ('20261222000100', 'schema'), ('20261222000200', 'functions'), ('20261222000300', 'security'), ('20261223000100', 'wilderwyn'), ('20261224000100', 'badge_challenges'), ('20261224000200', 'adventure_passport') on conflict do nothing;
 -- Accounts created before the tables existed still need a profile, preferences, and a journal.
 insert into public.profiles(id, display_name) select id, 'Wilderwyn Wildflower' from auth.users on conflict do nothing;
 insert into public.user_preferences(user_id) select id from auth.users on conflict do nothing;

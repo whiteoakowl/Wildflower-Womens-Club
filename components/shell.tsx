@@ -26,13 +26,13 @@ const item = 'rounded-lg px-3 py-2 font-medium hover:bg-linen block w-full text-
 export async function Header() {
   const [viewer, cart] = await Promise.all([getViewer(), readCart()]);
   const count = cart.reduce((n, l) => n + l.q, 0);
-  const links: [string, string][] = viewer ? [['/dashboard', 'Dashboard'], ['/badges', 'Badges'], ['/collection', 'My collection'], ['/community', 'Community'], ['/events', 'Events'], ['/shop', 'Shop']] : [['/about', 'About'], ['/how-it-works', 'How it works'], ['/badges', 'Badges'], ['/events', 'Events'], ['/shop', 'Shop'], ['/membership', 'Membership']];
+  const links: [string, string][] = viewer ? [['/dashboard', 'Dashboard'], ['/badges', 'Badges'], ['/collection', 'My collection'], ['/passport', 'Adventure Passport'], ['/community', 'Community'], ['/events', 'Events'], ['/shop', 'Shop']] : [['/about', 'About'], ['/how-it-works', 'How it works'], ['/badges', 'Badges'], ['/events', 'Events'], ['/shop', 'Shop'], ['/membership', 'Membership']];
   return (
     <header className="site sticky top-0 z-30 border-b border-line bg-cream">
       <a href="#main" className="btn btn-primary absolute left-2 top-2 -translate-y-20 focus:translate-y-0">Skip to content</a>
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-4">
         <Brand small />
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">{links.map(([h, l]) => <NavLink key={h} href={h} className="border-b-[3px] px-3 py-2 font-bold hover:text-plum">{l}</NavLink>)}</nav>
+        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">{links.map(([h, l]) => <NavLink key={h} href={h} className="whitespace-nowrap border-b-[3px] px-2 py-2 font-bold hover:text-plum lg:max-xl:text-[.97rem] xl:px-3">{l}</NavLink>)}</nav>
         <div className="flex items-center gap-1">
           <Link href="/cart" className="relative grid h-11 w-11 place-items-center rounded-lg hover:bg-linen" aria-label={`Cart, ${count} items`}><ShoppingBag size={22} aria-hidden />{count > 0 && <span className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-plum px-1 text-[.8rem] font-bold text-white">{count}</span>}</Link>
           {viewer ? <>
@@ -54,7 +54,7 @@ export async function Header() {
 /** Every member page in sections, behind one button, like the admin portal's menu. */
 export function MemberMenu({ staff }: { staff: boolean }) {
   const groups: Group[] = [
-    ['My Wildflower pages', [['/dashboard', 'Dashboard'], ['/my-adventures', 'Adventure Planning'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/certificates', 'Certificates'], ['/downloads', 'Downloads']]], COLS[1],
+    ['My Wildflower pages', [['/dashboard', 'Dashboard'], ['/my-adventures', 'Adventure Planning'], ['/collection', 'My collection'], ['/passport', 'Adventure Passport'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/certificates', 'Certificates'], ['/downloads', 'Downloads']]], COLS[1],
     [COLS[2][0], [...COLS[2][1], ['/suggest', 'Suggest a badge'], ['/events/organize', 'Host a meetup']]],
     ['Account', [['/account', 'Account and privacy'], ['/account/membership', 'My membership'], ['/account/orders', 'Orders'], ['/cart', 'Cart'], ['/notifications', 'Notifications'], ['/account/notifications', 'Notification settings'], ['/account/security', 'Sign-in and security'], ['/account/dashboard', 'Customize dashboard']]],
     COLS[0], COLS[3], ...(staff ? [['Admin', [['/admin', 'Admin portal']]] as Group] : [])];

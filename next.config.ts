@@ -14,12 +14,12 @@ const config: NextConfig = {
   outputFileTracingIncludes: { '/api/pdf/**': ['./node_modules/@fontsource/*/files/*.woff'] },
   images: { unoptimized: true },
   // Keeps the deployed function small: no image optimizer, and web artwork is served by the CDN. PDFs only need the print files.
-  outputFileTracingExcludes: { 'next-server': ['./node_modules/@img/**', './node_modules/sharp/**'], '/**': ['./node_modules/@img/**', './node_modules/sharp/**', './public/patches/*.webp', './public/art/**/*.webp'] },
+  outputFileTracingExcludes: { 'next-server': ['./node_modules/@img/**', './node_modules/sharp/**'], '/**': ['./node_modules/@img/**', './node_modules/sharp/**', './public/patches/*.webp', './public/patches/passport/*.webp', './public/art/**/*.webp'] },
   async headers() {
     return [
       { source: '/(.*)', headers: [{ key: 'Content-Security-Policy', value: csp }, { key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }, { key: 'X-Frame-Options', value: 'DENY' }, { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' }, { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' }] },
       { source: '/sw.js', headers: [{ key: 'Cache-Control', value: 'no-cache' }] },
-      { source: '/(patches|art)/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' }] },
+      { source: '/(patches|art|stamps)/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' }] },
     ];
   },
 };

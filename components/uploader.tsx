@@ -5,14 +5,14 @@ import { browserDb } from '@/lib/supabase/client';
 type Item = { path: string; name: string; type: string; preview?: string };
 
 /** Re-encodes photos in the browser. This shrinks them and removes embedded location data. */
-async function clean(file: File): Promise<{ blob: Blob; type: string; ext: string }> {
+async function clean(file: File, pixels = 2000): Promise<{ blob: Blob; type: string; ext: string }> {
   if (file.type === 'application/pdf') return { blob: file, type: file.type, ext: 'pdf' };
   const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' }).catch(() => { throw new Error('We could not read that image. Please use a JPG or PNG.'); });
-  const k = Math.min(1, 2000 / Math.max(bmp.width, bmp.height)), c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+  const k = Math.min(1, pixels / Math.max(bmp.width, bmp.height)), c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
   const g = c.getContext('2d')!; g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
   return { blob: await new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('We could not process that image.'))), 'image/jpeg', 0.88)), type: 'image/jpeg', ext: 'jpg' };
 }
-export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, pdf, meta, initial = [], raw }: { bucket: string; folder: string; name: string; label?: string; max?: number; pdf?: boolean; meta?: boolean; initial?: Item[]; raw?: boolean }) {
+export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, pdf, meta, initial = [], raw, pixels }: { bucket: string; folder: string; name: string; label?: string; max?: number; pdf?: boolean; meta?: boolean; initial?: Item[]; raw?: boolean; pixels?: number }) {
   const [items, setItems] = useState<Item[]>(initial), [busy, setBusy] = useState(false), [error, setError] = useState(''), input = useRef<HTMLInputElement>(null);
   async function add(list: FileList | null) {
     if (!list?.length) return; setBusy(true); setError('');
@@ -20,7 +20,7 @@ export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, 
     try {
       for (const file of Array.from(list)) {
         if (next.length >= max) { setError(`You can add up to ${max}.`); break; }
-        const keep = raw && file.type !== 'application/pdf'; const f = keep ? { blob: file as Blob, type: file.type, ext: file.name.split('.').pop()!.toLowerCase() } : await clean(file);
+        const keep = raw && file.type !== 'application/pdf'; const f = keep ? { blob: file as Blob, type: file.type, ext: file.name.split('.').pop()!.toLowerCase() } : await clean(file, pixels);
         if (f.blob.size > (bucket === 'documents' ? 50 : 10) * 1048576) throw new Error('That file is too large.');
         const path = `${folder}/${crypto.randomUUID()}.${f.ext}`;
         const { error: e } = await browserDb().storage.from(bucket).upload(path, f.blob, { contentType: f.type }); if (e) throw new Error(/row-level|Unauthorized/i.test(e.message) ? 'You do not have permission to upload here.' : 'That upload did not go through. Please try again.');

@@ -9,11 +9,13 @@ import { signMany } from '@/lib/storage';
 import { serviceDb } from '@/lib/supabase/admin';
 import { db } from '@/lib/supabase/server';
 import { bookPdf, certificatePdf, challengePdf, guidePdf, journalPdf, recordPdf, sheetPdf } from '@/lib/pdf/documents';
+import { loadPassport, photoLinks, PRIORITY } from '@/lib/passport';
+import { passportPdf, type Part, type Size } from '@/lib/pdf/passport';
 export const runtime = 'nodejs'; export const dynamic = 'force-dynamic'; export const maxDuration = 26;
 
 /** Reads artwork bundled with the site, uploaded artwork, or a signed link this app made. Never an outside address. */
 async function load(src: string): Promise<Uint8Array | null> {
-  if (/^\/(patches|art)\/[\w/-]+\.(jpg|png)$/.test(src)) { const local = await readFile(path.join(process.cwd(), 'public', src)).catch(() => null); if (local) return local; const r = await fetch(SITE_URL + src); return r.ok ? new Uint8Array(await r.arrayBuffer()) : null; }
+  if (/^\/(patches|art|stamps)\/[\w/-]+\.(jpg|png)$/.test(src)) { const local = await readFile(path.join(process.cwd(), 'public', src)).catch(() => null); if (local) return local; const r = await fetch(SITE_URL + src); return r.ok ? new Uint8Array(await r.arrayBuffer()) : null; }
   if (src.startsWith('guide-images:')) { const { data } = await serviceDb().storage.from('guide-images').download(src.slice(13)); return data ? new Uint8Array(await data.arrayBuffer()) : null; }
   if (src.startsWith('https://') || src.startsWith('http://')) { if (!src.startsWith(SUPABASE_URL + '/storage/v1/object/')) return null; const r = await fetch(src); return r.ok ? new Uint8Array(await r.arrayBuffer()) : null; }
   if (src.startsWith('/')) return null; const { data } = await serviceDb().storage.from('badge-artwork').download(src); return data ? new Uint8Array(await data.arrayBuffer()) : null;
@@ -36,5 +38,12 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ doc:
   if (kind === 'record') { const [{ data: b }, { data: a }, { data: c }] = await Promise.all([s.from('earned_badges').select('*').eq('user_id', v.id).order('earned_at'), s.from('earned_awards').select('*').eq('user_id', v.id).eq('status', 'issued').order('earned_at'), s.from('certificates').select('earned_badge_id, earned_award_id, certificate_number').eq('user_id', v.id)]); return send(await recordPdf(load, me, v.profile.created_at, (b ?? []).map((x) => ({ ...x, number: c?.find((y) => y.earned_badge_id === x.id)?.certificate_number })), (a ?? []).map((x) => ({ ...x, number: c?.find((y) => y.earned_award_id === x.id)?.certificate_number }))), 'achievement record'); }
   if (kind === 'sheet') { const [{ data: cats }, { data: bs }, { data: e }] = await Promise.all([s.from('categories').select('id, name').order('position'), s.from('badges').select('id, name, category_id, art_path, print_art_path').eq('status', 'published').order('name'), s.from('earned_badges').select('badge_id').eq('user_id', v.id)]); return send(await sheetPdf(load, me, (cats ?? []).map((c) => ({ name: c.name, badges: (bs ?? []).filter((b) => b.category_id === c.id) })), new Set((e ?? []).map((x) => x.badge_id))), 'collection sheet'); }
   if (kind === 'challenge' && id) { const { data: c } = await s.from('seasonal_challenges').select('*, tasks:challenge_tasks(*, badge:badges(name))').eq('id', id).maybeSingle(); if (!c) return no(404, 'Not found'); c.tasks.sort((a: any, b: any) => a.position - b.position); return send(await challengePdf(load, c), `${c.name} booklet`); }
+  if (kind === 'passport') {
+    const part = (q.get('part') ?? 'full') as Part, size = (['half', 'fold'].includes(q.get('size') ?? '') ? q.get('size') : 'letter') as Size, p = await loadPassport(v.id); if (!p.ready) return no(404, 'The Adventure Passport is not open yet.');
+    const category = p.categories.find((c) => c.id === id), memory = p.completions.find((c) => c.id === id), experience = id ? p.experience.get(id) ?? (v.isAdmin && part === 'experience' ? (await s.from('adventure_experiences').select('*').eq('id', id).maybeSingle()).data : null) : null;
+    if (!['full', 'category', 'experience', 'stamps', 'journal', 'memory', 'wishlist', 'summary'].includes(part) || (part === 'category' && !category) || (part === 'memory' && !memory) || (part === 'experience' && !experience)) return no(404, 'Not found');
+    const photos = part === 'memory' ? [memory!] : part === 'category' ? p.completions.filter((c) => p.experience.get(c.experience_id)!.category_id === id) : ['full', 'journal'].includes(part) ? p.completions : [];
+    return send(await passportPdf(load, p, part, { size, ink: q.has('ink'), name: v.profile.display_name, category, memory, experience: experience ?? undefined, urls: await photoLinks(photos), priority: PRIORITY }), `adventure passport ${part === 'full' ? '' : category?.slug ?? experience?.slug ?? part}`);
+  }
   return no(404, 'Not found');
 }

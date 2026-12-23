@@ -14,7 +14,9 @@
     "seed:build": "node scripts/build-seed.mjs && node scripts/build-paste.mjs",
     "test": "node --test tests/unit/*.test.mjs",
     "test:db": "node --test tests/db/*.test.mjs",
-    "test:e2e": "node tests/e2e/run.mjs"
+    "test:e2e": "node tests/e2e/run.mjs",
+    "passport:build": "node scripts/build-passport.mjs",
+    "art:passport": "node scripts/art/render-passport.mjs"
   },
   "dependencies": {
     "@fontsource/alegreya": "^5.3.1",

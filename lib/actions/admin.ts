@@ -24,9 +24,10 @@ export const saveRecord = action(async (f) => {
     }
     if (x.required && (v === null || (Array.isArray(v) && !v.length))) throw new UserError(`${x.label} is required.`);
     if (v === null && ['position', 'quiz_pass_percent', 'description', 'mission', 'instructions', 'final_accomplishment'].includes(k)) { if (['position'].includes(k)) v = 0; else if (k === 'quiz_pass_percent') v = 80; else if (['badges', 'awards', 'seasonal_challenges', 'products'].includes(r.table)) v = ''; }
+    if (v === null && ['intro', 'why', 'alternative', 'description'].includes(k) && ['adventure_experiences', 'adventure_categories'].includes(r.table)) v = '';
     row[k] = v;
   }
-  if ('slug' in row) { row.slug = slugify(row.slug || row.name || [row.city, row.state_code].join(' ')); if (!row.slug) throw new UserError('Add a web address using letters or numbers.'); }
+  if ('slug' in row) { row.slug = slugify(row.slug || row.name || row.title || [row.city, row.state_code].join(' ')); if (!row.slug) throw new UserError('Add a web address using letters or numbers.'); }
   if (r.table === 'badge_quiz_questions') { row.correct_index -= 1; if (row.correct_index < 0 || row.correct_index >= row.options.length) throw new UserError('The correct answer needs to match one of the lines.'); }
   if (r.where) Object.assign(row, r.where);
   if ('goal_count' in row && (!Number.isInteger(row.goal_count) || row.goal_count < 1)) throw new UserError('How many needs to be a whole number, 1 or more.');

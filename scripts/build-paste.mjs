@@ -27,3 +27,8 @@ const [, block] = seed.match(/^(-- Badge challenges: start$.*?^-- Badge challeng
 const quiet = (sql) => sql.split('\n').filter((l) => !l.startsWith('--')).map((l) => l.replace(/ -- .*$/, '')).join('\n');
 const extra = ['-- Adds the badge challenges. Safe to run more than once.', 'begin;', quiet(read('migrations/' + file)), quiet(block), 'create schema if not exists supabase_migrations;', 'create table if not exists supabase_migrations.schema_migrations (version text not null primary key, statements text[], name text);', `insert into supabase_migrations.schema_migrations(version, name) values ('${v}', '${n}') on conflict do nothing;`, 'commit;', "notify pgrst, 'reload schema';", 'select count(*) as challenges from public.badges where is_challenge;', ''].join('\n').replace(/\n{2,}/g, '\n');
 writeFileSync(new URL('add-challenges.sql', out), extra); console.log('add-challenges.sql', Buffer.byteLength(extra));
+
+// And one for the Adventure Passport tables. The 135 experiences are added from the admin portal, so this stays short enough to paste on a phone.
+{ const f = migrations.find((x) => x.endsWith('_adventure_passport.sql')), [, a, b] = f.match(/^(\d+)_(.*)\.sql$/), body = quiet(read('migrations/' + f)).trim().split('\n'), last = body.pop();
+  const sql = ['begin;', ...body, 'create schema if not exists supabase_migrations;', 'create table if not exists supabase_migrations.schema_migrations (version text not null primary key, statements text[], name text);', `insert into supabase_migrations.schema_migrations(version, name) values ('${a}', '${b}') on conflict do nothing;`, 'commit;', last, ''].join('\n').replace(/\n{2,}/g, '\n');
+  writeFileSync(new URL('add-passport.sql', out), sql); console.log('add-passport.sql', Buffer.byteLength(sql)); }

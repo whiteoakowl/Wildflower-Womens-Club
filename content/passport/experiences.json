@@ -31,7 +31,17 @@
      "Record one meal, one place, and one surprise"
     ],
     "alternative": "Plan a getaway at home. Pack a bag, sleep in another room or the garden, put your phone away, and explore your own area like a visitor.",
-    "number": 1
+    "number": 1,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-weekend-getaway.webp",
+    "stamp_path": "/stamps/take-a-weekend-getaway.png",
+    "patch_path": "/patches/passport/take-a-weekend-getaway.webp",
+    "patch_print_path": "/patches/print/passport/take-a-weekend-getaway.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a New State",
@@ -59,7 +69,17 @@
      "Learn three facts you did not know before"
     ],
     "alternative": "Choose a state you cannot reach yet. Read a book set there, cook one of its dishes, and take a virtual tour of a museum or park.",
-    "number": 2
+    "number": 2,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-new-state.webp",
+    "stamp_path": "/stamps/visit-a-new-state.png",
+    "patch_path": "/patches/passport/visit-a-new-state.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-new-state.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Road Trip",
@@ -87,7 +107,17 @@
      "Mark your route and your favorite stop"
     ],
     "alternative": "Take a two-hour road trip. Pick a compass direction, follow back roads, and stop three times.",
-    "number": 3
+    "number": 3,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-road-trip.webp",
+    "stamp_path": "/stamps/take-a-road-trip.png",
+    "patch_path": "/patches/passport/take-a-road-trip.webp",
+    "patch_print_path": "/patches/print/passport/take-a-road-trip.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Small Town",
@@ -115,7 +145,17 @@
      "Record something the town is proud of"
     ],
     "alternative": "Explore the small town, village, or neighborhood nearest to you as if you were writing its travel guide.",
-    "number": 4
+    "number": 4,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-small-town.webp",
+    "stamp_path": "/stamps/visit-a-small-town.png",
+    "patch_path": "/patches/passport/visit-a-small-town.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-small-town.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Explore a Mountain Town",
@@ -144,7 +184,17 @@
     ],
     "alternative": "No mountains nearby? Find the highest public spot in your county, enjoy the view, and learn how the land was formed.",
     "safety_note": "Mountain weather changes fast. Bring layers and water, and rest while you adjust to the altitude.",
-    "number": 5
+    "number": 5,
+    "is_repeatable": true,
+    "art_path": "/art/passport/explore-a-mountain-town.webp",
+    "stamp_path": "/stamps/explore-a-mountain-town.png",
+    "patch_path": "/patches/passport/explore-a-mountain-town.webp",
+    "patch_print_path": "/patches/print/passport/explore-a-mountain-town.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Coastal Village",
@@ -173,7 +223,17 @@
      "Record what you saw, heard, and smelled"
     ],
     "alternative": "Visit a river landing or lake marina, or explore a coastal village through a novel, film, and a map.",
-    "number": 6
+    "number": 6,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-coastal-village.webp",
+    "stamp_path": "/stamps/visit-a-coastal-village.png",
+    "patch_path": "/patches/passport/visit-a-coastal-village.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-coastal-village.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Scenic Train Ride",
@@ -201,7 +261,17 @@
      "Record the best thing you saw from the window"
     ],
     "alternative": "Ride a city train or trolley to the end of its line, or visit a railway museum and sit in a carriage.",
-    "number": 7
+    "number": 7,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-scenic-train-ride.webp",
+    "stamp_path": "/stamps/take-a-scenic-train-ride.png",
+    "patch_path": "/patches/passport/take-a-scenic-train-ride.webp",
+    "patch_print_path": "/patches/print/passport/take-a-scenic-train-ride.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Ferry Ride",
@@ -230,7 +300,17 @@
      "Note the name of the boat and what you saw from the water"
     ],
     "alternative": "If there is no ferry near you, watch the boats at a river or lake and learn who once carried people across it.",
-    "number": 8
+    "number": 8,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-ferry-ride.webp",
+    "stamp_path": "/stamps/take-a-ferry-ride.png",
+    "patch_path": "/patches/passport/take-a-ferry-ride.webp",
+    "patch_print_path": "/patches/print/passport/take-a-ferry-ride.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a National Landmark",
@@ -258,7 +338,17 @@
      "Record one part of its story you had not heard"
     ],
     "alternative": "Look up the National Register of Historic Places for your county. There is very likely a listed building near you.",
-    "number": 9
+    "number": 9,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-national-landmark.webp",
+    "stamp_path": "/stamps/visit-a-national-landmark.png",
+    "patch_path": "/patches/passport/visit-a-national-landmark.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-national-landmark.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Explore a Historic District",
@@ -286,7 +376,17 @@
      "Learn who lived or worked there, including people often left out"
     ],
     "alternative": "Take an online walking tour, or map the oldest buildings within a mile of home.",
-    "number": 10
+    "number": 10,
+    "is_repeatable": true,
+    "art_path": "/art/passport/explore-a-historic-district.webp",
+    "stamp_path": "/stamps/explore-a-historic-district.png",
+    "patch_path": "/patches/passport/explore-a-historic-district.webp",
+    "patch_print_path": "/patches/print/passport/explore-a-historic-district.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Castle",
@@ -315,7 +415,17 @@
      "Draw or photograph your favorite detail"
     ],
     "alternative": "Take a virtual tour of a castle, then draw the floor plan of your own.",
-    "number": 11
+    "number": 11,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-castle.webp",
+    "stamp_path": "/stamps/visit-a-castle.png",
+    "patch_path": "/patches/passport/visit-a-castle.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-castle.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Famous Bridge",
@@ -345,7 +455,17 @@
      "Learn how it stands up and who made it"
     ],
     "alternative": "Visit the most notable bridge near home. Every covered, railroad, or footbridge is famous to someone.",
-    "number": 12
+    "number": 12,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-famous-bridge.webp",
+    "stamp_path": "/stamps/visit-a-famous-bridge.png",
+    "patch_path": "/patches/passport/visit-a-famous-bridge.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-famous-bridge.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Lighthouse Tour",
@@ -374,7 +494,17 @@
      "Record its height, year, and view"
     ],
     "alternative": "If climbing is not for you, many keeper's houses and museums are on ground level. You can also watch a lighthouse webcam and learn its signal.",
-    "number": 13
+    "number": 13,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-lighthouse-tour.webp",
+    "stamp_path": "/stamps/take-a-lighthouse-tour.png",
+    "patch_path": "/patches/passport/take-a-lighthouse-tour.webp",
+    "patch_print_path": "/patches/print/passport/take-a-lighthouse-tour.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a World Heritage Site",
@@ -405,7 +535,17 @@
      "Reflect on what should be protected for the next century"
     ],
     "alternative": "Explore a site online. UNESCO and many parks offer images and virtual walks. Then name one place near home you would nominate, and why.",
-    "number": 14
+    "number": 14,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-world-heritage-site.webp",
+    "stamp_path": "/stamps/visit-a-world-heritage-site.png",
+    "patch_path": "/patches/passport/visit-a-world-heritage-site.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-world-heritage-site.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Explore a New City",
@@ -434,7 +574,17 @@
      "Record one place you would send a friend to"
     ],
     "alternative": "Explore a part of your nearest city or town that you have never walked before.",
-    "number": 15
+    "number": 15,
+    "is_repeatable": true,
+    "art_path": "/art/passport/explore-a-new-city.webp",
+    "stamp_path": "/stamps/explore-a-new-city.png",
+    "patch_path": "/patches/passport/explore-a-new-city.webp",
+    "patch_print_path": "/patches/print/passport/explore-a-new-city.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Spontaneous Day Trip",
@@ -463,7 +613,17 @@
     ],
     "alternative": "Take a spontaneous walk with no route. Let a coin toss choose each turn.",
     "safety_note": "Tell someone where you are headed, and keep a charged phone and enough fuel or fare to get home.",
-    "number": 16
+    "number": 16,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-spontaneous-day-trip.webp",
+    "stamp_path": "/stamps/take-a-spontaneous-day-trip.png",
+    "patch_path": "/patches/passport/take-a-spontaneous-day-trip.webp",
+    "patch_print_path": "/patches/print/passport/take-a-spontaneous-day-trip.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Hidden Gem",
@@ -493,7 +653,17 @@
     ],
     "alternative": "This one is best done close to home. Many hidden gems are free.",
     "safety_note": "Some places are little known because they are fragile or private. Ask first and think twice before sharing an exact location.",
-    "number": 17
+    "number": 17,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-hidden-gem.webp",
+    "stamp_path": "/stamps/visit-a-hidden-gem.png",
+    "patch_path": "/patches/passport/visit-a-hidden-gem.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-hidden-gem.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Scenic Drive",
@@ -523,7 +693,17 @@
      "Mark the route and the best view"
     ],
     "alternative": "Cycle, take a bus, or ride with a friend on the prettiest road close to home.",
-    "number": 18
+    "number": 18,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-scenic-drive.webp",
+    "stamp_path": "/stamps/take-a-scenic-drive.png",
+    "patch_path": "/patches/passport/take-a-scenic-drive.webp",
+    "patch_print_path": "/patches/print/passport/take-a-scenic-drive.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Place You've Always Wanted to See",
@@ -551,7 +731,17 @@
      "Write about how it compared with the dream"
     ],
     "alternative": "If it is out of reach for now, make a full plan for it and visit something closely related, such as a garden in the same style.",
-    "number": 19
+    "number": 19,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-place-youve-always-wanted-to-see.webp",
+    "stamp_path": "/stamps/visit-a-place-youve-always-wanted-to-see.png",
+    "patch_path": "/patches/passport/visit-a-place-youve-always-wanted-to-see.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-place-youve-always-wanted-to-see.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Plan a Dream Vacation",
@@ -579,9 +769,21 @@
      "Write down one step you can take this month"
     ],
     "alternative": "This experience costs nothing. Library travel guides and online maps are all you need.",
-    "number": 20
+    "number": 20,
+    "is_repeatable": true,
+    "art_path": "/art/passport/plan-a-dream-vacation.webp",
+    "stamp_path": "/stamps/plan-a-dream-vacation.png",
+    "patch_path": "/patches/passport/plan-a-dream-vacation.webp",
+    "patch_print_path": "/patches/print/passport/plan-a-dream-vacation.jpg",
+    "thread_colors": [
+     "#cfe0e6",
+     "#2f5d3a",
+     "#d9a441"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-travel-and-exploration.webp",
+  "print_art_path": "/art/passport/category-travel-and-exploration.jpg"
  },
  {
   "slug": "seasonal-and-nature",
@@ -616,7 +818,17 @@
     ],
     "alternative": "An east-facing window works beautifully.",
     "safety_note": "Never look straight at the sun, and tell someone if you are going out alone in the dark.",
-    "number": 21
+    "number": 21,
+    "is_repeatable": true,
+    "art_path": "/art/passport/watch-a-sunrise.webp",
+    "stamp_path": "/stamps/watch-a-sunrise.png",
+    "patch_path": "/patches/passport/watch-a-sunrise.webp",
+    "patch_print_path": "/patches/print/passport/watch-a-sunrise.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Watch a Sunset",
@@ -645,7 +857,17 @@
     ],
     "alternative": "A west-facing window or doorstep is enough.",
     "safety_note": "Never look straight at the sun, even when it is low.",
-    "number": 22
+    "number": 22,
+    "is_repeatable": true,
+    "art_path": "/art/passport/watch-a-sunset.webp",
+    "stamp_path": "/stamps/watch-a-sunset.png",
+    "patch_path": "/patches/passport/watch-a-sunset.webp",
+    "patch_print_path": "/patches/print/passport/watch-a-sunset.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Experience a Meteor Shower",
@@ -673,7 +895,17 @@
      "Record how many meteors you saw, even if it was none"
     ],
     "alternative": "Cloudy or bright sky? Learn how meteor showers work and watch on another night from the darkest safe place nearby.",
-    "number": 23
+    "number": 23,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-a-meteor-shower.webp",
+    "stamp_path": "/stamps/experience-a-meteor-shower.png",
+    "patch_path": "/patches/passport/experience-a-meteor-shower.webp",
+    "patch_print_path": "/patches/print/passport/experience-a-meteor-shower.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "See the Northern Lights",
@@ -702,7 +934,17 @@
      "Record the place, time, and shapes"
     ],
     "alternative": "The lights cannot be ordered. Watch a live aurora camera on an active night, learn the science, and paint what you saw.",
-    "number": 24
+    "number": 24,
+    "is_repeatable": true,
+    "art_path": "/art/passport/see-the-northern-lights.webp",
+    "stamp_path": "/stamps/see-the-northern-lights.png",
+    "patch_path": "/patches/passport/see-the-northern-lights.webp",
+    "patch_print_path": "/patches/print/passport/see-the-northern-lights.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Visit a Sunflower Field",
@@ -731,7 +973,17 @@
     ],
     "alternative": "Grow a pot or row of sunflowers and follow one from seed to seedhead.",
     "safety_note": "Farms are workplaces. Stay on the paths and ask before picking.",
-    "number": 25
+    "number": 25,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-sunflower-field.webp",
+    "stamp_path": "/stamps/visit-a-sunflower-field.png",
+    "patch_path": "/patches/passport/visit-a-sunflower-field.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-sunflower-field.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Walk Through a Lavender Field",
@@ -761,7 +1013,17 @@
     ],
     "alternative": "Visit a garden with a lavender bed, or grow a plant in a sunny pot.",
     "safety_note": "Bees love lavender. Move gently, and take care if you are allergic to stings.",
-    "number": 26
+    "number": 26,
+    "is_repeatable": true,
+    "art_path": "/art/passport/walk-through-a-lavender-field.webp",
+    "stamp_path": "/stamps/walk-through-a-lavender-field.png",
+    "patch_path": "/patches/passport/walk-through-a-lavender-field.webp",
+    "patch_print_path": "/patches/print/passport/walk-through-a-lavender-field.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Go Apple Picking",
@@ -789,7 +1051,17 @@
      "Make or share something with them"
     ],
     "alternative": "Hold an apple tasting at home with four market varieties, and learn where each one came from.",
-    "number": 27
+    "number": 27,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-apple-picking.webp",
+    "stamp_path": "/stamps/go-apple-picking.png",
+    "patch_path": "/patches/passport/go-apple-picking.webp",
+    "patch_print_path": "/patches/print/passport/go-apple-picking.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Visit a Pumpkin Patch",
@@ -817,7 +1089,17 @@
      "Carve, cook, or decorate with it"
     ],
     "alternative": "Choose a pumpkin at a market and spend an evening carving or baking with someone.",
-    "number": 28
+    "number": 28,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-pumpkin-patch.webp",
+    "stamp_path": "/stamps/visit-a-pumpkin-patch.png",
+    "patch_path": "/patches/passport/visit-a-pumpkin-patch.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-pumpkin-patch.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Experience Fall Foliage",
@@ -847,7 +1129,17 @@
      "Record the date and place of best color"
     ],
     "alternative": "Watch one tree near home for four weeks and record it with photos or paint.",
-    "number": 29
+    "number": 29,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-fall-foliage.webp",
+    "stamp_path": "/stamps/experience-fall-foliage.png",
+    "patch_path": "/patches/passport/experience-fall-foliage.webp",
+    "patch_print_path": "/patches/print/passport/experience-fall-foliage.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Walk Through a Snow-Covered Forest",
@@ -876,7 +1168,17 @@
     ],
     "alternative": "No snow where you live? Take a winter woodland walk and look for bark, buds, and evergreen color.",
     "safety_note": "Dress in layers, tell someone your route, turn back early, and stay off frozen water.",
-    "number": 30
+    "number": 30,
+    "is_repeatable": true,
+    "art_path": "/art/passport/walk-through-a-snow-covered-forest.webp",
+    "stamp_path": "/stamps/walk-through-a-snow-covered-forest.png",
+    "patch_path": "/patches/passport/walk-through-a-snow-covered-forest.webp",
+    "patch_print_path": "/patches/print/passport/walk-through-a-snow-covered-forest.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Visit a Waterfall",
@@ -906,7 +1208,17 @@
     ],
     "alternative": "Many falls have paved or roadside viewpoints. A dam spillway or a city park cascade counts too.",
     "safety_note": "Wet rock is very slippery. Stay on marked paths and never climb beside or above a fall.",
-    "number": 31
+    "number": 31,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-waterfall.webp",
+    "stamp_path": "/stamps/visit-a-waterfall.png",
+    "patch_path": "/patches/passport/visit-a-waterfall.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-waterfall.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Swim in a Natural Waterway",
@@ -935,7 +1247,17 @@
     ],
     "alternative": "Wading with rolled-up trousers counts. Swimming is not required.",
     "safety_note": "Swim only where it is allowed, never alone, and never in strong current. Cold water can shock the body, so go in slowly. A life jacket is always a good idea.",
-    "number": 32
+    "number": 32,
+    "is_repeatable": true,
+    "art_path": "/art/passport/swim-in-a-natural-waterway.webp",
+    "stamp_path": "/stamps/swim-in-a-natural-waterway.png",
+    "patch_path": "/patches/passport/swim-in-a-natural-waterway.webp",
+    "patch_print_path": "/patches/print/passport/swim-in-a-natural-waterway.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Explore a Tide Pool",
@@ -964,7 +1286,17 @@
     ],
     "alternative": "Visit an aquarium touch pool, or explore pond life with a clear jar and a hand lens.",
     "safety_note": "Check the tide table, watch for sneaker waves, and wear shoes that grip. Never pry an animal from a rock.",
-    "number": 33
+    "number": 33,
+    "is_repeatable": true,
+    "art_path": "/art/passport/explore-a-tide-pool.webp",
+    "stamp_path": "/stamps/explore-a-tide-pool.png",
+    "patch_path": "/patches/passport/explore-a-tide-pool.webp",
+    "patch_print_path": "/patches/print/passport/explore-a-tide-pool.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Watch a Butterfly Migration",
@@ -993,7 +1325,17 @@
      "Record your sighting"
     ],
     "alternative": "Watch a patch of late-summer flowers for thirty minutes and list every butterfly and bee.",
-    "number": 34
+    "number": 34,
+    "is_repeatable": true,
+    "art_path": "/art/passport/watch-a-butterfly-migration.webp",
+    "stamp_path": "/stamps/watch-a-butterfly-migration.png",
+    "patch_path": "/patches/passport/watch-a-butterfly-migration.webp",
+    "patch_print_path": "/patches/print/passport/watch-a-butterfly-migration.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    },
    {
     "title": "Experience a Spring Wildflower Bloom",
@@ -1023,9 +1365,21 @@
     ],
     "alternative": "Find five wildflowers in your own neighborhood. Dandelions and violets count.",
     "safety_note": "Stay on the path and leave every flower for the bees and the next visitor.",
-    "number": 35
+    "number": 35,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-a-spring-wildflower-bloom.webp",
+    "stamp_path": "/stamps/experience-a-spring-wildflower-bloom.png",
+    "patch_path": "/patches/passport/experience-a-spring-wildflower-bloom.webp",
+    "patch_print_path": "/patches/print/passport/experience-a-spring-wildflower-bloom.jpg",
+    "thread_colors": [
+     "#f5e6c4",
+     "#b4632a",
+     "#6f8f4a"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-seasonal-and-nature.webp",
+  "print_art_path": "/art/passport/category-seasonal-and-nature.jpg"
  },
  {
   "slug": "arts-culture-and-entertainment",
@@ -1059,7 +1413,17 @@
      "Record your favorite scene or song"
     ],
     "alternative": "Many libraries lend or stream filmed Broadway productions. A local musical is a fine stand-in.",
-    "number": 36
+    "number": 36,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-broadway-show.webp",
+    "stamp_path": "/stamps/attend-a-broadway-show.png",
+    "patch_path": "/patches/passport/attend-a-broadway-show.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-broadway-show.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Live Concert",
@@ -1089,7 +1453,17 @@
     ],
     "alternative": "Street musicians, open mics, and school concerts all count, and many are free.",
     "safety_note": "Bring ear protection for loud shows.",
-    "number": 37
+    "number": 37,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-live-concert.webp",
+    "stamp_path": "/stamps/attend-a-live-concert.png",
+    "patch_path": "/patches/passport/attend-a-live-concert.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-live-concert.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit an Outdoor Theater",
@@ -1117,7 +1491,17 @@
      "Record how being outdoors changed it"
     ],
     "alternative": "Read a scene aloud with friends in a garden or park.",
-    "number": 38
+    "number": 38,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-an-outdoor-theater.webp",
+    "stamp_path": "/stamps/visit-an-outdoor-theater.png",
+    "patch_path": "/patches/passport/visit-an-outdoor-theater.webp",
+    "patch_print_path": "/patches/print/passport/visit-an-outdoor-theater.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Ballet Performance",
@@ -1145,7 +1529,17 @@
      "Record the moment you held your breath"
     ],
     "alternative": "Watch a filmed ballet, or attend a local dance school's recital.",
-    "number": 39
+    "number": 39,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-ballet-performance.webp",
+    "stamp_path": "/stamps/attend-a-ballet-performance.png",
+    "patch_path": "/patches/passport/attend-a-ballet-performance.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-ballet-performance.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend an Opera",
@@ -1173,7 +1567,17 @@
      "Record the aria that moved you"
     ],
     "alternative": "The Metropolitan Opera has offered free radio broadcasts for generations. Listen with the story in hand.",
-    "number": 40
+    "number": 40,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-an-opera.webp",
+    "stamp_path": "/stamps/attend-an-opera.png",
+    "patch_path": "/patches/passport/attend-an-opera.webp",
+    "patch_print_path": "/patches/print/passport/attend-an-opera.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Renaissance Faire",
@@ -1201,7 +1605,17 @@
      "Record your faire name and favorite character"
     ],
     "alternative": "Host a small Renaissance supper with candles, bread, stew, and no forks.",
-    "number": 41
+    "number": 41,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-renaissance-faire.webp",
+    "stamp_path": "/stamps/visit-a-renaissance-faire.png",
+    "patch_path": "/patches/passport/visit-a-renaissance-faire.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-renaissance-faire.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Medieval Festival",
@@ -1229,7 +1643,17 @@
      "Design a small coat of arms"
     ],
     "alternative": "Illuminate the first letter of your name in the style of an old manuscript.",
-    "number": 42
+    "number": 42,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-medieval-festival.webp",
+    "stamp_path": "/stamps/attend-a-medieval-festival.png",
+    "patch_path": "/patches/passport/attend-a-medieval-festival.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-medieval-festival.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit an Art Fair",
@@ -1257,7 +1681,17 @@
      "Describe the piece you would take home"
     ],
     "alternative": "You never need to buy. Many fairs are free, and student shows are a joy.",
-    "number": 43
+    "number": 43,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-an-art-fair.webp",
+    "stamp_path": "/stamps/visit-an-art-fair.png",
+    "patch_path": "/patches/passport/visit-an-art-fair.webp",
+    "patch_print_path": "/patches/print/passport/visit-an-art-fair.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Craft Fair",
@@ -1285,7 +1719,17 @@
      "Record one skill you want to learn"
     ],
     "alternative": "Hold a tiny craft swap with friends, one handmade item each.",
-    "number": 44
+    "number": 44,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-craft-fair.webp",
+    "stamp_path": "/stamps/attend-a-craft-fair.png",
+    "patch_path": "/patches/passport/attend-a-craft-fair.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-craft-fair.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Film Festival",
@@ -1313,7 +1757,17 @@
      "Write a short review"
     ],
     "alternative": "Hold a festival at home with four short films from four countries, and give out paper awards.",
-    "number": 45
+    "number": 45,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-film-festival.webp",
+    "stamp_path": "/stamps/visit-a-film-festival.png",
+    "patch_path": "/patches/passport/visit-a-film-festival.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-film-festival.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Symphony",
@@ -1341,7 +1795,17 @@
      "Record which instrument you followed"
     ],
     "alternative": "Community and student orchestras often play free concerts. Radio broadcasts count too.",
-    "number": 46
+    "number": 46,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-symphony.webp",
+    "stamp_path": "/stamps/attend-a-symphony.png",
+    "patch_path": "/patches/passport/attend-a-symphony.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-symphony.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Cultural Exhibition",
@@ -1369,7 +1833,17 @@
      "Write what you understood better afterward"
     ],
     "alternative": "Many museums offer free days and full online exhibitions.",
-    "number": 47
+    "number": 47,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-cultural-exhibition.webp",
+    "stamp_path": "/stamps/visit-a-cultural-exhibition.png",
+    "patch_path": "/patches/passport/visit-a-cultural-exhibition.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-cultural-exhibition.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Poetry Reading",
@@ -1398,7 +1872,17 @@
      "Read one poem aloud yourself, to anyone"
     ],
     "alternative": "Host a kitchen-table reading where everyone brings one favorite poem.",
-    "number": 48
+    "number": 48,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-poetry-reading.webp",
+    "stamp_path": "/stamps/attend-a-poetry-reading.png",
+    "patch_path": "/patches/passport/attend-a-poetry-reading.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-poetry-reading.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Historic Reenactment",
@@ -1426,7 +1910,17 @@
      "Record something the event taught, and something it left out"
     ],
     "alternative": "Watch a recorded demonstration from a museum, then try one historic household task by hand.",
-    "number": 49
+    "number": 49,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-historic-reenactment.webp",
+    "stamp_path": "/stamps/visit-a-historic-reenactment.png",
+    "patch_path": "/patches/passport/visit-a-historic-reenactment.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-historic-reenactment.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    },
    {
     "title": "Experience a Drive-In Movie",
@@ -1454,9 +1948,21 @@
      "Record the film, the snacks, and the company"
     ],
     "alternative": "Hang a sheet in the yard or living room and make your own.",
-    "number": 50
+    "number": 50,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-a-drive-in-movie.webp",
+    "stamp_path": "/stamps/experience-a-drive-in-movie.png",
+    "patch_path": "/patches/passport/experience-a-drive-in-movie.webp",
+    "patch_print_path": "/patches/print/passport/experience-a-drive-in-movie.jpg",
+    "thread_colors": [
+     "#ecdff0",
+     "#6d3a75",
+     "#d9a441"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-arts-culture-and-entertainment.webp",
+  "print_art_path": "/art/passport/category-arts-culture-and-entertainment.jpg"
  },
  {
   "slug": "food-and-culinary",
@@ -1491,7 +1997,17 @@
     ],
     "alternative": "Hold a tasting at home where each guest brings one small dish built around the same ingredient.",
     "safety_note": "Ask about ingredients if you have allergies.",
-    "number": 51
+    "number": 51,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-food-festival.webp",
+    "stamp_path": "/stamps/attend-a-food-festival.png",
+    "patch_path": "/patches/passport/attend-a-food-festival.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-food-festival.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Vineyard",
@@ -1520,7 +2036,17 @@
      "Record the variety and the view"
     ],
     "alternative": "No alcohol is needed. Grape farms that make juice or jelly count, and so does tending one vine at home.",
-    "number": 52
+    "number": 52,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-vineyard.webp",
+    "stamp_path": "/stamps/visit-a-vineyard.png",
+    "patch_path": "/patches/passport/visit-a-vineyard.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-vineyard.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Local Winery",
@@ -1549,7 +2075,17 @@
     ],
     "alternative": "Every part of this can be done without drinking. Tours, food, and grape juice tastings all count.",
     "safety_note": "Adults of legal drinking age only for tastings. Arrange a driver who is not drinking, and skip alcohol if it is not right for your health.",
-    "number": 53
+    "number": 53,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-local-winery.webp",
+    "stamp_path": "/stamps/visit-a-local-winery.png",
+    "patch_path": "/patches/passport/visit-a-local-winery.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-local-winery.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Cooking Class",
@@ -1578,7 +2114,17 @@
      "Make the dish again at home"
     ],
     "alternative": "Many libraries and Extension offices offer free classes. A lesson from a grandmother may be the best of all.",
-    "number": 54
+    "number": 54,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-cooking-class.webp",
+    "stamp_path": "/stamps/take-a-cooking-class.png",
+    "patch_path": "/patches/passport/take-a-cooking-class.webp",
+    "patch_print_path": "/patches/print/passport/take-a-cooking-class.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Farm-to-Table Dinner",
@@ -1606,7 +2152,17 @@
      "Save or copy the menu"
     ],
     "alternative": "Cook your own from a farm stand and write the growers' names on the menu.",
-    "number": 55
+    "number": 55,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-farm-to-table-dinner.webp",
+    "stamp_path": "/stamps/attend-a-farm-to-table-dinner.png",
+    "patch_path": "/patches/passport/attend-a-farm-to-table-dinner.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-farm-to-table-dinner.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Experience Afternoon Tea",
@@ -1635,7 +2191,17 @@
      "Record the tea, the table, and the talk"
     ],
     "alternative": "Thrifted cups, boiled water, and toast cut into fingers make a perfectly good tea.",
-    "number": 56
+    "number": 56,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-afternoon-tea.webp",
+    "stamp_path": "/stamps/experience-afternoon-tea.png",
+    "patch_path": "/patches/passport/experience-afternoon-tea.webp",
+    "patch_print_path": "/patches/print/passport/experience-afternoon-tea.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Chocolate Factory",
@@ -1663,7 +2229,17 @@
      "Record tasting notes for three chocolates"
     ],
     "alternative": "Hold a home tasting with three bars and read about the farmers who grow cacao.",
-    "number": 57
+    "number": 57,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-chocolate-factory.webp",
+    "stamp_path": "/stamps/visit-a-chocolate-factory.png",
+    "patch_path": "/patches/passport/visit-a-chocolate-factory.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-chocolate-factory.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Take a Food Tour",
@@ -1691,7 +2267,17 @@
      "Map your route and mark your favorite"
     ],
     "alternative": "Design your own tour of four inexpensive places near home and share one small item at each.",
-    "number": 58
+    "number": 58,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-food-tour.webp",
+    "stamp_path": "/stamps/take-a-food-tour.png",
+    "patch_path": "/patches/passport/take-a-food-tour.webp",
+    "patch_print_path": "/patches/print/passport/take-a-food-tour.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Specialty Bakery",
@@ -1720,7 +2306,17 @@
      "Record its name, its origin, and how it is made"
     ],
     "alternative": "Bake one traditional bread or pastry at home from a trusted recipe.",
-    "number": 59
+    "number": 59,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-specialty-bakery.webp",
+    "stamp_path": "/stamps/visit-a-specialty-bakery.png",
+    "patch_path": "/patches/passport/visit-a-specialty-bakery.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-specialty-bakery.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Try Cuisine From Five Countries",
@@ -1749,8 +2345,17 @@
      "Record all five"
     ],
     "alternative": "Library cookbooks and an international grocery make this an inexpensive adventure.",
-    "once": "once",
-    "number": 60
+    "number": 60,
+    "is_repeatable": false,
+    "art_path": "/art/passport/try-cuisine-from-five-countries.webp",
+    "stamp_path": "/stamps/try-cuisine-from-five-countries.png",
+    "patch_path": "/patches/passport/try-cuisine-from-five-countries.webp",
+    "patch_print_path": "/patches/print/passport/try-cuisine-from-five-countries.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Harvest Festival",
@@ -1778,7 +2383,17 @@
      "Learn one harvest tradition and its meaning"
     ],
     "alternative": "Hold a small harvest supper and have each guest name something they gathered this year.",
-    "number": 61
+    "number": 61,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-harvest-festival.webp",
+    "stamp_path": "/stamps/attend-a-harvest-festival.png",
+    "patch_path": "/patches/passport/attend-a-harvest-festival.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-harvest-festival.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Visit a Farmers Market in Five Towns",
@@ -1807,8 +2422,17 @@
      "Record all five with a favorite find"
     ],
     "alternative": "Browsing counts and costs nothing. Different neighborhoods in one city are fine.",
-    "once": "once",
-    "number": 62
+    "number": 62,
+    "is_repeatable": false,
+    "art_path": "/art/passport/visit-a-farmers-market-in-five-towns.webp",
+    "stamp_path": "/stamps/visit-a-farmers-market-in-five-towns.png",
+    "patch_path": "/patches/passport/visit-a-farmers-market-in-five-towns.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-farmers-market-in-five-towns.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Enjoy a Traditional Country Breakfast",
@@ -1836,7 +2460,17 @@
      "Record who was at the table"
     ],
     "alternative": "Make it at home, with beans or tofu in place of anything you do not eat.",
-    "number": 63
+    "number": 63,
+    "is_repeatable": true,
+    "art_path": "/art/passport/enjoy-a-traditional-country-breakfast.webp",
+    "stamp_path": "/stamps/enjoy-a-traditional-country-breakfast.png",
+    "patch_path": "/patches/passport/enjoy-a-traditional-country-breakfast.webp",
+    "patch_print_path": "/patches/print/passport/enjoy-a-traditional-country-breakfast.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Attend a Cheese-Making Workshop",
@@ -1865,7 +2499,17 @@
     ],
     "alternative": "Make a simple lemon and milk cheese at home from a trusted recipe. A plant-based version counts.",
     "safety_note": "Use pasteurized milk, and avoid raw-milk soft cheeses if you are pregnant or have a weakened immune system.",
-    "number": 64
+    "number": 64,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-cheese-making-workshop.webp",
+    "stamp_path": "/stamps/attend-a-cheese-making-workshop.png",
+    "patch_path": "/patches/passport/attend-a-cheese-making-workshop.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-cheese-making-workshop.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    },
    {
     "title": "Experience a Progressive Dinner",
@@ -1893,9 +2537,21 @@
      "Record the menu and the route"
     ],
     "alternative": "Hold it in one home. Serve each course in a different room or part of the garden.",
-    "number": 65
+    "number": 65,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-a-progressive-dinner.webp",
+    "stamp_path": "/stamps/experience-a-progressive-dinner.png",
+    "patch_path": "/patches/passport/experience-a-progressive-dinner.webp",
+    "patch_print_path": "/patches/print/passport/experience-a-progressive-dinner.jpg",
+    "thread_colors": [
+     "#f6e2d2",
+     "#a03e3a",
+     "#d9a441"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-food-and-culinary.webp",
+  "print_art_path": "/art/passport/category-food-and-culinary.jpg"
  },
  {
   "slug": "outdoor-adventures",
@@ -1930,7 +2586,17 @@
     ],
     "alternative": "The backyard or a living-room tent counts, as long as you turn off the screens.",
     "safety_note": "Check weather and fire rules, store food safely, and never use a stove or heater inside a tent.",
-    "number": 66
+    "number": 66,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-camping.webp",
+    "stamp_path": "/stamps/go-camping.png",
+    "patch_path": "/patches/passport/go-camping.webp",
+    "patch_print_path": "/patches/print/passport/go-camping.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Sleep in a Treehouse",
@@ -1959,7 +2625,17 @@
     ],
     "alternative": "Visit a public treehouse or canopy walk, or spend an evening reading beneath your favorite tree.",
     "safety_note": "Use only treehouses that are sound, with railings and a safe way up and down.",
-    "number": 67
+    "number": 67,
+    "is_repeatable": true,
+    "art_path": "/art/passport/sleep-in-a-treehouse.webp",
+    "stamp_path": "/stamps/sleep-in-a-treehouse.png",
+    "patch_path": "/patches/passport/sleep-in-a-treehouse.webp",
+    "patch_print_path": "/patches/print/passport/sleep-in-a-treehouse.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Stay in a Tiny House",
@@ -1987,7 +2663,17 @@
      "Record what you did not miss"
     ],
     "alternative": "Tour a tiny house online or in person, then live for one day out of a single room.",
-    "number": 68
+    "number": 68,
+    "is_repeatable": true,
+    "art_path": "/art/passport/stay-in-a-tiny-house.webp",
+    "stamp_path": "/stamps/stay-in-a-tiny-house.png",
+    "patch_path": "/patches/passport/stay-in-a-tiny-house.webp",
+    "patch_print_path": "/patches/print/passport/stay-in-a-tiny-house.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go Glamping",
@@ -2015,7 +2701,17 @@
      "Record the most charming detail"
     ],
     "alternative": "Make a backyard version with a borrowed tent, quilts, and every pillow in the house.",
-    "number": 69
+    "number": 69,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-glamping.webp",
+    "stamp_path": "/stamps/go-glamping.png",
+    "patch_path": "/patches/passport/go-glamping.webp",
+    "patch_print_path": "/patches/print/passport/go-glamping.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Take a Hot Air Balloon Ride",
@@ -2044,7 +2740,17 @@
     ],
     "alternative": "Watch a mass launch at a balloon festival, or build a tissue-paper balloon and learn why warm air rises.",
     "safety_note": "Fly with a licensed, insured pilot. Ask about weight, height, mobility, and pregnancy rules before you book.",
-    "number": 70
+    "number": 70,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-hot-air-balloon-ride.webp",
+    "stamp_path": "/stamps/take-a-hot-air-balloon-ride.png",
+    "patch_path": "/patches/passport/take-a-hot-air-balloon-ride.webp",
+    "patch_print_path": "/patches/print/passport/take-a-hot-air-balloon-ride.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go Horseback Trail Riding",
@@ -2073,7 +2779,17 @@
     ],
     "alternative": "Spend an hour at a stable grooming or watching, or volunteer with a therapeutic riding program.",
     "safety_note": "Wear a riding helmet and boots with a small heel, and be honest about your experience.",
-    "number": 71
+    "number": 71,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-horseback-trail-riding.webp",
+    "stamp_path": "/stamps/go-horseback-trail-riding.png",
+    "patch_path": "/patches/passport/go-horseback-trail-riding.webp",
+    "patch_print_path": "/patches/print/passport/go-horseback-trail-riding.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go Whitewater Rafting",
@@ -2103,7 +2819,17 @@
     ],
     "alternative": "A lazy tube float or a canoe on flat water counts, or watch paddlers from a safe riverside spot.",
     "safety_note": "Wear a fitted life jacket and helmet, follow your guide, and choose a river that matches your ability.",
-    "number": 72
+    "number": 72,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-whitewater-rafting.webp",
+    "stamp_path": "/stamps/go-whitewater-rafting.png",
+    "patch_path": "/patches/passport/go-whitewater-rafting.webp",
+    "patch_print_path": "/patches/print/passport/go-whitewater-rafting.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Take a Guided Cave Tour",
@@ -2133,7 +2859,17 @@
     ],
     "alternative": "Many caves have accessible routes or films. A virtual tour of Mammoth Cave or Carlsbad is a good second choice.",
     "safety_note": "Never enter a wild cave alone or untrained. Follow the site's shoe-cleaning rules, which protect bats from disease.",
-    "number": 73
+    "number": 73,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-guided-cave-tour.webp",
+    "stamp_path": "/stamps/take-a-guided-cave-tour.png",
+    "patch_path": "/patches/passport/take-a-guided-cave-tour.webp",
+    "patch_print_path": "/patches/print/passport/take-a-guided-cave-tour.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go Ziplining",
@@ -2162,7 +2898,17 @@
     ],
     "alternative": "Walk a canopy bridge or ropes course, or go to a playground zipline or swing and really let yourself fly.",
     "safety_note": "Choose an accredited operator, check weight and health limits, and tie back hair and scarves.",
-    "number": 74
+    "number": 74,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-ziplining.webp",
+    "stamp_path": "/stamps/go-ziplining.png",
+    "patch_path": "/patches/passport/go-ziplining.webp",
+    "patch_print_path": "/patches/print/passport/go-ziplining.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Take a Wildlife Safari",
@@ -2191,7 +2937,17 @@
     ],
     "alternative": "Hold a backyard or park safari with binoculars and a list of ten common animals to find.",
     "safety_note": "Keep the distance the site requires, never feed wildlife, and stay in the vehicle where told to.",
-    "number": 75
+    "number": 75,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-wildlife-safari.webp",
+    "stamp_path": "/stamps/take-a-wildlife-safari.png",
+    "patch_path": "/patches/passport/take-a-wildlife-safari.webp",
+    "patch_print_path": "/patches/print/passport/take-a-wildlife-safari.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go Whale Watching",
@@ -2222,7 +2978,17 @@
     ],
     "alternative": "Watch a live ocean camera or listen to recorded whale song while following a migration map.",
     "safety_note": "Choose an operator that follows responsible viewing distances. Take care with seasickness medicines and read the label.",
-    "number": 76
+    "number": 76,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-whale-watching.webp",
+    "stamp_path": "/stamps/go-whale-watching.png",
+    "patch_path": "/patches/passport/go-whale-watching.webp",
+    "patch_print_path": "/patches/print/passport/go-whale-watching.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Take a Dolphin-Watching Tour",
@@ -2252,7 +3018,17 @@
     ],
     "alternative": "Watch from a public pier for free, or follow a dolphin research project online.",
     "safety_note": "Choose tours that keep their distance. Feeding, touching, or chasing wild dolphins is harmful and illegal in the United States.",
-    "number": 77
+    "number": 77,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-dolphin-watching-tour.webp",
+    "stamp_path": "/stamps/take-a-dolphin-watching-tour.png",
+    "patch_path": "/patches/passport/take-a-dolphin-watching-tour.webp",
+    "patch_print_path": "/patches/print/passport/take-a-dolphin-watching-tour.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Go on a Guided Nature Expedition",
@@ -2281,7 +3057,17 @@
     ],
     "alternative": "Many ranger and nature society walks are free, and some offer accessible trails.",
     "safety_note": "Never eat anything foraged on a walk unless a qualified expert has confirmed it.",
-    "number": 78
+    "number": 78,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-on-a-guided-nature-expedition.webp",
+    "stamp_path": "/stamps/go-on-a-guided-nature-expedition.png",
+    "patch_path": "/patches/passport/go-on-a-guided-nature-expedition.webp",
+    "patch_print_path": "/patches/print/passport/go-on-a-guided-nature-expedition.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Visit a Natural Spring",
@@ -2311,7 +3097,17 @@
     ],
     "alternative": "Visit any creek, find out where it begins, and trace it on a map.",
     "safety_note": "Do not drink untreated spring water. Test the heat of hot springs, keep your head above the water, and check with a clinician first if you are pregnant or have a heart condition.",
-    "number": 79
+    "number": 79,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-natural-spring.webp",
+    "stamp_path": "/stamps/visit-a-natural-spring.png",
+    "patch_path": "/patches/passport/visit-a-natural-spring.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-natural-spring.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    },
    {
     "title": "Spend a Day at the Lake",
@@ -2340,9 +3136,21 @@
     ],
     "alternative": "A pond in a city park with a blanket and a book counts completely.",
     "safety_note": "Wear a life jacket in boats, bring shade and water, and watch for storms.",
-    "number": 80
+    "number": 80,
+    "is_repeatable": true,
+    "art_path": "/art/passport/spend-a-day-at-the-lake.webp",
+    "stamp_path": "/stamps/spend-a-day-at-the-lake.png",
+    "patch_path": "/patches/passport/spend-a-day-at-the-lake.webp",
+    "patch_print_path": "/patches/print/passport/spend-a-day-at-the-lake.jpg",
+    "thread_colors": [
+     "#dbe6cf",
+     "#2f6d78",
+     "#c97b2a"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-outdoor-adventures.webp",
+  "print_art_path": "/art/passport/category-outdoor-adventures.jpg"
  },
  {
   "slug": "historic-and-educational",
@@ -2377,7 +3185,17 @@
      "Write thoughtfully about what the site told, and what it did not"
     ],
     "alternative": "Read or listen to a first-person narrative from the Library of Congress collections, or take a museum's virtual tour.",
-    "number": 81
+    "number": 81,
+    "is_repeatable": true,
+    "art_path": "/art/passport/tour-a-historic-plantation-or-estate.webp",
+    "stamp_path": "/stamps/tour-a-historic-plantation-or-estate.png",
+    "patch_path": "/patches/passport/tour-a-historic-plantation-or-estate.webp",
+    "patch_print_path": "/patches/print/passport/tour-a-historic-plantation-or-estate.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit a Presidential Library",
@@ -2404,7 +3222,17 @@
      "Record something that surprised you about the person or the time"
     ],
     "alternative": "The libraries put many papers and photographs online. Choose one letter and learn the story around it.",
-    "number": 82
+    "number": 82,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-presidential-library.webp",
+    "stamp_path": "/stamps/visit-a-presidential-library.png",
+    "patch_path": "/patches/passport/visit-a-presidential-library.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-presidential-library.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Tour a Historic Ship",
@@ -2433,7 +3261,17 @@
      "Record its name, year, and purpose"
     ],
     "alternative": "Older ships can have steep ladders. Many offer deck-level or virtual tours, and maritime museums count.",
-    "number": 83
+    "number": 83,
+    "is_repeatable": true,
+    "art_path": "/art/passport/tour-a-historic-ship.webp",
+    "stamp_path": "/stamps/tour-a-historic-ship.png",
+    "patch_path": "/patches/passport/tour-a-historic-ship.webp",
+    "patch_print_path": "/patches/print/passport/tour-a-historic-ship.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit a Living History Museum",
@@ -2462,7 +3300,17 @@
      "Compare one part of daily life then and now"
     ],
     "alternative": "Many small county museums hold free demonstration days.",
-    "number": 84
+    "number": 84,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-living-history-museum.webp",
+    "stamp_path": "/stamps/visit-a-living-history-museum.png",
+    "patch_path": "/patches/passport/visit-a-living-history-museum.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-living-history-museum.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Attend a Historical Lecture",
@@ -2491,7 +3339,17 @@
      "Look up one thing you want to know more about"
     ],
     "alternative": "Museums and libraries share many free recorded talks.",
-    "number": 85
+    "number": 85,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-historical-lecture.webp",
+    "stamp_path": "/stamps/attend-a-historical-lecture.png",
+    "patch_path": "/patches/passport/attend-a-historical-lecture.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-historical-lecture.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit an Archaeological Site",
@@ -2522,7 +3380,17 @@
     ],
     "alternative": "Tour a site online, or practice by describing one item from your kitchen as a future archaeologist might.",
     "safety_note": "Never dig, climb on ruins, or take objects. It is harmful, and often illegal.",
-    "number": 86
+    "number": 86,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-an-archaeological-site.webp",
+    "stamp_path": "/stamps/visit-an-archaeological-site.png",
+    "patch_path": "/patches/passport/visit-an-archaeological-site.webp",
+    "patch_print_path": "/patches/print/passport/visit-an-archaeological-site.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Tour a Historic Battlefield",
@@ -2552,7 +3420,17 @@
      "Write a short reflection"
     ],
     "alternative": "Study one battle through letters and maps in an online archive.",
-    "number": 87
+    "number": 87,
+    "is_repeatable": true,
+    "art_path": "/art/passport/tour-a-historic-battlefield.webp",
+    "stamp_path": "/stamps/tour-a-historic-battlefield.png",
+    "patch_path": "/patches/passport/tour-a-historic-battlefield.webp",
+    "patch_print_path": "/patches/print/passport/tour-a-historic-battlefield.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit an Indigenous Cultural Center",
@@ -2582,7 +3460,17 @@
     ],
     "alternative": "Many nations share exhibitions, films, and language lessons online.",
     "safety_note": "Follow the community's guidance on photographs, sacred places, and dress.",
-    "number": 88
+    "number": 88,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-an-indigenous-cultural-center.webp",
+    "stamp_path": "/stamps/visit-an-indigenous-cultural-center.png",
+    "patch_path": "/patches/passport/visit-an-indigenous-cultural-center.webp",
+    "patch_print_path": "/patches/print/passport/visit-an-indigenous-cultural-center.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Attend a Cultural Demonstration",
@@ -2611,7 +3499,17 @@
      "Record what you saw"
     ],
     "alternative": "Many libraries host free demonstrations, and museums share them on video.",
-    "number": 89
+    "number": 89,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-cultural-demonstration.webp",
+    "stamp_path": "/stamps/attend-a-cultural-demonstration.png",
+    "patch_path": "/patches/passport/attend-a-cultural-demonstration.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-cultural-demonstration.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit a Historic Mill",
@@ -2639,7 +3537,17 @@
      "Record who worked there and what they made"
     ],
     "alternative": "If no mill is open nearby, look for mill streets and ponds on a local map and learn what stood there.",
-    "number": 90
+    "number": 90,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-historic-mill.webp",
+    "stamp_path": "/stamps/visit-a-historic-mill.png",
+    "patch_path": "/patches/passport/visit-a-historic-mill.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-historic-mill.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Tour a Working Farm",
@@ -2668,7 +3576,17 @@
     ],
     "alternative": "City farms and community gardens count, and many tours are free.",
     "safety_note": "Wash your hands after touching animals, and close every gate you open.",
-    "number": 91
+    "number": 91,
+    "is_repeatable": true,
+    "art_path": "/art/passport/tour-a-working-farm.webp",
+    "stamp_path": "/stamps/tour-a-working-farm.png",
+    "patch_path": "/patches/passport/tour-a-working-farm.webp",
+    "patch_print_path": "/patches/print/passport/tour-a-working-farm.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit a Historic Village",
@@ -2696,7 +3614,17 @@
      "Record how the people there depended on one another"
     ],
     "alternative": "Draw the village your own street would make, with every neighbor's skill written on a house.",
-    "number": 92
+    "number": 92,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-historic-village.webp",
+    "stamp_path": "/stamps/visit-a-historic-village.png",
+    "patch_path": "/patches/passport/visit-a-historic-village.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-historic-village.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Attend a Genealogy Workshop",
@@ -2724,7 +3652,17 @@
      "Discover or confirm one fact about a family, yours or a chosen one"
     ],
     "alternative": "Libraries often provide free access to family history databases. If your own family is a tender subject, research the history of your house or street instead.",
-    "number": 93
+    "number": 93,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-genealogy-workshop.webp",
+    "stamp_path": "/stamps/attend-a-genealogy-workshop.png",
+    "patch_path": "/patches/passport/attend-a-genealogy-workshop.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-genealogy-workshop.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Visit a Science Center",
@@ -2752,7 +3690,17 @@
      "Explain one idea to someone else afterward"
     ],
     "alternative": "Try three simple kitchen experiments from a museum's website.",
-    "number": 94
+    "number": 94,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-science-center.webp",
+    "stamp_path": "/stamps/visit-a-science-center.png",
+    "patch_path": "/patches/passport/visit-a-science-center.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-science-center.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    },
    {
     "title": "Attend a Stargazing Event",
@@ -2780,9 +3728,21 @@
      "Record three things you saw"
     ],
     "alternative": "Spend an hour outside with a free star map and find five constellations or planets.",
-    "number": 95
+    "number": 95,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-stargazing-event.webp",
+    "stamp_path": "/stamps/attend-a-stargazing-event.png",
+    "patch_path": "/patches/passport/attend-a-stargazing-event.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-stargazing-event.jpg",
+    "thread_colors": [
+     "#ece0c6",
+     "#7d5334",
+     "#3f8286"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-historic-and-educational.webp",
+  "print_art_path": "/art/passport/category-historic-and-educational.jpg"
  },
  {
   "slug": "social-and-community",
@@ -2816,7 +3776,17 @@
      "Record the guest list, the flowers, and a favorite moment"
     ],
     "alternative": "Three folding chairs and a jar of wildflowers make a garden party.",
-    "number": 96
+    "number": 96,
+    "is_repeatable": true,
+    "art_path": "/art/passport/host-a-garden-party.webp",
+    "stamp_path": "/stamps/host-a-garden-party.png",
+    "patch_path": "/patches/passport/host-a-garden-party.webp",
+    "patch_print_path": "/patches/print/passport/host-a-garden-party.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Host a Themed Dinner",
@@ -2844,7 +3814,17 @@
      "Record the menu and the best costume or story"
     ],
     "alternative": "Make it a potluck, so the theme is shared and the cost is too.",
-    "number": 97
+    "number": 97,
+    "is_repeatable": true,
+    "art_path": "/art/passport/host-a-themed-dinner.webp",
+    "stamp_path": "/stamps/host-a-themed-dinner.png",
+    "patch_path": "/patches/passport/host-a-themed-dinner.webp",
+    "patch_print_path": "/patches/print/passport/host-a-themed-dinner.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Organize a Picnic",
@@ -2874,7 +3854,17 @@
     ],
     "alternative": "If it rains, spread the blanket on the living-room floor.",
     "safety_note": "Keep cold food cold, and do not leave it out longer than two hours, or one hour in hot weather.",
-    "number": 98
+    "number": 98,
+    "is_repeatable": true,
+    "art_path": "/art/passport/organize-a-picnic.webp",
+    "stamp_path": "/stamps/organize-a-picnic.png",
+    "patch_path": "/patches/passport/organize-a-picnic.webp",
+    "patch_print_path": "/patches/print/passport/organize-a-picnic.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a Masquerade Ball",
@@ -2902,7 +3892,17 @@
      "Record who you pretended to be"
     ],
     "alternative": "Hold a masquerade supper at home with paper masks and one good playlist.",
-    "number": 99
+    "number": 99,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-masquerade-ball.webp",
+    "stamp_path": "/stamps/attend-a-masquerade-ball.png",
+    "patch_path": "/patches/passport/attend-a-masquerade-ball.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-masquerade-ball.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a Costume Party",
@@ -2931,7 +3931,17 @@
     ],
     "alternative": "Closet costumes only. A hat, a scarf, and a confident expression will do it.",
     "safety_note": "Choose characters rather than other people's cultures or ethnicities.",
-    "number": 100
+    "number": 100,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-costume-party.webp",
+    "stamp_path": "/stamps/attend-a-costume-party.png",
+    "patch_path": "/patches/passport/attend-a-costume-party.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-costume-party.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Host a Holiday Gathering",
@@ -2959,7 +3969,17 @@
      "Record who came and what you shared"
     ],
     "alternative": "Cocoa and one string of lights for two people is a gathering.",
-    "number": 101
+    "number": 101,
+    "is_repeatable": true,
+    "art_path": "/art/passport/host-a-holiday-gathering.webp",
+    "stamp_path": "/stamps/host-a-holiday-gathering.png",
+    "patch_path": "/patches/passport/host-a-holiday-gathering.webp",
+    "patch_print_path": "/patches/print/passport/host-a-holiday-gathering.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a Community Dance",
@@ -2988,7 +4008,17 @@
      "Record the steps you learned"
     ],
     "alternative": "Many dances have a small suggested donation. Kitchen dancing with a video lesson counts too.",
-    "number": 102
+    "number": 102,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-community-dance.webp",
+    "stamp_path": "/stamps/attend-a-community-dance.png",
+    "patch_path": "/patches/passport/attend-a-community-dance.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-community-dance.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Participate in a Parade",
@@ -3016,7 +4046,17 @@
      "Record the route and the crowd"
     ],
     "alternative": "Organize a tiny neighborhood parade with bikes, pets, and pots to bang.",
-    "number": 103
+    "number": 103,
+    "is_repeatable": true,
+    "art_path": "/art/passport/participate-in-a-parade.webp",
+    "stamp_path": "/stamps/participate-in-a-parade.png",
+    "patch_path": "/patches/passport/participate-in-a-parade.webp",
+    "patch_print_path": "/patches/print/passport/participate-in-a-parade.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a County Fair",
@@ -3043,7 +4083,17 @@
      "Record your favorite prizewinner"
     ],
     "alternative": "Many fairs have a free or reduced-price day, or free entry for exhibitors.",
-    "number": 104
+    "number": 104,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-county-fair.webp",
+    "stamp_path": "/stamps/attend-a-county-fair.png",
+    "patch_path": "/patches/passport/attend-a-county-fair.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-county-fair.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a State Fair",
@@ -3070,7 +4120,17 @@
      "Record the most impressive thing made by hand"
     ],
     "alternative": "Follow a state fair online and enter the same contest at home. Judge your own pie with a stern face.",
-    "number": 105
+    "number": 105,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-state-fair.webp",
+    "stamp_path": "/stamps/attend-a-state-fair.png",
+    "patch_path": "/patches/passport/attend-a-state-fair.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-state-fair.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Join a Book Club Gathering",
@@ -3099,7 +4159,17 @@
      "Record what someone else helped you see"
     ],
     "alternative": "Libraries lend book club sets for free, and audiobooks count as reading.",
-    "number": 106
+    "number": 106,
+    "is_repeatable": true,
+    "art_path": "/art/passport/join-a-book-club-gathering.webp",
+    "stamp_path": "/stamps/join-a-book-club-gathering.png",
+    "patch_path": "/patches/passport/join-a-book-club-gathering.webp",
+    "patch_print_path": "/patches/print/passport/join-a-book-club-gathering.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a Community Festival",
@@ -3128,7 +4198,17 @@
      "Record what the festival celebrates"
     ],
     "alternative": "Most community festivals are free to enter.",
-    "number": 107
+    "number": 107,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-community-festival.webp",
+    "stamp_path": "/stamps/attend-a-community-festival.png",
+    "patch_path": "/patches/passport/attend-a-community-festival.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-community-festival.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Organize a Neighborhood Gathering",
@@ -3158,7 +4238,17 @@
     ],
     "alternative": "Coffee on the steps with one flyer in the lobby is enough.",
     "safety_note": "Check local rules before closing a street or using a park shelter.",
-    "number": 108
+    "number": 108,
+    "is_repeatable": true,
+    "art_path": "/art/passport/organize-a-neighborhood-gathering.webp",
+    "stamp_path": "/stamps/organize-a-neighborhood-gathering.png",
+    "patch_path": "/patches/passport/organize-a-neighborhood-gathering.webp",
+    "patch_print_path": "/patches/print/passport/organize-a-neighborhood-gathering.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Attend a Charity Gala",
@@ -3185,7 +4275,17 @@
      "Record how the evening helped"
     ],
     "alternative": "Volunteering is usually free and gives you the best view. You can also host a dress-up supper and collect for a food pantry.",
-    "number": 109
+    "number": 109,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-charity-gala.webp",
+    "stamp_path": "/stamps/attend-a-charity-gala.png",
+    "patch_path": "/patches/passport/attend-a-charity-gala.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-charity-gala.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    },
    {
     "title": "Host a Traditional Tea Party",
@@ -3213,9 +4313,21 @@
      "Record the menu and the conversation"
     ],
     "alternative": "Two mugs, a teapot, and buttered toast are plenty.",
-    "number": 110
+    "number": 110,
+    "is_repeatable": true,
+    "art_path": "/art/passport/host-a-traditional-tea-party.webp",
+    "stamp_path": "/stamps/host-a-traditional-tea-party.png",
+    "patch_path": "/patches/passport/host-a-traditional-tea-party.webp",
+    "patch_print_path": "/patches/print/passport/host-a-traditional-tea-party.jpg",
+    "thread_colors": [
+     "#f7dfdd",
+     "#a8456a",
+     "#5f8a4a"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-social-and-community.webp",
+  "print_art_path": "/art/passport/category-social-and-community.jpg"
  },
  {
   "slug": "unique-and-once-in-a-lifetime",
@@ -3250,7 +4362,17 @@
     ],
     "alternative": "Watch a sunrise launch and write about what you are ready to let go of. You can also fly a kite in honor of the same milestone.",
     "safety_note": "Fly with a licensed, insured pilot, and check weather, health, and mobility guidance before you book.",
-    "number": 111
+    "number": 111,
+    "is_repeatable": true,
+    "art_path": "/art/passport/ride-in-a-hot-air-balloon.webp",
+    "stamp_path": "/stamps/ride-in-a-hot-air-balloon.png",
+    "patch_path": "/patches/passport/ride-in-a-hot-air-balloon.webp",
+    "patch_print_path": "/patches/print/passport/ride-in-a-hot-air-balloon.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Take a Helicopter Tour",
@@ -3280,7 +4402,17 @@
     ],
     "alternative": "Use satellite maps to fly over the same route, then visit the highest public viewpoint near you.",
     "safety_note": "Choose a certified operator with a strong safety record, and listen closely to the briefing.",
-    "number": 112
+    "number": 112,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-helicopter-tour.webp",
+    "stamp_path": "/stamps/take-a-helicopter-tour.png",
+    "patch_path": "/patches/passport/take-a-helicopter-tour.webp",
+    "patch_print_path": "/patches/print/passport/take-a-helicopter-tour.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Go on a Sailing Excursion",
@@ -3310,7 +4442,17 @@
     ],
     "alternative": "Many community sailing centers offer free or low-cost introduction days. Building and sailing a model boat counts too.",
     "safety_note": "Wear a life jacket, mind the boom, and bring sun protection.",
-    "number": 113
+    "number": 113,
+    "is_repeatable": true,
+    "art_path": "/art/passport/go-on-a-sailing-excursion.webp",
+    "stamp_path": "/stamps/go-on-a-sailing-excursion.png",
+    "patch_path": "/patches/passport/go-on-a-sailing-excursion.webp",
+    "patch_print_path": "/patches/print/passport/go-on-a-sailing-excursion.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Ride in a Horse-Drawn Carriage",
@@ -3339,7 +4481,17 @@
     ],
     "alternative": "Visit a carriage museum, or take a slow evening walk along the same kind of street.",
     "safety_note": "Choose drivers whose horses are healthy, shaded, watered, and rested, and skip the ride in extreme heat.",
-    "number": 114
+    "number": 114,
+    "is_repeatable": true,
+    "art_path": "/art/passport/ride-in-a-horse-drawn-carriage.webp",
+    "stamp_path": "/stamps/ride-in-a-horse-drawn-carriage.png",
+    "patch_path": "/patches/passport/ride-in-a-horse-drawn-carriage.webp",
+    "patch_print_path": "/patches/print/passport/ride-in-a-horse-drawn-carriage.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Visit a Bioluminescent Beach",
@@ -3369,7 +4521,17 @@
     ],
     "alternative": "Fireflies are bioluminescent too. A summer evening in a dark meadow counts beautifully.",
     "safety_note": "Go with a guide on the water at night. Skip insect repellent and sunscreen before touching a bay, since they harm the plankton.",
-    "number": 115
+    "number": 115,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-bioluminescent-beach.webp",
+    "stamp_path": "/stamps/visit-a-bioluminescent-beach.png",
+    "patch_path": "/patches/passport/visit-a-bioluminescent-beach.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-bioluminescent-beach.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Stay in a Historic Inn",
@@ -3397,7 +4559,17 @@
      "Record your room or table and its story"
     ],
     "alternative": "Tour a historic hotel lobby or have tea there. Many offer history brochures for free.",
-    "number": 116
+    "number": 116,
+    "is_repeatable": true,
+    "art_path": "/art/passport/stay-in-a-historic-inn.webp",
+    "stamp_path": "/stamps/stay-in-a-historic-inn.png",
+    "patch_path": "/patches/passport/stay-in-a-historic-inn.webp",
+    "patch_print_path": "/patches/print/passport/stay-in-a-historic-inn.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Visit a Glass-Blowing Studio",
@@ -3426,7 +4598,17 @@
     ],
     "alternative": "Museums share full demonstrations online. Watch one, then hunt for beautiful glass in a thrift shop.",
     "safety_note": "Stay behind the line, wear closed shoes, and never touch glass that only looks cool.",
-    "number": 117
+    "number": 117,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-glass-blowing-studio.webp",
+    "stamp_path": "/stamps/visit-a-glass-blowing-studio.png",
+    "patch_path": "/patches/passport/visit-a-glass-blowing-studio.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-glass-blowing-studio.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Watch a Rocket Launch",
@@ -3455,7 +4637,17 @@
      "Record the countdown, the delay, or the roar"
     ],
     "alternative": "Watch a live launch with friends, or launch a model rocket at a club event.",
-    "number": 118
+    "number": 118,
+    "is_repeatable": true,
+    "art_path": "/art/passport/watch-a-rocket-launch.webp",
+    "stamp_path": "/stamps/watch-a-rocket-launch.png",
+    "patch_path": "/patches/passport/watch-a-rocket-launch.webp",
+    "patch_print_path": "/patches/print/passport/watch-a-rocket-launch.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Attend a Major Sporting Event",
@@ -3484,7 +4676,17 @@
      "Record the best play and the crowd"
     ],
     "alternative": "Marathons, parades of athletes, and many college games are free. A proper watch party at home counts too.",
-    "number": 119
+    "number": 119,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-major-sporting-event.webp",
+    "stamp_path": "/stamps/attend-a-major-sporting-event.png",
+    "patch_path": "/patches/passport/attend-a-major-sporting-event.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-major-sporting-event.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Visit a Famous Botanical Conservatory",
@@ -3514,7 +4716,17 @@
      "Record the scent and warmth"
     ],
     "alternative": "Garfield Park Conservatory and others offer free entry. A local college greenhouse is a gem too.",
-    "number": 120
+    "number": 120,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-famous-botanical-conservatory.webp",
+    "stamp_path": "/stamps/visit-a-famous-botanical-conservatory.png",
+    "patch_path": "/patches/passport/visit-a-famous-botanical-conservatory.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-famous-botanical-conservatory.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Take a Wildlife Photography Excursion",
@@ -3543,7 +4755,17 @@
     ],
     "alternative": "A phone and a park full of squirrels are enough to begin.",
     "safety_note": "Never bait, chase, or crowd an animal for a photograph, and keep nests secret.",
-    "number": 121
+    "number": 121,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-wildlife-photography-excursion.webp",
+    "stamp_path": "/stamps/take-a-wildlife-photography-excursion.png",
+    "patch_path": "/patches/passport/take-a-wildlife-photography-excursion.webp",
+    "patch_print_path": "/patches/print/passport/take-a-wildlife-photography-excursion.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Experience a Dark Sky Park",
@@ -3572,7 +4794,17 @@
      "Record how many stars you could see in one small patch"
     ],
     "alternative": "Find the darkest safe place near home, count the stars in Orion or the Big Dipper, and swap one outdoor bulb for a shielded one.",
-    "number": 122
+    "number": 122,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-a-dark-sky-park.webp",
+    "stamp_path": "/stamps/experience-a-dark-sky-park.png",
+    "patch_path": "/patches/passport/experience-a-dark-sky-park.webp",
+    "patch_print_path": "/patches/print/passport/experience-a-dark-sky-park.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Attend a Flower Show",
@@ -3600,7 +4832,17 @@
      "Record the bloom you want to grow"
     ],
     "alternative": "Local plant society shows are often free, and the growers love to talk.",
-    "number": 123
+    "number": 123,
+    "is_repeatable": true,
+    "art_path": "/art/passport/attend-a-flower-show.webp",
+    "stamp_path": "/stamps/attend-a-flower-show.png",
+    "patch_path": "/patches/passport/attend-a-flower-show.webp",
+    "patch_print_path": "/patches/print/passport/attend-a-flower-show.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Visit a Floating Market",
@@ -3629,7 +4871,17 @@
      "Record the sounds, colors, and one purchase or taste"
     ],
     "alternative": "Visit a waterfront or farmers market and learn how goods once came to your town by river, canal, or rail.",
-    "number": 124
+    "number": 124,
+    "is_repeatable": true,
+    "art_path": "/art/passport/visit-a-floating-market.webp",
+    "stamp_path": "/stamps/visit-a-floating-market.png",
+    "patch_path": "/patches/passport/visit-a-floating-market.webp",
+    "patch_print_path": "/patches/print/passport/visit-a-floating-market.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    },
    {
     "title": "Take a Scenic Gondola Ride",
@@ -3658,9 +4910,21 @@
      "Record the view at the highest or quietest point"
     ],
     "alternative": "Any slow boat, aerial tram, or scenic city lift works. A pedal boat on a park pond has its own charm.",
-    "number": 125
+    "number": 125,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-scenic-gondola-ride.webp",
+    "stamp_path": "/stamps/take-a-scenic-gondola-ride.png",
+    "patch_path": "/patches/passport/take-a-scenic-gondola-ride.webp",
+    "patch_print_path": "/patches/print/passport/take-a-scenic-gondola-ride.jpg",
+    "thread_colors": [
+     "#d9ddf0",
+     "#2b4766",
+     "#e0b04a"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-unique-and-once-in-a-lifetime.webp",
+  "print_art_path": "/art/passport/category-unique-and-once-in-a-lifetime.jpg"
  },
  {
   "slug": "personal-milestones",
@@ -3692,7 +4956,17 @@
      "Record how long you had been waiting and how it felt"
     ],
     "alternative": "The best items are often free, such as writing the letter, learning the song, or seeing the sunrise.",
-    "number": 126
+    "number": 126,
+    "is_repeatable": true,
+    "art_path": "/art/passport/complete-a-personal-bucket-list-item.webp",
+    "stamp_path": "/stamps/complete-a-personal-bucket-list-item.png",
+    "patch_path": "/patches/passport/complete-a-personal-bucket-list-item.webp",
+    "patch_print_path": "/patches/print/passport/complete-a-personal-bucket-list-item.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Celebrate a Milestone Birthday",
@@ -3720,7 +4994,17 @@
      "Record a hope for the next chapter"
     ],
     "alternative": "Ten friends writing one memory each costs nothing and is worth keeping forever.",
-    "number": 127
+    "number": 127,
+    "is_repeatable": true,
+    "art_path": "/art/passport/celebrate-a-milestone-birthday.webp",
+    "stamp_path": "/stamps/celebrate-a-milestone-birthday.png",
+    "patch_path": "/patches/passport/celebrate-a-milestone-birthday.webp",
+    "patch_print_path": "/patches/print/passport/celebrate-a-milestone-birthday.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Take a Solo Adventure",
@@ -3749,7 +5033,17 @@
     ],
     "alternative": "A solo hour in a cafe or park is a brave beginning, and it counts.",
     "safety_note": "Share your plan and your return time with someone you trust, keep your phone charged, and change course if something feels wrong.",
-    "number": 128
+    "number": 128,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-solo-adventure.webp",
+    "stamp_path": "/stamps/take-a-solo-adventure.png",
+    "patch_path": "/patches/passport/take-a-solo-adventure.webp",
+    "patch_print_path": "/patches/print/passport/take-a-solo-adventure.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Plan a Surprise Outing",
@@ -3778,7 +5072,17 @@
     ],
     "alternative": "A surprise breakfast on the porch or a walk to a hidden view is perfect.",
     "safety_note": "Make sure the person enjoys surprises, and check on allergies, mobility, and time off first.",
-    "number": 129
+    "number": 129,
+    "is_repeatable": true,
+    "art_path": "/art/passport/plan-a-surprise-outing.webp",
+    "stamp_path": "/stamps/plan-a-surprise-outing.png",
+    "patch_path": "/patches/passport/plan-a-surprise-outing.webp",
+    "patch_print_path": "/patches/print/passport/plan-a-surprise-outing.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Revisit a Childhood Favorite Place",
@@ -3806,7 +5110,17 @@
      "Write a letter to yourself at that age"
     ],
     "alternative": "If it is far away, gone, or hard to return to, visit through old photos, maps, or street views. You could also visit a place you wish you had known.",
-    "number": 130
+    "number": 130,
+    "is_repeatable": true,
+    "art_path": "/art/passport/revisit-a-childhood-favorite-place.webp",
+    "stamp_path": "/stamps/revisit-a-childhood-favorite-place.png",
+    "patch_path": "/patches/passport/revisit-a-childhood-favorite-place.webp",
+    "patch_print_path": "/patches/print/passport/revisit-a-childhood-favorite-place.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Create a New Holiday Tradition",
@@ -3834,7 +5148,17 @@
      "Write it down so it can be repeated"
     ],
     "alternative": "The strongest traditions are simple ones, such as the same song, the same soup, or the same walk.",
-    "number": 131
+    "number": 131,
+    "is_repeatable": true,
+    "art_path": "/art/passport/create-a-new-holiday-tradition.webp",
+    "stamp_path": "/stamps/create-a-new-holiday-tradition.png",
+    "patch_path": "/patches/passport/create-a-new-holiday-tradition.webp",
+    "patch_print_path": "/patches/print/passport/create-a-new-holiday-tradition.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Take a Memory-Making Trip With Family",
@@ -3862,7 +5186,17 @@
      "Record a story from each person"
     ],
     "alternative": "A single afternoon at a park with a shared lunch is a trip worth remembering.",
-    "number": 132
+    "number": 132,
+    "is_repeatable": true,
+    "art_path": "/art/passport/take-a-memory-making-trip-with-family.webp",
+    "stamp_path": "/stamps/take-a-memory-making-trip-with-family.png",
+    "patch_path": "/patches/passport/take-a-memory-making-trip-with-family.webp",
+    "patch_print_path": "/patches/print/passport/take-a-memory-making-trip-with-family.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Complete a Month of New Experiences",
@@ -3888,7 +5222,17 @@
      "Choose your three favorites"
     ],
     "alternative": "A new tea, a new route, and a new word all count. This one can cost nothing.",
-    "number": 133
+    "number": 133,
+    "is_repeatable": true,
+    "art_path": "/art/passport/complete-a-month-of-new-experiences.webp",
+    "stamp_path": "/stamps/complete-a-month-of-new-experiences.png",
+    "patch_path": "/patches/passport/complete-a-month-of-new-experiences.webp",
+    "patch_print_path": "/patches/print/passport/complete-a-month-of-new-experiences.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Create an Adventure Scrapbook",
@@ -3916,7 +5260,17 @@
      "Share it with someone"
     ],
     "alternative": "A plain notebook, glue, and scissors are all you need.",
-    "number": 134
+    "number": 134,
+    "is_repeatable": true,
+    "art_path": "/art/passport/create-an-adventure-scrapbook.webp",
+    "stamp_path": "/stamps/create-an-adventure-scrapbook.png",
+    "patch_path": "/patches/passport/create-an-adventure-scrapbook.webp",
+    "patch_print_path": "/patches/print/passport/create-an-adventure-scrapbook.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    },
    {
     "title": "Experience Something That Challenges You",
@@ -3946,8 +5300,20 @@
     ],
     "alternative": "The bravest challenges are often free and invisible to everyone else.",
     "safety_note": "Challenge is not the same as danger. Get proper training and supervision for risky activities, and choose support over pressure when something is painful.",
-    "number": 135
+    "number": 135,
+    "is_repeatable": true,
+    "art_path": "/art/passport/experience-something-that-challenges-you.webp",
+    "stamp_path": "/stamps/experience-something-that-challenges-you.png",
+    "patch_path": "/patches/passport/experience-something-that-challenges-you.webp",
+    "patch_print_path": "/patches/print/passport/experience-something-that-challenges-you.jpg",
+    "thread_colors": [
+     "#f7e8c6",
+     "#c08a35",
+     "#8a3f5c"
+    ]
    }
-  ]
+  ],
+  "art_path": "/art/passport/category-personal-milestones.webp",
+  "print_art_path": "/art/passport/category-personal-milestones.jpg"
  }
 ]

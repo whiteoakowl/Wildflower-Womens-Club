@@ -36,6 +36,12 @@
   .patch { filter: drop-shadow(0 3px 5px rgb(70 45 20 / .22)); } .patch-off { filter: grayscale(1) opacity(.34); }
   .prose > * + * { margin-top: .8em; } .prose h2 { margin-top: 1.4em; }
   .table { width: 100%; border-collapse: collapse; } .table th { text-align: left; font-weight: 700; padding: .6rem .75rem; border-bottom: 2px solid var(--color-line); white-space: nowrap; } .table td { padding: .6rem .75rem; border-bottom: 1px solid var(--color-linen); vertical-align: top; }
+  .stamp { position: relative; display: inline-block; max-width: 100%; aspect-ratio: 1; transform: rotate(var(--lean, 0deg)); } .stamp img { width: 100%; height: 100%; mix-blend-mode: multiply; } .stamp-off img { filter: grayscale(1); opacity: .2; }
+  .stamp-plain { position: absolute; inset: 8%; display: grid; place-items: center; text-align: center; padding: 14%; border: 3px double currentColor; border-radius: 50%; color: var(--color-forest); font: 700 1em/1.1 var(--font-display); } .stamp-off .stamp-plain { color: var(--color-line); }
+  .stamp-date { position: absolute; right: -4%; bottom: 7%; rotate: -9deg; border: 1.5px solid; border-radius: 4px; padding: 0 .4em; color: #8d2f3c; font: 700 .82rem/1.5 var(--font-sans); letter-spacing: .03em; white-space: nowrap; background: rgb(255 253 248 / .82); }
+  .stamp-press { animation: stamp-press .75s cubic-bezier(.2, .9, .3, 1) .35s both; } .stamp-press::after { content: ''; position: absolute; inset: 4%; border-radius: 50%; border: 5px solid var(--color-gold); opacity: 0; animation: stamp-ring .8s ease-out .72s; } .stamp-press .stamp-date { animation: stamp-in .35s ease-out 1.15s both; } .patch-pop { animation: patch-pop .7s cubic-bezier(.3, 1.5, .5, 1) 1.3s both; }
+  .passport-page { container-type: inline-size; position: relative; overflow: hidden; background: #fbf4e3; } .passport-in { font-size: 4.1cqw; line-height: 1.45; }
+  .album { background: #fff; border: 1px solid var(--color-line); padding: .5rem .5rem 1.6rem; box-shadow: 0 3px 8px rgb(70 45 20 / .16); }
   .ruled { background-image: repeating-linear-gradient(transparent 0 1.95rem, var(--color-line) 1.95rem 2rem); }
 }
 @media print { header.site, footer.site, nav, .no-print { display: none !important; } body { background: #fff; } .print-page { break-after: page; border: 0 !important; } }
@@ -46,3 +52,8 @@
 /* Installed app: keep content clear of notches and rounded corners. */
 body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
 @media (display-mode: standalone) { header.site { padding-top: env(safe-area-inset-top); } .hide-installed { display: none !important; } }
+
+@keyframes stamp-press { 0% { opacity: 0; transform: rotate(calc(var(--lean) - 14deg)) scale(2.3) translateY(-30%); } 45% { opacity: 1; transform: rotate(var(--lean)) scale(.94); } 62% { transform: rotate(var(--lean)) scale(1.03); } 100% { transform: rotate(var(--lean)) scale(1); } }
+@keyframes stamp-ring { from { opacity: .7; transform: scale(.85); } to { opacity: 0; transform: scale(1.35); } }
+@keyframes stamp-in { from { opacity: 0; } } @keyframes patch-pop { from { opacity: 0; transform: scale(.5) rotate(-20deg); } }
+@keyframes page-next { from { transform: rotateY(0); } to { transform: rotateY(-180deg); } } @keyframes page-prev { from { transform: rotateY(-180deg); } to { transform: rotateY(0); } }

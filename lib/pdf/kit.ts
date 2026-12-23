@@ -41,12 +41,15 @@ export class Kit {
   col(c: RGB) { return this.ink ? C.black : c; }
   draw(t: string, x: number, y: number, size: number, face: Face = 'body', color: RGB = C.ink) { for (const r of this.runs(t, face)) { this.page.drawText(r.s, { x, y, size, font: r.font, color: this.col(color) }); x += r.font.widthOfTextAtSize(r.s, size); } }
   center(t: string, y: number, size: number, face: Face = 'body', color: RGB = C.ink, cx = this.page.getWidth() / 2, max = 1e4) { let s = size; while (s > 7 && this.width(t, face, s) > max) s -= 0.5; this.draw(t, cx - this.width(t, face, s) / 2, y, s, face, color); }
+  private words = new Map<string, number>();
+  /** Each word is measured once. Long stories repeat most of their words. */
+  private span(w: string, face: Face, size: number) { const k = face + w; let n = this.words.get(k); if (n === undefined) this.words.set(k, n = this.width(w, face, 1000) / 1000); return n * size; }
   wrap(t: string, max: number, size: number, face: Face = 'body') {
-    const lines: string[] = [];
+    const lines: string[] = [], gap = this.span(' ', face, size); let wide = 0;
     for (const para of String(t ?? '').replace(/\r/g, '').split('\n')) {
       let cur = ''; for (let word of para.split(' ')) {
-        while (this.width(word, face, size) > max) { let i = word.length - 1; while (i > 1 && this.width(word.slice(0, i), face, size) > max) i--; if (cur) { lines.push(cur); cur = ''; } lines.push(word.slice(0, i)); word = word.slice(i); }
-        const next = cur ? cur + ' ' + word : word; if (this.width(next, face, size) > max && cur) { lines.push(cur); cur = word; } else cur = next;
+        while (this.span(word, face, size) > max) { let i = word.length - 1; while (i > 1 && this.width(word.slice(0, i), face, size) > max) i--; if (cur) { lines.push(cur); cur = ''; } lines.push(word.slice(0, i)); word = word.slice(i); }
+        const w = this.span(word, face, size), next = cur ? wide + gap + w : w; if (next > max && cur) { lines.push(cur); cur = word; wide = w; } else { cur = cur ? cur + ' ' + word : word; wide = next; }
       } lines.push(cur);
     } return lines;
   }
