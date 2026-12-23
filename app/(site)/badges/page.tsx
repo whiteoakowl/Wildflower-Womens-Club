@@ -6,7 +6,7 @@ import { getViewer } from '@/lib/auth';
 import { BadgeCard, BadgeGrid, Empty, PageHeader, Pager, Select } from '@/components/ui';
 import { AutoForm } from '@/components/auto-form';
 import { cap, plural } from '@/lib/format';
-export const metadata = { title: 'Badge library' };
+export const metadata = { title: 'The Wilderwyn Badge Collection', description: 'Explore the Wilderwyn Badge Collection and discover your next adventure.' };
 const SIZE = 30;
 export default async function Library({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
   const p = await searchParams, supabase = await db(), viewer = await getViewer(), page = Math.max(1, +p.page || 1);
@@ -32,7 +32,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
   const E = new Set(earned?.data?.map((x) => x.badge_id)), A = new Set(active?.data?.map((x) => x.badge_id));
   const more = ['interest', 'skill', 'cost', 'season', 'place', 'group', 'material'].filter((k) => p[k]).length, any = Object.entries(p).some(([k, v]) => v && k !== 'page' && k !== 'sort');
   const href = (n: number) => `/badges?${new URLSearchParams({ ...p, page: String(n) })}`;
-  return <div className="wrap py-10"><PageHeader title={cat ? cat.name : 'Badge library'}>{cat ? cat.description : 'Something here is waiting for you. Search, filter, or simply wander.'}</PageHeader>
+  return <div className="wrap py-10"><PageHeader title={cat ? cat.name : 'The Wilderwyn Badge Collection'}>{cat ? cat.description : 'What will you discover today? Search, filter, or simply wander until your next adventure finds you.'}</PageHeader>
     <AutoForm className="card mb-7 grid gap-3 p-4">
       <div className="grid gap-3 md:grid-cols-[1.6fr_1.2fr_1fr_1fr_1fr]"><label className="relative"><span className="sr-only">Search badges</span><Search size={20} className="absolute left-3 top-3 text-soft" aria-hidden /><input className="input pl-10" type="search" name="q" defaultValue={p.q} placeholder="Search badges" /></label>
         <Select name="category" label="Category" value={p.category} placeholder="All categories" options={(cats ?? []).map((c) => [c.slug, c.name])} /><Select name="difficulty" label="Difficulty" value={p.difficulty} placeholder="Any difficulty" options={[['beginner', 'Beginner friendly'], ['intermediate', 'Intermediate'], ['advanced', 'Advanced']]} /><Select name="setting" label="Indoor or outdoor" value={p.setting} placeholder="In or outdoors" options={[['indoor', 'Indoors'], ['outdoor', 'Outdoors']]} /><Select name="time" label="Time" value={p.time} placeholder="Any time" options={[['short', 'Up to 6 hours'], ['medium', '6 to 15 hours'], ['long', 'More than 15 hours']]} /></div>

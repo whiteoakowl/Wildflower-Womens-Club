@@ -34,7 +34,7 @@ Do this once for a **staging** copy, try everything there, then repeat it for **
 | `STRIPE_WEBHOOK_SECRET` | Confirming payments | **Yes** |
 | `STRIPE_AUTOMATIC_TAX` | `true` once Stripe Tax is set up | No |
 | `RESEND_API_KEY` | Club emails | **Yes** |
-| `EMAIL_FROM` | Sender, such as `Wildflower Women's Club <hello@yourclub.com>` | No |
+| `EMAIL_FROM` | Sender, such as `Wilderwyn Club <hello@yourclub.com>` | No |
 | `CRON_SECRET` | Scheduled jobs. Any long random string (`openssl rand -hex 32`) | **Yes** |
 
 3. Deploy, then add your domain. Netlify provides HTTPS, which the installable app requires.

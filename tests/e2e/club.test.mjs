@@ -32,3 +32,9 @@ test('meetups: apply, get approved, publish, RSVP, and see the address only afte
 });
 test('members: an admin awards a badge and changes a role', async () => { const m = await member('Zed'), b = await newBadge('self'), p = await open(admin); await p.at('/admin/members'); await p.fill('[name=email]', m.email); await p.press_('Find'); await p.waitForURL('**/admin/members/**-**'); await p.see(m.email); await p.selectOption('[name=badge]', b.id); await p.press_('Award'); await p.see('Badge awarded.'); await p.press_('Make moderator'); await p.getByRole('button', { name: 'Remove moderator' }).waitFor(); await p.at('/admin/audit'); await p.see(/user roles/); });
 test('site check reports each connection without showing a key', async () => { const p = await open(); await p.at('/site-check'); await p.see('Sign-in service'); await p.see(/badges are published/); const t = await p.content(); for (const k of [process.env.SUPABASE_SERVICE_ROLE_KEY, process.env.CRON_SECRET]) assert.ok(!t.includes(k)); assert.deepEqual(p.problems, []); });
+
+test('homepage: the Wilderwyn name, and a member who adds a city gets an unnamed pin', async () => {
+  const m = await member('Pinned Penny'), p = await open(m), v = await open(); await p.at('/account'); await p.selectOption('[name=state_code]', 'MT'); await p.fill('[name=city]', 'missoula'); await p.press_('Save profile'); await until(async () => (await ok(service.from('profiles').select('city').eq('id', m.id).single())).city === 'missoula');
+  await v.at('/'); assert.match(await v.title(), /^Wilderwyn Club/); const pin = v.getByRole('button', { name: /^Missoula, Montana: \d+ Wildflower/ }); await pin.click(); assert.equal(await pin.getAttribute('aria-pressed'), 'true'); await v.see('Missoula, Montana');
+  const html = await v.content(); assert.ok(!html.includes('Pinned Penny')); assert.doesNotMatch(html, /Wildflower Women|Wildflower Club/); assert.deepEqual(v.problems, []);
+});

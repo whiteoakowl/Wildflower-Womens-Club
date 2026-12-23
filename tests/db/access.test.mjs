@@ -57,3 +57,10 @@ test('suspended members can read but not post, and moderators cannot suspend sta
   await ok(mod.db.rpc('set_member_suspension', { p_user: b.id, p_until: null, p_reason: null })); assert.ok((await mod.db.rpc('set_member_suspension', { p_user: admin.id, p_until: new Date().toISOString(), p_reason: 'x' })).error);
 });
 test('staff changes are written to the audit log', async () => { const f = await ok(admin.db.from('forum_categories').select('id').limit(1).single()); assert.ok(f); const h = await ok(admin.db.from('city_hubs').insert({ city: 'Testville', state_code: 'TN', slug: 't-testville' }).select('id').single()); await ok(admin.db.from('city_hubs').delete().eq('id', h.id).select()); const l = await ok(admin.db.from('audit_logs').select('action').eq('entity', 'city_hubs').eq('entity_id', h.id)); assert.deepEqual(l.map((x) => x.action).sort(), ['delete', 'insert']); assert.equal((await ok(mod.db.from('audit_logs').select('id').limit(1))).length, 0); });
+
+test('city totals for the map: server only, and private or hidden locations are left out', async () => {
+  const town = `Mapton ${Date.now()}`, [a, b, c, d] = await Promise.all(['Ann', 'Bo', 'Cy', 'Di'].map((n) => member(n))), put = (m, x) => ok(service.from('profiles').update({ city: town, state_code: 'TN', ...x }).eq('id', m.id).select('id'));
+  await Promise.all([put(a), put(b, { city: ` ${town.toUpperCase()} ` }), put(c, { visibility: 'private' }), put(d, { show_location: false })]);
+  const rows = (await ok(service.rpc('member_places'))).filter((r) => r.city === town.toLowerCase()); assert.equal(rows.length, 1); assert.deepEqual(rows[0], { city: town.toLowerCase(), state_code: 'TN', state: 'Tennessee', members: 2 });
+  assert.ok(await refused(anon().rpc('member_places'))); assert.ok(await refused(a.db.rpc('member_places')));
+});

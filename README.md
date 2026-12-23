@@ -1,6 +1,6 @@
-# Wildflower Women's Club
+# Wilderwyn Club
 
-Explore. Learn. Create. Belong. An independent achievement club for adult women: members join on their own, pick badges, follow illustrated guides, keep a journal, and collect their work in a personal Badge Book.
+Explore. Learn. Create. Belong. An independent achievement club for adult women. Members are called Wilderwyn Wildflowers, or Wildflowers for short. They join on their own, pick badges, follow illustrated guides, keep a journal, and collect their work in a personal Badge Book.
 
 Built with Next.js, Tailwind CSS, Supabase, Stripe, and Netlify. It can be installed as an app on phones, tablets, and computers.
 

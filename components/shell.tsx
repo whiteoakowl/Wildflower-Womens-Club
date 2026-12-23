@@ -1,3 +1,4 @@
+import { CLUB } from '@/lib/brand';
 import Link from 'next/link';
 import { Bell, BookOpen, Home, Menu as MenuIcon, MessagesSquare, Search, ShoppingBag, Trophy } from 'lucide-react';
 import { getViewer } from '@/lib/auth';
@@ -9,9 +10,9 @@ import { ActionButton } from './ui/forms';
 import { signOut } from '@/lib/actions/auth';
 
 export async function Brand({ small }: { small?: boolean }) {
-  const b = (await getSettings()).branding ?? {}, [first, ...rest] = String(b.name ?? 'Wildflower Women’s Club').replace("'", '’').split(' ');
+  const b = (await getSettings()).branding ?? {}, [first, ...rest] = String(b.name ?? CLUB).replace("'", '’').split(' ');
   return (
-    <Link href="/" className="flex items-center gap-2 text-forest" aria-label={`${b.name ?? "Wildflower Women's Club"} home`}>
+    <Link href="/" className="flex items-center gap-2 text-forest" aria-label={`${b.name ?? CLUB} home`}>
       <img src={b.logo_path ? publicUrl('badge-artwork', b.logo_path) : '/art/corner.webp'} alt="" width={48} height={48} className={small ? 'h-9 w-9 object-contain' : 'h-12 w-12 object-contain'} />
       <span className={`font-script leading-[1.05] ${small ? 'text-[1.15rem]' : 'text-[1.4rem]'}`}>{first}<br />{rest.join(' ')}</span>
     </Link>
@@ -40,7 +41,7 @@ export async function Header() {
             </Menu>
           </> : <>
             <Link href="/login" className="btn btn-quiet btn-sm hidden sm:inline-flex">Log in</Link><Link href="/register" className="btn btn-primary btn-sm">Join</Link>
-            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[...links, ['/challenges', 'Seasonal challenges'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</Menu>
+            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[...links, ['/challenges', 'Wildflower Challenges'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</Menu>
           </>}
         </div>
       </div>
@@ -54,14 +55,14 @@ export async function MobileTabs() {
 }
 export async function Footer() {
   const viewer = await getViewer(), b = (await getSettings()).branding ?? {};
-  const cols: [string, [string, string][]][] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge library'], ['/challenges', 'Seasonal challenges'], ['/events', 'Events'], ['/hubs', 'City hubs'], ['/shop', 'Shop']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
+  const cols: [string, [string, string][]][] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge Collection'], ['/challenges', 'Wildflower Challenges'], ['/events', 'Events'], ['/hubs', 'City hubs'], ['/shop', 'Shop']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
   return (
     <footer className={`site mt-20 ${viewer ? 'pb-16 lg:pb-0' : ''}`}>
       <div aria-hidden className="h-24 bg-[url(/art/meadow.webp)] bg-[length:auto_100%] bg-bottom bg-repeat-x sm:h-32" />
       <div className="bg-forest-dark text-[#f3ecdc]"><div className="wrap grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
-        <div><p className="font-script text-2xl">{String(b.name ?? 'Wildflower Women’s Club').replace("'", '’')}</p><p className="mt-2 max-w-xs">{b.tagline ?? 'Explore. Learn. Create. Belong.'}</p></div>
+        <div><p className="font-script text-2xl">{String(b.name ?? CLUB).replace("'", '’')}</p><p className="mt-2 max-w-xs">{b.tagline ?? 'Explore. Learn. Create. Belong.'}</p></div>
         {cols.map(([t, ls]) => <div key={t}><h2 className="text-[1.15rem]">{t}</h2><ul className="mt-2 grid gap-1.5">{ls.map(([h, l]) => <li key={h}><Link href={h} className="hover:underline">{l}</Link></li>)}</ul></div>)}
-      </div><p className="wrap pb-8 text-[.97rem] text-[#cfd8c6]">An independent club for adult women. Not affiliated with any scouting organization.</p></div>
+      </div><p className="wrap pb-8 text-[.97rem] text-[#cfd8c6]">Home of the Wilderwyn Wildflowers, an independent club for adult women. Not affiliated with any scouting organization.</p></div>
     </footer>
   );
 }

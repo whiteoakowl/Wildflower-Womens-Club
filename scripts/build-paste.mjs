@@ -13,7 +13,7 @@ const parts = [
     'create schema if not exists supabase_migrations;', 'create table if not exists supabase_migrations.schema_migrations (version text not null primary key, statements text[], name text);',
     `insert into supabase_migrations.schema_migrations(version, name) values ${migrations.map((f) => { const [, v, n] = f.match(/^(\d+)_(.*)\.sql$/); return `('${v}', '${n}')`; }).join(', ')} on conflict do nothing;`,
     '-- Accounts created before the tables existed still need a profile, preferences, and a journal.',
-    "insert into public.profiles(id, display_name) select id, 'Wildflower Member' from auth.users on conflict do nothing;",
+    "insert into public.profiles(id, display_name) select id, 'Wilderwyn Wildflower' from auth.users on conflict do nothing;",
     'insert into public.user_preferences(user_id) select id from auth.users on conflict do nothing;',
     "insert into public.journals(user_id, title) select u.id, 'My Wildflower Journal' from auth.users u where not exists (select 1 from public.journals j where j.user_id = u.id);",
     "notify pgrst, 'reload schema';",

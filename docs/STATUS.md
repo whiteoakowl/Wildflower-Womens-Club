@@ -12,6 +12,8 @@ Everything below was run against a local copy of the Supabase services (Postgres
 - Badge requests, contact form, journal, privacy settings
 - Admin: badges, guides, awards, roles, plans, products, orders, settings, email templates
 - Database rules: what visitors, members, moderators, and administrators can and cannot read or change
+- The homepage map: city totals only, with private profiles and hidden locations left out
+- Updating a database that already holds the earlier name to Wilderwyn Club, keeping members, progress, prices, and edited wording
 - Installing the app (Chrome's own install check), its offline page, and that no private pages are saved on the device
 - A complete Netlify build, without deploying it
 

@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { CLUB } from '../brand';
 import { PDFDocument, PDFFont, PDFImage, PDFPage, BlendMode, appendBezierCurve, clip, closePath, endPath, moveTo, popGraphicsState, pushGraphicsState, rgb, type RGB } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit';
 
@@ -20,7 +21,7 @@ export class Kit {
   private load: Loader; constructor(load: Loader) { this.load = load; }
   static async create(load: Loader, o: { title: string; footer?: string; ink?: boolean; text?: string }) {
     const k = new Kit(load); k.doc = await PDFDocument.create(); k.doc.registerFontkit(fontkit as any); k.ink = Boolean(o.ink); k.footer = o.footer ?? '';
-    k.doc.setTitle(o.title, { showInWindowTitleBar: true }); k.doc.setAuthor("Wildflower Women's Club"); k.doc.setCreator("Wildflower Women's Club"); k.doc.setLanguage('en-US');
+    k.doc.setTitle(o.title, { showInWindowTitleBar: true }); k.doc.setAuthor(CLUB); k.doc.setCreator(CLUB); k.doc.setLanguage('en-US');
     const wide = /[^\u0000-\u00ff\u2010-\u2026]/.test(o.text ?? ''); // most documents only need the basic alphabet
     await Promise.all((Object.keys(FACES) as Face[]).map(async (face) => { const list: Face1[] = []; for (const s of wide ? SUBSETS : SUBSETS.slice(0, 1)) { const b = await file(face, s); if (b) { const font = await k.doc.embedFont(b, { subset: true, features: { liga: false, dlig: false } }); list.push({ font, has: new Set(font.getCharacterSet()) }); } } k.fonts.set(face, list); }));
     return k;

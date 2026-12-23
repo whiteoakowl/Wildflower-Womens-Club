@@ -37,3 +37,10 @@ test('Supabase settings survive the usual copying slips, and faults name the rig
   const jwt = (c) => 'x.' + Buffer.from(JSON.stringify(c)).toString('base64url') + '.y'; assert.ok(isSecret('sb_secret_1') && isSecret(jwt({ role: 'service_role' }))); assert.ok(!isSecret('sb_publishable_1') && !isSecret(jwt({ role: 'anon', ref })) && !isSecret(''));
   assert.match(settingsFault(good, jwt({ role: 'anon', ref: 'other' }), { status: 401 }), /two different/); assert.match(settingsFault(good, jwt({ role: 'anon', ref }), { status: 401 }), /refused/); assert.match(settingsFault(good, 'sb_publishable_1', {}), /Nothing answered/);
 });
+
+test('the member map shows known cities only, joins spellings, and never repeats what a member typed', async () => {
+  const { toPins } = await import('../../lib/member-map.ts'), row = (city, state_code, state, members = 1) => ({ city, state_code, state, members });
+  const pins = toPins([row('nashville', 'TN', 'Tennessee', 2), row('st. louis', 'MO', 'Missouri'), row('saint louis', 'MO', 'Missouri', 3), row('new york city', 'NY', 'New York'), row('12 my street', 'TN', 'Tennessee')]);
+  const at = (p) => pins.find((x) => x.place === p); assert.equal(at('Nashville, Tennessee').count, 2); assert.equal(at('Saint Louis, Missouri').count, 4); assert.ok(at('New York, New York')); assert.equal(at('Tennessee').count, 1);
+  assert.ok(!JSON.stringify(pins).includes('street')); assert.ok(pins.every((p) => p.x > 0 && p.x < 100 && p.y > 0 && p.y < 100)); assert.deepEqual(toPins([]), []);
+});

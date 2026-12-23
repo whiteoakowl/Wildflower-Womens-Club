@@ -19,7 +19,7 @@ async function load(src: string): Promise<Uint8Array | null> {
   if (src.startsWith('/')) return null; const { data } = await serviceDb().storage.from('badge-artwork').download(src); return data ? new Uint8Array(await data.arrayBuffer()) : null;
 }
 const no = (status: number, m: string) => new NextResponse(m, { status, headers: { 'content-type': 'text/plain; charset=utf-8' } });
-const send = (b: Uint8Array, name: string) => new NextResponse(Buffer.from(b), { headers: { 'content-type': 'application/pdf', 'content-disposition': `inline; filename="${slugify(name) || 'wildflower'}.pdf"`, 'cache-control': 'private, no-store' } });
+const send = (b: Uint8Array, name: string) => new NextResponse(Buffer.from(b), { headers: { 'content-type': 'application/pdf', 'content-disposition': `inline; filename="${slugify(name) || 'wilderwyn'}.pdf"`, 'cache-control': 'private, no-store' } });
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ doc: string[] }> }) {
   const [kind, id] = (await params).doc, q = req.nextUrl.searchParams, v = await getViewer(); if (!v) return NextResponse.redirect(new URL(`/login?next=${encodeURIComponent(req.nextUrl.pathname + req.nextUrl.search)}`, SITE_URL));
