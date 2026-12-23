@@ -20,7 +20,7 @@ export async function Brand({ small }: { small?: boolean }) {
 }
 type Group = [string, [string, string][]];
 /** The footer's sections. The menus reuse them, so a page added here appears in every place. */
-const COLS: Group[] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge Collection'], ['/challenges', 'Wildflower Challenges'], ['/events', 'Events'], ['/hubs', 'City hubs'], ['/shop', 'Shop']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
+const COLS: Group[] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge Collection'], ['/challenges', 'Wildflower Challenges'], ['/events', 'Events'], ['/shop', 'Shop']]], ['Community', [['/community', 'Forums'], ['/hubs', 'City hubs']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
 const item = 'rounded-lg px-3 py-2 font-medium hover:bg-linen block w-full text-left';
 
 export async function Header() {
@@ -44,7 +44,7 @@ export async function Header() {
             </Menu>
           </> : <>
             <Link href="/login" className="btn btn-quiet btn-sm hidden sm:inline-flex">Log in</Link><Link href="/register" className="btn btn-primary btn-sm">Join</Link>
-            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}<p className="mt-1 border-t border-linen px-3 pb-1 pt-3 font-display text-[1.05rem] font-bold">{COLS[1][0]}</p>{COLS[1][1].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</Menu>
+            <Menu label="Menu" className="lg:hidden" summary={<span className="grid h-11 w-11 place-items-center rounded-lg hover:bg-linen"><MenuIcon size={24} aria-hidden /></span>}>{[['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/login', 'Log in']].map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}{[COLS[1], COLS[2]].map(([t, ls]) => <div key={t} className="mt-1 border-t border-linen"><p className="px-3 pb-1 pt-3 font-display text-[1.05rem] font-bold">{t}</p>{ls.map(([h, l]) => <Link key={h} href={h} className={item}>{l}</Link>)}</div>)}</Menu>
           </>}
         </div>
       </div>
@@ -55,9 +55,9 @@ export async function Header() {
 export function MemberMenu({ staff }: { staff: boolean }) {
   const groups: Group[] = [
     ['My Wildflower pages', [['/dashboard', 'Dashboard'], ['/my-adventures', 'Adventures Planning'], ['/collection', 'My collection'], ['/badge-book', 'Badge Book'], ['/journal', 'Journal'], ['/certificates', 'Certificates'], ['/downloads', 'Downloads']]], COLS[1],
-    ['Community', [['/community', 'Forums'], ['/suggest', 'Suggest a badge'], ['/events/organize', 'Host a meetup']]],
+    [COLS[2][0], [...COLS[2][1], ['/suggest', 'Suggest a badge'], ['/events/organize', 'Host a meetup']]],
     ['Account', [['/account', 'Account and privacy'], ['/account/membership', 'My membership'], ['/account/orders', 'Orders'], ['/cart', 'Cart'], ['/notifications', 'Notifications'], ['/account/notifications', 'Notification settings'], ['/account/security', 'Sign-in and security'], ['/account/dashboard', 'Customize dashboard']]],
-    COLS[0], COLS[2], ...(staff ? [['Admin', [['/admin', 'Admin portal']]] as Group] : [])];
+    COLS[0], COLS[3], ...(staff ? [['Admin', [['/admin', 'Admin portal']]] as Group] : [])];
   return <details className="card"><summary className="btn btn-quiet w-full border-0"><MenuIcon size={20} aria-hidden />Menu</summary><nav aria-label="All pages" className="grid gap-x-6 gap-y-5 border-t border-linen p-4 min-[420px]:grid-cols-2 lg:grid-cols-4">{groups.map(([t, ls]) => <div key={t}><h2 className="px-3 text-[1.05rem]">{t}</h2><ul className="mt-1">{ls.map(([h, l]) => <li key={h}><NavLink href={h} exact activeClass="bg-lavender font-bold text-plum-dark" className="block rounded-lg px-3 py-1.5 hover:bg-linen">{l}</NavLink></li>)}</ul></div>)}</nav></details>;
 }
 export async function MobileTabs() {
@@ -70,7 +70,7 @@ export async function Footer() {
   return (
     <footer className={`site mt-20 ${viewer ? 'pb-16 lg:pb-0' : ''}`}>
       <div aria-hidden className="h-24 bg-[url(/art/meadow.webp)] bg-[length:auto_100%] bg-bottom bg-repeat-x sm:h-32" />
-      <div className="bg-forest-dark text-[#f3ecdc]"><div className="wrap grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="bg-forest-dark text-[#f3ecdc]"><div className="wrap grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
         <div><p className="font-script text-2xl">{String(b.name ?? CLUB).replace("'", '’')}</p><p className="mt-2 max-w-xs">{b.tagline ?? 'Explore. Learn. Create. Belong.'}</p></div>
         {COLS.map(([t, ls]) => <div key={t}><h2 className="text-[1.15rem]">{t}</h2><ul className="mt-2 grid gap-1.5">{ls.map(([h, l]) => <li key={h}><Link href={h} className="hover:underline">{l}</Link></li>)}</ul></div>)}
       </div><p className="wrap pb-8 text-[.97rem] text-[#cfd8c6]">Home of the Wilderwyn Wildflowers, an independent club for adult women. Not affiliated with any scouting organization.</p></div>
