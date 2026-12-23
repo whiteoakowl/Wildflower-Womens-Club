@@ -38,3 +38,11 @@ test('homepage: the Wilderwyn name, and a member who adds a city gets an unnamed
   await v.at('/'); assert.match(await v.title(), /^Wilderwyn Club/); const pin = v.getByRole('button', { name: /^Missoula, Montana: \d+ Wildflower/ }); await pin.click(); assert.equal(await pin.getAttribute('aria-pressed'), 'true'); await v.see('Missoula, Montana');
   const html = await v.content(); assert.ok(!html.includes('Pinned Penny')); assert.doesNotMatch(html, /Wildflower Women|Wildflower Club/); assert.deepEqual(v.problems, []);
 });
+
+test('dashboard menu: every page in its section opens, and the profile menu stays short', async () => {
+  const m = await member('Menu May', { paid: true }), p = await open(m); await p.at('/dashboard'); await p.locator('summary', { hasText: /^Menu$/ }).click(); const nav = p.getByRole('navigation', { name: 'All pages' });
+  for (const t of ['My Wildflower pages', 'Explore', 'Community', 'Account']) await nav.getByRole('heading', { name: t, exact: true }).waitFor(); assert.equal(await nav.getByRole('link', { name: 'Admin portal' }).count(), 0);
+  const all = await nav.getByRole('link').evaluateAll((l) => l.map((a) => a.getAttribute('href'))); assert.equal(new Set(all).size, all.length); for (const h of all) assert.equal((await p.request.get(SITE + h)).status(), 200, h);
+  await nav.getByRole('link', { name: 'Adventures Planning' }).click(); await p.waitForURL('**/my-adventures'); await p.getByRole('heading', { level: 1, name: 'Adventures Planning' }).waitFor();
+  await p.locator('summary[aria-label="Your account"]').click(); const menu = p.locator('details[open]'); for (const t of ['Dashboard', 'Badge Book', 'Journal', 'My collection', 'Adventures Planning']) assert.equal(await menu.getByRole('link', { name: t, exact: true }).count(), 0, t); assert.deepEqual(p.problems, []);
+});

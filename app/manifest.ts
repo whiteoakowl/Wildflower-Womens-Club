@@ -8,7 +8,7 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
   return {
     id: '/', name, short_name: name.split(' ')[0], description: WHAT, lang: 'en-US', start_url: '/dashboard', scope: '/', display: 'standalone', background_color: '#fbf5e9', theme_color: '#fbf5e9', categories: ['lifestyle', 'education', 'social'],
     icons: [icon('icon-192', '192x192', 'any'), icon('icon-512', '512x512', 'any'), icon('maskable-192', '192x192', 'maskable'), icon('maskable-512', '512x512', 'maskable')],
-    shortcuts: [{ name: 'My adventures', url: '/my-adventures' }, { name: 'Badge Collection', url: '/badges' }, { name: 'Journal', url: '/journal' }].map((s) => ({ ...s, icons: [{ src: '/app-icons/icon-192.png', sizes: '192x192', type: 'image/png' }] })),
+    shortcuts: [{ name: 'Adventures Planning', url: '/my-adventures' }, { name: 'Badge Collection', url: '/badges' }, { name: 'Journal', url: '/journal' }].map((s) => ({ ...s, icons: [{ src: '/app-icons/icon-192.png', sizes: '192x192', type: 'image/png' }] })),
     screenshots: [{ src: '/app-icons/screen-phone-1.jpg', sizes: '1080x1920', type: 'image/jpeg', form_factor: 'narrow', label: 'Wilderwyn Club on your phone' }, { src: '/app-icons/screen-phone-2.jpg', sizes: '1080x1920', type: 'image/jpeg', form_factor: 'narrow', label: 'Browse the Wilderwyn Badge Collection' }, { src: '/app-icons/screen-wide.jpg', sizes: '1920x1080', type: 'image/jpeg', form_factor: 'wide', label: 'The Wilderwyn Badge Collection on a computer' }],
   };
 }

@@ -1,3 +1,4 @@
+import { MemberMenu } from '@/components/shell';
 import Link from 'next/link';
 import { db } from '@/lib/supabase/server';
 import { requireViewer } from '@/lib/auth';
@@ -25,6 +26,7 @@ export default async function Dashboard() {
   const going = (rsvps.data ?? []).map((r: any) => r.event).filter((e: any) => e && e.starts_at > now && e.status === 'published').sort((a: any, b: any) => (a.starts_at < b.starts_at ? -1 : 1));
   const lead: any = active.data?.[0]; const count = (p: any) => { const r = p.badge.requirements.filter((x: any) => !x.is_optional), d = new Set(p.done.map((x: any) => x.requirement_id)); return [r.filter((x: any) => d.has(x.id)).length, r.length]; };
   return <div className="wrap grid gap-12 py-10">
+    <MemberMenu staff={v.isStaff} />
     <header className="flex flex-wrap items-end justify-between gap-4"><div><h1>Welcome{total || lead ? ' back' : ''}, {v.profile.display_name}</h1><p className="mt-1 text-[1.12rem] text-soft">Your Wildflower Headquarters. {total ? `${plural(total, 'badge')} earned. ` : ''}{v.plan?.name}{v.subscription?.current_period_end && `, ${v.subscription.cancel_at_period_end ? 'ends' : 'renews'} ${date(v.subscription.current_period_end)}`}</p></div><Link href="/account/dashboard" className="link">Customize</Link></header>
     {v.subscription?.status === 'past_due' && <p role="alert" className="-mt-6 rounded-[10px] bg-rose px-4 py-3">Your last membership payment did not go through. <Link className="link" href="/account/membership">Update your payment method</Link></p>}
     {!!news?.data?.length && <div className="-mt-6 grid gap-2">{news.data.map((a) => <p key={a.id} className="rounded-[10px] bg-butter px-4 py-3"><strong>{a.title}</strong> {a.body} {a.link && <a className="link" href={a.link}>Read more</a>}</p>)}</div>}
