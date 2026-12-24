@@ -13,8 +13,8 @@
 },
 "closet-overhaul": {
 "Before and after": [
-"draw: Before | 9",
-"draw: After | 9",
+"draw: Before | 7",
+"draw: After | 7",
 "Three words for how it feels now | 2"
 ],
 "Donation list": [
@@ -46,8 +46,8 @@
 "table: Keepsake, Whose story it holds, Keep, Photograph, Pass on to | 12"
 ],
 "Before and after": [
-"draw: Before | 9",
-"draw: After | 9",
+"draw: Before | 7",
+"draw: After | 7",
 "table: Checked for, What I found | Damp or leaks; Cracks; Pests; Old chemicals"
 ]
 },
@@ -88,9 +88,9 @@
 "The hours and rules for our local hazardous waste site | 3"
 ],
 "Before and after": [
-"draw: Before | 9",
-"draw: After | 9",
-"table: Left the garage, Where it went | 5"
+"draw: Before | 6",
+"draw: After | 6",
+"table: Left the garage, Where it went | 4"
 ]
 },
 "home-improvement-project": {
@@ -580,8 +580,8 @@
 "Words for the feeling I want | 2"
 ],
 "Design sketch": [
-"draw: Front | 8",
-"draw: Back or inside | 7",
+"draw: Front | 6",
+"draw: Back or inside | 5",
 "table: Part, Fabric, Closure or trim | 4"
 ],
 "Test version changes": [
@@ -611,8 +611,8 @@
 "draw: One round object, shaded from one light | 10"
 ],
 "First and last compared": [
-"draw: Day one | 9",
-"draw: Day twenty | 9",
+"draw: Day one | 7",
+"draw: Day twenty | 7",
 "What changed in how I look at things | 2"
 ]
 },
@@ -827,9 +827,9 @@
 },
 "natural-soap-making": {
 "Three soap designs": [
-"draw: Soap one | 5",
-"draw: Soap two | 5",
-"draw: Soap three | 5",
+"draw: Soap one | 4",
+"draw: Soap two | 4",
+"draw: Soap three | 4",
 "table: Soap, Base, Scent, Color, Added | 1; 2; 3"
 ],
 "Ingredient labels": [
@@ -913,8 +913,8 @@
 "License dates and number to call with questions | 2"
 ],
 "Knot diagrams": [
-"draw: Knot one, step by step | 8",
-"draw: Knot two, step by step | 8",
+"draw: Knot one, step by step | 6",
+"draw: Knot two, step by step | 6",
 "table: Knot, Best for, Held? | 2"
 ],
 "Water notes": [
@@ -1706,11 +1706,11 @@
 "table: Number, Plant, Leaf clue, Where, Two sources agree | 15"
 ],
 "Leaf shape sketches": [
-"draw: Opposite | 4",
-"draw: Alternate | 4",
-"draw: Lobed | 4",
-"draw: Compound | 4",
-"draw: Toothed edge | 4"
+"draw: Opposite | 3",
+"draw: Alternate | 3",
+"draw: Lobed | 3",
+"draw: Compound | 3",
+"draw: Toothed edge | 3"
 ],
 "Plants to avoid near me": [
 "table: Plant, How to know it, Seen where, If I touch it | 3",

@@ -8,7 +8,7 @@ import { slugify } from '@/lib/format';
 import { signMany } from '@/lib/storage';
 import { serviceDb } from '@/lib/supabase/admin';
 import { db } from '@/lib/supabase/server';
-import { bookPdf, categoryPdf, certificatePdf, challengePdf, guidePdf, patchPdf, journalPdf, recordPdf, sheetPdf } from '@/lib/pdf/documents';
+import { blankCertificatePdf, bookPdf, categoryPdf, certificatePdf, challengePdf, guidePdf, patchPdf, journalPdf, recordPdf, sheetPdf } from '@/lib/pdf/documents';
 import { SETS, setTitle, type SetName } from '@/lib/booklets';
 import { withSheets } from '@/lib/sheets';
 import { loadPassport, photoLinks, PRIORITY } from '@/lib/passport';
@@ -30,10 +30,12 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ doc:
   if (id && !/^[0-9a-f-]{36}$/i.test(id)) return no(404, 'Not found'); const s = await db(), me = v.profile.certificate_name || v.profile.display_name, size = (['half', 'fold'].includes(q.get('size') ?? '') ? q.get('size') : 'letter') as 'letter' | 'half' | 'fold';
   if (kind === 'guide' && id) {
     const { data: b } = await s.from('badges').select('id, name, slug, description, art_path, print_art_path, category:categories!badges_category_id_fkey(name), guide:badge_guides(*)').eq('id', id).maybeSingle(), g: any = Array.isArray(b?.guide) ? b.guide[0] : b?.guide; if (!b || !g) return no(404, 'Not found');
+    const asked = q.get('set') ?? (q.get('only') === 'worksheet' ? 'worksheets' : 'guide'), set: SetName = SETS.includes(asked as SetName) ? (asked as SetName) : 'worksheets', one = /^[0-9a-f-]{36}$/i.test(q.get('page') ?? ''); // the older booklets are part of the worksheets now
+    if (set === 'certificate') { const { data: e } = await s.from('earned_badges').select('certificates(id)').eq('badge_id', b.id).eq('user_id', v.id).maybeSingle(), c: any = e?.certificates, mine = Array.isArray(c) ? c[0] : c; if (mine) return NextResponse.redirect(new URL(`/api/pdf/certificate/${mine.id}`, SITE_URL)); }
     if (!v.isAdmin && g.access_level !== 'free' && !v.can('guide_downloads')) return no(403, 'Printable guides are part of a paid membership.');
-    const set = (SETS.includes(q.get('set') as SetName) ? q.get('set') : q.get('only') === 'worksheet' ? 'worksheets' : 'guide') as SetName, one = /^[0-9a-f-]{36}$/i.test(q.get('page') ?? '');
-    if (!one) { const { data: own } = await s.from('badge_resources').select('file_path').eq('badge_id', b.id).eq('replaces', set).eq('is_current', true).maybeSingle(), url = own?.file_path && (await signMany('documents', [own.file_path], 60))[own.file_path]; if (url) return NextResponse.redirect(url); } // the club uploaded its own version
+    if (!one && set !== 'certificate') { const { data: own } = await s.from('badge_resources').select('file_path').eq('badge_id', b.id).eq('replaces', set).eq('is_current', true).maybeSingle(), url = own?.file_path && (await signMany('documents', [own.file_path], 60))[own.file_path]; if (url) return NextResponse.redirect(url); } // the club uploaded its own version
     let p = s.from('badge_guide_pages').select('*').eq('guide_id', g.id).order('position'); if (one) p = p.eq('id', q.get('page')!); const { data: raw } = await p, pages = withSheets(b.slug, raw ?? []); if (!pages.length) return no(403, 'This guide is not available to you.');
+    if (set === 'certificate' && !one) { const { data: t } = await s.from('certificate_templates').select('*').eq('kind', 'badge').maybeSingle(); return send(await blankCertificatePdf(load, b, pages.find((x) => x.kind === 'certificate')?.body, t), `${b.slug} certificate`); }
     const bytes = await guidePdf(load, b, g, pages, { ink: q.has('ink'), booklet: q.has('booklet'), size, set: one ? 'guide' : set, single: one }); return send(bytes, `${b.slug} ${one ? pages[0].title : set === 'guide' ? 'guide' : setTitle[set]}`);
   }
   if (kind === 'category' && id) {

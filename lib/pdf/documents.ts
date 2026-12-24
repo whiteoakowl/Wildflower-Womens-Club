@@ -14,37 +14,29 @@ const FLOW = new Set(['introduction', 'mission', 'objectives', 'materials', 'pre
 export type PageSize = 'letter' | 'half' | 'fold';
 type GuideOpts = { single?: boolean; ink?: boolean; booklet?: boolean; set?: SetName; size?: PageSize };
 
-/** Each booklet has a cover of its own, so they are easy to tell apart. */
-const LOOK: Partial<Record<SetName, { paper: string; dark?: boolean; hint: string }>> = { activity: { paper: '#2f5d3a', dark: true, hint: 'Go and do it. One page for every step.' }, projects: { paper: '#9c4a2f', dark: true, hint: 'Plan it, make it, and remember how.' }, skills: { paper: '#2b6670', dark: true, hint: 'A little practice, often.' }, completion: { paper: '#f3dfae', hint: 'For the day you finish.' }, journal: { paper: '#e3d6ea', hint: 'My notes, in my own words.' } };
-/** A guidebook to read, worksheets to fill in, or one of the booklets. */
+/** A guidebook to read, or the worksheets and journal pages to fill in. */
 export async function guidePdf(load: Loader, badge: any, guide: any, all: any[], o: GuideOpts = {}) {
-  const set = o.set ?? 'guide', pages = o.single ? all : pagesFor(set, badge, all), rich = !o.single, sheets = set === 'worksheets' || (!!o.single && WRITE_ON.has(pages[0]?.kind)), look = LOOK[set], small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
+  const set = o.set ?? 'guide', pages = o.single ? all : pagesFor(set, all), rich = !o.single, sheets = set === 'worksheets' || (!!o.single && WRITE_ON.has(pages[0]?.kind)), small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
   const k = await Kit.create(load, { title: name, footer: rich ? `${CLUB}. ${setTitle[set]}` : `${badge.name} badge guide, ${CLUB}`, ink: o.ink, text: JSON.stringify([badge.name, guide.title, pages]) });
   if (small) { k.h = HALF; k.z = 1.22; } if (rich) k.header = [badge.name, badge.category?.name].filter(Boolean).join('  |  ');
   const T = k.h, contents: [string, number][] = []; let flowing = false, toc: Kit['page'] | null = null; // short sections share a sheet instead of wasting one each
+  if (rich && sheets) { k.add(); toc = k.page; }
   for (const p of pages) {
     const items: any[] = Array.isArray(p.items) ? p.items : [], img = p.image_path ? `guide-images:${p.image_path}` : null;
-    if (p.kind === 'cover' && look) {
-      const dark = look.dark && !k.ink, ink = dark ? C.white : C.forest, quiet = dark ? hex('#f3ecdc') : C.ink; k.add({ bare: true }); if (!k.ink) k.page.drawRectangle({ x: 0, y: 0, width: W, height: T, color: hex(look.paper) }); k.page.drawRectangle({ x: 30, y: 30, width: W - 60, height: T - 60, borderWidth: 2, borderColor: k.col(dark ? hex('#e3c98f') : C.forest) });
-      let y = T - 120; for (const l of k.wrap(setTitle[set], W - 130, 50, 'display')) { k.center(l, y, 50, 'display', ink); y -= 54; } k.center(look.hint, y + 8, 18, 'italic', quiet); const s = Math.max(200, Math.min(410, y - 330)); if (!k.ink) k.page.drawCircle({ x: W / 2, y: y - 34 - s / 2, size: s / 2 + 8, color: hex('#fdfaf2') }); await k.art(img ?? printArt(badge), W / 2 - s / 2, y - 34 - s, s); y -= s + 92;
-      for (const l of k.wrap(badge.name, W - 130, 32, 'display')) { k.center(l, y, 32, 'display', ink); y -= 36; } k.center('Name', 74, 13, 'body', quiet); k.page.drawLine({ start: { x: W / 2 - 150, y: 94 }, end: { x: W / 2 + 150, y: 94 }, thickness: 1, color: k.col(quiet) });
-      flowing = false; if (pages.length > 7) { k.add(); toc = k.page; } continue;
-    }
     if (p.kind === 'cover') {
       k.add({ bare: true }); if (!k.ink) { k.page.drawRectangle({ x: 0, y: 0, width: W, height: T, color: hex('#fbf5e9') }); }
       k.page.drawRectangle({ x: 26, y: 26, width: W - 52, height: T - 52, borderWidth: 1.6, borderColor: k.col(C.gold) }); k.page.drawRectangle({ x: 32, y: 32, width: W - 64, height: T - 64, borderWidth: 0.6, borderColor: k.col(C.gold) });
       k.center(CLUB, T - 100, 27, 'script', C.forest); k.center(rich ? setTitle[set] : 'A Wilderwyn Badge Guide', T - 126, 15, 'italic', C.soft); await k.art(img ?? printArt(badge), W / 2 - 155, T - 460, 310);
       let y = T - 512; for (const l of k.wrap(p.title || badge.name, W - 150, 37, 'display')) { k.center(l, y, 37, 'display', C.plum); y -= 41; } for (const l of k.wrap(p.body || badge.description, W - 190, 14.5)) { if (y < 110) break; k.center(l, y, 14.5); y -= 20; }
-      flowing = false; k.center(rich ? 'This booklet belongs to' : 'This guide belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) });
+      flowing = false; k.center('This guidebook belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) });
       if (rich) { k.add(); toc = k.page; } continue;
     }
     if (sheets) {
       k.header = ''; k.add(); k.page.drawRectangle({ x: M, y: T - 118, width: W - M * 2, height: 72, ...(k.ink ? { borderWidth: 1.2, borderColor: C.black } : { color: C.sage }) }); await k.art(thumb(badge), W - M - 70, T - 114, 64); k.draw(badge.name, M + 14, T - 66, 11.5, 'bold', C.plum); let size = 24; while (size > 13 && k.width(p.title, 'display', size) > W - M * 2 - 110) size--; k.draw(p.title, M + 14, T - 98, size, 'display', C.forest);
-      const line = (t: string, a: number, b: number) => { k.draw(t, a, T - 144, 11, 'body', C.soft); k.page.drawLine({ start: { x: a + 36, y: T - 146 }, end: { x: b, y: T - 146 }, thickness: 0.8, color: k.col(C.soft) }); }; line('Name', M, W - M - 180); line('Date', W - M - 160, W - M); k.y = T - 162; k.header = `${badge.name}: ${p.title}`;
+      const line = (t: string, a: number, b: number) => { k.draw(t, a, T - 144, 11, 'body', C.soft); k.page.drawLine({ start: { x: a + 36, y: T - 146 }, end: { x: b, y: T - 146 }, thickness: 0.8, color: k.col(C.soft) }); }; line('Name', M, W - M - 180); line('Date', W - M - 160, W - M); k.y = T - 162; k.header = `${badge.name}: ${p.title}`; contents.push([p.title, k.n]);
     } else { const flow = FLOW.has(p.kind); if (flow && flowing && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
-    contents.push([p.title || 'Certificate', k.n]); k.heading(p.title || (p.kind === 'certificate' ? 'Certificate of Achievement' : '')); }
+    contents.push([p.title, k.n]); k.heading(p.title); }
     if (img) await k.picture(img, W - M * 2, p.kind === 'image' ? 520 : 260);
-    if (p.kind === 'certificate') { k.y -= 20; const top = k.y; k.page.drawRectangle({ x: M, y: top - 420, width: W - M * 2, height: 420, borderWidth: 2, borderColor: k.col(C.gold) }); await k.art(printArt(badge), W / 2 - 80, top - 200, 160); k.center(badge.name, top - 240, 28, 'display', C.plum, W / 2, W - M * 2 - 40); let y = top - 275; for (const l of k.wrap(p.body, W - M * 2 - 90, 13)) { k.center(l, y, 13); y -= 18; } k.center('Name', top - 385, 10, 'body', C.soft, W / 2 - 110); k.center('Date', top - 385, 10, 'body', C.soft, W / 2 + 130); k.page.drawLine({ start: { x: M + 30, y: top - 370 }, end: { x: W / 2 + 10, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); k.page.drawLine({ start: { x: W / 2 + 60, y: top - 370 }, end: { x: W - M - 30, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); continue; }
     if (p.kind === 'mission' && p.body) { k.text(p.body, { size: 19, face: 'italic', color: C.plum, gap: 16 }); } else if (p.body) k.text(p.body);
     if (p.kind === 'steps') items.forEach((s, i) => { k.room(70 * k.z); k.y -= 6; const y = k.y; if (!k.ink) k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, color: C.forest }); else k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, borderWidth: 1.2, borderColor: C.black }); const n = String(i + 1); k.page.drawText(n, { x: M + 13 - k.width(n, 'bold', 14) / 2, y: y - 18, size: 14, color: k.ink ? C.black : C.white }); k.text(s.title ?? label(s), { size: 15, face: 'display', x: M + 38, gap: 1 }); if (s.text && s.title) k.text(s.text, { x: M + 38 }); });
     else if (p.kind === 'worksheet' || p.kind === 'journal') await drawPart(k, items, p.title);
@@ -87,11 +79,13 @@ export async function patchPdf(load: Loader, badge: any, asset: any) {
 /** Draws one landscape certificate onto an open document. */
 async function certificate(k: Kit, c: any, t: any) {
   k.add({ bare: true, w: H, h: W }); const bg = await k.image('/art/certificate.jpg'); if (bg) k.page.drawImage(bg, { x: 0, y: 0, width: H, height: W }); const accent = hex(/^#[0-9a-f]{6}$/i.test(t?.accent_color ?? '') ? t.accent_color : '#6d3a75');
-  k.center(CLUB, 505, 23, 'script', C.forest); k.center(t?.heading ?? 'Certificate of Achievement', 466, 31, 'display', accent, H / 2, 560); await k.art(c.art_path, H / 2 - 68, 316, 136); k.center('presented to', 293, 13, 'italic', C.soft); k.center(c.recipient_name, 257, 34, 'display', C.ink, H / 2, 540);
+  k.center(CLUB, 505, 23, 'script', C.forest); k.center(t?.heading ?? 'Certificate of Achievement', 466, 31, 'display', accent, H / 2, 560); await k.art(c.art_path, H / 2 - 68, 316, 136); k.center('presented to', 293, 13, 'italic', C.soft); if (c.blank) k.page.drawLine({ start: { x: H / 2 - 190, y: 255 }, end: { x: H / 2 + 190, y: 255 }, thickness: 0.9, color: C.soft }); else k.center(c.recipient_name, 257, 34, 'display', C.ink, H / 2, 540);
   let y = 230; for (const l of k.wrap((t?.body ?? 'for completing {title}').replaceAll('{title}', c.title), 500, 16)) { k.center(l, y, 16); y -= 21; } if (c.description) for (const l of k.wrap(c.description, 470, 12.5, 'italic').slice(0, 3)) { k.center(l, y, 12.5, 'italic', C.soft); y -= 16; }
   const line = (x: number, a: string, b: string) => { if (a) k.center(a, 113, 13.5, 'body', C.ink, x, 180); k.page.drawLine({ start: { x: x - 90, y: 107 }, end: { x: x + 90, y: 107 }, thickness: 0.7, color: C.soft }); k.center(b, 94, 10, 'body', C.soft, x); };
-  line(H / 2 - 135, day(c.issued_at), 'Date'); line(H / 2 + 135, t?.signature_name ?? CLUB, t?.signature_title ?? 'For the club'); k.center(`Certificate ${c.certificate_number}`, 74, 9.5, 'body', C.soft);
+  line(H / 2 - 135, c.blank ? '' : day(c.issued_at), 'Date'); line(H / 2 + 135, t?.signature_name ?? CLUB, t?.signature_title ?? 'For the club'); if (!c.blank) k.center(`Certificate ${c.certificate_number}`, 74, 9.5, 'body', C.soft);
 }
+/** The badge's landscape certificate, with lines for a name and a date. The numbered one arrives when the badge is earned. */
+export const blankCertificatePdf = (load: Loader, badge: any, note: string | null | undefined, t: any) => certificatePdf(load, { blank: true, title: badge.name, description: note, art_path: printArt(badge) }, t);
 export async function certificatePdf(load: Loader, c: any, t: any) { const k = await Kit.create(load, { title: `${c.title} certificate`, text: JSON.stringify([c, t]) }); await certificate(k, c, t); return k.save(); }
 
 const COVER: Record<string, [string, string]> = { meadow: ['#dbe9ec', '#23472c'], forest: ['#2f5d3a', '#fbf5e9'], plum: ['#6d3a75', '#fbf5e9'], cream: ['#f3e9d6', '#33302b'] };
