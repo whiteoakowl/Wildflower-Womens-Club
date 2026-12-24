@@ -1,0 +1,704 @@
+@ health
+# anatomy-explorer | Anatomy Explorer | b | 5-15 | in | anywhere | 0-30 | q | learning,wellbeing,art | anatomy,labeling | winter,spring,summer,autumn
+D Learn the map of your own body, from collarbone to heel bone.
+M Learn the names and jobs of thirty body parts and make a set of labeled drawings.
+F You learned the landscape you live in.
+O Use direction words; Name major bones and muscles; Locate main organs; Study with respect
+T Notebook; Colored pencils; Library atlas or trusted website; Mirror; Measuring tape
+a anatomy
+B For centuries, doctors learned from the writings of Galen, who had mostly studied animals. In 1543 Andreas Vesalius published detailed drawings based on human bodies and corrected many errors. Anna Morandi Manzolini, working in Bologna in the 1700s, made wax models so accurate that students came from across Europe. Some early knowledge was gained from bodies taken without consent, and people who donate their bodies today are honored for their gift.
+V Anterior = toward the front; Posterior = toward the back; Proximal = closer to the trunk; Distal = farther from the trunk; Tendon = tissue that joins muscle to bone; Ligament = tissue that joins bone to bone; Cartilage = smooth cushioning tissue at joints; Joint = the place where bones meet
+K Finding landmarks: Feel for your collarbone, the bump at the outside of your ankle, the bone behind your ear, and the ridge of your shin. You can learn a good deal of anatomy through your own skin.
+K Bones first: The adult skeleton usually has 206 bones. Begin with skull, spine, ribs, breastbone, pelvis, femur, tibia, fibula, humerus, radius, and ulna.
+K Adding muscles: Learn a muscle with what it does. The biceps bends the elbow, the triceps straightens it, the quadriceps straightens the knee, and the diaphragm draws in breath.
+K Placing organs: The heart sits near the center of the chest and tilts left. The liver is mostly on the right, the stomach on the left, and the kidneys toward the back.
+R Learn direction words: Use eight of them correctly.
+R Learn thirty parts: Include bones, muscles, and organs.
+R Draw and label: Make at least three diagrams.
+R Find them on yourself: Locate ten landmarks by touch.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Paper skeleton: Cut and join a jointed paper skeleton with brass fasteners.
+G Hand study: Trace your hand and draw the bones inside it.
+C Museum or model: Visit a science museum or explore a respectful online anatomy model.
+E Your hands and feet together hold more than half of the bones in your body.
+E The smallest bone, the stapes, sits in your ear and is about the size of a grain of rice.
+L You will follow a doctor's explanation, understand an injury, and describe pain more clearly.
+S Use this to learn and not to diagnose. Bodies vary, and all of them are worthy of respect. If you find a new lump, pain, or change, talk with a clinician. Skip images that upset you.
+Q What joins muscle to bone? ligament / *tendon / cartilage ! Ligaments join bone to bone.
+Q Which direction word means toward the front? *anterior / posterior / distal ! Your kneecap is on the anterior side.
+Q How many bones does an adult usually have? 106 / *206 / 306 ! Babies have more, and some fuse.
+Q Where is most of the liver? *right side of the upper belly / left foot / behind the heart ! It lies under the ribs.
+W Label the skeleton > Draw a simple figure and name at least twelve bones.
++ draw: Front view with labels | 16
+W Direction words
++ fill: The knee is ____ to the ankle | proximal
++ fill: The spine is on the ____ side of the body | posterior
++ fill: The fingers are ____ to the elbow | distal
++ fill: The breastbone is on the ____ side of the body | anterior
+W Muscle and movement
++ table: Muscle, Where, What it does, How I can feel it | Biceps; Triceps; Quadriceps; Hamstrings; Calf; Diaphragm
+# human-body-systems | Human Body Systems | b | 6-15 | in | anywhere | 0-20 | q | learning,wellbeing | physiology,research | winter,spring,summer,autumn
+D See how eleven systems work together to keep you going.
+M Study the main body systems and explain how at least three of them cooperate in an everyday act.
+F You traced the teamwork that keeps you alive.
+O Name eleven systems; Explain main jobs; Trace a breath or a bite; See how systems cooperate
+T Notebook; Trusted health website or library book; Colored pencils; Timer
+a body systems
+B Ibn al-Nafis described how blood passes from the heart through the lungs in the 1200s. William Harvey showed in 1628 that blood circulates through the body again and again. In 1951, cells taken without permission from Henrietta Lacks, a Black woman being treated for cancer in Baltimore, became the first human cells to grow steadily in a laboratory. They have helped researchers ever since, and her family's story changed how we talk about consent.
+V Cell = the smallest living unit of the body; Tissue = a group of similar cells; Organ = a part made of tissues with a certain job; System = organs that work together; Homeostasis = keeping conditions inside steady; Nutrient = a substance the body uses for growth and energy; Capillary = the tiniest blood vessel; Hormone = a chemical messenger
+K Learning by job: Move with bones and muscles. Deliver with heart and lungs. Fuel with digestion. Clean with kidneys and bladder. Signal with nerves and hormones. Protect with skin and immune system. Reproduce with the reproductive system.
+K Tracing a breath: Air goes down the windpipe into smaller and smaller branches and ends in tiny sacs. Oxygen crosses into blood, the heart pumps it on, and carbon dioxide comes back out.
+K Tracing a bite: Follow food from mouth to stomach to small intestine, where most nutrients are absorbed, then to the large intestine, where water is taken back.
+K Watching teamwork: Climb a flight of stairs and note your breathing, pulse, warmth, and legs. Name the system behind each change.
+R Learn the systems: Write one main job for each.
+R Trace a path: Draw the path of a breath or a bite.
+R Study three deeply: Learn organs, jobs, and ways to care for them.
+R Explain teamwork: Use an everyday act as an example.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Pulse experiment: Count your pulse at rest, after a slow walk, and after stairs, and make a graph.
+G Lung model: Build a model with a bottle and two balloons.
+C Teach-in: Explain one system to a friend in five minutes using a drawing.
+E Your blood vessels, laid end to end, would stretch for tens of thousands of miles.
+E Your skin is an organ too, and the largest one you have.
+L Understanding the systems makes health news, lab results, and appointments easier to follow.
+S This is general education. Do not use it to diagnose yourself or others. When you count your pulse, press lightly at the wrist, never on both sides of the neck. Seek care for symptoms that worry you, and call 911 for chest pain, trouble breathing, or signs of stroke.
+Q Where are most nutrients absorbed? the stomach / *the small intestine / the lungs ! It has a very large inner surface.
+Q What is homeostasis? a kind of home / *keeping inner conditions steady / a disease ! Sweating and shivering both help.
+Q Which systems deliver oxygen? skin and bone / *lungs and heart / kidneys and bladder ! They work as partners.
+Q What are hormones? bones / *chemical messengers / germs ! They travel in the blood.
+W Systems chart
++ table: System, Main organs, Main job, One way to care for it | Skeletal; Muscular; Circulatory; Respiratory; Digestive; Urinary; Nervous; Endocrine; Immune and lymphatic; Skin; Reproductive
+W Follow the path
++ draw: A breath or a bite from start to finish | 14
+W Stairs experiment
++ table: Measure, At rest, After walking, After stairs | Pulse in one minute; Breaths in one minute; Warmth; Legs
++ Which systems worked together? | 4
+# womens-health-education | Women's Health Education | b | 6-15 | in | anywhere | 0-20 | s | learning,wellbeing | health literacy,planning | winter,spring,summer,autumn
+D Learn reliable facts about women's health at every age, and prepare to speak up.
+M Study five topics in women's health, learn which checkups may apply to you, and write a list of questions for your clinician.
+F You learned the facts and found the words to ask for what you need.
+O Name key health topics across life; Understand screening; Find trustworthy sources; Prepare for care
+T Notebook; Trusted websites; Health records if you have them; Folder
+a women's health
+B For a long time, medical studies left women out. In the United States, a 1993 law required the National Institutes of Health to include women and minority groups in clinical research. In the 1970s, a group in Boston wrote Our Bodies, Ourselves, and millions of women read plain facts about their own bodies for the first time.
+B Care is still unequal. Black women in the United States face much higher risk of dying from pregnancy-related causes, and researchers link this to differences in care and the effects of racism. Trans men and nonbinary people may need the same care as well, and deserve to be welcomed.
+V Screening = a test done before there are symptoms; Mammogram = an X-ray of the breast; Pap test = a test of cells from the cervix; HPV = a common virus, some types of which can cause cancer; Menopause = when periods have stopped for twelve months in a row; Perimenopause = the years of change that lead up to it; Pelvic floor = the muscles that support bladder, bowel, and uterus; Bone density = a measure of bone strength
+K Asking about screening: Advice depends on age, history, and risk, and it changes as evidence grows. Ask which tests I need for cervical, breast, and colorectal cancer, blood pressure, cholesterol, diabetes, bone density, and infections, and how often.
+K Finding reliable facts: Try the Office on Women's Health, MedlinePlus, CDC, and the American College of Obstetricians and Gynecologists. Check the date and who wrote the page.
+K Knowing heart symptoms: Women having a heart attack often have chest pain, and they may also feel short of breath, sick to the stomach, very tired, or have pain in the back, jaw, or arm. Call 911.
+K Speaking up: Say what you notice, how long, and how it affects your day. If you feel dismissed, ask what else could this be, and please note in my chart that you decided not to test.
+R Choose five topics: Include at least one about another stage of life.
+R Use good sources: Read at least two for each.
+R List your checkups: Write which screenings to ask about.
+R Learn urgent signs: Study symptoms that need quick care.
+R Prepare questions: Bring them to your next visit or keep them ready.
+G Family health tree: Record health conditions of relatives, with their consent, to share with your clinician.
+G Myth cards: Make ten cards with a myth on one side and a sourced fact on the other.
+C Host a health hour: Invite a nurse or health educator to answer questions for a group.
+E Heart disease is the leading cause of death for women in the United States.
+E About one in ten women of reproductive age has endometriosis, and many wait years for a diagnosis.
+L Knowing what is normal for you is the best way to notice a change early.
+S This badge cannot replace care from a clinician. Seek help promptly for a new breast lump, bleeding after menopause, very heavy bleeding, severe pelvic pain, or thoughts of harming yourself. In pregnancy and for a year after birth, get urgent care for severe headache, chest pain, trouble breathing, heavy bleeding, or fever. For help with abuse in the United States, call 1-800-799-7233. You never have to share private facts to earn this badge.
+Q What is a screening test? a cure / *a test done before symptoms appear / an emergency visit ! It helps find problems early.
+Q When is menopause reached? at 40 exactly / *after twelve months without a period / at the first hot flash ! The years before are perimenopause.
+Q What is the leading cause of death for US women? breast cancer / *heart disease / accidents ! Many people do not know this.
+W Questions for my clinician
++ table: Topic, My question, What they said | 8
+W Checkups to ask about > Your clinician can tell you which apply and how often.
++ table: Checkup, Last done, Ask or schedule | Blood pressure; Cervical screening; Breast screening; Colorectal screening; Cholesterol; Diabetes; Bone density; Vaccines; Eyes; Teeth; Mood
+W Five topics
++ card: Topic; What I learned; Surprised me; Best source; Date of source | 5
+# menstrual-health-education | Menstrual Health Education | b | 4-10 | in | anywhere | 0-20 | s | learning,wellbeing | tracking,health literacy | winter,spring,summer,autumn
+D Understand the cycle in plain words, with no shame attached.
+M Learn how the cycle works, compare period products, and know the signs that deserve care.
+F You learned to talk about periods plainly, and helped lift an old silence.
+O Describe the phases; Compare products safely; Track patterns; Recognize warning signs
+T Notebook; Calendar or tracker; Trusted health website
+a menstrual health
+B Many cultures have marked first periods with celebration, and many others with silence. During the First World War, nurses noticed that bandages made of cellulose worked better than cloth, and this led to disposable pads. Mary Beatrice Davidson Kenner patented an adjustable belt with a moisture-proof pocket in 1957. A company lost interest after learning that she was Black. Today, many people still go without products because of cost.
+V Menstruation = the monthly shedding of the lining of the uterus; Follicular phase = the first part of the cycle, when an egg ripens; Ovulation = the release of an egg; Luteal phase = the time between ovulation and the next period; Estrogen = a hormone that builds the lining; Progesterone = a hormone that steadies it; PMS = physical and mood changes before a period; Endometriosis = a condition in which tissue like the lining grows outside the uterus
+K Counting a cycle: Day one is the first day of bleeding. Count to the day before the next period. For adults, 21 to 35 days is common, and it may vary from month to month.
+K Comparing products: Pads, period underwear, tampons, discs, and cups all work. Think of comfort, cost, waste, access to water, and how long each may be worn.
+K Easing cramps: Many people find help from heat, gentle movement, and rest. Ask a pharmacist about pain medicine. Pain that stops you living your life is not something you must simply bear.
+K Tracking: Note dates, flow, pain, mood, and sleep for two or three months. A paper calendar keeps your data private.
+R Learn the phases: Explain them with a drawing.
+R Compare products: Research at least four.
+R Learn warning signs: List five that need a clinician.
+R Track or interview: Follow your own cycle for two months, or talk with others or read accounts if you do not have periods.
+R Break a silence: Share a fact, or support access to products.
+G Calm kit: Fill a pouch with products, spare underwear, a heat patch, and a snack.
+G Cycle wheel: Draw a round calendar with phases and what each person may notice.
+C Period supply drive: Collect sealed products for a school, shelter, or pantry.
+E A typical person loses only about two to three tablespoons of blood during a period, though it looks like more.
+E Only a few kinds of mammals menstruate, including some primates, some bats, and the spiny mouse.
+L Clear language helps friends, daughters, coworkers, and doctors.
+S Change tampons at least every four to eight hours and follow the directions for cups and discs. Sudden high fever, rash, vomiting, or faintness while using one could be toxic shock syndrome, which is an emergency. See a clinician if you soak a pad or tampon every hour for several hours, bleed longer than seven days, have severe pain, bleed between periods or after sex, or miss periods without a known reason. You need not share personal details here.
+Q What is day one of a cycle? ovulation / *the first day of bleeding / the last day of bleeding ! Counting starts there.
+Q How often should tampons be changed? *every four to eight hours / every two days / once a week ! It lowers risk.
+Q Which needs a clinician's attention? mild cramps / *soaking a pad every hour for hours / a 28-day cycle ! It may signal a problem.
+W Cycle map
++ draw: A circle showing four phases and what happens in each | 13
+W Product comparison
++ table: Product, How long it can be worn, Cost, Waste, Good for | Pads; Tampons; Cup; Disc; Period underwear; Cloth pads
+W Private tracker > Keep this page to yourself if you like.
++ table: Day, Flow, Pain, Mood, Sleep, Notes | 14
+# understanding-hormones | Understanding Hormones | b | 4-10 | in | anywhere | 0-15 | q | learning,wellbeing | physiology,source checking | winter,spring,summer,autumn
+D Meet the quiet messengers that guide sleep, growth, mood, and energy.
+M Learn what eight hormones do, and evaluate three popular claims about hormones.
+F You learned the language of the body's messengers, and to question the noise around them.
+O Explain what hormones do; Match glands to hormones; Understand feedback; Judge marketing claims
+T Notebook; Trusted medical sources; Index cards
+a hormones
+B The word hormone comes from Greek and means to set in motion. It was first used in 1905 by the scientist Ernest Starling. In 1922, a dying teenager named Leonard Thompson received insulin and lived, and a disease that had been a death sentence became one that could be treated. Rosalyn Yalow won a Nobel Prize in 1977 for finding a way to measure tiny amounts of hormone in blood.
+V Hormone = a chemical messenger carried by blood; Gland = an organ that makes and releases hormones; Endocrine system = all the glands together; Receptor = the place on a cell that receives a hormone; Feedback loop = a signal that turns another signal up or down; Insulin = the hormone that helps sugar move into cells; Cortisol = a hormone tied to waking, stress, and energy; Thyroid = the neck gland that sets the pace of the body
+K Matching messengers: Learn insulin, cortisol, melatonin, thyroid hormone, estrogen, progesterone, testosterone, and adrenaline. Everyone has all of them, in different amounts.
+K Understanding feedback: Think of a thermostat. When the level is right, the signal to make more grows quiet.
+K Judging a claim: Beware of hormone balancing teas, saliva kits sold with supplements, and long lists of vague symptoms. Ask what is being measured, who is selling, and what independent sources say.
+K Knowing the real signs: Clinicians look at symptoms, history, and tests together. One number seldom tells the story.
+R Learn the glands: Place them on a body outline.
+R Learn eight hormones: Write what each one does.
+R Explain feedback: Use a drawing.
+R Check three claims: Take them from ads or social media and research each.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Day in hormones: Draw a clock with cortisol and melatonin rising and falling.
+G Messenger cards: Make a matching game of glands, hormones, and jobs.
+C Life stages: Research how hormones shift in puberty, pregnancy, and menopause.
+E Your cortisol usually rises in the hour before and after waking, without any coffee.
+E Your gut makes hormones that tell your brain when you are hungry or full.
+L You will ask better questions and spend less on promises.
+S Do not start, stop, or change any hormone, thyroid medicine, or steroid without a clinician, because sudden changes can be dangerous. Ask for care if you have great thirst, unexplained weight change, a racing heart, extreme tiredness, or changes in periods. Biotin supplements can upset some lab tests, so tell the lab.
+Q What does insulin do? wakes you up / *helps sugar move into cells / grows bones ! It is made by the pancreas.
+Q What is a feedback loop like? a waterfall / *a thermostat / a bell ! It keeps levels steady.
+Q Which claim should make you wary? *this tea balances all hormones / see your clinician about symptoms / tests need context ! It is vague and is selling something.
+Q When does melatonin usually rise? noon / *evening / at breakfast ! Darkness signals its release.
+W Glands and messengers
++ draw: Body outline with pituitary, thyroid, adrenals, pancreas, and ovaries or testes | 14
+W Eight hormones
++ table: Hormone, Made by, Job, A question I have | Insulin; Cortisol; Melatonin; Thyroid hormone; Estrogen; Progesterone; Testosterone; Adrenaline
+W Claim check
++ card: The claim; Who is selling; What reliable sources say; My conclusion | 3
+# sleep-and-rest | Sleep and Rest | b | 4-10 | in | home | 0-20 | s | wellbeing,home | habit building,reflection | winter,spring,summer,autumn
+D Learn what sleep does for you, and make a gentler path toward it.
+M Learn the basics of sleep, keep a simple diary for two weeks, and try three changes.
+F You learned to give rest the respect it deserves.
+O Describe sleep stages; Understand body clocks; Improve a sleep space; Know when to get help
+T Sleep diary; Pen; Dim lamp; Curtains or eye mask
+B Before electric light, many people in Europe spoke of a first and second sleep with a quiet, wakeful hour between them. In 1953 Eugene Aserinsky and Nathaniel Kleitman reported rapid eye movement sleep, which is when most vivid dreams happen. The Nap Ministry, founded by Tricia Hersey, treats rest as a right, and looks at who has been denied it.
+V Circadian rhythm = the body's daily clock; REM sleep = the stage with fast eye movement and vivid dreams; Deep sleep = the stage when it is hardest to wake you; Insomnia = ongoing trouble falling or staying asleep; Sleep pressure = the growing need for sleep the longer you are awake; Sleep apnea = repeated pauses in breathing during sleep; Wind-down = a calming routine before bed
+K Knowing your need: Most adults do best with seven or more hours. Quality and regular timing matter as well.
+K Using light: Get bright light soon after waking and dim the lamps in the last hour. Light is the strongest signal your clock receives.
+K Preparing the room: Keep it cool, dark, and quiet. Turn the clock away.
+K When sleep will not come: Get up after about twenty minutes, sit somewhere dim with something dull, and go back when sleepy. Chasing sleep usually scares it away.
+R Learn the basics: Explain two sleep stages and the body clock.
+R Keep a diary: Record two weeks in a relaxed way.
+R Improve your space: Change light, sound, temperature, or bedding.
+R Try three changes: Give each at least four nights.
+R Reflect: Choose what to keep.
+G Wind-down menu: List ten calming things and pick one or two each night.
+G Worry page: Write tomorrow's tasks and worries two hours before bed and close the book.
+C Tech-free bedroom: Charge your phone in another room for two weeks.
+E Dolphins sleep with half of the brain at a time so that they can keep coming up for air.
+E Caffeine can linger, and half of an afternoon cup may still be in you at bedtime.
+L Good sleep helps mood, memory, driving, and patience.
+S Do not let a tracker make you anxious. If you snore loudly, gasp, have restless legs, or are very sleepy by day, see a clinician. The same is true if insomnia lasts for more than a few weeks, and good treatments without pills exist. Never drive when drowsy. Do not stop sleep medicine suddenly. Shift workers, new parents, and caregivers need help and grace more than rules.
+Q What is the strongest signal to your body clock? *light / music / food color ! Morning light helps set it.
+Q What should you do if you cannot sleep after about twenty minutes? watch the clock / *get up and do something quiet and dim / drink coffee ! It breaks the struggle.
+Q What could loud snoring with gasping mean? good sleep / *sleep apnea / deep dreams ! It is worth getting checked.
+W Two-week sleep diary > Estimate. Do not watch the clock.
++ table: Date, To bed, Up, Woke at night, Caffeine after noon, How I felt at midday | 14
+W My sleep space
++ table: Look at, Now, One change | Light; Sound; Temperature; Bed and pillow; Phone; Clutter
+W Three small experiments
++ card: I will try; For how many nights; What happened; Keep it? | 3
+# stress-management | Stress Management | b | 4-12 | both | anywhere | 0-15 | s | wellbeing,learning | self-awareness,coping skills | winter,spring,summer,autumn
+D Understand stress, and gather a set of tools that truly work for you.
+M Learn how stress affects the body, notice your own signs, and test five coping tools over two weeks.
+F You learned to notice the weight, and to set some of it down.
+O Explain the stress response; Spot your early signs; Sort what you can change; Build a personal toolkit
+T Notebook; Pen; Quiet place; Comfortable shoes
+B Walter Cannon named the fight or flight response in the early 1900s, and Hans Selye brought the word stress into medicine in the 1930s. Later, psychologist Shelley Taylor noted that many people, women in particular, also tend and befriend, which means they care for others and reach out. Stress is not always a personal failing. Often it is a reasonable answer to an unreasonable load.
+V Stressor = something that causes stress; Stress response = the body's quick changes to meet a demand; Acute stress = short-term stress; Chronic stress = stress that goes on for a long time; Coping = what we do to get through; Boundary = a clear limit; Burnout = deep exhaustion from long, unmanaged stress; Resilience = being able to recover, often with help
+K Reading your signs: Notice the first changes in body, mood, thoughts, and habits. A tight jaw, short temper, or skipped meals may come before you feel stressed.
+K Sorting: Draw two circles, one inside the other. Put what you can act on in the center and what you cannot in the ring. Give your energy to the center.
+K Quick tools: Breathe out longer than you breathe in for two minutes. Shake out your hands. Look at the farthest thing you can see. Run cool water over your wrists.
+K Deeper tools: Ask for help, say no, share a chore, move your body, sleep, or change the situation itself.
+R Learn the response: Describe what happens in the body.
+R Map your signs: Name early, middle, and late ones.
+R Sort your stressors: Use the two circles.
+R Test five tools: Rate your stress before and after each.
+R Make a plan: Write a one-page toolkit.
+G Stress first aid box: Fill a box with tea, a photo, a list of people, a smooth stone, and earplugs.
+G Kind no: Write and practice three polite ways to decline.
+C Share the load: Have one honest talk about dividing work at home or on the job.
+E A real laugh can lower muscle tension for a while afterward.
+E Naming a feeling, such as I am worried, can make it less intense.
+L These tools do not remove hard things, but they help you meet them.
+S If stress makes it hard to work, eat, sleep, or care for yourself for more than two weeks, please talk with a professional. Chest pain or trouble breathing needs 911. If you are thinking about suicide or are in crisis in the United States, call or text 988 at any hour. Alcohol and other drugs tend to make stress worse later.
+Q What is chronic stress? a sudden fright / *stress that goes on for a long time / a hobby ! It wears on the body.
+Q What belongs in the center circle? the weather / *things you can act on / other people's choices ! It is where your energy helps.
+Q What is a quick way to calm the body? hold your breath / *breathe out longer than in / drink coffee ! It signals safety to the body.
+W My stress signals
++ table: Kind, Early, Middle, Late | Body; Feelings; Thoughts; Habits
+W Two circles
++ draw: What I can act on, and what I cannot | 12
+W Tool tests
++ table: Tool, Stress before from 1 to 10, Stress after, Where I could use it | 7
+W My toolkit
++ card: In one minute; In ten minutes; In one hour; People I can ask; Signs that I need more help | 1
+# mindfulness-practice | Mindfulness Practice | b | 4-12 | both | anywhere | 0-10 | s | wellbeing,learning | attention,reflection | winter,spring,summer,autumn
+D Practice paying attention, on purpose and with kindness.
+M Learn four short practices and use them on at least ten days.
+F You noticed that you had wandered, and gently came back.
+O Explain mindfulness simply; Try several practices; Handle a wandering mind; Bring attention into daily life
+T Quiet spot; Timer; Notebook; Cushion or chair
+B Mindfulness has deep roots in Buddhist teaching, and similar practices appear in many faiths. Thich Nhat Hanh, a Vietnamese monk and peace activist, taught it to people around the world. In 1979 Jon Kabat-Zinn began a program for hospital patients in Massachusetts that taught the practices without religion. Knowing where a practice comes from is part of doing it with respect.
+V Mindfulness = paying attention to the present with openness and without judging; Anchor = what you return your attention to; Autopilot = doing things without noticing; Body scan = moving attention slowly through the body; Non-judgment = noticing without calling it good or bad; Grounding = using the senses to feel steady
+K Using an anchor: Choose your breath, sounds, or feet on the floor. When you find that your mind has gone, say wandering, and return. That return is the practice.
+K Body scan: Lie or sit down. Move your attention from toes to head and spend a breath or two at each place. Nothing has to change.
+K Five senses: Name five things you see, four you feel, three you hear, two you smell, and one you taste.
+K Daily mindfulness: Do one ordinary task with your full attention, such as washing a cup.
+R Learn the idea: Explain it in two sentences and name its roots.
+R Try four practices: Give each at least two turns.
+R Practice ten days: Three to ten minutes is plenty.
+R Use it in life: Bring it to one daily task for a week.
+R Reflect: Write what was easy, hard, or surprising.
+G Raisin or orange: Eat a single piece slowly and write down everything you notice.
+G Listening walk: Walk for ten minutes with sounds as your anchor.
+C Quiet morning: Spend two hours without screens or talk, doing simple things slowly.
+E Minds wander a great deal. One study found it happening in nearly half of waking hours.
+E Mindfulness is not about emptying your mind. Nobody can do that for long.
+L It may help you pause before you answer, and enjoy more of what is already there.
+S Being still is not right for everyone. If a practice brings panic, numbness, or hard memories, open your eyes, move, and stop. People living with trauma, psychosis, or severe depression should practice with a trained professional. It does not replace treatment. Never practice with closed eyes while driving.
+Q What do you do when your mind wanders? stop and scold yourself / *notice and gently return / try harder to think of nothing ! The return is the practice.
+Q What is an anchor? a heavy object / *what you return your attention to / a teacher ! Breath and sound are common ones.
+Q What is the aim? an empty mind / *noticing the present with kindness / falling asleep ! Thoughts are welcome to pass by.
+W Practice log
++ table: Date, Practice, Minutes, What I noticed | 10
+W Five senses
++ table: Place, See, Feel, Hear, Smell, Taste | 4
+W One ordinary thing
++ What I did with full attention, and what I had never noticed | 8
++ draw: Sketch one detail | 7
+# mental-wellness-education | Mental Wellness Education | b | 5-12 | in | anywhere | 0-15 | s | learning,wellbeing | health literacy,supportive listening | winter,spring,summer,autumn
+D Learn about mental health with facts, compassion, and good words.
+M Study common conditions, learn how to support someone, and build your own list of resources.
+F You learned to speak about the mind with honesty and care.
+O Tell wellness from illness; Recognize common signs; Support without fixing; Know where to find help
+T Notebook; Trusted sources; Phone for saving numbers
+a mental wellness
+B In 1887 the reporter Nellie Bly pretended to be ill so that she could enter an asylum in New York and expose its cruelty. Bebe Moore Campbell fought for mental health care for Black families, and July is now named in her honor as a month of awareness. Mental illness has never been a weakness. About one in five adults in the United States lives with a mental health condition in any given year.
+V Mental health = how we think, feel, cope, and connect; Anxiety disorder = worry or fear that is strong and lasting enough to interfere with life; Depression = low mood or loss of interest that lasts two weeks or more; Stigma = unfair judgment; Therapy = treatment through talking or guided practice; Peer support = help from someone with similar experience; Self-care = things we do to look after ourselves; Crisis = a time when someone may not be safe
+K Seeing the difference: Sadness after a loss is human. Look at how long, how strong, and how much it gets in the way of eating, sleeping, working, or connecting.
+K Choosing words: Say a person living with depression, not a depressive. Say died by suicide. Leave out words such as crazy.
+K Supporting someone: Ask, how have you been really? Listen without solving. Say I am glad you told me. Offer one specific thing, such as finding a number or going along.
+K Asking directly: If you are worried, ask, are you thinking about suicide? Asking does not put the idea in someone's head. Stay with them, and call or text 988 together.
+R Learn three conditions: Study signs, treatments, and myths.
+R Practice support: Write or rehearse a caring conversation.
+R Build a resource list: Include crisis, local, and low-cost help.
+R Look after yourself: Name five things that keep you well.
+R Reflect: Notice what has shifted in how you think or speak.
+G Wellness wheel: Draw a wheel of sleep, food, movement, people, purpose, and rest, and shade how full each is.
+G Letter to a hard day: Write to your future self with what has helped before.
+C Take a course: Complete Mental Health First Aid or a suicide prevention training.
+E Most people with depression improve with treatment, though it can take time to find the right kind.
+E Friendship and social ties are among the strongest supports for mental health.
+L You may be the person who makes it easier for someone to ask for help.
+S This badge does not train you to diagnose or treat. Take breaks if a subject is painful. In a crisis in the United States, call or text 988, and call 911 if someone is in immediate danger. Never promise to keep a danger secret. Do not stop medicine without your prescriber. You never have to share your own history here.
+Q How long do symptoms of depression usually last before it is considered? one day / *two weeks or more / ten years ! Duration and effect on life both matter.
+Q Does asking about suicide put the idea in someone's mind? yes / *no / only at night ! Asking can bring relief and help.
+Q What is the US crisis number? 411 / *988 / 511 ! You can call or text at any hour.
+W My circle of support
++ card: People I can call; Clinician or clinic; Crisis line 988; Local help; Places that calm me | 1
+W Myth and fact
++ table: Myth I have heard, What the evidence says, Source | 7
+W A caring conversation
++ How I might begin | 3
++ What I will not say | 3
++ One specific thing I can offer | 3
+W What keeps me well
++ draw: Wheel of sleep, food, movement, people, purpose, and rest | 10
+# healthy-eating-education | Healthy Eating Education | b | 5-15 | in | home | 10-50 | s | cooking,wellbeing | meal planning,cooking | winter,spring,summer,autumn
+D Build meals with variety, comfort, and pleasure, and no forbidden foods.
+M Learn the parts of a balanced meal, cook five varied dishes, and explore how food fits your culture and budget.
+F You fed yourself well, and enjoyed it.
+O Build a balanced plate; Cook vegetables and beans well; Plan around a budget; Eat with attention and respect
+T Kitchen basics; Notebook; Market or pantry foods; Recipe cards
+a healthy eating
+B Food advice changes, and so do the pictures that explain it. The United States moved from food groups to a pyramid in 1992 and a plate in 2011. Many traditional ways of eating, from the shores of the Mediterranean to West Africa, Japan, and the three sisters of corn, beans, and squash grown by Native nations, are rich in plants and good company. There is no single right way to eat.
+V Whole food = food close to how it grew; Fiber = the part of plants we do not digest, which helps the gut; Protein = a nutrient used to build and repair the body; Whole grain = a grain with bran, germ, and starch; Unsaturated fat = the kind of fat common in nuts, fish, and plant oils; Food security = always having enough good food; Intuitive eating = listening to hunger, fullness, and satisfaction
+K Building a plate: Aim for about half vegetables and fruit, with the rest shared between grains or starchy foods and protein. Add some fat and lots of flavor. This is a pattern, not a rule for each meal.
+K Making vegetables delicious: Roast at 425 degrees Fahrenheit with oil and salt until the edges brown, then add lemon, herbs, or cheese.
+K Cooking beans: Soak, drain, and simmer until creamy. Boil kidney beans hard for at least ten minutes, because undercooked ones can make you ill. Canned beans are just as good. Rinse them first.
+K Planning for real life: Cook once and eat twice. Use frozen vegetables, eggs, and tins. A sandwich and an apple make a fine supper.
+R Learn the pattern: Explain a balanced plate and its flexible parts.
+R Look at your week: Notice variety without counting or judging.
+R Cook five dishes: Include beans, a whole grain, and two new vegetables.
+R Plan three days: Work with your budget, culture, and time.
+R Reflect: Write about a food that comforts you, and why.
+G Soup from the pantry: Make a pot with one onion, one tin, one grain, and whatever needs using.
+G Color week: Try to eat five colors of plants in a week.
+C Table of heritage: Cook a dish from your family or region and learn its history.
+E Frozen vegetables are picked ripe, and can hold as many nutrients as fresh ones that have traveled.
+E Eating with others is linked with better mood at all ages.
+L You will feel at home in the kitchen and less pulled about by food fashions.
+S This badge has no calorie counting, weighing, or weight goals. If you have diabetes, kidney disease, food allergies, or other conditions, or are pregnant, ask a clinician or registered dietitian. If food or eating brings fear or guilt, you deserve support, and a clinician can help you find it. Follow safe cooking temperatures.
+Q About how much of a balanced plate is vegetables and fruit? a tenth / *half / all of it ! It is a pattern over time.
+Q Why boil kidney beans hard? for color / *undercooked ones can make you ill / to shrink them ! Heat destroys a natural toxin.
+Q Are frozen vegetables a good choice? *yes / no / only in summer ! They keep their nutrients well.
+W My week in color > No counting. Just notice.
++ table: Day, Colors I ate, Something I enjoyed, With whom | 7
+W Three-day plan
++ table: Meal, Day 1, Day 2, Day 3 | Morning; Midday; Evening; Snack
++ Shopping list | 5
+W Recipe cards
++ card: Dish; Ingredients; Steps; Who I made it for; Next time | 3
+# understanding-nutrition | Understanding Nutrition | b | 5-12 | in | anywhere | 0-15 | q | learning,wellbeing,cooking | nutrition basics,source checking | winter,spring,summer,autumn
+D Learn what nutrients do, and how to tell science from hype.
+M Learn the six kinds of nutrients, profile ten foods, and test five nutrition claims.
+F You learned what food does for you, and which claims to leave on the shelf.
+O Name six nutrient groups; Match nutrients to jobs; Read a study's headline with care; Use supplements wisely
+T Notebook; USDA FoodData Central or library book; Food labels
+a nutrition
+B In 1747 naval surgeon James Lind gave sailors with scurvy different foods and found that citrus fruit cured it. Vitamin C was not identified until the 1930s. Around 1915, Dr. Joseph Goldberger showed that pellagra, which killed thousands in the American South, came from poor diets and not from germs. His findings pointed to poverty, and many did not want to hear it.
+V Macronutrient = a nutrient needed in larger amounts, such as carbohydrate, protein, or fat; Micronutrient = a vitamin or mineral needed in small amounts; Carbohydrate = the body's main quick fuel; Amino acid = a building block of protein; Fortified = having added nutrients; Deficiency = having too little of a nutrient; Correlation = when two things happen together, which does not prove that one causes the other; Bioavailability = how well the body can use a nutrient
+K Six groups: Carbohydrates, proteins, fats, vitamins, minerals, and water. Each has jobs that no other can fully do.
+K Pairing foods: Vitamin C helps the body take in iron from beans and greens, so add lemon, tomato, or pepper. Eat a little fat with carrots and leafy greens to absorb vitamin A.
+K Reading headlines: Ask whether it was tested in people, how many, for how long, who paid, and whether other studies agree. Linked to does not mean causes.
+K Thinking about supplements: Food first for most people. Some do need them, such as folic acid for anyone who could become pregnant and vitamin B12 for vegans. Ask before you add any.
+R Learn six groups: Explain the main jobs of each.
+R Profile ten foods: Note what each is rich in.
+R Learn five micronutrients: Include iron, calcium, folate, vitamin D, and one more.
+R Test five claims: Use at least two sources for each.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Nutrient bingo: Make a card and mark off foods as you find them in your kitchen.
+G Iron helper lunch: Create a dish that pairs plant iron with vitamin C.
+C Ask an expert: Interview a registered dietitian about the myths they hear most.
+E The British navy's use of lime juice gave sailors the nickname limey.
+E Carrots do support eye health, but the tale that they give you night vision was spread by British wartime publicity.
+L You will save money, worry less, and shop with more sense.
+S Too much of some vitamins, such as A, D, and iron, can be harmful. Supplements may interact with medicines. Keep iron pills away from children. Never cut out whole food groups or treat a condition without a clinician or registered dietitian. This badge has no calorie or weight goals.
+Q Which of these is a micronutrient? protein / *iron / fat ! Vitamins and minerals are needed in small amounts.
+Q What helps your body take in iron from beans? coffee / *vitamin C / ice ! Add lemon or tomatoes.
+Q What does correlation show? *two things happen together / one thing causes another / nothing at all ! Cause needs stronger proof.
+Q Who is often advised to take folic acid? *anyone who could become pregnant / only athletes / no one ! It lowers the risk of certain birth defects.
+W Nutrient chart
++ table: Nutrient, Main job, Foods I like that have it | Carbohydrate; Protein; Fat; Fiber; Iron; Calcium; Folate; Vitamin C; Vitamin D; Water
+W Headline check
++ table: Headline, Tested in people?, How many?, Who paid?, My view | 5
+W Food profiles
++ card: Food; Rich in; Pairs well with; How I like it | 6
+# food-labels-explorer | Food Labels Explorer | b | 3-8 | in | home | 0-10 | s | learning,cooking,wellbeing | label reading,comparison | winter,spring,summer,autumn
+D Learn to read a package as calmly as you read a map.
+M Study the parts of a food label, compare ten products, and make a guide for your own kitchen.
+F You learned to read past the front of the box.
+O Find serving size and percent daily value; Read an ingredient list; Spot allergens; See through marketing words
+T Ten food packages; Notebook; Highlighter; Magnifier if you like
+a food labels
+B Until 1994, most packaged foods in the United States had no Nutrition Facts panel at all. In 2016 the panel was redesigned to show added sugars and larger type for servings. Since 2023, sesame has been listed as the ninth major allergen. Many countries now use warning symbols on the front of the package.
+V Serving size = the amount the numbers are based on, not a recommendation; Percent daily value = how much one serving adds to a day's total; Added sugars = sugars put in during processing; Allergen statement = the list of major allergens present; Fortified = having added nutrients; Whole grain = grain with all of its parts; Net weight = the weight without packaging
+K Reading in order: Look at serving size first, then the nutrients that matter to you, then ingredients, then allergens. Ignore the front until last.
+K Using five and twenty: Five percent of the daily value or less is low. Twenty percent or more is high. Use it to look for more fiber or iron, or less sodium.
+K Reading ingredients: They go from most to least by weight. The first three tell you most of the story. Sugar has many names, such as syrup, cane juice, and words ending in ose.
+K Seeing through claims: Natural has no strict meaning. Made with whole grain may mean very little. Look for 100 percent whole grain, or whole wheat as the first ingredient.
+R Learn the parts: Label a real panel.
+R Compare ten: Pair five similar products and note differences.
+R Find ten claims: Decide which mean something.
+R Learn allergens: Name the nine major ones in the United States.
+R Make a guide: Write a card with what matters to your household.
+G Front versus back: Cover a package front, guess what it is from the back, and check.
+G Unit price hunt: Compare price per ounce for five foods.
+C Teach at the store: Help a friend or relative read labels for something they need.
+E Two serving sizes on one bag is a common surprise with chips and drinks.
+E Best by dates are mostly about quality and are not required by federal law except on infant formula.
+L You will shop faster and be harder to fool.
+S Labels are tools, not judges. This badge does not ask you to count calories or avoid treats. If you have allergies, read every label every time, since recipes change, and contact the maker if unsure. Seek advice from a clinician or dietitian for medical diets. If reading labels raises anxiety about food, skip this badge and talk with someone you trust.
+Q What does serving size tell you? how much you should eat / *the amount the numbers are based on / the package weight ! It is not a recommendation.
+Q What does 20 percent daily value or more mean? low / *high / none ! Five or less is low.
+Q How are ingredients listed? by alphabet / *from most to least by weight / by price ! The first few matter most.
+W Label map
++ draw: A Nutrition Facts panel with notes on each part | 13
+W Side by side
++ table: Food, First three ingredients, Fiber, Sodium, Added sugars, Price per ounce | 10
+W Claims on the front
++ table: Claim, What it seems to say, What it really means | 9
+W Nine allergens
++ check: Milk; Eggs; Fish; Shellfish; Tree nuts; Peanuts; Wheat; Soybeans; Sesame
+# hydration-habits | Hydration Habits | b | 2-6 | both | anywhere | 0-15 | s | wellbeing,learning | habit building,observation | spring,summer,autumn,winter
+D Get to know your thirst, and make water easy to reach for.
+M Learn how the body uses water, observe your own habits for ten days, and set up two helpful cues.
+F You learned to listen for thirst, and to answer it.
+O Explain what water does; Notice signs of thirst; Adjust for heat and activity; Know limits
+T Glass or bottle; Notebook; Fruit and herbs if you like
+a hydration
+B People have carried water in gourds, skins, clay, and copper for as long as they have traveled. The rule of eight glasses a day has no single source, and scientists have looked. Needs vary with size, weather, food, activity, and health. In many homes across the world, and in some American ones, clean water does not come from the tap, and women and girls often carry it.
+V Hydration = having enough water in the body; Dehydration = having too little water in the body; Electrolyte = a mineral such as sodium that helps nerves and muscles work; Hyponatremia = dangerously low sodium, sometimes from drinking too much water; Thirst = the body's signal for water; Diuretic = something that makes you pass more urine; Heat exhaustion = illness from getting too hot and losing fluid
+K Reading the signs: Pale yellow urine usually means you are doing well. Dark yellow, headache, tiredness, or a dry mouth may mean you need more. Some vitamins turn urine bright yellow.
+K Counting all sources: Tea, coffee, milk, soup, fruit, and vegetables all add water. About a fifth of what most people take in comes from food.
+K Adjusting: Drink more in heat, at altitude, when active, when ill with fever or stomach trouble, and when nursing.
+K Building a cue: Tie a drink to something you already do, such as waking, meals, or taking medicine. Put the glass where you will see it.
+R Learn the science: Name four jobs that water does.
+R Observe ten days: Note thirst, energy, and weather without strict counting.
+R Set two cues: Test them for a week.
+R Check your supply: Look up your local water quality report, or test a private well.
+R Reflect: Write what helped.
+G Garden water: Infuse a pitcher with cucumber, berries, mint, or citrus and drink it within a day.
+G Bottle care: Learn to clean a reusable bottle well, with its lid and straw.
+C Water for others: Support a clean water group, or offer water to people working outside on a hot day.
+E Your body is more than half water.
+E Older adults may not feel thirsty until they are already low, so a friendly reminder helps.
+L Steady hydration can help with focus, headaches, and comfort in the heat.
+S More is not always better. Drinking a great deal quickly can be dangerous. People with heart, kidney, or liver disease, or who take water pills, should follow their clinician's advice on fluids. Confusion, fainting, no urine for many hours, or very hot skin needs emergency care. Do not force fluids on anyone who cannot swallow well.
+Q Does everyone need exactly eight glasses? yes / *no, needs vary / only in winter ! Food and other drinks count.
+Q What color of urine usually shows good hydration? *pale yellow / dark brown / bright orange ! Dark means drink more.
+Q Can you drink too much water? *yes, it can lower sodium dangerously / no / only cold water ! Drinking a lot very quickly is risky.
+W Ten days of noticing
++ table: Day, Weather and activity, Thirst, Energy, What I drank and enjoyed | 10
+W My two cues
++ table: When I, I will drink, How it went | 2
++ What gets in my way, and one fix | 4
+W Pitcher recipes
++ card: Name; Ingredients; Time; Taste | 4
+# posture-awareness | Posture Awareness | b | 3-8 | both | anywhere | 0-10 | s | wellbeing,fitness | body awareness,movement breaks | winter,spring,summer,autumn
+D Get curious about how you sit, stand, and carry things, without scolding yourself.
+M Learn comfortable alignment, notice your habits for a week, and practice a short movement break on ten days.
+F You learned that the best posture is often the next one.
+O Notice your habits; Find easy alignment; Change position often; Carry and lift with care
+T Chair; Mirror or wall; Notebook; Timer
+a posture
+B Victorian girls were strapped to boards to make them sit straight, and until the 1960s some American colleges photographed new students to judge their posture. Science has moved on. Researchers find that no single position is perfect, and that staying still for a long time is a bigger problem than how you slouch.
+V Alignment = how body parts line up; Neutral = a comfortable middle position; Slouch = a rounded, relaxed sitting shape; Core = the muscles around the trunk; Micro-break = a pause of less than two minutes; Hinge = bending at the hips with a long back; Load = the weight your body is carrying
+K Standing at ease: Spread your weight over both feet, soften your knees, stack ribs over hips, and let the top of your head float up. Do not pull your shoulders back hard.
+K Sitting well: Sit back, rest your feet, and lean on support. Then change it in twenty or thirty minutes.
+K Carrying: Hold loads close, switch sides, and use a backpack with both straps for heavy things.
+K Moving breaks: Stand, reach up, roll your shoulders, turn gently, and walk to the window.
+R Learn the myths: Read what research says about posture and pain.
+R Notice: Check in with your body five times a day for a week.
+R Practice ten days: Take at least three short breaks each day.
+R Adjust: Change one thing about how you carry, sit, or stand.
+R Reflect: Note comfort, not looks.
+G Phone height: Try raising your phone or book closer to eye level for a day and compare.
+G Bag check: Empty your bag, weigh what you carry, and leave out what you never use.
+C Floor time: Spend fifteen minutes a day sitting on the floor in different ways, if it is comfortable for you.
+E Astronauts can grow up to two inches taller in space, because their spines are not being pressed down.
+E Your next position is often described by therapists as your best position.
+L Small changes add up over long days of work, travel, and caregiving.
+S Posture is not a measure of worth, and some spines curve in ways that no practice will change. See a clinician for pain that lasts, spreads down an arm or leg, or follows an injury. Numbness between the legs, new weakness, or loss of bladder or bowel control is an emergency. Never force yourself into a shape that hurts.
+Q What matters most? perfect stillness / *changing position often / shoulders pulled back ! Bodies like variety.
+Q How should you carry a heavy load? *close to your body / at arm's length / on one finger ! It lowers the strain.
+Q What is a micro-break? a tiny crack / *a pause of under two minutes / a long holiday ! Small pauses help.
+W Check-ins
++ table: Time, What I was doing, How my body felt, What I changed | 10
+W Micro-break menu
++ draw: Six small movements I can do anywhere | 12
+W Comfort before and after
++ table: Area, Day 1, Day 10 | Neck; Shoulders; Upper back; Low back; Hips; Feet
+# ergonomics-education | Ergonomics Education | b | 3-8 | in | home | 0-30 | s | wellbeing,home,practical | workspace setup,problem solving | winter,spring,summer,autumn
+D Fit the work to the person, and not the person to the work.
+M Learn basic ergonomics, assess two places where you work, and improve both with things you already own.
+F You made your work fit you.
+O Set up a desk, kitchen, or craft space; Reduce strain; Solve problems cheaply; Watch for warning signs
+T Tape measure; Books or boxes; Cushion or towel; Lamp; Notebook
+B Lillian Gilbreth measured thousands of women in the 1920s and 1930s to find better heights for kitchen counters, and pushed for kitchens that saved steps. During the Second World War, engineers found that many crashes came from confusing cockpits and not careless pilots. Good design is a form of care. Many tools and seats are still made for an average man.
+V Ergonomics = fitting tasks and tools to people; Neutral wrist = a wrist in line with the forearm; Repetitive strain = injury from doing the same motion again and again; Reach zone = the area you can reach without leaning; Glare = light that bounces into your eyes; Contact stress = pressure from a hard edge; Task rotation = switching between kinds of work
+K Setting up a desk: Rest your feet, keep thighs about level, and let elbows bend near ninety degrees. Put the top of the screen near eye height and an arm's length away. Lift a laptop on books and add a separate keyboard.
+K Setting up a kitchen or bench: For most work, the surface should be a little below your elbows. Raise a cutting board with a folded towel and box, or sit down for long tasks.
+K Caring for hands: Loosen your grip, use thicker handles, and keep wrists straight. Change tasks every twenty to thirty minutes.
+K Lighting: Bring light from the side of your non-writing hand. Turn the screen away from windows.
+R Learn the principles: Explain neutral, reach, and rotation.
+R Assess two spaces: Use the checklist while you work.
+R Make changes: Use household items first.
+R Test for a week: Record comfort before and after.
+R Share: Help someone else improve a space.
+G Fatter handle: Wrap a pen, whisk, or crochet hook with foam or cloth and test it.
+G Golden zone: Put daily items between hip and shoulder height in one cupboard.
+C Work with different needs: Learn how one tool or room could suit someone who uses a wheelchair or has arthritis.
+E The computer mouse got its name because its cord looked like a tail.
+E Looking at something twenty feet away for twenty seconds every twenty minutes helps tired eyes.
+L The same ideas help with gardening, sewing, driving, and lifting a grandchild.
+S Get care for numbness, tingling, weakness, or pain that lasts more than a few days. Ask your employer about adjustments, since many are required by law for a disability. Make sure raised surfaces are steady. Do not sit on an exercise ball if you might fall.
+Q What does ergonomics mean? working faster / *fitting the work to the person / buying a new chair ! The person comes first.
+Q Where should the top of a screen be? the ceiling / *near eye level / in your lap ! It helps your neck.
+Q How should your wrist be when you type? bent up / *straight, in line with your arm / bent down ! It lowers strain.
+W Workspace check
++ table: Look at, First space, Second space, Change | Feet supported; Elbow height; Wrists straight; Screen or work height; Light and glare; Reach; Breaks
+W Before and after
++ draw: Side view of my space, now and improved | 13
+W Comfort log
++ table: Day, Hours, Neck and shoulders, Hands, Back, Eyes | 7
+# understanding-the-immune-system | Understanding the Immune System | b | 4-10 | in | anywhere | 0-10 | q | learning,wellbeing | biology basics,source checking | winter,spring,summer,autumn
+D Learn how your body tells friend from stranger, and how to give it a fair chance.
+M Learn the main defenses, how vaccines work, and how to judge claims about boosting immunity.
+F You met your body's quiet defenders.
+O Name barriers and cells; Explain memory; Understand vaccines; Judge boosting claims
+T Notebook; Colored pencils; Trusted sources such as CDC and MedlinePlus
+a the immune system
+B Long before germs were understood, people in China, India, and parts of Africa protected themselves from smallpox by a careful, small exposure. In 1721 an enslaved man named Onesimus explained the African practice in Boston, and Lady Mary Wortley Montagu brought it to England from Turkey. Edward Jenner tested a safer cowpox vaccine in 1796. In 1980 smallpox was declared gone from the world.
+V Pathogen = a germ that causes disease; Antigen = a marker the immune system can recognize; Antibody = a protein that sticks to a certain antigen; Vaccine = a safe way to train the immune system; Inflammation = redness, heat, and swelling as the body responds; Allergy = a reaction to something harmless; Autoimmune disease = when the body attacks its own tissue; Community immunity = when enough people are protected to slow a disease
+K Three layers: Skin, mucus, and stomach acid keep germs out. Fast defenders attack anything strange. Slower ones learn a certain germ and remember it.
+K Understanding memory: The first meeting takes days. The next time, memory cells answer so quickly that you may not feel ill. Vaccines give your body practice without the illness.
+K Lending support: Sleep, food, movement, clean hands, not smoking, and vaccines are the proven basics.
+K Judging a boost: An immune system in overdrive causes allergy and autoimmune disease, so boosting is not a clear goal. Ask for evidence in people.
+R Learn the layers: Draw them with examples.
+R Explain a vaccine: Tell the story in your own words.
+R Learn when it goes wrong: Study allergy or autoimmune disease.
+R Check three claims: Look at products that promise to boost immunity.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Immune comic: Draw a six-panel comic of a germ's bad day.
+G Hand-washing glitter test: Put a little glitter on your hands and see which spots soap misses.
+C History deep dive: Research one disease that vaccines have made rare.
+E A fever is often your body's own doing, because some germs grow poorly in the heat.
+E About eighty percent of people with an autoimmune disease are women, and scientists are still learning why.
+L It helps you make sense of symptoms, vaccines, and news of outbreaks.
+S Ask your clinician or pharmacist which vaccines suit your age, health, and travel, above all if you are pregnant or have a weakened immune system. Do not give up treatment for supplements. Trouble breathing, swelling of face or throat, or faintness after a sting, food, or medicine is an emergency. Use epinephrine if it is prescribed, and call 911.
+Q What do antibodies do? carry oxygen / *stick to certain antigens / digest food ! They mark invaders.
+Q How does a vaccine help? it cures illness / *it trains immune memory / it replaces white blood cells ! Your body learns safely.
+Q Which is a proven support? a detox tea / *enough sleep / a copper ring ! The basics matter most.
+Q What happens in an autoimmune disease? germs vanish / *the body attacks its own tissue / nothing ! More is not always better.
+W Three lines of defense
++ draw: A castle or garden with walls, guards, and a library of memory | 13
+W Meet the defenders
++ table: Defender, Job, My nickname for it | Skin; Mucus; Neutrophils; Macrophages; B cells; T cells; Memory cells
+W Boosting claims
++ card: Product or tip; What it promises; Evidence in people; Who profits; My view | 3
+# heart-health-education | Heart Health Education | b | 4-10 | in | anywhere | 0-10 | q | learning,wellbeing,safety | health literacy,emergency signs | winter,spring,summer,autumn
+D Learn how your heart works, what helps it, and how to act fast.
+M Learn heart basics, warning signs, and daily protections, and share the signs with someone you love.
+F You learned to care for the heart that carries you.
+O Trace blood through the heart; Name risks and protections; Recognize a heart attack and stroke; Act quickly
+T Notebook; Red and blue pencils; Trusted sources; Watch
+a heart health
+B For many years, heart attacks were thought of as a man's disease. Studies often left women out, and many were sent home from the hospital untreated. In 2002 the National Heart, Lung, and Blood Institute launched The Heart Truth, and its Red Dress became a symbol of change. Dr. Helen Taussig, who had lost much of her hearing, felt hearts with her fingertips and helped create an operation that saved thousands of babies.
+V Artery = a vessel that carries blood away from the heart; Vein = a vessel that carries blood back to the heart; Atrium = an upper chamber of the heart; Ventricle = a lower chamber of the heart; Cholesterol = a waxy substance the body needs in part, which can build up in arteries; Heart attack = when blood flow to part of the heart is blocked; Cardiac arrest = when the heart suddenly stops pumping; Stroke = when blood flow to part of the brain is cut off
+K Tracing the flow: Blood without much oxygen enters the right side and goes to the lungs. It returns to the left side, full of oxygen, and is pumped to the body.
+K Knowing heart attack signs: Watch for chest pressure or pain, pain in arm, back, neck, jaw, or stomach, shortness of breath, cold sweat, nausea, light-headedness, or unusual tiredness.
+K Remembering BE FAST: Balance trouble, Eyes or vision changes, Face drooping, Arm weakness, Speech trouble, Time to call 911. Note when it began.
+K Protecting it: Not smoking, moving often, sleep, vegetables and whole grains, less salt, and treating blood pressure, cholesterol, and diabetes all help.
+R Learn the parts: Draw and label the heart.
+R Learn the signs: Recite signs of heart attack and stroke.
+R Know risks: Include those linked with pregnancy and menopause.
+R Plan questions: List what to ask at your next checkup.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Pulse music: Find your resting pulse and look for a song with the same beat.
+G Refrigerator card: Make a card with warning signs and your address.
+C Learn CPR: Take a hands-on class and find the nearest AED in places you visit.
+E Your heart beats around 100,000 times a day.
+E High blood pressure or diabetes during pregnancy can raise heart risk later in life, so tell your clinician even years afterward.
+L A few remembered words may save a life, perhaps your own.
+S Call 911 at once for signs of a heart attack or stroke. Do not drive yourself. Do not wait to be sure or worry about bothering anyone. Take aspirin only if a clinician or the 911 operator tells you to. This badge is not a treatment plan. Never stop heart medicine without advice.
+Q What does the left side of the heart do? sends blood to the lungs / *pumps blood to the body / stores food ! It is the stronger side.
+Q What should you do first for signs of stroke? lie down and wait / *call 911 / take aspirin ! Minutes matter.
+Q Which can be a heart attack sign? *nausea with shortness of breath / a paper cut / itchy feet ! Chest pain is common but there may be other signs.
+Q Which pregnancy history should you mention to your clinician? none / *high blood pressure or diabetes / morning cravings ! It can affect later heart risk.
+W Draw the flow
++ draw: Four chambers, lungs, and body, with blue and red arrows | 13
+W Warning signs card > Cut out and post.
++ card: Heart attack signs; Stroke signs, BE FAST; Call 911; Our address; Medicines and allergies are listed at | 1
+W What protects my heart
++ table: Protection, What I do now, One small step, Question for my clinician | Movement; Sleep; Food I enjoy; Not smoking; Stress and support; Checkups
+# bone-health-education | Bone Health Education | b | 4-8 | in | anywhere | 0-10 | q | learning,wellbeing | health literacy,planning | winter,spring,summer,autumn
+D Learn how living bone grows, changes, and stays strong.
+M Learn how bones work and what protects them, and make a bone-friendly plan for your home and week.
+F You learned that bones are alive, and well worth looking after.
+O Explain bone remodeling; Name nutrients and movement that help; Reduce falls; Know risk factors
+T Notebook; Trusted sources; Colored pencils
+a bone health
+B Bone seems still, yet it is always being taken down and rebuilt. In the 1940s, Dr. Fuller Albright noticed that many women with thinning bones were past menopause, and linked bone loss with falling estrogen. Osteoporosis is often called silent, because the first sign may be a broken wrist or hip.
+V Osteoporosis = a disease that makes bones weak and likely to break; Osteopenia = bone density that is lower than usual; Remodeling = the constant breaking down and rebuilding of bone; Bone density scan = a quick low-dose X-ray of bone strength; Calcium = the mineral that makes bones hard; Vitamin D = the vitamin that helps you take in calcium; Weight-bearing = done on your feet against gravity; Fragility fracture = a break from a minor fall
+K Understanding remodeling: Some cells remove old bone and others build new. Building leads until about age thirty. After menopause, removal speeds up for some years.
+K Finding calcium: Try yogurt, milk, fortified plant drinks, tofu set with calcium, canned salmon with bones, almonds, and kale. Vitamin D comes from fortified foods, oily fish, sunlight, and sometimes supplements.
+K Moving for bone: Walking, dancing, and stairs load the bones, and strength work adds more. Balance practice prevents falls.
+K Knowing risk: Ask about family history, early menopause, smoking, heavy drinking, low body weight, steroid medicine, and past breaks.
+R Learn how bone works: Explain remodeling with a drawing.
+R Learn food sources: List ten you would enjoy.
+R Plan movement: Include weight-bearing, strength, and balance.
+R Check your home: Fix two trip hazards.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Bridge test: Build paper tubes that are solid, hollow, and honeycombed and see which holds the most.
+G Calcium supper: Cook one meal with three sources of calcium.
+C Ask about screening: Find out from a clinician when a bone density test is advised for you.
+E Ounce for ounce, bone is stronger than steel, and much lighter.
+E Your whole skeleton is renewed about every ten years.
+L What you do at any age, including later in life, can lower the chance of a break.
+S Most guidance advises a bone density test for women from age 65, and earlier for those at higher risk. Ask your clinician. Too much calcium or vitamin D from pills can do harm. If you have osteoporosis, get guidance before you twist, bend forward deeply, or jump. See someone soon after any fracture from a minor fall, sudden back pain, or loss of height.
+Q What is remodeling? painting bones / *breaking down and rebuilding bone / growing new joints ! It goes on all your life.
+Q Which activity is weight-bearing? swimming / *walking / sitting ! You carry your weight on your feet.
+Q What helps the body take in calcium? *vitamin D / caffeine / salt ! The two work as partners.
+Q From what age do most women need a bone density test? 25 / 40 / *65 ! Those with higher risk may need one sooner.
+W Living bone
++ draw: A slice of bone with builders and removers at work | 12
+W My bone-friendly week
++ table: Day, On my feet, Strength or balance, Calcium food I enjoyed | 7
+W Questions and risks to discuss
++ check: Family history of osteoporosis; Menopause before 45; Past fracture; Smoking; Steroid medicine; Low vitamin D; Falls in the past year
++ My questions | 4
+# brain-health-education | Brain Health Education | b | 4-10 | in | anywhere | 0-15 | q | learning,wellbeing | learning skills,health literacy | winter,spring,summer,autumn
+D Learn how your brain works, and what helps it stay well.
+M Learn the main parts of the brain, study what protects it, and practice a new skill for two weeks.
+F You learned something new, and your brain is a little different for it.
+O Name major regions; Explain how learning changes the brain; List protective habits; Tell normal forgetting from warning signs
+T Notebook; Colored pencils; Trusted sources; Materials for a new skill
+a brain health
+B In the late 1800s, Santiago Ramón y Cajal drew nerve cells so beautifully that his pictures hang in museums. Rita Levi-Montalcini did experiments in her bedroom while hiding from fascist laws in Italy, and won a Nobel Prize in 1986 for discovering how nerves grow. Marian Diamond studied part of Einstein's brain, and showed that rats in interesting cages grew thicker brains.
+V Neuron = a nerve cell; Synapse = the tiny gap where nerve cells signal to each other; Neuroplasticity = the brain's ability to change; Cerebrum = the large wrinkled part used for thought and movement; Cerebellum = the part at the back that helps with balance and coordination; Hippocampus = a part that helps form memories; Cognitive reserve = the brain's spare ability to cope with damage; Concussion = a brain injury from a blow or jolt
+K Mapping the brain: The front helps you plan, the top senses touch, the sides handle sound and language, and the back handles sight. Most tasks use many areas at once.
+K Learning so it stays: Test yourself instead of rereading, space your practice over days, and sleep in between.
+K Protecting it: Move, treat high blood pressure and hearing loss, wear a helmet, do not smoke, drink little or no alcohol, stay connected, and keep learning.
+K Knowing what is normal: Misplacing keys is common. Getting lost on a familiar route, trouble following a recipe you know, or changes in judgment deserve a visit to a clinician.
+R Map the brain: Draw and label at least six areas.
+R Learn how it learns: Explain a synapse and plasticity.
+R Study protection: List eight habits, with evidence for each.
+R Practice something new: Give ten sessions to a skill.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Wrong hand week: Brush your teeth with your other hand and note how it changes.
+G Memory walk: Remember a list of ten things by placing them along a familiar path in your mind.
+C Hearing check: Get your hearing tested, or help someone else go.
+E Your brain is about two percent of your weight and uses about twenty percent of your energy.
+E Myths die hard. You use all of your brain, not ten percent.
+L It gives you a way to study better at any age, and to worry about the right things.
+S Brain games sold with big promises rarely live up to them. Sudden confusion, a severe headache, weakness, or trouble speaking needs 911. After a blow to the head, stop, rest, and get checked. Ask a clinician about memory changes, because some causes, such as low B12, thyroid trouble, or medicines, can be treated.
+Q What is neuroplasticity? a plastic brain model / *the brain's ability to change / a disease ! Learning rewires it.
+Q Which study method works best? rereading / *testing yourself over several days / one long night ! Spacing and recall build memory.
+Q What does the cerebellum help with? *balance and coordination / hearing only / digestion ! It sits at the back.
+Q Which deserves a clinic visit? misplacing glasses / *getting lost on a familiar route / forgetting a movie title ! It is a change in daily function.
+W Brain map
++ draw: Side view with regions colored and labeled | 13
+W Learning log
++ table: Session, What I practiced, How I tested myself, What is easier | 10
+W Protect it
++ table: Habit, Evidence I found, One step for me | 8
+# healthy-aging-education | Healthy Aging Education | b | 4-10 | both | anywhere | 0-15 | s | learning,wellbeing,social | planning,health literacy | winter,spring,summer,autumn
+D Look at growing older with facts, humor, and hope.
+M Learn what changes with age, talk with two older people you admire, and write a plan for the decades ahead.
+F You looked ahead with clear eyes and good company.
+O Tell normal aging from illness; Challenge stereotypes; Plan for function and connection; Prepare documents and wishes
+T Notebook; Trusted sources such as the National Institute on Aging; Two people to interview
+a healthy aging
+B In 1970 Maggie Kuhn was forced to retire at 65. She helped found the Gray Panthers and spent the rest of her life fighting ageism. Dr. Becca Levy at Yale has found that people with more positive views of aging lived, on average, about seven and a half years longer in her study. Anna Mary Robertson Moses, called Grandma Moses, began painting in earnest in her late seventies.
+V Ageism = unfair treatment or views because of age; Life expectancy = the average number of years people live; Healthspan = the years lived in good health; Function = being able to do what matters to you; Polypharmacy = taking many medicines at once; Advance directive = a paper that states your wishes for medical care; Health care proxy = a person who can speak for you; Aging in place = living safely in your own home
+K Knowing what is normal: Reading glasses, slower recall of names, and lighter sleep are common. Memory loss that disrupts life, falls, and ongoing sadness are not just age, and can be treated.
+K Planning by what matters: Ask what you want to be able to do at 70, 80, and 90. Then work back to strength, balance, friends, money, and home.
+K Building connection: Keep friends of several ages. Join something that meets regularly and would notice if you were missing.
+K Putting wishes on paper: Choose a proxy, talk with them, and sign an advance directive. Look at it every few years. Forms are free in every state.
+R Learn the changes: Study five body systems and what helps.
+R Challenge a myth: Research three stereotypes.
+R Listen: Interview two older people about what has surprised them.
+R Plan: Write a page for the decades ahead.
+R Begin one thing: Take a real step, such as a vaccine, class, document, or call.
+G Letter from 85: Write a letter to yourself today from yourself at 85.
+G Medicine list: Make a clear list of all medicines and supplements to review with a pharmacist.
+C Cross-age project: Make or do something with a person at least twenty-five years older or younger.
+E Emotional well-being tends to improve for many people after midlife.
+E Muscle can still grow in your nineties.
+L We are all aging, and planning while things are calm is a kindness to everyone.
+S Ask for a yearly review of medicines, vaccines, hearing, vision, falls, and mood. Do not stop medicine by yourself. Beware of anti-aging cures that ask for large sums. If you suspect elder abuse in the United States, call the Eldercare Locator at 1-800-677-1116 or your local Adult Protective Services. This badge is not legal advice.
+Q What is healthspan? birthdays / *years lived in good health / height ! It is different from lifespan.
+Q Which is not a normal part of aging? reading glasses / *ongoing sadness / gray hair ! Depression can be treated at any age.
+Q What does a health care proxy do? pays bills / *speaks for you about medical care if you cannot / cleans the house ! Choose someone who will honor your wishes.
+W Myth and fact
++ table: Stereotype, What research says, Someone who proves it wrong | 5
+W Two conversations
++ card: Name; What surprised them; What they would do sooner; What they no longer worry about | 2
+W My decades ahead
++ table: What matters, Now, At 70, At 80 and beyond | Body; People; Home; Learning; Money and papers; Joy
+W Letter from my later self
++ Dear one | 14

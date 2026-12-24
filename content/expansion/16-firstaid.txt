@@ -1,0 +1,362 @@
+@ firstaid
+# cpr-education | CPR Education | b | 3-8 | in | community | 0-90 | e | safety,learning,service | emergency response,hands-on practice | winter,spring,summer,autumn
+D Learn what to do in the minutes that matter most.
+M Learn how CPR and AEDs work, then attend a hands-on course from a recognized provider.
+F You learned to act when someone needs you, and you practiced with your own two hands.
+O Recognize cardiac arrest; Know the steps of CPR; Use an AED; Take a hands-on course
+T Place in a recognized course; Notebook; Firm pillow for practice; Phone
+a CPR
+B In 1960 doctors at Johns Hopkins showed that pressing on the chest could keep blood moving. The face of the first training manikin, made by a Norwegian toy maker, was copied from the mask of an unknown young woman of Paris, and people called her Resusci Anne. Studies have found that women who collapse in public are less likely than men to receive CPR from bystanders, partly because people fear touching them. You can help to change that.
+V Cardiac arrest = when the heart suddenly stops pumping; CPR = pressing on the chest, sometimes with breaths, to keep blood moving; AED = a machine that checks the heart and gives a shock if needed; Compression = one push on the chest; Recoil = letting the chest rise fully between pushes; Agonal breathing = gasping that is not real breathing; Bystander = a person who is there when something happens
+K Recognizing it: Check that the place is safe. Tap and shout. If the person does not respond and is not breathing, or is only gasping, call 911, send someone for an AED, and start CPR.
+K Pressing: Put the heel of one hand in the center of the chest and the other hand on top. Push hard and fast, at least two inches deep for an adult, 100 to 120 times a minute. Let the chest rise fully.
+K Hands-only or with breaths: If you are not trained, push without stopping. If you are trained, give 30 compressions and 2 breaths. Children, babies, and people who nearly drowned need breaths, so take a class that covers them.
+K Using an AED: Turn it on and do what it says. Bare the chest, place the pads as pictured, moving or cutting a bra if it is in the way, and stay clear while it checks and shocks.
+R Study the basics: Learn signs, steps, and reasons.
+R Practice the rhythm: Press a firm pillow in time to a 100 to 120 beat song.
+R Find AEDs: Locate three in places you visit.
+R Take a course: Complete hands-on training with a recognized provider.
+R Record it: Upload your certificate or completion note, and write when to refresh.
+G CPR playlist: Collect ten songs with 100 to 120 beats a minute.
+G Household drill: Decide who calls, who presses, and who meets the ambulance.
+C Bring five: Invite five people to take a class with you.
+E Compressions can break ribs. Ribs heal, so keep going.
+E The song Stayin' Alive by the Bee Gees has about the right beat, and so does Dancing Queen by ABBA.
+L Most cardiac arrests outside a hospital happen at home, so the life you save may be one you love.
+S Reading this does not certify you, and this badge is not a medical qualification. Never practice compressions on a living person. In a real emergency call 911 and follow the dispatcher. Good Samaritan laws in every US state offer some protection to those who help in good faith. If the emergency may involve opioids, give naloxone if you have it, and continue CPR.
+Q What should you do for someone who does not respond and is only gasping? wait / *call 911 and begin CPR / give water ! Gasping is not normal breathing.
+Q How fast should compressions be? 60 a minute / *100 to 120 a minute / 200 a minute ! Use a song to keep time.
+Q How deep should you push on an adult? half an inch / *at least two inches / five inches ! Let the chest rise again each time.
+Q If a bra is in the way of AED pads, what should you do? stop / *move or cut it / place pads on top ! Pads must touch bare skin.
+W Put the steps in order > Write 1 to 6.
++ table: Order, Step | Start compressions; Check that the place is safe; Follow the AED; Tap and shout; Continue until help takes over; Call 911 and send for an AED
+W AED finder
++ table: Place, Where the AED is, Hours open | 6
+W Household plan
++ card: Our address; Nearest AED; Who calls; Who presses; Who opens the door; Class date; Refresh by | 1
+# basic-wound-care-education | Basic Wound Care Education | b | 3-6 | in | home | 5-25 | q | safety,learning,home | wound care,decision making | winter,spring,summer,autumn
+D Learn to care for scrapes, cuts, and small burns, and to know when it is more than that.
+M Learn how to care for five common injuries, practice bandaging, and know when to seek help.
+F You learned to tend small hurts well and to spot the serious ones.
+O Clean and cover a wound; Stop bleeding; Cool a burn; Recognize infection
+T Clean running water; Mild soap; Gauze; Bandages; Petroleum jelly; Tape; Gloves
+a wound care
+B In the 1800s, Ignaz Semmelweis found that hand washing saved new mothers from deadly infection, and was mocked for it. Florence Nightingale used clean rooms and careful charts to cut deaths among soldiers. Mary Seacole, a British-Jamaican nurse, paid her own way to the Crimea to care for the wounded. Josephine Dickson's many kitchen cuts led her husband Earle to invent the Band-Aid in 1920.
+V Abrasion = a scrape; Laceration = a cut or tear in the skin; Puncture = a deep, narrow wound; Sterile = free of germs; Tetanus = a serious illness from germs that can enter wounds; Infection = germs growing in tissue; Direct pressure = pressing firmly on a wound; Dressing = the clean layer that touches a wound
+K Cleaning a cut: Wash your hands. Press with a clean cloth until it stops bleeding. Rinse well under running tap water, wash around it with soap, and lift out dirt. Skip hydrogen peroxide and alcohol, which can hurt healing skin.
+K Covering it: Spread a thin layer of petroleum jelly, cover it, and change the bandage daily or when wet. Moist wounds heal better than dried ones.
+K Heavy bleeding: Call 911. Press hard and do not lift to look. If blood soaks through, add more cloth and press harder. For bleeding from an arm or leg that will not stop, a tourniquet can save a life. Take a Stop the Bleed class to learn how.
+K Small burns: Cool under cool running water for up to twenty minutes, as soon as you can. No ice, butter, or toothpaste. Take off rings, and cover it loosely. Do not pop blisters.
+R Learn five injuries: Study scrapes, cuts, punctures, small burns, and nosebleeds.
+R Practice: Bandage a finger, palm, and knee.
+R Learn signs of infection: List at least six.
+R Know when to go: Sort examples into home, clinic, and emergency.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Bandage stations: Set up bandage practice for friends with fake wounds drawn in washable marker.
+G Kitchen burn plan: Post the steps for a burn near the stove.
+C Stop the Bleed: Take the free or low-cost course and note it in your log.
+E Clean tap water works as well as sterile saline for rinsing most small wounds.
+E For a nosebleed, sit up, lean forward, and pinch the soft part of the nose for ten to fifteen minutes. Do not tip your head back.
+L A calm person with clean hands can turn tears into a story.
+S Seek care for wounds that are deep, gaping, or dirty, for bites, for anything stuck in the skin, for burns that are large, deep, or on face, hands, feet, or genitals, and for bleeding that does not stop after ten minutes of pressure. Do not pull out a large object. Ask about a tetanus shot if yours is over five years old and the wound is dirty. People with diabetes or weak immunity should get help early. Wear gloves for other people's blood.
+Q What is the best first step for a small, clean cut? butter / *pressure, then rinse with running water / peroxide ! Water is gentle and works well.
+Q What should you put on a small burn? ice / *cool running water / toothpaste ! Ice can harm the skin further.
+Q How should you sit for a nosebleed? leaning back / *leaning slightly forward / lying flat ! Blood should not run down your throat.
+Q Which is a sign of infection? itching a little / *spreading redness and warmth / a scab ! Pus, fever, and red streaks need care too.
+W Home, clinic, or emergency?
++ table: Injury, Where I would go, Why | Skinned knee; Cat bite; Bleeding that will not stop; Small steam burn on arm; Rusty nail in foot; Nosebleed for five minutes; Burn on the face; Cut that gapes open
+W Healing log
++ table: Day, Looks like, Size, Pain, Changed dressing | 7
+W Signs of infection
++ check: Spreading redness; Warmth; Swelling; More pain, not less; Pus; Red streaks; Fever; Bad smell
+W Practice bandages
++ draw: How I wrapped a finger, a palm, and a knee | 9
+# understanding-first-aid-kits | Understanding First Aid Kits | b | 2-6 | in | home | 10-50 | e | safety,home,organizing | preparedness,kit building | winter,spring,summer,autumn
+D Build a kit that is ready, tidy, and truly useful.
+M Learn what each item does, and build or refresh one home kit and one small travel kit.
+F You packed a small box of readiness.
+O Name items and uses; Choose what fits your life; Store and label; Keep it fresh
+T Box or pouch; First aid supplies; Labels; Permanent marker; Checklist
+a first aid kits
+B In 1888 Robert Wood Johnson talked with a railway surgeon while on a train trip out West, and learned how far injured workers were from any care. His company soon sold the first commercial first aid kits. In the 1960s, the Black Panther Party gave free clinics and health supplies to neighborhoods that had been ignored. Being ready is a way to look after one another.
+V Gauze pad = a soft woven square used to cover wounds; Roller bandage = a long strip that holds a dressing on; Elastic bandage = a stretchy wrap for sprains; Triangular bandage = a cloth that can make a sling; Tourniquet = a tight band used to stop life-threatening bleeding from a limb; Naloxone = a medicine that can reverse an opioid overdose; Expiration date = the date after which a product may not work well
+K Core supplies: Include gloves, gauze pads, roller bandage, tape, adhesive bandages, elastic wrap, tweezers, scissors, instant cold pack, petroleum jelly, soap or wipes, breathing barrier, and emergency numbers.
+K Adding for your life: Think of children, pets, older adults, allergies, hiking, or tools. Add personal medicines, epinephrine if prescribed, naloxone, or a tourniquet that you have been trained to use.
+K Storing: Keep it dry, out of high heat, and away from small children, but easy for adults to reach. Tell everyone where it is.
+K Keeping it fresh: Check twice a year when clocks change. Replace what is used, faded, or out of date.
+R Learn the items: Explain the use of fifteen.
+R Look at what you have: Empty and sort an old kit.
+R Build a home kit: Use the core list.
+R Build a small one: Make it for your car, bag, or trail.
+R Share: Show others where it lives and how to use it.
+G Mint tin kit: Fit a tiny kit into a tin for your handbag.
+G Kit check party: Trade spare supplies with friends so that no one has to buy a whole box of each.
+C Workplace check: Ask to help review the kit at work, at church, or in a club.
+E Glue in adhesive bandages can fail after a few years, particularly in a hot car.
+E A clean sock, a scarf, and a credit card can be put to first aid use in a pinch.
+L You will spend less time hunting through drawers at midnight.
+S A kit does not replace training, so take a first aid class. Do not keep loose pills in it. Label all medicines, and keep them locked away from children. Do not store most medicines in a car. Epinephrine and naloxone have date and temperature limits. In an emergency, call 911 first.
+Q What is a triangular bandage good for? headaches / *making a sling / cleaning ! It can also hold a dressing in place.
+Q Where should a kit be kept? a hot car trunk / *somewhere dry and easy for adults to reach / a locked safe with no key ! Everyone should know where.
+Q How often should you check it? every ten years / *about twice a year / never ! Tie it to the clock change.
+W Match the item to its job
++ match: Gloves = protect you from blood; Gauze pad = covers a wound; Elastic wrap = supports a sprain; Tweezers = lift out a splinter; Triangular bandage = makes a sling; Cold pack = eases swelling; Breathing barrier = protects you during rescue breaths
+W Home kit inventory
++ table: Item, Have, Need, Expires | 16
+W Kit card > Tuck this in the lid.
++ card: 911; Poison Help 1-800-222-1222; Clinician; Pharmacy; Our address; Allergies listed at; Last checked | 1
+# medication-safety-education | Medication Safety Education | b | 2-6 | in | home | 0-15 | q | safety,learning,home | health literacy,organizing | winter,spring,summer,autumn
+D Learn to read a label, ask good questions, and store medicine safely.
+M Learn the parts of a medicine label, create a full medicine list, and make your home safer.
+F You learned to handle medicine with knowledge and care.
+O Read drug labels; Ask a pharmacist; Avoid mix-ups; Store and discard safely
+T Medicine packages to study; Notebook; Lockbox; Pharmacy number
+a medication safety
+B In 1960 Dr. Frances Oldham Kelsey, new at the Food and Drug Administration, refused to approve a sleeping pill called thalidomide because the safety evidence was weak. Elsewhere it caused severe birth defects in thousands of babies. Her stubborn questions protected a nation and led to stronger laws in 1962. Asking for proof is still a good habit.
+V Active ingredient = the part of a medicine that does the work; Dose = the amount to take at one time; Interaction = when one substance changes how another works; Side effect = an unwanted effect; Over the counter = sold without a prescription; Contraindication = a reason not to use a medicine; Generic = a medicine with the same active ingredient as a brand; Adherence = taking medicine as directed
+K Reading an over-the-counter label: Find the active ingredient, uses, warnings, directions, and other information. Check that two products do not share the same ingredient.
+K Watching for doubles: Acetaminophen is in hundreds of cold, sleep, and pain products. Too much can badly damage the liver. Ask a pharmacist about your own safe limit.
+K Asking good questions: What is it for? How and when do I take it? What should I avoid? What if I miss a dose? What side effects should I call about?
+K Storing and measuring: Use the dosing tool that comes with the medicine and not a kitchen spoon. Keep it up high, locked, and in its first container, and not in a steamy bathroom.
+R Learn the label: Mark each part on a real box.
+R Make a full list: Include prescriptions, vitamins, herbs, and creams.
+R Check for doubles: Ask a pharmacist to look at your list.
+R Make home safer: Lock up, sort, and discard expired items.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Wallet list: Fold your medicine list into a card for your bag.
+G Take-back trip: Find a pharmacy or police drop box and take old medicine there.
+C Help a relative: With permission, help someone else make a list to share with their pharmacist.
+E Grapefruit juice can change the level of some medicines in your blood, and it can last more than a day.
+E Child-resistant does not mean childproof. Many small children can open the caps.
+L You will spot problems early, and make every appointment smoother.
+S This badge gives no personal dosing advice. Always ask your pharmacist or clinician, and do so before you take anything new if you are pregnant, nursing, or have kidney, liver, or heart disease. Never share prescriptions, and never stop one suddenly without advice. For poisoning or a wrong dose call Poison Help at 1-800-222-1222. Call 911 if someone has collapsed, has a seizure, has trouble breathing, or cannot be woken.
+Q What should you compare between two cold medicines? the color / *active ingredients / the price ! Doubles can cause harm.
+Q What should you use to measure a liquid dose? a kitchen spoon / *the tool that came with it / a coffee cup ! Spoons differ in size.
+Q Where is a good place for medicine? the bathroom shelf / *a locked, dry cupboard up high / the car ! Heat and damp can spoil it.
+Q Who can check your medicines for interactions? *a pharmacist / a neighbor / a search result ! They are trained for it, and it is free.
+W Label finder
++ table: Part, What this package says | Active ingredient; Use; Do not use if; Ask a clinician if; Directions; Most in one day; Expires
+W My medicine list > Keep it private and up to date.
++ table: Name, What it is for, Dose, When, Prescribed by | 12
+W Home check
++ check: Locked or up high; First containers; Nothing expired; No loose pills; Dosing tools kept with medicine; Visitors' bags out of reach of children; Poison Help number saved
+W Five questions for my pharmacist
++ My questions | 7
+# understanding-blood-pressure | Understanding Blood Pressure | b | 2-6 | in | home | 0-60 | q | learning,wellbeing | health literacy,measuring | winter,spring,summer,autumn
+D Learn what the two numbers mean and how to measure them well.
+M Learn how blood pressure works, practice measuring it correctly, and prepare questions for your clinician.
+F You learned to read a quiet signal, and to take it seriously.
+O Explain two numbers; Measure correctly; Know the categories; Act on a high reading
+T Upper-arm monitor from home, a library, or a pharmacy; Chair with a back; Table; Log
+a blood pressure
+B In 1733 the English clergyman Stephen Hales first measured blood pressure in a horse with a tall glass tube. The arm cuff came along in the 1890s. In the 2010s, researchers in Los Angeles found that trained barbers and pharmacists working in Black-owned barbershops could help customers lower their blood pressure greatly. Care works better when it comes to where people are.
+V Systolic = the top number, when the heart squeezes; Diastolic = the bottom number, when the heart rests; Hypertension = blood pressure that stays high; mm Hg = millimeters of mercury, the unit used; Cuff = the band that wraps the arm; White coat effect = readings that rise in a clinic; Preeclampsia = a dangerous condition of high blood pressure in or after pregnancy; Validated = tested and shown to be accurate
+K Getting ready: No caffeine, exercise, or smoking for thirty minutes. Empty your bladder. Sit quietly for five minutes.
+K Measuring: Sit back in a chair, feet flat, legs uncrossed. Rest your arm on a table at heart height. Put the cuff on bare skin. Do not talk. Take two readings, one minute apart, and write both down.
+K Understanding categories: For adults, normal is below 120 over 80. Elevated is 120 to 129 with a lower number under 80. Stage 1 is 130 to 139, or 80 to 89. Stage 2 is 140 or higher, or 90 or higher. Only a clinician can diagnose it, and one reading is not enough.
+K Helping it: Moving often, less salt, more vegetables and fruit, little or no alcohol, sleep, not smoking, and taking medicine as prescribed all help.
+R Learn the numbers: Explain both with a drawing.
+R Practice: Measure correctly three times, on yourself or a willing friend.
+R Try mistakes safely: Compare a reading with legs crossed or while talking.
+R Learn the red flags: Know when to call 911.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Pump model: Use a balloon and straw to show how a narrow pipe changes pressure.
+G Low-salt flavor test: Season the same soup with lemon, herbs, garlic, and vinegar and compare.
+C Seven-day record: Measure morning and evening for a week and share it with your clinician.
+E A cuff that is too small can make a reading falsely high, so size matters.
+E Nearly half of adults in the United States have high blood pressure, and many do not know.
+L It is one of the most useful health numbers to know, because you cannot feel it.
+S Do not diagnose yourself or change medicine from one reading. If it is above 180 over 120, wait a minute and measure again. If it is still that high and you have chest pain, shortness of breath, back pain, numbness, weakness, vision changes, or trouble speaking, call 911. If you have no symptoms, call your clinician promptly. If you are pregnant or gave birth in the past six weeks, 140 over 90 or higher needs a call right away, and 160 over 110 is an emergency.
+Q What does the top number show? *pressure when the heart squeezes / pressure when it rests / your pulse ! It is called systolic.
+Q How long should you sit quietly first? *five minutes / five seconds / an hour ! It gives a truer reading.
+Q What should you do about 185 over 125 with chest pain? nap / *call 911 / measure tomorrow ! It is an emergency.
+Q Where should your arm be? hanging down / *resting at heart height / above your head ! Height changes the reading.
+W Get a good reading
++ check: No caffeine for thirty minutes; Bladder empty; Five quiet minutes; Back supported; Feet flat; Legs uncrossed; Bare arm at heart height; Right cuff size; No talking
+W Seven-day record > Private. Share it only with your clinician.
++ table: Day, Morning first, Morning second, Evening first, Evening second | 7
+W Label the numbers
++ draw: A heart squeezing and resting, with systolic and diastolic labeled | 10
++ Questions for my clinician | 4
+# health-appointment-advocate | Health Appointment Advocate | b | 2-8 | both | anywhere | 0-10 | e | learning,wellbeing,practical | communication,organizing | winter,spring,summer,autumn
+D Walk into an appointment prepared, and walk out with answers.
+M Build a health folder, prepare for one appointment, and practice asking three key questions.
+F You learned to speak up, for yourself and for others.
+O Prepare a clear summary; Set priorities; Ask and repeat back; Know your rights
+T Folder or notebook; Pen; Medicine list; Calendar; Phone
+a health appointments
+B For much of history, patients were simply told what to do. The women's health movement of the 1970s and disability activists insisted on nothing about us without us. AIDS activists taught themselves the science and changed how medicines are tested. In 1996 a federal law, known as HIPAA, gave people in the United States the right to see their own medical records.
+V Advocate = a person who speaks up for someone; Informed consent = agreeing after you understand the choices and risks; Second opinion = advice from another clinician; Referral = being sent to a specialist; Prior authorization = approval that an insurer needs before it will pay; Teach-back = repeating what you heard in your own words; Interpreter = a trained person who translates speech; Visit summary = a written record of an appointment
+K Writing a one-minute summary: Say what is wrong, when it started, what makes it better or worse, what you have tried, and what worries you most.
+K Setting priorities: Pick your top three concerns and say them all at the beginning. Do not save the biggest for the doorway.
+K Asking three questions: What is my main problem? What do I need to do? Why is it important? Then say, let me repeat that to be sure I have it right.
+K When you are not heard: Say, I am worried that this has not been solved. What else could it be? What would make you concerned? Please note that in my chart. You may ask for someone else.
+R Build a folder: Include medicines, allergies, history, and contacts.
+R Learn your rights: Read about records, interpreters, and consent.
+R Prepare: Write a summary and three questions.
+R Use it: Take it to a visit, or role-play one with a friend.
+R Follow up: List results, dates, and next steps.
+G Phone script: Write out what to say when you book, cancel, or ask for test results.
+G Buddy system: Trade off with a friend as note taker at appointments.
+C Help another: With permission, support someone at their visit, and let them do the talking.
+E People often forget around half of what they hear at an appointment. Notes help.
+E Hospitals and clinics that receive federal funds must provide language help at no cost.
+L These skills also work with landlords, schools, banks, and repair shops.
+S You never have to upload private health details for this badge. A cover page or short reflection is enough. For an emergency, call 911 and do not wait for an appointment. Keep records locked away, and be careful about which apps you trust. This is not legal or medical advice.
+Q When should you mention your biggest concern? as you leave / *at the start / never ! It gives time to discuss it.
+Q What is teach-back? a class / *repeating instructions in your own words / a refund ! It catches misunderstandings.
+Q Do you have the right to see your medical records in the US? *yes / no / only if you are over 65 ! HIPAA protects it.
+W One-minute summary
++ card: What I notice; Since when; Better with; Worse with; What I tried; What worries me most | 1
+W Visit planner
++ table: Part, Notes | Date and clinician; Top concern; Second; Third; Question 1; Question 2; Question 3; Who is coming with me
+W After the visit
++ table: What was decided, Who does it, By when, Done | 8
+W Folder contents
++ check: Medicine list; Allergies; Past conditions and surgeries; Family history; Vaccines; Test results; Insurance notes; Emergency contact; Advance directive
+# understanding-medical-terminology | Understanding Medical Terminology | b | 4-10 | in | anywhere | 0-15 | q | learning,practical | word building,memory | winter,spring,summer,autumn
+D Take long words apart until they make sense.
+M Learn forty word parts, decode twenty medical words, and make a set of study cards.
+F You learned to unlock long words with small keys.
+O Break words into parts; Learn common roots; Read abbreviations with care; Ask for plain language
+T Index cards; Colored pens; Trusted medical dictionary; Notebook
+a medical words
+B Most medical words come from Greek and Latin, because those were the languages of early Western medicine. Arabic scholars gave us words such as alcohol and nucha. Some terms carry old errors. Hysteria comes from the Greek word for uterus, since doctors once blamed women's troubles on it. Names keep changing as we learn to speak with more care.
+V Root = the main part of a word; Prefix = a part added to the front; Suffix = a part added to the end; Combining vowel = a vowel, often o, that joins parts; Acute = sudden or short-term; Chronic = lasting a long time; Benign = not cancer; Idiopathic = with no known cause
+K Working backward: Read the ending first, then the front, then the middle. In pericarditis, itis is inflammation, peri is around, and card is heart. So it is inflammation around the heart.
+K Learning endings: Itis is inflammation, ectomy is removal, ology is study, oscopy is looking inside, emia is of the blood, algia is pain, and plasty is repair.
+K Learning beginnings and roots: Hyper is high, hypo is low, brady is slow, and tachy is fast. Derm is skin, gastr is stomach, nephr and ren are kidney, hepat is liver, oste is bone, and neur is nerve.
+K Asking for plain words: Say, could you tell me that in everyday language? Good clinicians are glad to.
+R Learn forty parts: Include prefixes, roots, and suffixes.
+R Decode twenty words: Explain each in plain words.
+R Make cards: Use one color for each kind of part.
+R Study abbreviations: Learn ten, and note any that could be confused.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Invent an illness: Combine parts to make silly conditions, such as inflammation of the sock drawer.
+G Word tree: Draw a tree with a root such as card at the base and words growing from it.
+C Translate a leaflet: Rewrite a page of medical text in plain language that a neighbor could use.
+E Borborygmus is the medical word for a rumbling stomach. It sounds like what it means.
+E The word muscle comes from the Latin for little mouse, perhaps because a flexed muscle seemed to scurry under the skin.
+L Reports, prescriptions, and news stories will feel less like a locked door.
+S Knowing the words does not make a diagnosis. Discuss results with your clinician and do not interpret them alone. Similar terms can mean very different things, and doctors avoid some abbreviations because they cause errors. Never use medical words to label another person.
+Q What does itis mean? removal / *inflammation / study ! Think of tonsillitis.
+Q What is an appendectomy? *removal of the appendix / inflammation of the appendix / a look at the appendix ! Ectomy means removal.
+Q What does hypo mean? high / *low / fast ! Hypotension is low blood pressure.
+Q What does benign mean? serious / *not cancer / sudden ! It may still need care.
+W Match the parts
++ match: cardi = heart; derm = skin; gastr = stomach; hepat = liver; nephr = kidney; neur = nerve; oste = bone; pulmon = lung
+W Take it apart
++ table: Word, Front, Middle, End, In plain words | Pericarditis; Gastroscopy; Hypotension; Tachycardia; Dermatology; Neuralgia; Osteoarthritis; Tonsillectomy; Bradycardia; Hepatitis
+W Word building
++ fill: Inflammation of the skin is ____ | dermatitis
++ fill: Study of nerves is ____ | neurology
++ fill: Removal of a kidney is ____ | nephrectomy
++ fill: A fast heart rate is ____ | tachycardia
++ fill: Pain along a nerve is ____ | neuralgia
+# dental-health-education | Dental Health Education | b | 2-6 | in | home | 5-20 | q | learning,wellbeing | daily care,health literacy | winter,spring,summer,autumn
+D Learn how teeth work, and keep yours for a long time.
+M Learn how teeth and gums stay well, improve your daily care for two weeks, and plan your next checkup.
+F You learned to look after a smile from the inside.
+O Name parts of a tooth; Explain decay; Brush and clean between teeth well; Know dental emergencies
+T Soft toothbrush; Fluoride toothpaste; Floss or small brushes; Mirror; Timer
+a dental health
+B People have cleaned their teeth with chew sticks for thousands of years, and the miswak twig is still used in many countries. In 1866 Lucy Hobbs Taylor became the first American woman to earn a dental degree, after one school had refused her. In 1890 Ida Gray Nelson Rollins became the first Black woman to do so. In 1945, Grand Rapids, Michigan, became the first city to adjust fluoride in its water to prevent decay.
+V Enamel = the hard outer layer of a tooth; Dentin = the layer beneath enamel; Pulp = the soft center with nerves and blood vessels; Plaque = a sticky film of bacteria; Tartar = plaque that has hardened; Gingivitis = early gum disease with redness and bleeding; Fluoride = a mineral that strengthens enamel; Cavity = a hole caused by decay
+K Understanding decay: Bacteria feed on sugar and starch and make acid. Acid pulls minerals from enamel. Saliva and fluoride put some back. How often you eat sugar matters as well as how much.
+K Brushing: Use a soft brush at an angle toward the gums, in small circles, for two minutes, twice a day. Spit, and do not rinse with much water, so that the fluoride stays on.
+K Cleaning between: Use floss, picks, or tiny brushes once a day. Curve floss around each tooth in a C shape. Slight bleeding often stops after a week or two of gentle care.
+K Knocked-out adult tooth: Hold it by the crown, not the root. Rinse it for a moment, put it back in the socket if you can or in cold milk, and get to a dentist within the hour. Never put a baby tooth back.
+R Learn the tooth: Draw and label its parts.
+R Learn how decay works: Explain it to someone.
+R Practice care: Brush and clean between for fourteen days.
+R Plan: Book or list low-cost options for a checkup.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Eggshell test: Coat half an egg with fluoride toothpaste, leave it in vinegar overnight, and compare the halves.
+G Two-minute playlist: Find songs or poems that last just two minutes.
+C Smile drive: Collect new toothbrushes and paste for a shelter or school.
+E Enamel is the hardest substance in your body.
+E Gum disease and diabetes affect each other, so caring for one can help the other.
+L Healthy teeth make eating, speaking, and laughing easier, and they save money.
+S See a dentist soon for pain that lasts, swelling, a broken tooth, or a sore that does not heal in two weeks. Swelling with fever, or trouble breathing or swallowing, is an emergency. Do not put aspirin on a gum. Avoid charcoal pastes and do-it-yourself straightening. Dental care is safe and important in pregnancy. Dental schools and health centers may offer lower prices.
+Q What does fluoride do? whitens / *strengthens enamel / adds flavor ! It helps put minerals back.
+Q How long should you brush? 20 seconds / *two minutes / ten minutes ! Do it twice a day.
+Q How should you hold a knocked-out tooth? by the root / *by the crown / with tweezers ! The root has living cells.
+Q What makes the acid that causes cavities? toothpaste / *bacteria feeding on sugar and starch / cold water ! It wears away minerals.
+W Inside a tooth
++ draw: Enamel, dentin, pulp, gum, and root | 11
+W Fourteen days
++ table: Day, Morning brush, Night brush, Between teeth, Gums today | 14
+W Checkup planner
++ card: Last visit; Next visit; Questions; Low-cost options near me; Emergency dentist | 1
+# eye-health-education | Eye Health Education | b | 2-6 | both | anywhere | 0-15 | q | learning,wellbeing | health literacy,observation | winter,spring,summer,autumn
+D Learn how you see, and how to protect that gift.
+M Learn how the eye works, improve three habits, and know which symptoms need quick care.
+F You learned to look after the windows you see through.
+O Name parts of the eye; Explain common conditions; Reduce strain; Recognize emergencies
+T Notebook; Colored pencils; Sunglasses that block UV; Mirror; Lamp
+a eye health
+B Around the year 1021 Ibn al-Haytham wrote a book on optics that explained that we see because light enters the eye. In 1986 Dr. Patricia Bath invented a laser device to remove cataracts, and patented it in 1988. She was the first Black woman doctor to receive a medical patent, and she restored sight to people who had been blind for decades. Louis Braille made his reading system of raised dots when he was only fifteen.
+V Cornea = the clear front surface of the eye; Iris = the colored ring that controls light; Pupil = the opening in the center of the iris; Lens = the part that focuses light; Retina = the layer at the back that senses light; Optic nerve = the cable that carries signals to the brain; Cataract = clouding of the lens; Glaucoma = disease that damages the optic nerve; Macula = the center of the retina used for sharp sight
+K Following the light: Light enters the cornea, passes through the pupil and lens, and lands on the retina upside down. Your brain turns it right way up.
+K Easing strain: Every twenty minutes, look at something twenty feet away for twenty seconds. Blink often. Raise text size, and cut glare.
+K Protecting: Wear sunglasses marked 100 percent UV or UV400, and safety glasses for yard work, tools, and chemicals.
+K Caring for contacts: Wash and dry hands, use fresh solution, never tap water, and take them out to sleep or swim unless your eye doctor says otherwise.
+R Learn the parts: Draw and label an eye.
+R Study three conditions: Include glaucoma, and one related to age or diabetes.
+R Improve habits: Change three things for ten days.
+R Learn emergencies: List six signs that need care at once.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Find your blind spot: Draw a cross and a dot four inches apart, close one eye, look at the cross, and move closer until the dot is gone.
+G Pinhole viewer: Make a box with a tiny hole and see an upside-down picture.
+C Access project: Learn the braille alphabet, or make one of your own pages easier to read for people with low vision.
+E Carrots help only if you are short of vitamin A. Leafy greens are good for eyes too.
+E Glaucoma often has no early symptoms, and that is why a full eye exam matters even if you see well.
+L Your eyes can also give early hints of high blood pressure and diabetes.
+S Get emergency care for sudden loss of vision, a curtain or shadow, a burst of new floaters or flashes, severe eye pain, a chemical splash, or something stuck in the eye. Rinse a splash with clean water for at least fifteen minutes while you get help. Never rub, and never pull out an object. Do not use old or shared drops. Never look at the sun.
+Q Which part senses light? the iris / *the retina / the eyelid ! It sits at the back of the eye.
+Q What is the 20-20-20 habit? twenty drops a day / *look twenty feet away for twenty seconds every twenty minutes / sleep twenty hours ! It rests focusing muscles.
+Q What do you do first for a chemical splash? rub it / *rinse with clean water for fifteen minutes or more / wait and see ! Get help as you rinse.
+Q Why is an exam needed if you see well? *some disease has no early signs / it is fun / it changes eye color ! Glaucoma can be silent.
+W Inside the eye
++ draw: Eye from the side with parts labeled and the path of light | 12
+W Habit log
++ table: Day, Breaks, Sunglasses or safety glasses, Eyes at day's end | 10
+W Quick care signs
++ check: Sudden loss of vision; Curtain or shadow; New flashes or many floaters; Severe pain; Chemical splash; Object in the eye; Injury with vision change
+# emergency-response-education | Emergency Response Education | b | 3-8 | both | anywhere | 0-30 | q | safety,service,learning | emergency response,staying calm | winter,spring,summer,autumn
+D Learn to stay calm, call for help, and do the next right thing.
+M Learn how to respond to seven common emergencies, practice a 911 call, and make a household plan.
+F You learned to be the calm one, and the one who acts.
+O Check, call, care; Make a clear 911 call; Respond to seven emergencies; Look after yourself afterward
+T Notebook; Phone; Fridge card; Blanket; Partner for role-play
+a emergency response
+B The first 911 call in the United States was made in Haleyville, Alabama, in 1968. At that time, many ambulances were run by funeral homes. In Pittsburgh, a group of Black men and women from the Hill District, trained as Freedom House paramedics, set the standard that ambulance crews still follow. Ordinary people who learned new skills changed how the whole country gets help.
+V Dispatcher = the person who answers and sends help; Triage = deciding who needs care first; Shock = when the body does not get enough blood flow; Anaphylaxis = a severe, life-threatening allergic reaction; Epinephrine = the medicine that treats it; Recovery position = lying on the side to keep the airway clear; Seizure = a burst of unusual activity in the brain; Heat stroke = dangerous overheating with confusion or collapse
+K Check, call, care: Look for danger first. Check the person. Call 911, or have a certain person do it. Care for what you can until help arrives.
+K Making the call: Say where you are first, then what happened, how many people, and what you see. Stay on the line and do as they tell you. In many places you can text 911 if you cannot speak.
+K Choking: If an adult or child cannot cough, speak, or breathe, give five back blows between the shoulder blades, then five abdominal thrusts, and repeat. Use chest thrusts if the person is pregnant or you cannot reach around them. If they pass out, lower them, call 911, and begin CPR. Babies need a different method, so learn it in a class.
+K Seizure: Time it, move hard things away, turn them on their side, and put something soft under the head. Do not hold them down or put anything in the mouth. Call 911 if it lasts over five minutes, repeats, happens in water, is their first, or they are pregnant or hurt.
+R Learn seven emergencies: Study choking, severe bleeding, stroke, heart attack, seizure, severe allergy, and heat stroke.
+R Practice a call: Role-play with a partner, and never dial 911 for practice.
+R Write a household plan: Post address, contacts, and exits.
+R Prepare your phone: Fill in emergency medical information.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Scenario cards: Write ten situations on cards and talk through the first three things to do.
+G Fridge card: Make a card that a frightened visitor could follow.
+C Get trained: Complete a first aid and CPR class, or a community emergency response team course.
+E Pointing at one person and saying, you in the green coat, call 911, works better than calling out to a crowd.
+E Placing someone who is breathing but not awake on their side can keep their airway open.
+L Practice makes the first minute less frightening, and that minute matters.
+S This is awareness and not certification. Do not enter danger yourself, such as fire, floodwater, traffic, or electricity. For a severe allergy, use epinephrine at once and call 911. For heat stroke, call 911 and cool the person right away with cold water. Give nothing to eat or drink to someone who is not fully awake. After a frightening event, talk to someone. In a mental health crisis, call or text 988.
+Q What should you say first to a dispatcher? your birthday / *where you are / the weather ! Help can then come even if the call drops.
+Q What do you do for an adult who is choking and cannot speak? give water / *five back blows, then five abdominal thrusts / lay them down ! Repeat until it clears.
+Q What should you never do during a seizure? time it / *put something in the mouth / move furniture ! It can cause harm.
+Q What treats anaphylaxis? a cough drop / *epinephrine, then 911 / a nap ! Use it without delay.
+W First three things
++ table: Emergency, Signs, First, Next | Choking; Severe bleeding; Stroke; Heart attack; Seizure; Severe allergy; Heat stroke
+W Practice call
++ card: Where I am; What happened; How many people; Awake and breathing?; What I am doing; My number | 2
+W Household plan
++ card: Our address and nearest cross street; Two ways out; Meeting place; Contact out of town; Kit is kept; Shutoffs; Poison Help 1-800-222-1222; Crisis line 988 | 1
+W Phone and home check
++ check: Medical ID filled in; Emergency contacts set; House number seen from the street; Smoke alarms tested; Kit stocked; Everyone knows the plan

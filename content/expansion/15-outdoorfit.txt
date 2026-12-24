@@ -1,0 +1,416 @@
+@ outdoorfit
+# complete-a-nature-walk-series | Complete a Nature Walk Series | b | 6-18 | out | anywhere | 0-20 | e | outdoors,nature,fitness | observation,walking | spring,summer,autumn,winter
+D Take six walks with six different ways of paying attention.
+M Complete six nature walks, each with its own theme, and make a page for every one.
+F You walked slowly enough for the wild things to come forward.
+O Walk with a theme; Use all your senses; Record what you find; Leave places as you found them
+T Comfortable shoes; Notebook; Pencil; Hand lens; Water; Weather layers
+a nature walking
+B Dorothy Wordsworth's journals describe daffodils that tossed and reeled and danced, two years before her brother William wrote his well-known poem. Nan Shepherd spent years walking in the Cairngorm mountains of Scotland, not to reach the tops but to be with the mountain. In 2020, the first Black Birders Week was held so that more people could be seen and feel welcome outdoors.
+V Phenology = the timing of natural events through the year; Habitat = the home of a plant or animal; Track = a footprint or mark left by an animal; Canopy = the leafy roof of a wood; Understory = plants that grow beneath the trees; Field note = a record made on the spot; Leave No Trace = a set of ideas for doing little harm outdoors
+K Choosing themes: Try birds, bark, tracks, water, sound, tiny things, clouds, or one square yard. A theme gives your eyes a job.
+K Slowing down: Stop every five minutes for one full minute. Birds and small creatures often start up again once you are still.
+K Taking field notes: Write date, time, weather, place, and three sentences. Draw one thing, even badly.
+K Leaving no trace: Stay on paths, take only pictures and notes, keep dogs leashed where asked, and give animals plenty of room.
+R Plan six walks: Choose places and themes.
+R Prepare: Check weather, access, and daylight.
+R Walk all six: Spend at least thirty minutes on each.
+R Record: Make one page for every walk.
+R Look back: Notice how your attention has changed.
+G One square yard: Mark off a small square with string and spend twenty minutes learning who lives there.
+G Sound map: Sit still, mark yourself in the middle of a page, and draw each sound where it comes from.
+C Same path, six times: Repeat one route in different weather or seasons and compare.
+E Many birds are most active in the first hours after sunrise.
+E Lichen is a partnership between a fungus and an alga or bacterium, and it can live on bare rock.
+L Paying attention outdoors makes any neighborhood larger.
+S Tell someone where you are going, and carry water and a phone. Check for ticks afterward. Know local poison ivy, snakes, and hunting seasons. Stay out of storms, ice, and fast water. Do not eat wild plants. Smooth paths, a bench, or a window all make good nature walks if you need them to.
+Q What is phenology? the study of bones / *the timing of natural events / a kind of fern ! First blooms and arrivals are examples.
+Q Why stop often on a nature walk? to rest only / *animals become active again when you are still / to check your phone ! Stillness brings them out.
+Q What should you take home? flowers / nests / *notes and pictures ! Leave the rest for others.
+W Six walks
++ table: Walk, Theme, Place, Date, Best find | 1; 2; 3; 4; 5; 6
+W Field notes
++ card: Date and weather; Place; I saw; I heard; I wondered | 6
+W Field sketch
++ draw: One thing seen closely, with notes | 14
+# sunrise-walks | Sunrise Walks | b | 4-10 | out | anywhere | 0-15 | e | outdoors,wellbeing,fitness | early rising,observation | spring,summer,autumn,winter
+D Be out there when the day begins.
+M Take five sunrise walks and record the light, sounds, and feeling of each.
+F You were there when the light came back.
+O Read twilight times; Prepare the night before; Watch light change; Stay visible and safe
+T Warm layers; Reflective vest; Flashlight; Watch; Notebook; Flask
+a sunrise walks
+B Many cultures greet the dawn with song, prayer, or silence. Ancient builders lined up places such as Newgrange in Ireland with the winter sunrise more than five thousand years ago. In the language of sky watchers, dawn has three stages, and each has its own blue.
+V Civil twilight = the brightest stage of dawn, just before sunrise; Nautical twilight = the darker stage before that, when the horizon can be seen; Astronomical twilight = the first trace of light; Golden hour = the warm, low light after sunrise; Dawn chorus = birds singing together in early morning; Horizon = the line where land or water seems to meet the sky; Belt of Venus = a pink band opposite the rising sun
+K Timing: Look up sunrise and aim to be in place half an hour before. The finest color often comes before the sun does.
+K Preparing at night: Lay out clothes, flask, light, and shoes, and go to bed earlier. Morning you will thank you.
+K Watching: Look west too, for the pink Belt of Venus over a band of blue shadow. Note which bird sings first.
+K Easing in: Begin with one morning a week. A porch, window, or parking lot with a view also counts.
+R Plan: Look up five dates and safe places.
+R Walk or watch five times: Be there before sunrise.
+R Record: Note time, colors, first bird, and mood.
+R Vary it: Choose at least two places or two types of weather.
+R Reflect: Write about what mornings give or cost you.
+G Color strips: Paint or color a strip of the sky every ten minutes.
+G Sunrise breakfast: Bring something warm and share it with a friend outdoors.
+C Longest or shortest day: Greet a solstice sunrise.
+E Near the equator the sun comes up quickly, while in the far north dawn can last for hours.
+E The sky reddens because blue light is scattered away as sunlight passes through more air.
+L Early light helps set your body clock, and quiet mornings can steady the rest of the day.
+S Wear reflective clothes, face traffic, and choose places you know. Go with a friend if you can, tell someone where you are, and trust your sense of a place. Never look straight at the sun. Watch for ice and wildlife in low light. Skip it if you have slept badly or must drive tired.
+Q When is the best color often seen? noon / *before the sun appears / an hour after ! Arrive early.
+Q What is the dawn chorus? a choir / *birds singing in early morning / wind ! It is loudest in spring.
+Q Where do you look for the Belt of Venus? *opposite the rising sun / straight at the sun / at your feet ! It is a pink band above blue.
+W Five mornings
++ table: Date, Sunrise, Arrived, Weather, First bird or sound, One word | 5
+W Sky colors
++ draw: Five strips of sky with times beside them | 13
+W The night before
++ check: Clothes out; Light charged; Flask ready; Route chosen; Someone told; Alarm set; Reflective vest by the door
+# explore-five-hiking-trails | Explore Five Hiking Trails | b | 10-30 | out | anywhere | 0-60 | e | outdoors,adventure,fitness | trail planning,navigation | spring,summer,autumn
+D Follow five trails that are new to you and get to know each one.
+M Plan and hike five different trails, and write a helpful trail guide page for each.
+F You followed five new paths and came back with five new stories.
+O Read a trail description; Pack the ten essentials; Follow trail manners; Review a trail
+T Sturdy shoes; Map; Water; Snacks; Layers; First aid kit; Headlamp; Sun protection
+a hiking
+B Trails often began as paths made by animals and by Native people, who used them for trade and travel for thousands of years. The Appalachian Trail was first finished in 1937. Volunteer clubs still clear fallen trees by hand. Groups such as Outdoor Afro, founded by Rue Mapp in 2009, and others have helped more people find company outdoors.
+V Trailhead = the place where a trail begins; Blaze = a painted mark that shows the way; Cairn = a stack of stones used as a marker; Elevation gain = the total climb of a route; Switchback = a sharp turn that makes a slope easier; Loop = a trail that ends where it began; Ten essentials = basic things to carry for safety; Turnaround time = the hour at which you will head back
+K Choosing trails: Look at distance, climb, surface, and recent reports. A flat mile takes about thirty minutes. Add thirty more for every thousand feet of climbing.
+K Packing essentials: Carry map, light, sun protection, first aid, knife or tool, fire starter, shelter, extra food, water, and clothes, in sizes that suit the hike.
+K Trail manners: Let uphill hikers pass, step aside for horses on the downhill side, stay on the path even in mud, and keep music to yourself.
+K Turning back: Set a turnaround time before you begin, and keep to it. The trail will be there another day.
+R Choose five: Pick trails you have not walked, at your own level.
+R Plan each: Check map, weather, closures, and access.
+R Hike all five: Go with someone when you can.
+R Write a guide page: Include distance, surface, difficulty, restrooms, and best view.
+R Rank them: Tell who each trail would suit.
+G Trail map: Draw your own map of one trail with landmarks and pictures.
+G Trail snack test: Make two kinds of trail mix and judge them at the top.
+C Give back: Join a volunteer trail work day.
+E Blaze comes from the old practice of cutting a mark into the bark of a tree.
+E Hundreds of miles of old railway lines have become level paths that suit wheels, strollers, and tired knees.
+L You will learn to plan, pace yourself, and read a place.
+S Tell someone your route and return time. Carry more water than you think you need. Turn back for thunder, heat, or injury. Learn about ticks, bears, snakes, and hunting seasons near you. Do not move or build cairns. Do not count on a phone signal. Choose paved or accessible trails if they suit you better, because they count fully.
+Q What is a blaze? a fire / *a mark that shows the trail / a jacket ! It is often paint on a tree.
+Q About how long does a flat mile take? five minutes / *thirty minutes / two hours ! Add time for climbing.
+Q What should you set before you start? a record / *a turnaround time / a campfire ! It gets you home in daylight.
+W Five trails
++ table: Trail, Where, Miles, Climb, Date, My rating | 5
+W Trail guide page
++ card: Trail; Surface and access; Restrooms and parking; Best spot; Watch out for; Good for | 5
+W Day pack check
++ check: Map; Light; Sun protection; First aid; Tool; Fire starter; Shelter or blanket; Extra food; Extra water; Extra layer; Someone knows my plan
+# complete-a-walking-adventure | Complete a Walking Adventure | i | 8-40 | out | destination | 0-150 | e | adventure,outdoors,travel,fitness | route planning,endurance | spring,summer,autumn
+D Walk somewhere that feels like a journey.
+M Plan and complete a long walk for you, such as across a town, along a shore, or over several days, and tell its story.
+F You set out on foot and arrived with a tale to tell.
+O Design a route with meaning; Train gradually; Care for your feet; Tell the story
+T Walking shoes; Good socks; Small pack; Water; Map; Blister care; Weather layers; ID
+a walking journeys
+B Pilgrims have walked to Santiago in Spain for a thousand years, and to the 88 temples of Shikoku in Japan. In 1912, suffrage hikers led by Rosalie Jones walked from New York City to Albany, and the next year to Washington. Mildred Norman, who called herself Peace Pilgrim, walked more than 25,000 miles across the United States for peace, owning only what she carried.
+V Pilgrimage = a journey with a deeper purpose; Stage = one day's section of a longer walk; Hot spot = a sore place that comes before a blister; Taper = resting more before a big effort; Resupply = getting more food and water on the way; Bail-out point = a place where you can stop early; Waymark = a sign that shows the route
+K Designing the walk: Choose a thread. Follow a river from bridge to bridge, link every library in town, trace an old rail line, or walk home from somewhere you usually drive.
+K Getting ready: Take one longer walk each week for four to eight weeks, and add no more than a mile or so at a time. Rest for two days before.
+K Caring for feet: Wear shoes you know, use wool or synthetic socks, and tape a hot spot the moment you feel it.
+K Planning for trouble: Mark water, food, toilets, and bail-out points. Give a friend your check-in times.
+R Choose: Write why this walk matters to you.
+R Plan: Map the route, stops, and bail-out points.
+R Train: Complete at least four practice walks.
+R Set out: Finish it in one day or in stages.
+R Tell the story: Make a map, talk, zine, or photo set.
+G Library walk: Join two or more public places on foot and collect a bookmark or stamp at each.
+G Walking zine: Fold one sheet into an eight-page booklet of your trip.
+C Stage walk: Complete a multi-day route with someone, carrying only what you need.
+E The scallop shell has marked the way to Santiago since the Middle Ages.
+E Going on foot, most people cover twelve to fifteen miles in a full, comfortable day after training.
+L It gives you confidence in your own two feet or wheels, and changes how you see distance.
+S A long distance for you may be two miles or twenty. Do not copy someone else's. Ask a clinician first if you have heart, joint, or foot problems, diabetes, or are pregnant. Watch heat, cold, and traffic. Drink and eat steadily. Stop for swelling, chest pain, or pain that alters how you walk.
+Q What should you do about a hot spot? walk faster / *stop and tape it at once / ignore it ! It is a blister on its way.
+Q What is a bail-out point? *a place where you can end early / a boat / the finish line ! Plan these beforehand.
+Q How should you build distance? all at once / *a little each week / only on the day ! Feet and tendons need time.
+W Journey plan
++ table: Part, Plan | Why this walk; Start and finish; Distance or stages; Water and food; Toilets; Bail-out points; Who knows my plan
+W Practice walks
++ table: Date, Distance, Shoes and socks, Feet afterward, Learned | 6
+W Story map
++ draw: The route with tiny pictures of what happened | 15
+# try-five-new-physical-activities | Try Five New Physical Activities | b | 5-20 | both | anywhere | 0-100 | e | fitness,adventure,social | trying new things,reflection | winter,spring,summer,autumn
+D Be a beginner five times over, and see what makes you grin.
+M Try five kinds of movement that are new to you, and find at least one you want to do again.
+F You were brave enough to be new at something, five times.
+O Choose a wide mix; Find beginner entry points; Prepare safely; Judge by enjoyment
+T Notebook; Comfortable clothes; Water; Community calendar
+a new activities
+B Many sports began as someone's odd idea. Pickleball was invented in 1965 by families on Bainbridge Island, Washington, with old paddles and a lowered net. Wheelchair rugby was created in Winnipeg in the 1970s, and its first name was murderball. Disc golf, aqua yoga, and roller derby all began because people wanted to play in a new way.
+V Beginner's mind = being open and curious, as if everything were new; Adaptive sport = a sport changed so that more people can take part; Drop-in = a class you may attend without signing up for a series; Waiver = a paper in which you accept certain risks; Equipment library = a place that lends sports gear; Transferable skill = an ability that helps in more than one activity
+K Choosing a mix: Pick one each from water, rhythm, ball or target, balance, and outdoors. Include one that makes you a little nervous.
+K Finding easy ways in: Look for free first classes, community centers, library gear loans, and beginner nights. Tell the teacher that you are new.
+K Preparing: Learn what to wear, eat lightly, arrive early, and ask about access or changes you may need.
+K Judging fairly: Give each at least one full session. Ask did I smile, did I lose track of time, and who else was there?
+R List twenty: Write ideas without judging them.
+R Choose five: Cover at least three different kinds.
+R Try all five: Do at least one full session of each.
+R Rate them: Use joy, ease, cost, and company.
+R Return: Do your favorite at least once more.
+G Activity roulette: Write ideas on slips, draw one, and do it this week.
+G Swap an hour: Teach a friend your activity in return for theirs.
+C Try an adaptive sport: Join an open session of sitting volleyball, goalball, or wheelchair basketball where all are welcome.
+E Feeling clumsy is a sign that your brain is building a new map.
+E Many public libraries lend out snowshoes, fishing rods, or pickleball sets.
+L Learning to be a beginner without shame helps in every part of life.
+S Start gently and use proper gear. Ask about teachers' training. Tell them about injuries, conditions, or pregnancy, and check with a clinician if you are unsure. Leave any class that shames bodies or pushes through pain. Do not try high-risk sports without qualified instruction.
+Q What matters most in this badge? winning / *noticing what you enjoy / looking good ! Joy keeps you coming back.
+Q Where was pickleball invented? France / *Washington State / Australia ! It began on Bainbridge Island.
+Q What should you tell the teacher? nothing / *that you are new and what you need / your best score ! It helps them help you.
+W Twenty ideas
++ table: Water, Rhythm, Ball or target, Balance, Outdoors | 4
+W Five firsts
++ card: Activity; Where and with whom; Hardest part; Best moment; Joy from 1 to 10; Again? | 5
+W What I learned about myself
++ I like moving when | 4
++ I would rather not | 3
++ Next I want to try | 3
+# learn-a-new-dance-style | Learn a New Dance Style | b | 8-24 | in | community | 0-100 | e | fitness,music,social,heritage | dance steps,musicality | winter,spring,summer,autumn
+D Learn a dance and the story of the people who made it.
+M Learn at least six steps of one style, study its roots, and dance a full song.
+F You learned the steps, honored where they came from, and danced.
+O Study origins; Learn basic steps; Hear the beat; Share the floor kindly
+T Shoes that suit the style; Water; Music; Class or trusted video; Notebook
+a a new dance
+B Every dance has a birthplace. Lindy hop grew in Harlem's Savoy Ballroom in the late 1920s, where Norma Miller danced as a teenager. Bharatanatyam comes from temple traditions of South India. Bomba was created by enslaved Africans in Puerto Rico, and in it the drummer follows the dancer. House dance began in the clubs of Chicago and New York. When you learn a dance, you become a guest in its history.
+V Choreography = a planned set of steps; Musicality = moving in a way that fits the music; Lead and follow = two roles in partner dance, open to anyone; Syncopation = stress on an unexpected beat; Frame = the shape of the arms and back in partner dance; Footwork = patterns made by the feet; Social dance = dancing for company and not performance
+K Finding a teacher: Look for someone from the tradition or trained in it, who names its history and welcomes beginners.
+K Hearing the music: Listen to three songs before you move. Clap the main beat, then the off beat, and find where the phrase begins.
+K Learning steps: Go slowly without music, then with slow music, then at full speed. Practice for ten minutes a day rather than an hour once a week.
+K Sharing the floor: Ask, accept a no with a smile, watch your space, and say thank you.
+R Choose a style: Learn where it began, and who carried it on.
+R Learn six steps: Practice until they flow together.
+R Practice: Complete at least eight sessions.
+R Dance a whole song: Alone, with a partner, or in a group.
+R Credit the source: Tell someone the story of the dance.
+G Family dance lesson: Ask an older relative or friend to teach you a dance from their youth.
+G Seated dance: Work out the arms and rhythm of the dance from a chair.
+C Social night: Go to a dance evening and dance with at least two people.
+E In bomba, the lead drum answers the dancer and not the other way round.
+E In a well-known study of older adults, dancing was linked with a lower risk of dementia, though it could not prove cause.
+L Dance gives you rhythm, friends, and a respectful way into another culture.
+S Warm up and cool down. Wear shoes that turn. Learn cultural dances with respect, do not perform sacred dances, and wear ceremonial dress only if invited. Agree on touch in partner dances. Ask a clinician first about joint, balance, or heart problems, or pregnancy.
+Q Where did Lindy hop grow? Paris / *Harlem / Texas ! The Savoy Ballroom was its home.
+Q In bomba, who leads? the drummer / *the dancer / a caller ! The drum replies.
+Q What is the best way to practice? once a month / *a little each day / only at full speed ! Short, frequent sessions stay with you.
+W The story of my dance
++ table: Question, What I learned, Source | Where and when it began; Who created it; What was happening then; Music; Dress; How it lives today
+W Six steps
++ card: Step; Counts; Feet; Arms; My reminder | 6
+W Practice log
++ table: Date, Minutes, Song, What clicked | 9
+# participate-in-a-fun-run | Participate in a Fun Run | b | 8-30 | out | community | 0-60 | e | fitness,social,outdoors | training,event planning | spring,summer,autumn
+D Pin on a number, join a happy crowd, and go at your own speed.
+M Prepare for and take part in a community run, walk, or roll of any distance.
+F You pinned on a number and joined in, and that was the whole victory.
+O Choose a welcoming event; Prepare gradually; Learn event customs; Enjoy the day
+T Comfortable shoes; Weather-ready clothes; Water; Safety pins; Training log
+a fun runs
+B In 1972 a race for women only was held in New York's Central Park, and 78 women finished. It was called the Crazylegs Mini Marathon. In 1983 Nancy Brinker and others in Dallas began a run that would grow into a worldwide series to support people with breast cancer. Many events now welcome strollers, wheelchairs, dogs, walkers, and costumes.
+V Bib = the number pinned to your shirt; Corral = the area where people line up by pace; Chip time = the time from when you cross the start to the finish; Packet pickup = collecting your bib and shirt; Aid station = a table with water; Pace = the time taken for each mile; Sweep = the person or vehicle at the end that helps the last people in
+K Choosing an event: Look for a generous time limit, a cause you like, and a course that suits you. Check for walkers, wheels, and guides.
+K Preparing: Give yourself six to eight weeks from an easy base. Move three days a week with a mix of walking and running or rolling, and rest between.
+K The day before: Set out clothes, pin on your bib, plan parking, and eat something you know.
+K On the day: Start near the back and slower than you want to. Keep to the right, thank volunteers, and wave to everyone.
+R Pick an event: Register for one, or organize a small one with friends.
+R Train: Complete at least twelve sessions.
+R Plan the day: Write arrival, gear, and pacing notes.
+R Take part: Finish or do what is right for you on the day.
+R Reflect: Record three things you loved.
+G Cheer sign: Make a funny sign and hold it at someone else's race.
+G Costume jog: Test a costume or tutu on a training walk to see if it stays put.
+C Volunteer: Hand out water or medals at another event.
+E A 5K is 3.1 miles, and many people walk all of it.
+E In many races, the last person home gets the biggest cheer.
+L Training for a day teaches you to break a big thing into weeks.
+S Build up slowly and rest if you are hurt or ill. Never try new shoes or foods on the day. Watch the heat, drink to thirst, and stop for chest pain, faintness, or confusion. Fill in the medical information on your bib. Ask a clinician first if you have a heart condition or other concern, or are pregnant.
+Q Where should a newcomer line up? at the front / *near the back / on the sidewalk ! You will have more space and less pressure.
+Q How far is a 5K? 5 miles / *3.1 miles / 1 mile ! K stands for kilometers.
+Q What should you avoid on the day? *new shoes / water / friends ! Use only what you have tested.
+W Eight-week plan
++ table: Week, Day one, Day two, Day three | 1; 2; 3; 4; 5; 6; 7; 8
+W Event day plan
++ check: Bib and pins; Shoes I know; Layers; Water; Breakfast I know; Parking; Meeting place; Medical details on bib; Phone charged
+W My race number
++ draw: Design your own bib | 8
++ Three things I loved | 4
+# complete-a-recreational-sports-league | Complete a Recreational Sports League | b | 10-40 | both | community | 20-150 | e | sports,social,fitness | teamwork,commitment | spring,summer,autumn,winter
+D Join a team, show up each week, and belong to something silly and good.
+M Take part in a full season of a recreational league in any sport, and help your team in some way off the field.
+F You showed up for your team all season long.
+O Choose a league that fits; Learn rules and roles; Be a good teammate; Balance play and recovery
+T Team schedule; Proper shoes; Gear for your sport; Water; Shared snacks
+a league play
+B In 1943 the All-American Girls Professional Baseball League began, and its players slid into base in skirts. Black women such as Toni Stone, Mamie Johnson, and Connie Morgan were kept out, and played in the Negro Leagues with men. Title IX in 1972 opened school sports to millions of girls. Adult leagues give many women a first chance, or a second one.
+V Roster = the list of team members; Substitute = a player who fills in; Bye = a week with no game; Division = a group of teams of similar level; Sportsmanship = fairness and respect in play; Forfeit = a game lost because a team could not play; Captain = the person who leads and organizes
+K Choosing a league: Look for words such as beginner, social, or recreational. Ask about cost, travel, insurance, and what happens if you miss a week.
+K Learning the game: Watch a game, learn five basic rules, and ask what your job is at each moment.
+K Being a teammate: Arrive on time, cheer for mistakes that came from trying, bring snacks, and let the captain know early if you cannot come.
+K Recovering: Warm up, stretch after, and keep one full rest day between hard efforts.
+R Join: Find a team and learn its rules.
+R Attend: Take part in at least three quarters of the season.
+R Practice: Work on two skills between games.
+R Help off the field: Bring food, keep score, organize, or welcome a newcomer.
+R Reflect: Write about your best team moment.
+G Team tradition: Start a small ritual such as a song, handshake, or silly trophy.
+G Skill ten: Spend ten minutes three times a week on one basic skill.
+C Captain: Organize a team or a one-day tournament.
+E Some leagues hand out more points for good sportsmanship than for winning.
+E Kickball, cornhole, bowling, and curling all have adult leagues, and few ask for a tryout.
+L Seeing the same faces each week is one of the surest ways for adults to make friends.
+S Wear protective gear and proper shoes. Warm up. Sit out after a blow to the head and see a clinician before you return. Drink water, and watch for heat or lightning. Do not play through sharp pain. Ask a clinician first about any conditions. Leave a team that allows bullying.
+Q What is a bye? a farewell / *a week with no game / a foul ! It is a rest week.
+Q Which league suits a newcomer? elite / *recreational or social / national ! The aim is play.
+Q What should you do after a blow to the head? keep playing / *stop and get checked / nap in the car ! It may be a concussion.
+W Season log
++ table: Date, Opponent, My role, Best moment, Body afterward | 10
+W Rules and roles
++ table: Rule or role, In my own words | 8
+W Team card
++ card: Team name; Colors; Captain; Our tradition; How I helped; Funniest moment | 1
++ draw: Design a team crest | 9
+# try-a-fitness-class | Try a Fitness Class | b | 2-8 | in | community | 0-80 | e | fitness,social | trying new things,self-advocacy | winter,spring,summer,autumn
+D Walk through the door, find a spot, and give it a go.
+M Attend three classes of at least two kinds, and learn how to choose one that treats you well.
+F You walked in as a stranger, and walked out taller.
+O Find beginner-friendly classes; Speak up about your needs; Learn studio manners; Judge a good instructor
+T Comfortable clothes; Water; Towel; Class schedule; Notebook
+a fitness classes
+B Group exercise has taken many shapes. In the 1800s, German immigrants brought gymnastics clubs called Turnvereins to American cities. From the 1950s, Bonnie Prudden and Jack LaLanne urged people to move along with their televisions. In 1969 Jacki Sorensen began teaching aerobic dance, and studios full of women followed. Today you can find seated classes, classes in water, and classes with goats.
+V Modification = a version that suits your body better; Progression = a version that is harder; Cue = an instruction that tells you how to move; Certified = having passed a recognized exam; Cooldown = easing the body back to rest; Intensity = how hard you are working; Trial class = a first class that is free or low-cost
+K Choosing: Read the description for level, pace, and floor work. Ask is this good for someone new, and can you offer changes for my knee?
+K Arriving: Get there ten minutes early, introduce yourself, and stand where you can see. Near the side is a good place for those who like an easy exit.
+K During class: Rest whenever you need to. You may skip a move, slow down, sip water, or leave. Nobody is watching as closely as you fear.
+K Judging a teacher: A good one asks about injuries, shows options, watches people, and never talks about burning off food or fixing bodies.
+R Research: Find six classes near you or online.
+R Choose three: Include at least two different kinds.
+R Attend: Take part in your own way.
+R Speak up: Ask one question or request one change.
+R Compare: Write a review of each.
+G First class kit: Pack a small bag that lives by the door.
+G Class swap: Go with a friend to their favorite, then take them to yours.
+C Six in a row: Go to the class you liked best for six weeks.
+E Exercising with other people can raise how much discomfort you can bear, probably thanks to shared rhythm.
+E Many people have their favorite spot by the third visit, and so will you.
+L Knowing how to walk into a new room is a skill for clubs, jobs, and new towns.
+S Tell the teacher about injuries, health conditions, or pregnancy, and ask a clinician if you are unsure. Very hot rooms and very hard classes are not for beginners. Stop for pain, chest pressure, or dizziness. You may say no to hands-on corrections. Read contracts before signing, and do not be hurried.
+Q What is a modification? a failure / *a version that suits you / a fee ! Good teachers offer them.
+Q What is one sign of a good teacher? *they ask about injuries / they shame people / they never look up ! Care comes first.
+Q What may you do if a class feels wrong? stay no matter what / *slow down, rest, or leave / hold your breath ! You are in charge.
+W Class finder
++ table: Class, Place, Level, Cost, Question to ask | 6
+W My reviews
++ card: Class; Teacher; Options offered?; Best part; Hard part; Would I return? | 3
+W What I need from a class
++ check: Beginner friendly; Options shown; Good music level; Easy to reach; Step-free; Affordable; Kind language; Clear exits
++ Words I can use to ask for a change | 4
+# outdoor-yoga | Outdoor Yoga | b | 4-12 | out | anywhere | 0-30 | s | wellbeing,fitness,outdoors | gentle movement,breathing | spring,summer,autumn
+D Bring your practice out to the grass, the porch, or the shore.
+M Learn eight gentle poses, study the roots of yoga, and practice outdoors at least six times.
+F You breathed with the trees.
+O Choose a safe spot; Adapt poses to uneven ground; Use nature for focus; Respect yoga's roots
+T Mat or towel; Layers; Water; Sun protection; Bug repellent; Cushion or block
+a outdoor yoga
+B Yoga began in ancient India, and poses are only one part of it. The Yoga Sutras of Patanjali speak of ethics, breath, focus, and freedom from suffering. Indra Devi, who studied with the teacher Krishnamacharya in the 1930s, opened a studio in Hollywood in 1947 and helped bring yoga to American women. Many poses are named for trees, mountains, and animals, so taking them outside feels natural.
+V Asana = a yoga pose; Pranayama = breathing practices; Savasana = the resting pose at the end; Namaste = a respectful greeting in South Asia; Drishti = a steady gaze point; Sanskrit = the ancient Indian language of many yoga terms; Block = a firm support that brings the floor closer
+K Choosing a spot: Look for level, soft ground with morning shade. Check for glass, ants, sprinklers, and dogs. A bench or porch is very good for seated yoga.
+K Adapting: Grass shifts under your feet, so take a wider stance and stay near a tree or rail for balance. Bend your knees a little.
+K Eight gentle poses: Try mountain, cat and cow, child's pose, low lunge, warrior two, tree, seated twist, and savasana.
+K Using nature: Let your gaze rest on a branch that stays still. Match your breath to waves or wind for a few rounds, and then let it go.
+R Learn the roots: Read about yoga's history and philosophy.
+R Learn eight poses: Use a qualified teacher or trusted video, indoors first.
+R Practice six times: Go outdoors for fifteen minutes or more.
+R Try two places: Compare ground, sound, and mood.
+R Reflect: Write how it differed from practicing inside.
+G Sun and shade sequence: Create a short flow that begins low and ends in rest.
+G Barefoot minute: Stand with bare feet on safe grass and note ten sensations.
+C Circle in the park: Invite friends to a gentle, free session, with chairs for those who want them.
+E The tree pose appears in a stone carving in South India that is more than a thousand years old.
+E Your eyes help you balance, and that is why a moving cloud makes tree pose wobblier.
+L It joins movement, quiet, and fresh air in one small habit.
+S Do not force or bounce. Skip headstands and shoulder stands without a teacher. Ask a clinician or trained teacher first if you are pregnant or have glaucoma, high blood pressure, osteoporosis, or back or joint problems. Avoid strong heat, storms, and slippery ground. Check for ticks. Treat Sanskrit words and sacred symbols with respect.
+Q What does asana mean? breath / *a pose / a mat ! It is one part of yoga.
+Q What helps balance outside? watching clouds / *looking at a still point / closing your eyes ! A steady gaze steadies the body.
+Q Where did yoga begin? Greece / *India / California ! Its roots are thousands of years old.
+W Eight poses
++ card: Pose; How I set up; Outdoor change; How it feels | 8
+W Six sessions
++ table: Date, Place, Weather, Minutes, Sound I remember, After | 6
+W My sequence
++ draw: Stick figures from first pose to rest | 13
+# complete-a-nature-movement-challenge | Complete a Nature Movement Challenge | b | 6-16 | out | anywhere | 0-10 | e | outdoors,fitness,nature,creative | play,body awareness | spring,summer,autumn
+D Climb, crouch, balance, and carry, as people did long before gyms.
+M Spend twelve sessions moving in nature, using at least eight kinds of movement.
+F You played outdoors, and your body remembered how.
+O Use natural features safely; Practice varied movement; Observe animals; Keep a playful log
+T Sturdy shoes; Old clothes; Water; Gloves; Notebook
+a movement in nature
+B In the 1800s, Friedrich Fröbel, who invented kindergarten, believed that play outdoors was the root of learning. In the early 1900s, Georges Hébert praised natural movement, such as walking, climbing, and carrying, after he had seen fit people in many lands who had never set foot in a gym. Playful movement is not only for children.
+V Locomotion = ways of getting from place to place; Terrain = the shape and surface of the land; Proprioception = the sense of where your body parts are; Crouch = a low bent position; Gait = the way you walk; Balance beam = here, any low log or curb; Fractal = a pattern that repeats at many sizes, such as fern leaves
+K Eight kinds of movement: Try walking on varied ground, balancing, crouching, crawling, reaching, stepping over, carrying, and throwing.
+K Checking a log or rock: Look, push with a hand, then a foot, then your weight. Stay lower than knee height. Skip it if it is wet, mossy, or alive with insects.
+K Borrowing from animals: Walk as slowly as a heron, sway like a bear, or freeze like a rabbit. Watch the animal first.
+K Adjusting: Use a bench, rail, or friend's arm. Trace shapes with your hands if you are seated. Any movement you invent counts.
+R Scout: Find two safe places with varied ground.
+R Try eight movements: Learn each at a low, easy level.
+R Complete twelve sessions: Spend at least fifteen minutes each time.
+R Observe: Learn how three animals or plants move.
+R Create: Invent a short trail of movements for others.
+G Stick and stone path: Lay out a natural obstacle course, then put everything back.
+G Garden workout: Turn digging, carrying, and raking into a session with good form.
+C All weathers: Complete sessions in sun, wind, light rain, and cold, with proper clothes.
+E Walking on uneven ground works more small muscles than walking on a flat path.
+E Plants move too. Many sunflowers turn to follow the sun while they are young.
+L It builds steadiness, imagination, and a bit of mischief.
+S Stay near the ground. No high climbing, cliffs, or water crossings. Watch for poison ivy, ticks, snakes, nests, and loose rock. Do not break branches or trample plants. Go with someone. Ask a clinician first if you have balance, bone, joint, or heart concerns, or are pregnant.
+Q How do you test a log? jump on it / *look, then press with hand and foot / kick it ! Add your weight last.
+Q How high should you go? as high as you can / *no higher than your knee / treetop ! Low is enough for balance.
+Q What should you do with your obstacle course at the end? leave it / *put everything back / paint it ! Many creatures live under stones.
+W Movement menu
++ table: Movement, Where I tried it, Easier way, Harder way | Varied ground; Balancing; Crouching; Crawling; Reaching; Stepping over; Carrying; Throwing
+W Twelve sessions
++ table: Date, Place, Movements, Something wild I saw | 12
+W Design a movement trail
++ draw: Map with stations and little signs | 13
+# organize-a-group-activity-day | Organize a Group Activity Day | i | 10-30 | both | community | 0-100 | e | social,fitness,service,organizing | event planning,inclusion | spring,summer,autumn
+D Bring people together to move, laugh, and be outdoors.
+M Plan and lead an activity day for at least six people with choices for different bodies and energy.
+F You gathered people together and gave everyone a way to play.
+O Plan inclusive stations; Prepare for safety; Recruit helpers; Lead and close warmly
+T Activity supplies; Shade; Water; First aid kit; Sign-in sheet; Signs; Name tags
+a leading an activity day
+B Field days, sack races, and church picnics have long brought whole towns together. In the 1890s, Senda Berenson adapted basketball for women at Smith College, and crowds came to watch. In 1968 Eunice Kennedy Shriver opened the first Special Olympics in Chicago, with around a thousand athletes. Good events are measured by who felt welcome.
+V Station = one activity area; Rotation = moving groups from one station to the next; Universal design = planning from the start so that most people can take part; Rain plan = what you will do in bad weather; Volunteer lead = the person in charge of one area; Permit = official permission to use a place; Debrief = a talk afterward about what to learn
+K Planning stations: Offer four, such as one active, one gentle, one seated, and one creative. Let people choose rather than compete.
+K Planning for access: Ask about needs when people sign up. Provide chairs, shade, level paths, large print signs, and a quiet corner.
+K Preparing for safety: Know the address, nearest hospital, and AED. Name one person for first aid and one for weather.
+K Leading: Welcome everyone, show each activity, set two or three simple rules, and end together with thanks and a photo for those who agree.
+R Choose purpose and place: Get any permits.
+R Plan stations: Offer at least four with choices at each.
+R Recruit help: Give each volunteer one clear job.
+R Hold the day: Welcome at least six people.
+R Debrief: Gather feedback and write notes for next time.
+G Silly Olympics: Plan events such as sock toss, spoon relay, slow bicycle race, and longest laugh.
+G Activity passport: Make a card that people stamp at each station.
+C Partner up: Hold the day with a senior center, shelter, or disability group, and plan it with them, not for them.
+E Three-legged races were already a favorite at Victorian picnics.
+E People are far more likely to come if a friend asks them in person.
+L You will practice planning, clear speech, and noticing who has been left out.
+S Do a walk-through for hazards. Have water, shade, first aid, and a weather cutoff. No weigh-ins, body talk, or forced participation. Collect emergency contacts and keep them private. Check food allergies. Have qualified people for anything with water or heights. Ask permission for photos.
+Q What makes a day inclusive? one hard race / *several choices planned from the start / a dress code ! People take part in their own way.
+Q Who should be named before the event? *a first aid person / a champion / a mascot ! Clear roles save time.
+Q What is a debrief? short trousers / *a talk about what to learn / a prize ! Do it while memories are fresh.
+W Station planner
++ table: Station, Active way, Gentle or seated way, Supplies, Leader | 5
+W Day plan
++ table: Time, What happens, Who | 9
+W Safety and access
++ check: Permit; Address posted; First aid person; Nearest AED; Water; Shade; Chairs; Level path; Restrooms; Quiet corner; Weather cutoff; Emergency contacts
+W Site map
++ draw: Stations, shade, water, first aid, and parking | 11

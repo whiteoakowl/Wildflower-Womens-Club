@@ -38,5 +38,33 @@
  {
   "slug": "creative-expression",
   "count": 10
+ },
+ {
+  "slug": "practical-skills",
+  "count": 9
+ },
+ {
+  "slug": "life-adventures",
+  "count": 8
+ },
+ {
+  "slug": "fitness-and-movement",
+  "count": 20
+ },
+ {
+  "slug": "health-and-wellness",
+  "count": 20
+ },
+ {
+  "slug": "outdoor-fitness-and-challenges",
+  "count": 12
+ },
+ {
+  "slug": "first-aid-and-personal-health",
+  "count": 10
+ },
+ {
+  "slug": "mind-body-and-self-care",
+  "count": 10
  }
 ]
