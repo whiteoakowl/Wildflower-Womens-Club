@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Download } from 'lucide-react';
+import { Award } from 'lucide-react';
 import { db } from '@/lib/supabase/server';
 import { serviceDb } from '@/lib/supabase/admin';
 import { getViewer } from '@/lib/auth';
+import { GuideDownloads } from '@/components/guide-downloads';
 import { GuidePage } from '@/components/guide-page';
 import { Locked, Patch } from '@/components/ui';
 import { pagesFor } from '@/lib/booklets';
@@ -28,6 +29,6 @@ export default async function Guide({ params, searchParams }: { params: Promise<
   return <div className="wrap max-w-5xl py-10"><div className="mb-6 flex flex-wrap items-center justify-between gap-4"><div><Link href={`/badges/${slug}`} className="link">{b.name}</Link><h1 className="mt-1 text-[1.9rem]">{guide.title}</h1></div>{viewer && <Link href={`/badges/${slug}/work`} className="btn btn-forest no-print">{b.is_challenge ? 'See my progress' : 'Work on this badge'}</Link>}</div>
     <div className="grid gap-6 lg:grid-cols-[15rem_1fr] [&>*]:min-w-0"><nav aria-label="Guide pages" className="no-print order-last lg:order-none"><details open className="card p-3"><summary className="px-2 py-1 font-bold">Contents</summary><ol className="mt-1 grid">{pages.map((x, i) => <li key={i}><Link href={`?p=${i + 1}`} scroll={false} aria-current={i + 1 === n ? 'page' : undefined} className={`block rounded-md px-2 py-1 ${i + 1 === n ? 'bg-lavender font-bold text-plum-dark' : 'hover:bg-linen'}`}>{x.kind === 'cover' ? 'Cover' : x.title || cap(x.kind)}</Link></li>)}</ol></details></nav>
       <div><GuidePage page={page} badge={b} urls={urls} number={n} /><div className="no-print mt-4 flex items-center justify-between">{n > 1 ? <Link href={`?p=${n - 1}`} className="btn btn-quiet">Previous page</Link> : <span />}<span className="text-soft">{n} of {pages.length}</span>{n < pages.length ? <Link href={`?p=${n + 1}`} className="btn btn-primary">Next page</Link> : <Link href={`/badges/${slug}/work`} className="btn btn-primary">{b.is_challenge ? 'See my progress' : 'Work on this badge'}</Link>}</div>
-        <section className="no-print card mt-8 p-5"><h2 className="text-[1.4rem]">Print and download</h2>{canDownload ? <div className="mt-3 flex flex-wrap gap-2">{([['guide', 'Badge guidebook'], ['worksheets', 'Worksheets and journal pages'], ['certificate', 'Certificate']] as const).map(([x, t]) => <a key={x} className="btn btn-quiet btn-sm" href={`${pdf}?set=${x}`}><Download size={17} aria-hidden />{t}</a>)}</div> : viewer ? <p className="mt-2">Printable versions are part of a paid membership. <Link className="link" href="/membership">See options</Link></p> : <p className="mt-2"><Link className="link" href={`/login?next=/badges/${slug}/guide`}>Log in</Link> to download this guide.</p>}
+        <section className="no-print card mt-8 p-5"><h2 className="text-[1.4rem]">Print and download</h2>{canDownload ? <div className="mt-3"><GuideDownloads id={b.id} wide><a className="btn btn-quiet btn-sm" href={`${pdf}?set=certificate`}><Award size={18} aria-hidden />Certificate</a></GuideDownloads></div> : viewer ? <p className="mt-2">Printable versions are part of a paid membership. <Link className="link" href="/membership">See options</Link></p> : <p className="mt-2"><Link className="link" href={`/login?next=/badges/${slug}/guide`}>Log in</Link> to download this guide.</p>}
           {!!res?.length && <ul className="mt-4 grid gap-2 border-t border-linen pt-4">{res.map((r) => <li key={r.id}><a className="link" href={r.url ?? `/api/files/resource/${r.id}`}>{r.title}</a>{r.description && <span className="text-soft"> {r.description}</span>}</li>)}</ul>}</section></div></div></div>;
 }
