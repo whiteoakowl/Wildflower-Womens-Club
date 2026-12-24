@@ -9,14 +9,10 @@ import { Menu, NavLink } from './nav-menu';
 import { ActionButton } from './ui/forms';
 import { signOut } from '@/lib/actions/auth';
 
-export async function Brand({ small }: { small?: boolean }) {
-  const b = (await getSettings()).branding ?? {}, [first, ...rest] = String(b.name ?? CLUB).replace("'", '’').split(' ');
-  return (
-    <Link href="/" className="flex items-center gap-2 text-forest" aria-label={`${b.name ?? CLUB} home`}>
-      <img src={b.logo_path ? publicUrl('badge-artwork', b.logo_path) : '/art/corner.webp'} alt="" width={48} height={48} className={small ? 'h-9 w-9 object-contain' : 'h-12 w-12 object-contain'} />
-      <span className={`font-script leading-[1.05] ${small ? 'text-[1.15rem]' : 'text-[1.4rem]'}`}>{first}<br />{rest.join(' ')}</span>
-    </Link>
-  );
+/** The club's logo. A logo uploaded in Admin, Site settings, Branding takes its place. */
+export async function Brand({ className = 'h-[5rem] lg:h-[6.25rem]' }: { className?: string }) {
+  const b = (await getSettings()).branding ?? {};
+  return <Link href="/" className="flex-none" aria-label={`${b.name ?? CLUB} home`}>{b.logo_path ? <img src={publicUrl('badge-artwork', b.logo_path)} alt="" className={`w-auto object-contain ${className}`} /> : <img src="/art/logo.webp" alt="" width={640} height={444} className={`w-auto mix-blend-multiply ${className}`} />}</Link>;
 }
 type Group = [string, [string, string][]];
 /** The footer's sections. The menus reuse them, so a page added here appears in every place. */
@@ -30,8 +26,8 @@ export async function Header() {
   return (
     <header className="site sticky top-0 z-30 border-b border-line bg-cream">
       <a href="#main" className="btn btn-primary absolute left-2 top-2 -translate-y-20 focus:translate-y-0">Skip to content</a>
-      <div className="wrap flex h-[4.5rem] items-center justify-between gap-4">
-        <Brand small />
+      <div className="wrap flex h-[5.5rem] items-center lg:h-[6.75rem] justify-between gap-4">
+        <Brand />
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">{links.map(([h, l]) => <NavLink key={h} href={h} className="whitespace-nowrap border-b-[3px] px-2 py-2 font-bold hover:text-plum lg:max-xl:text-[.97rem] xl:px-3">{l}</NavLink>)}</nav>
         <div className="flex items-center gap-1">
           <Link href="/cart" className="relative grid h-11 w-11 place-items-center rounded-lg hover:bg-linen" aria-label={`Cart, ${count} items`}><ShoppingBag size={22} aria-hidden />{count > 0 && <span className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-plum px-1 text-[.8rem] font-bold text-white">{count}</span>}</Link>
