@@ -23,7 +23,7 @@ function pages(b) {
   for (const w of b.W) add('worksheet', w.title, w.body, w.items);
   add('coloring', 'Color the patch', 'Plan your own thread colors, or simply enjoy coloring it in.', []);
   add('review', 'Check what you know', 'Circle an answer, then check yourself at the bottom of the page.', b.Q); add('checklist', 'Completion checklist', 'Check off each step as you finish it.', b.R.map((r) => titled(r).title));
-  add('journal', 'Journal page', 'What happened today? What surprised you?', [{ prompt: '', lines: 20 }]); add('reflection', 'Reflection', 'Take a few minutes before you move on.', [`What is the most useful thing you learned about ${b.about ?? b.name.toLowerCase()}?`, 'What was harder than you expected, and what helped?', 'Where will you use this next?', 'Who could you share it with?']);
+  add('journal', 'Journal page', 'What happened today? What surprised you?', [{ prompt: '', lines: 20 }]); add('reflection', 'Reflection', 'Take a few minutes before you move on.', [b.about ? `What is the most useful thing you learned about ${b.about}?` : `What is the most useful thing you learned while earning the ${b.name} badge?`, 'What was harder than you expected, and what helped?', 'Where will you use this next?', 'Who could you share it with?']);
   add('completion', 'Finishing your badge', `${VERIFY[b.v]}\n\nYour digital patch and certificate are added to your collection as soon as the badge is awarded. The embroidered patch is optional.`); add('certificate', 'Certificate of completion', b.F);
   return P.map((p, i) => ({ position: i + 1, ...p }));
 }

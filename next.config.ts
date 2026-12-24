@@ -13,8 +13,8 @@ const config: NextConfig = {
   serverExternalPackages: ['@pdf-lib/fontkit'],
   outputFileTracingIncludes: { '/api/pdf/**': ['./node_modules/@fontsource/*/files/*.woff'] },
   images: { unoptimized: true },
-  // Keeps the deployed function small: no image optimizer, and web artwork is served by the CDN. PDFs only need the print files.
-  outputFileTracingExcludes: { 'next-server': ['./node_modules/@img/**', './node_modules/sharp/**'], '/**': ['./node_modules/@img/**', './node_modules/sharp/**', './public/patches/*.webp', './public/patches/passport/*.webp', './public/art/**/*.webp'] },
+  // Keeps the deployed function small: no image optimizer, and web artwork is served by the CDN. So are the large print pictures, which PDFs fetch from the site.
+  outputFileTracingExcludes: { 'next-server': ['./node_modules/@img/**', './node_modules/sharp/**'], '/**': ['./node_modules/@img/**', './node_modules/sharp/**', './public/patches/*.webp', './public/patches/print/**', './public/app-icons/**', './public/patches/passport/*.webp', './public/art/**/*.webp'] },
   async headers() {
     return [
       { source: '/(.*)', headers: [{ key: 'Content-Security-Policy', value: csp }, { key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }, { key: 'X-Frame-Options', value: 'DENY' }, { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' }, { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' }] },

@@ -64,7 +64,7 @@ export class Kit {
     const size = (o.size ?? 12.5) * this.z, face = o.face ?? 'body', x = o.x ?? M, lead = size * (o.lead ?? 1.36);
     for (const para of String(t ?? '').split(/\n{2,}/)) { if (!para.trim()) continue; for (const l of this.wrap(para.trim(), o.max ?? W - M - x, size, face)) { this.room(lead); this.y -= lead; this.draw(l, x, this.y + size * 0.25, size, face, o.color ?? C.ink); } this.y -= o.gap ?? size * 0.6; } return this;
   }
-  heading(t: string, size = 25) { this.room(size * 3 * this.z); this.text(t, { size, face: 'display', color: C.forest, lead: 1.12, gap: 9 }); return this; }
+  heading(t: string, size = 25) { this.room(size * 3 * this.z); if (size < 25 && this.y < this.h - 140) this.y -= 10 * this.z; this.text(t, { size, face: 'display', color: C.forest, lead: 1.12, gap: 9 }); return this; }
   rules(count: number, gap = 25) { for (let i = 0; i < count; i++) { if (this.y - gap < 62) { if (i === 0) this.add(); else return this; } this.y -= gap; this.page.drawLine({ start: { x: M, y: this.y }, end: { x: W - M, y: this.y }, thickness: 0.7, color: this.ink ? hex('#aaaaaa') : C.line }); } this.y -= 10; return this; }
   list(items: string[], mark: 'dot' | 'box' = 'dot') {
     const z = this.z; for (const i of items) { const lines = this.wrap(i, W - M * 2 - 24, 12.5 * z); this.room(lines.length * 17 * z + 4); lines.forEach((l, n) => { this.y -= 17 * z; if (!n) { if (mark === 'box') this.page.drawRectangle({ x: M + 1, y: this.y, width: 12, height: 12, borderWidth: 1.1, borderColor: this.col(C.forest) }); else this.page.drawCircle({ x: M + 7, y: this.y + 6.5, size: 2.4, color: this.col(C.plum) }); } this.draw(l, M + 24, this.y + 2.5, 12.5 * z); }); this.y -= 7; } return this;

@@ -74,3 +74,4 @@ end $$;
 revoke all on function public.install_badges(jsonb), public.set_order(text, uuid[]) from public, anon, authenticated;
 grant execute on function public.install_badges(jsonb), public.set_order(text, uuid[]) to authenticated, service_role;
 notify pgrst, 'reload schema';
+select 'The new badges are ready to add. Next: Admin portal, New badges and order, Add all.' as done;

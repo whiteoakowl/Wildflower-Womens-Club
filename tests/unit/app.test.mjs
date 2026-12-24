@@ -44,3 +44,24 @@ test('the member map shows known cities only, joins spellings, and never repeats
   const at = (p) => pins.find((x) => x.place === p); assert.equal(at('Nashville, Tennessee').count, 2); assert.equal(at('Saint Louis, Missouri').count, 4); assert.ok(at('New York, New York')); assert.equal(at('Tennessee').count, 1);
   assert.ok(!JSON.stringify(pins).includes('street')); assert.ok(pins.every((p) => p.x > 0 && p.x < 100 && p.y > 0 && p.y < 100)); assert.deepEqual(toPins([]), []);
 });
+
+const { zip } = await import('../../lib/zip.ts'), { SETS, setsFor } = await import('../../lib/booklets.ts'), { parsePart, partText } = await import('../../lib/worksheet.ts'), { categoryPdf, patchPdf } = await import('../../lib/pdf/documents.ts'), { existsSync, readFileSync, writeFileSync, mkdtempSync } = await import('node:fs'), { execFileSync } = await import('node:child_process'), { tmpdir } = await import('node:os');
+const built = (f) => JSON.parse(readFileSync(`content/expansion/build/${f}.json`, 'utf8')), shelf = built('manifest').flatMap((m) => built(m.slug).map((x) => ({ ...x, home: m.slug })));
+test('the 207 new badges are complete, distinct, and never reuse an existing address', () => {
+  assert.equal(shelf.length, 207); assert.equal(built('manifest').length, 17); assert.equal(new Set(shelf.map((x) => x.slug)).size, 207); assert.equal(new Set(shelf.map((x) => x.mission)).size, 207);
+  const old = new Set([...readFileSync('supabase/seed.sql', 'utf8').matchAll(/"slug":\s*"([\w-]+)"/g)].map((m) => m[1])); assert.ok(old.size >= 135); for (const x of shelf) assert.ok(!old.has(x.slug), x.slug);
+  for (const x of shelf) {
+    const kinds = new Set(x.pages.map((p) => p.kind)); for (const k of ['cover', 'introduction', 'education', 'vocabulary', 'materials', 'skills', 'steps', 'worksheet', 'checklist', 'reflection', 'certificate']) assert.ok(kinds.has(k), `${x.slug} has no ${k}`);
+    assert.ok(x.requirements.length >= 3 && x.threads.length >= 3 && x.production_notes, x.slug); assert.equal(setsFor(x.pages).length, SETS.length, x.slug);
+    for (const f of [`${x.slug}.webp`, `print/${x.slug}.jpg`, `small/${x.slug}.jpg`, `color/${x.slug}.png`]) assert.ok(existsSync('public/patches/' + f), f);
+    assert.doesNotMatch(JSON.stringify(x), /lorem|ipsum|\bTODO\b|\bTBD\b|undefined/i, x.slug);
+  }
+  for (const h of ['fitness-and-movement', 'health-and-wellness', 'first-aid-and-personal-health']) for (const x of shelf.filter((y) => y.home === h)) assert.match(JSON.stringify([x.safety_note, x.pages]), /not medical advice|not a medical qualification/i, x.slug);
+});
+test('every kind of worksheet part survives the admin editor', () => { let n = 0; for (const x of shelf) for (const p of x.pages) if (p.kind === 'worksheet' || p.kind === 'journal') for (const i of p.items) { const t = partText(i); assert.equal(partText(parsePart(t)), t); assert.ok(!t.includes('\n')); n++; } assert.ok(n > 1000); });
+test('booklets come in letter, half page, and fold sizes, with a category booklet and a patch sheet', async () => {
+  const x = shelf.find((y) => y.slug === 'cottage-garden-designer'), bd = { ...x, art_path: `/patches/${x.slug}.webp`, category: { name: 'Gardening' } };
+  for (const set of SETS) { const [l, h, f] = await Promise.all(['letter', 'half', 'fold'].map(async (size) => PDFDocument.load(await guidePdf(load, bd, { title: 'G' }, x.pages, { set, size })))); assert.deepEqual(l.getPage(0).getSize(), { width: 612, height: 792 }, set); assert.deepEqual(h.getPage(0).getSize(), { width: 396, height: 612 }, set); assert.deepEqual(f.getPage(0).getSize(), { width: 792, height: 612 }, set); assert.equal(f.getPageCount() % 2, 0); assert.ok(l.getPageCount() >= 2, set); }
+  assert.ok((await PDFDocument.load(await categoryPdf(load, { name: 'Gardening', description: 'Grow.', color: '#4a7a35' }, [bd], new Set(), {}))).getPageCount() >= 4); assert.equal((await PDFDocument.load(await patchPdf(load, bd, { thread_colors: x.threads, production_notes: x.production_notes, diameter_mm: 76 }))).getPageCount() <= 2, true);
+});
+test('ZIP packs open in an ordinary unzip program', async () => { const d = mkdtempSync(`${tmpdir()}/zip-`), f = `${d}/a.zip`, z = zip([{ name: 'été/a.txt', data: new TextEncoder().encode('hello') }, { name: 'b.bin', data: new Uint8Array(5000).fill(7) }]); writeFileSync(f, new Uint8Array(await z.arrayBuffer())); assert.deepEqual(JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);print(json.dumps([z.testzip(),z.namelist(),z.read(z.namelist()[0]).decode()]))', f]).toString()), [null, ['été/a.txt', 'b.bin'], 'hello']); });

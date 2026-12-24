@@ -16,7 +16,7 @@ export const runtime = 'nodejs'; export const dynamic = 'force-dynamic'; export 
 
 /** Reads artwork bundled with the site, uploaded artwork, or a signed link this app made. Never an outside address. */
 async function load(src: string): Promise<Uint8Array | null> {
-  if (/^\/(patches|art|stamps)\/[\w/-]+\.(jpg|png)$/.test(src)) { const local = await readFile(path.join(process.cwd(), 'public', src)).catch(() => null); if (local) return local; const r = await fetch(SITE_URL + src); return r.ok ? new Uint8Array(await r.arrayBuffer()) : null; }
+  if (/^\/(patches|art|stamps)\/[\w/-]+\.(jpg|png)$/.test(src)) { const local = await readFile(path.join(process.cwd(), 'public', src)).catch(() => null); if (local) return local; const r = await fetch(SITE_URL + src, { signal: AbortSignal.timeout(6000) }).catch(() => null); if (r?.ok && r.headers.get('content-type')?.startsWith('image/')) return new Uint8Array(await r.arrayBuffer()); return readFile(path.join(process.cwd(), 'public', src.replace('/print/', '/small/'))).catch(() => null); }
   if (src.startsWith('guide-images:')) { const { data } = await serviceDb().storage.from('guide-images').download(src.slice(13)); return data ? new Uint8Array(await data.arrayBuffer()) : null; }
   if (src.startsWith('https://') || src.startsWith('http://')) { if (!src.startsWith(SUPABASE_URL + '/storage/v1/object/')) return null; const r = await fetch(src); return r.ok ? new Uint8Array(await r.arrayBuffer()) : null; }
   if (src.startsWith('/')) return null; const { data } = await serviceDb().storage.from('badge-artwork').download(src); return data ? new Uint8Array(await data.arrayBuffer()) : null;
