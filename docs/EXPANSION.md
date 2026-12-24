@@ -1,20 +1,24 @@
 # Badge expansion: 207 new badges, guidebooks, worksheets, booklets, patches
 
-Working plan and progress. Source: the owner's written brief (207 titles, 17 categories; the first 12 categories already existed).
+## Going live
+1. In Supabase, run `supabase/paste/add-challenges.sql`, `add-passport.sql`, then `add-new-badges.sql`. Each is safe to repeat. Run them **before** deploying: the new pages need the new columns.
+2. Deploy.
+3. Open **Admin > New badges and order** and press **Add all 207**. It calls `install_badges`, one category at a time. Badges that already exist are skipped, so it is safe to press again after an interruption.
 
-## Decisions
-- The 135 existing badges, their art, guides, and records stay untouched. No achievement or milestone patches here.
-- Content lives in `content/expansion/<nn>-<category>.txt` (format at the top of `content/expansion/README.md`), compiled by `scripts/build-expansion.mjs` into `content/expansion/build/<category>.json`.
-- Loading the live site: too big to paste as SQL. After one small migration, an admin opens Admin > Add new badges and taps a button. It calls the database function `install_badges`, one category at a time. Slugs that exist are skipped, so it is safe to repeat.
-- Patches: `scripts/art/expansion.mjs` holds one drawing per badge. Rendered round, with the title stitched inside the circle. The older 135 carry no titles; offer to add them.
-- PDFs are made on request from the guide pages, so an edit in the admin portal is in the next download. ZIP packs are assembled in the browser, because Netlify limits how much one server reply can hold.
+## How it fits together
+- **Content** is in `content/expansion/<nn>-<category>.txt` (format in `content/expansion/README.md`). `npm run expansion:build` turns it into the JSON the admin button loads. After loading, the database is the source: edit in the admin portal, not in these files.
+- **Patches** are drawn in `scripts/art/expansion/*.mjs`, in the same style as the first set, with no lettering. `npm run art:expansion -- <slug>` draws one again. `npm run art:extras` makes coloring pages, small copies, and thread lists; follow it with `expansion:build`.
+- **PDFs** are made on request from the guide pages (`/api/pdf/guide/<badge>?set=guide|worksheets|activity|projects|skills|completion|journal&size=letter|half|fold&ink=1`), so an edit in the admin portal is in the next download. `/api/pdf/category/<id>` is a category introduction and `/api/pdf/patch/<badge>` the stitching details.
+- **Your own files.** A PDF added under Admin > Badges > a badge > Your own PDFs and links can take the place of any of those sets. It is kept privately in the `documents` bucket. Each upload is a new version, one is in use, and older ones can be switched back on.
+- **ZIP packs** are put together in the member's browser, because one server reply is limited to about 6 MB.
+- **Large patch pictures** are left out of the server function. PDFs fetch them from the site, and use the small copy if that fails.
+- **Order.** Admin > New badges and order moves badges within a category, and categories themselves.
 
-## Checklist
-- [ ] Migration: 5 categories, page kinds, install function, own-PDF override
-- [ ] Worksheet formats: lines, table, match, fill, draw, checklist, card (web, PDF, admin editor)
-- [ ] Content A-Q
-- [ ] Patches A-Q
-- [ ] Booklets: guide, activity, project, skills, completion, progress journal, category intro; Letter, half-page, fold-and-staple, ink-saving
-- [ ] Resource library, badge resource page, patch gallery, ZIP packs
-- [ ] Admin: load button, own PDF, badge order
-- [ ] Tests, crawl, PDF check, screenshots
+## Checked
+- All 1,449 US Letter PDFs (207 badges, 7 sets each; 15,883 pages) for text off the page, empty pages, and stray values. Half-page size was checked the same way on 23 badges, and fold-and-staple on one.
+- A rehearsal of the upgrade on a copy of the earlier site: the 135 badges, their guides, and member progress, awards, and certificates were identical afterwards.
+- Library, badge resources, gallery, ZIP packs, access rules, admin order, publishing, guide editing, and replaced PDFs, in a browser.
+
+## Not checked
+- Printing on paper, and stitching. Ask the patch maker for a sew-out first.
+- The health, first aid, herbal, food, and animal guides were written with care but have not been read by a professional. Please have someone qualified read them.
