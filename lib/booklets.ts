@@ -14,7 +14,7 @@ export function setsFor(pages: { kind: string; items?: any }[]): SetName[] {
 export function pagesFor(set: SetName, badge: { name: string; description?: string }, all: any[]): any[] {
   if (set === 'guide') return all; const of = (...k: string[]) => all.filter((p) => k.includes(p.kind)), items = (k: string) => of(k).flatMap((p) => p.items ?? []).filter((i) => i?.title), cover = [{ ...(of('cover')[0] ?? { title: badge.name, body: badge.description }), kind: 'cover' }], safety = of('safety', 'preparation');
   switch (set) {
-    case 'worksheets': return of('worksheet', 'coloring', 'review').length ? of('worksheet', 'coloring', 'review') : [];
+    case 'worksheets': return of('worksheet', 'coloring', 'review', 'journal', 'checklist');
     case 'activity': return [...cover, ...of('mission', 'materials'), ...safety, ...of('steps', 'activity', 'facts'), ...of('worksheet').filter((p) => (p.items ?? []).some((i: any) => HANDS_ON.has(i?.type))), ...of('coloring')];
     case 'projects': return [...cover, ...of('materials'), ...safety, ...items('projects').map((p) => page(p.title, p.text, [{ prompt: 'What I need', lines: 3 }, { type: 'table', columns: ['Steps I will take', 'By when', 'Done'], rows: 6 }, { type: 'draw', prompt: 'My sketch or photo', lines: 6 }, { prompt: 'How it turned out, and what I would change', lines: 3 }]))];
     case 'skills': return [...cover, ...of('vocabulary'), ...safety, ...items('skills').map((s) => page(s.title, s.text, [{ type: 'table', columns: ['Date', 'What I practiced', 'What got easier', 'Next time'], rows: 9 }, { prompt: 'A tip I would give a friend', lines: 3 }]))];

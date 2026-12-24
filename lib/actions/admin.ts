@@ -2,6 +2,7 @@
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { action, all, bool, must, need, opt, str, UserError, uuid } from '@/lib/action';
+import { parsePart } from '@/lib/worksheet';
 import { requireAdmin, requireStaff } from '@/lib/auth';
 import { resource } from '@/lib/admin/resources';
 import { slugify, zonedToIso } from '@/lib/format';
@@ -66,7 +67,13 @@ export const reviewEvent = action(async (f) => { await requireStaff(); must(awai
 export const reviewOrganizer = action(async (f) => { await requireStaff(); must(await (await db()).rpc('review_organizer', { p_user: uuid(f, 'user'), p_status: str(f, 'decision'), p_note: opt(f, 'note', 1000) })); refresh(); return { ok: true, message: 'Done. The member has been told.' }; });
 
 // Guides
-const parseItems = (kind: string, text: string[]) => kind === 'steps' ? text.map((l) => { const [title, ...r] = l.split('|'); return { title: title.trim(), text: r.join('|').trim() }; }) : kind === 'worksheet' || kind === 'journal' ? text.map((l) => { const [prompt, n] = l.split('|'); return { prompt: prompt.trim(), lines: Math.min(24, Math.max(1, parseInt(n, 10) || 12)) }; }) : text;
+/** Turns the editor's one-line-per-item text into what a guide page stores. */
+const parseItems = (kind: string, text: string[]) => {
+  const titled = (l: string) => { const [title, ...r] = l.split('|'); return { title: title.trim(), text: r.join('|').trim() }; };
+  if (['steps', 'vocabulary', 'skills', 'projects'].includes(kind)) return text.map(titled); if (kind === 'worksheet' || kind === 'journal') return text.map(parsePart);
+  if (kind === 'review') return text.map((l) => { const [question, options = '', explanation = ''] = l.split('|').map((x) => x.trim()), os = options.split(' / ').map((x) => x.trim()).filter(Boolean), c = os.findIndex((x) => x.startsWith('*')); if (os.length < 2 || c < 0) throw new UserError(`Write each question as: Question? | first answer / *right answer / third answer | Why. Check this one: ${question}`); return { question, options: os.map((x) => x.replace(/^\*/, '')), correct_index: c, explanation }; });
+  return kind === 'activity' ? text.map((l) => (l.includes(' | ') ? titled(l) : l)) : text;
+};
 export const addGuidePage = action(async (f) => { await requireAdmin(); const s = await db(), guide_id = uuid(f, 'guide'), kind = str(f, 'kind'), last = (await s.from('badge_guide_pages').select('position').eq('guide_id', guide_id).order('position', { ascending: false }).limit(1).maybeSingle()).data?.position ?? 0; const p = must(await s.from('badge_guide_pages').insert({ guide_id, kind, position: last + 1, title: str(f, 'label'), ...(kind === 'worksheet' || kind === 'journal' ? { items: [{ prompt: '', lines: 16 }] } : {}) }).select('id').single()); refresh(); redirect(`/admin/guides/${guide_id}?p=${p.id}#editor`); });
 export const saveGuidePage = action(async (f) => { await requireAdmin(); const kind = str(f, 'kind'), blank = kind === 'journal' || kind === 'worksheet', raw = lines(f, 'items'); must(await (await db()).from('badge_guide_pages').update({ title: str(f, 'title', 200), body: str(f, 'body', 20000), items: parseItems(kind, raw.length || !blank ? raw : ['|16']), image_path: opt(f, 'image_path', 300) }).eq('id', uuid(f, 'id')).select('id').single()); refresh(); return { ok: true, message: 'Page saved.' }; });
 export const deleteGuidePage = action(async (f) => { await requireAdmin(); must(await (await db()).from('badge_guide_pages').delete().eq('id', uuid(f, 'id'))); refresh(); redirect(`/admin/guides/${uuid(f, 'guide')}`); });

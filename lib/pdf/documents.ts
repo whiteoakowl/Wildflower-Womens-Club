@@ -14,7 +14,7 @@ type GuideOpts = { ink?: boolean; booklet?: boolean; set?: SetName; size?: PageS
 
 /** A guidebook, or one of the booklets made from it. Guides written before the 2027 expansion keep their first layout. */
 export async function guidePdf(load: Loader, badge: any, guide: any, all: any[], o: GuideOpts = {}) {
-  const set = o.set ?? 'guide', pages = pagesFor(set, badge, all), rich = pages.length > 1 && (set !== 'guide' || all.some((p) => p.kind === 'vocabulary')), small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
+  const set = o.set ?? 'guide', pages = pagesFor(set, badge, all), rich = pages.length > 1 && (set !== 'guide' || all.some((p) => ['vocabulary', 'coloring', 'review'].includes(p.kind))), small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
   const k = await Kit.create(load, { title: name, footer: rich ? `${CLUB}. ${setTitle[set]}` : `${badge.name} badge guide, ${CLUB}`, ink: o.ink, text: JSON.stringify([badge.name, guide.title, pages]) });
   if (small) { k.h = HALF; k.z = 1.22; } if (rich) k.header = [badge.name, badge.category?.name].filter(Boolean).join('  |  ');
   const T = k.h, contents: [string, number][] = []; let flowing = false, toc: Kit['page'] | null = null; // short sections share a sheet instead of wasting one each

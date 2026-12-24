@@ -16,7 +16,7 @@ export async function Brand({ className = 'h-[5rem] lg:h-[6.25rem]' }: { classNa
 }
 type Group = [string, [string, string][]];
 /** The footer's sections. The menus reuse them, so a page added here appears in every place. */
-const COLS: Group[] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge Collection'], ['/challenges', 'Wildflower Challenges'], ['/events', 'Events'], ['/shop', 'Shop']]], ['Community', [['/community', 'Forums'], ['/hubs', 'City hubs']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
+const COLS: Group[] = [['The club', [['/about', 'About'], ['/how-it-works', 'How it works'], ['/membership', 'Membership'], ['/faq', 'Questions'], ['/app', 'Get the app'], ['/contact', 'Contact']]], ['Explore', [['/badges', 'Badge Collection'], ['/resources', 'Resource library'], ['/patch-gallery', 'Patch gallery'], ['/challenges', 'Wildflower Challenges'], ['/events', 'Events'], ['/shop', 'Shop']]], ['Community', [['/community', 'Forums'], ['/hubs', 'City hubs']]], ['The fine print', [['/guidelines', 'Community guidelines'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/verify', 'Verify a certificate']]]];
 const item = 'rounded-lg px-3 py-2 font-medium hover:bg-linen block w-full text-left';
 
 export async function Header() {
