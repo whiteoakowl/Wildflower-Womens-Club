@@ -1,0 +1,276 @@
+@ life
+# host-a-themed-gathering | Host a Themed Gathering | b | 5-15 | both | home | 10-100 | e | social,creative,cooking | hosting,planning | winter,spring,summer,autumn
+D Choose an idea that delights you and invite others to step inside it.
+M Plan and host a gathering of at least four people around one theme, with an activity that brings them together.
+F You made a small world for an evening and let your friends in.
+O Choose a theme with heart; Design an activity; Welcome every guest; Host without exhaustion
+T Invitations; Simple decorations; Activity supplies; Food and drink; Music; Camera
+a hosting a themed gathering
+B People have always found reasons to gather. Madame Geoffrin's salons in Paris brought writers and artists to one table in the 1700s. Quilting bees and corn huskings turned work into a party. During the Harlem Renaissance, A'Lelia Walker opened her home, called the Dark Tower, to poets and musicians. The reason to meet matters more than the napkins.
+V Theme = one idea that ties everything together; Purpose = why people are gathering; Icebreaker = a small activity that helps people talk; Potluck = a meal where each guest brings a dish; Co-host = a person who shares the work; Accessible = easy for everyone to enter, reach, and take part in
+K Starting with purpose: Finish this sentence. People will leave feeling blank. Choose the theme after that.
+K Making a little go far: Pick three places to show the theme, such as the door, the table, and the sound. Leave the rest alone.
+K Planning an activity: Choose something that people can join at any level and talk through, such as making, tasting, trading, or guessing.
+K Hosting shy guests: Give them a job in the first five minutes, and seat them beside someone kind.
+R Choose purpose and theme: Write both in one sentence each.
+R Invite: Send clear details about time, place, food, cost, and access.
+R Plan: Make a budget, timeline, and activity.
+R Host: Welcome each guest and run the activity.
+R Reflect: Note the best moment and what to simplify.
+G Tasting table: Compare five honeys, apples, teas, or chocolates with notes and small prizes.
+G Bring a story: Ask each guest to bring one object and three minutes of its history.
+C Hand it on: Pack your theme in a box with notes and lend it to a friend to host.
+E Guests usually remember the beginning, the end, and the high point, so plan those three well.
+E A slightly smaller room makes a party feel lively, and a large one can swallow it.
+L Gathering people with intention strengthens friendships that might otherwise drift.
+S Ask about allergies, mobility, and other needs when you invite. Avoid themes that turn a culture into a costume. Watch candles and walkways. Offer good drinks without alcohol, and arrange rides for anyone who drinks. Let people sit out any activity.
+Q What should you choose first? decorations / *the purpose / the playlist ! Everything else serves it.
+Q How can you help a shy guest? put them on the spot / *give them a small job / leave them alone ! It gives them a place to stand.
+Q How many spots need to show the theme? every wall / *about three / none ! A little goes far.
+W Gathering plan
++ table: Part, My idea | People will leave feeling; Theme; Three places it shows; Activity; Food; Music; Access and comfort; Budget
+W Invitation draft
++ draw: Words and picture for the invitation | 11
+W Timeline
++ table: When, What happens, Who helps | 9
+# complete-a-30-day-challenge | Complete a 30-Day Challenge | b | 5-20 | both | anywhere | 0-20 | s | adventure,wellbeing,creative | habit building,tracking | winter,spring,summer,autumn
+D Do one small good thing every day for thirty days and see who you are at the end.
+M Choose a kind and realistic daily practice, track it for thirty days, and reflect each week.
+F You showed up for yourself, day after day, and that is what counts.
+O Choose a practice that suits your life; Build a cue and tiny version; Recover from missed days; Learn from the record
+T Tracker; Pen; Supplies for your practice; Calendar
+a a daily practice
+B Benjamin Franklin kept a small book in which he marked how well he lived up to thirteen virtues each week. He never managed all of them, but said he was better and happier for trying. Modern research on habits suggests that they take about two months on average to become automatic, and that missing one day does little harm.
+V Cue = the signal that starts a habit; Habit stacking = attaching a new habit to an old one; Tiny version = the smallest form that still counts; Streak = days in a row; Friction = anything that makes a task harder to start; Reset = beginning again without blame
+K Choosing well: Pick something you can do on your worst day. Draw for five minutes, walk to the corner, read one poem, or write one thank-you. Do not choose a diet, weight, or appearance goal.
+K Stacking it: Write, after I blank, I will blank. After I pour my coffee, I will sketch one thing.
+K Lowering friction: Put your supplies where you will trip over them. Decide the time and place in advance.
+K Missing a day: It will happen. Do the tiny version the next day and write what got in the way. Try not to miss twice.
+R Choose: Write your practice and the reason it matters to you.
+R Plan: Set the cue, place, full version, and tiny version.
+R Track thirty days: Mark each day honestly.
+R Reflect weekly: Adjust the plan at least once.
+R Finish: Write what you will keep, change, or let go.
+G Bead jar: Move a bead from one jar to another each day and watch it fill.
+G Buddy card: Trade a one-line message each evening with a friend who is doing their own challenge.
+C Share the thirty: Turn your results into a display, booklet, or small show.
+E In one well-known study, habits took anywhere from 18 to 254 days to feel automatic.
+E Marking a day done on paper is a reward in itself, which is why it works.
+L Small things done often are how most large things get done.
+S Choose a practice that is safe and kind. This is not the place for dieting, fasting, or pushing through pain. Rest days are allowed. Talk to a clinician before you begin new exercise, and stop if a challenge leaves you anxious or unwell.
+Q What makes a good cue? a mood / *something you already do / a reward ! It is there every day.
+Q What should you do after a missed day? give up / do double / *do the tiny version the next day ! One miss does little harm.
+Q Which is a good 30-day practice? lose weight / *draw for five minutes / never rest ! It is small, kind, and in your control.
+W My plan
++ table: Question, Answer | My practice; Why it matters; After I; Where and when; Full version; Tiny version; Who will cheer me on
+W Thirty days
++ table: Days, Done, Tiny version, One word for it | 1 to 5; 6 to 10; 11 to 15; 16 to 20; 21 to 25; 26 to 30
++ draw: Draw thirty shapes and color one in each day | 9
+W Weekly check-in
++ table: Week, What helped, What got in the way, One change | 4
+# create-a-personal-time-capsule | Create a Personal Time Capsule | b | 3-10 | in | home | 5-40 | e | creative,writing,history | preserving,letter writing | winter,spring,summer,autumn
+D Send a message to the person you will be.
+M Assemble a time capsule with at least ten meaningful things and a letter, and set a date to open it.
+F You packed a piece of today and trusted the future with it.
+O Choose items that tell a true story; Preserve paper and objects; Write to the future; Record where and when
+T Airtight container; Acid-free paper or folders; Pencil or archival pen; Silica gel packs; Labels; Letter paper
+a a time capsule
+B In 1939 the makers of the New York World's Fair buried a capsule meant to be opened in the year 6939. In 2015, workers in Boston opened a box placed under the State House by Samuel Adams and Paul Revere in 1795. Most buried capsules, though, are lost, flooded, or forgotten. A labeled box on a dry shelf is far wiser.
+V Archival = made to last without harming what it touches; Acid-free = paper that resists yellowing; Desiccant = a material that soaks up moisture; Provenance = the story of where something came from; Ephemera = printed things meant for short use; Obsolete = no longer in use or able to be read
+K Choosing: Ask what will be hard to explain in twenty years. Prices, a bus ticket, a playlist, and a photo of your messy kitchen may matter more than a newspaper.
+K Preserving: Copy receipts and newsprint onto acid-free paper. Remove batteries, rubber bands, and food. Wrap metal apart from paper. Do not count on a memory card to be readable, so print what matters.
+K Writing to the future: Date the page. Tell what an ordinary Tuesday is like, what you worry about, what you hope for, and what you want to be reminded of.
+K Making sure it is found: Write the opening date on the outside, put it in your calendar and will, and tell two people.
+R Plan: Choose the opening date and who it is for.
+R Collect ten things: Tell a balanced story of this year.
+R Write a letter: Fill at least one page.
+R Preserve: Prepare and pack items with an inventory.
+R Seal and record: Store it somewhere cool, dry, and dark, and tell someone.
+G One-year jar: Fill a small jar to open next New Year's Eve.
+G Day in photographs: Take one picture each hour of an ordinary day and print them.
+C Group capsule: Make one with your family, street, or club, with a page from everyone.
+E The International Time Capsule Society was formed because so many capsules had gone missing.
+E Pencil is among the longest-lasting ways to write, since graphite does not fade.
+L Choosing what to save tells you what you value now.
+S Leave out food, liquids, batteries, matches, medicine, and anything living. Do not include Social Security numbers, bank details, or passwords. Ask before you add someone else's story or photo. If you bury one anyway, call 811 before you dig.
+Q Where is a capsule safest? buried in the garden / *on a cool, dry shelf / in the attic ! Water ruins most buried ones.
+Q Why print photos and not rely on a drive? prints are cheaper / *technology becomes unreadable / drives are heavy ! Few people can open a floppy disk now.
+Q Which should be left out? a letter / *batteries / a ticket ! They leak and corrode.
+W What tells the story of this year?
++ table: Item, Why it matters, How I will protect it | 12
+W Snapshot of today
++ table: Question, My answer | Price of bread; Song I play most; What I wear; Who I talk to; What I am learning; A worry; A hope; Best thing this week
+W Letter to the future
++ Dear future me | 18
+# learn-something-from-an-elder | Learn Something From an Elder | b | 4-15 | both | anywhere | 0-25 | s | social,heritage,learning | listening,skill practice | winter,spring,summer,autumn
+D Ask someone who knows, and learn it with your own hands.
+M Learn a skill or tradition from an older person over at least three meetings, and practice it until you can show it to someone else.
+F You asked, listened, and carried something precious forward.
+O Ask respectfully; Learn by watching and doing; Record accurately; Give thanks and credit
+T Notebook; Recorder, with permission; Materials for the skill; Thank-you gift
+a learning from an elder
+B For most of human history there was no other school. The Foxfire project began in 1966 when high school students in Georgia interviewed mountain neighbors about hog dressing, quilting, and planting by the signs. Their magazine became a series of best-selling books. In many Native nations and other communities, elder is a title of respect, earned by wisdom rather than by age alone.
+V Elder = a respected older person, and in some communities a formal title; Oral tradition = knowledge passed on by voice; Apprentice = one who learns by working beside a master; Protocol = the proper way to do something in a community; Heirloom = something handed down; Tacit knowledge = things the hands know that are hard to put into words
+K Asking: Be plain and specific. I have admired your pie crust for years. Would you teach me? Offer to come at their best time of day, and accept no with grace.
+K Learning by hand: Watch once without notes. Do it beside them. Ask for the feel of it, such as how do you know when it is ready?
+K Recording: Write amounts as they say them, then measure what a handful really is. Note stories, mistakes, and sayings along with the steps.
+K Giving back: Bring what you made. Offer help with a chore. Ask how they want to be credited, and what should stay private.
+R Choose a teacher: Think of family, neighbors, faith groups, or clubs.
+R Ask and agree: Settle on the skill, times, and permissions.
+R Meet three times: Watch, do, and do again.
+R Practice alone: Repeat it at least twice.
+R Pass it on: Show someone else, and thank your teacher.
+G Recipe by hand: Cook beside them, catch each pinch in a measuring cup, and write a card.
+G Sayings book: Collect twenty phrases, remedies, or bits of weather lore with who said them.
+C Make a booklet: Write up the skill with photos and give the first copy to your teacher.
+E Many old recipes leave out the most vital step, because the writer thought everyone knew it.
+E The people who taught the Foxfire students are often called the first authors of those books.
+L It gives you a skill, a story, and a friendship at once.
+S Mind old methods that are now known to be unsafe, such as outdated canning times, and check with a current source. Do not press for painful memories. In some traditions certain knowledge is not to be shared or recorded, so ask and follow the rules. Watch for tiredness.
+Q What is tacit knowledge? secret codes / *what the hands know but words cannot easily say / facts in a book ! Watch closely to learn it.
+Q What should you do before recording? *ask permission / start quietly / post a notice ! It is their knowledge.
+Q What do you do with an old canning recipe? follow it exactly / *check it against a tested source / ignore it ! Safety advice has changed.
+W Asking and agreeing
++ table: Question, Answer | Who; What I hope to learn; Best time and place; May I record?; How to credit them; What stays private; How I can help in return
+W Three lessons
++ card: What I saw; What I did; What it should feel or look like; A story they told | 3
+W The skill, step by step
++ table: Step, What to do, How you know it is right | 9
+# visit-a-new-state | Visit a New State | b | 6-40 | both | destination | 30-400 | e | travel,adventure,learning | trip planning,journaling | winter,spring,summer,autumn
+D Cross a line you have never crossed and meet the place on its own terms.
+M Visit a state, province, or region that is new to you, and learn it through food, land, people, and history.
+F You crossed a new border and came home with a larger map.
+O Prepare with curiosity; Meet a place beyond its postcards; Travel kindly; Record what you learn
+T Map; Notebook; Camera; Budget; Reusable bag; Comfortable shoes
+a visiting a new state
+B State lines can follow rivers, mountain ridges, old quarrels, or a surveyor's ruler. Long before any were drawn, every one of them was home to Native nations, and over half of the state names come from Indigenous languages. Today there are fifty states, the District of Columbia, five inhabited territories, and hundreds of Tribal nations with governments of their own.
+V Region = an area that shares land, culture, or history; Border = a line between places; Homeland = the place a people come from and belong to; Itinerary = a plan of where and when; Dialect = a local way of speaking; Shoulder season = the quieter time just before or after the busy one; Souvenir = something that helps you remember
+K Preparing: Read one book, song, or newspaper from the place. Learn whose homelands you will visit, using that nation's own website.
+K Going beyond the postcard: Divide your time into one famous thing, one ordinary thing, and one thing that a local person suggests.
+K Travelling kindly: Eat and sleep at locally owned places, greet people first, follow trail and photo rules, and leave no trace.
+K Recording: Each evening write one taste, one sound, one name, and one thing that surprised you.
+R Choose and research: Learn five facts and whose homelands you will visit.
+R Plan: Set a budget and flexible itinerary.
+R Go: Spend at least one full day there. If travel is hard for you, choose a county or region close to home that is new.
+R Meet the place: Try a local food, a landscape, a piece of history, and a conversation.
+R Share: Make a journal page, talk, or map.
+G State plate: Cook a dish from the state before or after you go.
+G Welcome sign photo: Take a safe picture at a state sign, visitor center, or landmark.
+C Fifty in time: Mark a map of where you have been, and plan the next three.
+E You can stand in four states at once where Utah, Colorado, Arizona, and New Mexico meet, on land of the Navajo Nation and Ute Mountain Ute Tribe.
+E Alaska has more coastline than all of the other states put together.
+L You will find that a place is always more complicated, and more interesting, than its reputation.
+S Share your plan and check weather, road, and health advice. Learn any laws that differ from home, including those on driving, medicine, and pets. Trust your sense of a place, and keep a backup of cards and papers. Ask before you take photos of people or on Tribal lands.
+Q About how many state names have Indigenous roots? none / two / *more than half ! Examples are Ohio, Minnesota, and Utah.
+Q What is shoulder season? harvest / *the quieter time beside the busy season / winter only ! Prices are often lower.
+Q What makes a visit more than a postcard? *asking a local for a suggestion / more photos / a faster car ! People know what is not in the guide.
+W Before I go
++ table: Topic, What I learned, Source | Native nations; Landscape; Famous event; Food; Music; Word or saying
+W Evening notes
++ table: Day, A taste, A sound, A name, A surprise | 6
+W My map
++ draw: The state with my route, stops, and tiny pictures | 14
+# attend-a-live-performance | Attend a Live Performance | b | 2-8 | in | community | 0-80 | s | music,art,social,adventure | critical listening,reflection | winter,spring,summer,autumn
+D Sit in the dark with strangers and share something that will never happen quite the same way again.
+M Attend two live performances of different kinds, prepare for one, and write a thoughtful review.
+F You were there, and it only happened once.
+O Prepare for a performance; Watch and listen closely; Write a fair review; Support local artists
+T Ticket; Notebook; Pencil; Layers; Earplugs for loud music
+a live performance
+B For almost all of history, music existed only when someone was playing it. In 1939, when Marian Anderson was refused a concert hall in Washington because she was Black, she sang from the steps of the Lincoln Memorial to 75,000 people. A crowd and an artist in one place can still change something.
+V Overture = the music that opens a show; Encore = an extra piece at the end; Intermission = a break between parts; Ensemble = a group that performs together; Movement = a section of a longer piece of music; Score = the written music; Matinee = an afternoon show; Critic = a person who reviews performances
+K Preparing: Read the story of an opera or ballet, or listen once to the music. It gives your ear somewhere to land. Leave another show unprepared, and compare.
+K Watching closely: Choose one performer or instrument to follow for five minutes. Then let your eyes go wide again.
+K Knowing the customs: For classical music, wait to clap until the conductor turns around. Jazz crowds clap after a solo. At a powwow, listen to the emcee, stand when asked, and do not photograph when told not to.
+K Writing a review: Say what they were trying to do, how well they did it, and whether it was worth doing. Give an example for each opinion.
+R Choose two: Pick different forms, such as theater, music, dance, poetry, or comedy.
+R Prepare for one: Learn about the work and the artists.
+R Attend with full attention: Put your phone away.
+R Write a review: Fill a page with examples.
+R Share the love: Thank an artist, or tell others about a local group.
+G Free stage hunt: Find five free or pay-what-you-can events near you.
+G Draw the sound: Fill a page with lines and shapes as you listen.
+C Behind the curtain: Take a backstage tour, usher, or help a crew for one show.
+E Studies have found that the heartbeats of an audience can begin to fall in step during a performance.
+E Ushers at community theaters often see the show for free.
+L Paying full attention for two hours is rare, and it does you good.
+S Know where the exits are. Use earplugs at loud shows, because hearing does not grow back. Ask about step-free seats, captions, relaxed performances, and warnings for strobe lights or difficult themes. Plan a safe way home, and stay home if you are ill.
+Q When do you usually clap at a symphony? after each movement / *when the conductor turns around / never ! Pauses between movements are quiet.
+Q What is a matinee? *an afternoon show / a costume / a ticket seller ! They are often cheaper.
+Q What makes a review useful? stars only / *opinions backed by examples / the plot's ending ! It helps others judge.
+W Before and after
++ table: Question, First performance, Second performance | What I expected; What surprised me; Best moment; Weakest moment; What I still think about
+W My review
++ What they set out to do | 4
++ How well they did it, with examples | 7
++ Was it worth doing? | 4
+W Drawing in the dark
++ draw: Lines, shapes, or gestures from the show | 13
+# create-a-family-tradition | Create a Family Tradition | b | 3-15 | both | home | 0-40 | s | social,creative,heritage | planning,storytelling | winter,spring,summer,autumn
+D Start something small that people will miss if it does not happen.
+M Create a tradition with your family, friends, or yourself, carry it out at least twice, and write it down for others.
+F You started something worth repeating.
+O Look at the traditions you already have; Design one with meaning; Include everyone; Keep it alive
+T Notebook; Calendar; Supplies for your idea; A box or book for memories
+a a tradition
+B Some old customs are newer than we think. Many clan tartans date from the 1800s. Maulana Karenga created Kwanzaa in 1966, and Juneteenth picnics in Texas go back to 1866. A family can be two roommates, a circle of friends, or one person and a dog. A tradition begins the second time.
+V Tradition = something repeated because it has meaning; Ritual = a set of actions done with intention; Custom = a usual way of doing something; Anchor = the date or event a tradition is tied to; Heirloom = an object handed down; Keeper = the person who makes sure it happens; Variation = a change that keeps a tradition alive
+K Looking back: List what you did every year as a child. Mark the ones you loved, the ones you endured, and the ones you miss.
+K Designing: Tie it to something that already happens, such as first snow, payday, or the last day of school. Keep it cheap, short, and possible in a bad year.
+K Including everyone: Give each person a part, even the smallest. Ask newcomers what they would like to bring from their own past.
+K Letting it change: Agree on the one thing that makes it itself. Everything else can shift.
+R Look back: Interview two people about traditions they remember.
+R Design: Choose the purpose, anchor, and simplest version.
+R Try it: Carry it out once and ask what people liked.
+R Repeat it: Do it again, with one improvement.
+R Write it down: Make a page so that others could carry it on.
+G Birthday table: Set one special plate, candle, or cloth for whoever is being celebrated.
+G Yearly photo: Take the same photograph in the same place each year.
+C Blend two: Join customs from two sides of a family or friendship, with respect for each.
+E Researchers have linked shared family rituals with a stronger sense of belonging.
+E Some families hide a pickle ornament on the tree. The tale that it is an old German custom seems to be made up, and people enjoy it anyway.
+L Traditions give people something firm to hold when life shifts.
+S Be gentle, since holidays can be painful after loss or in strained families. Allow anyone to say no. Do not borrow a sacred or closed practice from another culture. Keep costs low enough that no one feels shut out.
+Q What makes something a tradition? *it is repeated and has meaning / it is old / it is expensive ! It may begin the second time.
+Q What should you tie a new tradition to? nothing / *something that already happens / a sale ! It will be easier to remember.
+Q What keeps a tradition alive? never changing it / *keeping its heart and letting the rest shift / strict rules ! Lives change, and customs can too.
+W Looking back
++ table: Tradition, Who kept it, How I felt, Keep change or let go | 8
+W Design page
++ table: Part, Our idea | Purpose; Anchor date; What we do; Food or music; Each person's part; Bad-year version; The one thing that must stay
+W Tradition record
++ card: Year; Who was there; What happened; A funny moment; A photo or drawing | 3
+# complete-a-year-of-adventures | Complete a Year of Adventures | i | 12-60 | both | anywhere | 0-150 | e | adventure,travel,creative | planning,reflection | winter,spring,summer,autumn
+D Give each month its own small adventure, and keep the proof.
+M Plan and complete twelve adventures in twelve months, at least six of them free, and keep a record of each.
+F You gave a year twelve bright windows.
+O Plan a varied year; Find adventure close to home; Adapt when life interrupts; Look back with gratitude
+T Calendar; Journal; Jar or map; Camera; Pencils
+a a year of adventures
+B Nellie Bly went around the world in 72 days in 1889 with one small bag. Emma Gatewood walked the whole Appalachian Trail at age 67 in 1955, carrying a sack she had sewn herself. Their journeys were grand. Yours may be a midnight picnic or a bus ridden to the end of the line. What makes an adventure is that you do not know quite how it will turn out.
+V Microadventure = a short, simple, local adventure, a term made popular by Alastair Humphreys; Comfort zone = what feels easy and familiar; Stretch = a step just past comfort; Plan B = what you will do if the first plan fails; Solstice = the longest or shortest day of the year; Reflection = looking back to learn
+K Making a varied list: Choose from six kinds, which are nature, food, learning, people, making, and quiet. Use each at least once, and match it to the season.
+K Sizing it right: Mix eight small, three medium, and one larger. Write a half-day version of each in case time or money runs short.
+K Capturing it: Within a day, save one photo, one object or drawing, and five sentences.
+K Adapting: Life will cancel some of it. Swap months, shrink the plan, or change the idea. It still counts.
+R Plan: Write twelve ideas, one for each month.
+R Begin: Complete the first within two weeks.
+R Keep going: Finish all twelve, with at least six that are free.
+R Record each: Fill a page in your journal.
+R Look back: Hold a small celebration and choose your favorite three.
+G Adventure jar: Write twenty ideas on slips and pull one when a free hour appears.
+G End of the line: Ride a bus or train to its last stop, look around for an hour, and come home.
+C Bring someone: Invite a different person to each of at least four adventures.
+E Emma Gatewood walked the trail in canvas sneakers, and went on to do it twice more.
+E New experiences seem to stretch time, which is why a varied year feels longer in memory.
+L Planning for joy, in small amounts, is as sensible as planning for bills.
+S Tell someone your plan, check the weather, and know your limits. Do not try something risky because it is on the list. Spend only what you can afford. Rest counts, and an illness or hard season is a good reason to stretch the year longer.
+Q What is a microadventure? a tiny vehicle / *a short, simple, local adventure / a book ! It fits between ordinary days.
+Q What should each plan have? a ticket / *a smaller backup version / a uniform ! It keeps the year going.
+Q Who walked the Appalachian Trail alone at 67? Nellie Bly / *Emma Gatewood / Amelia Earhart ! She wore canvas shoes.
+W Twelve months
++ table: Month, Adventure, Kind, Small version, Done | January; February; March; April; May; June; July; August; September; October; November; December
+W Adventure pages
++ card: Adventure; Date and place; Who came; Best moment; What went wrong; I would tell a friend | 6
+W The year on one page
++ draw: Twelve small pictures, one for each month | 16

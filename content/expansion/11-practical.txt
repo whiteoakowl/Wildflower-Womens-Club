@@ -1,0 +1,311 @@
+@ practical
+# basic-plumbing-education | Basic Plumbing Education | b | 4-12 | in | home | 0-40 | q | practical,home,learning | home systems,simple repair | winter,spring,summer,autumn
+D Learn how water comes in, how it goes out, and how to stop it in a hurry.
+M Map your home's plumbing, practice shutting off water, and complete one simple repair or a guided practice.
+F You know where the water goes, and how to stop it.
+O Find and use shutoffs; Explain traps and vents; Clear a slow drain; Know when to call a plumber
+T Adjustable wrench; Plunger; Bucket; Flashlight; Plumber's tape; Towels; Gloves
+a plumbing
+B Cities of the Indus Valley had covered drains more than four thousand years ago, and Romans carried water for miles by aqueduct. The word plumbing comes from the Latin word for lead, which they used for pipes. In 1854 Dr. John Snow traced a London cholera outbreak to one water pump, and helped show that clean water saves lives.
+V Shutoff valve = a valve that stops water; Trap = the curved pipe that holds water and blocks sewer gas; Vent = a pipe that lets air into drains; Aerator = the small screen on a faucet; Flapper = the rubber seal in a toilet tank; Water hammer = a bang when flow stops suddenly; Supply line = the pipe or hose that brings water to a fixture; Backflow = dirty water moving the wrong way
+K Finding the main shutoff: Look near the water meter, where the pipe enters, in a basement, or outside. A lever valve is off when it sits across the pipe. Turn a round one clockwise.
+K Clearing a sink: Remove the stopper and pull out hair. Then plunge with enough water to cover the cup, and block the overflow hole with a wet cloth. Clean the trap last, with a bucket beneath.
+K Fixing a running toilet: Put food coloring in the tank. If color reaches the bowl in fifteen minutes, the flapper leaks. Shut off the water, flush, and swap it.
+K Knowing when to call: Get a licensed plumber for sewage, gas, no water, hidden leaks, water heaters, or anything that needs cutting into a wall.
+R Map it: Mark every shutoff, fixture, and cleanout.
+R Practice an emergency: Find the main shutoff and turn it off and on with permission.
+R Learn the parts: Label a sink trap and toilet tank.
+R Do one safe repair: Clean an aerator, clear a drain, or change a flapper.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Aerator cleaning: Unscrew it, soak it in vinegar for an hour, rinse, and compare the flow.
+G Leak check: Read your water meter, use no water for an hour, and read it again.
+C Water-saving week: Find your home's three largest uses and cut one.
+E A running toilet can waste two hundred gallons a day or more.
+E The bend under your sink keeps a little water in it on purpose. Without it, sewer gas would drift in.
+L In a burst pipe, a calm person who knows the valve can save thousands of dollars.
+S Never mix drain cleaners or plunge after using one. Skip chemical cleaners and use a snake. Turn off water before a repair and power near wet areas. Protect against hot water. Homes built before 1986 may have lead pipes or solder, so ask about testing. If you rent, call your landlord first.
+Q What does a trap do? catches jewelry / *holds water to block sewer gas / heats water ! That is why it is curved.
+Q Which way do you turn a round valve to close it? *clockwise / counterclockwise / either way ! Righty tighty.
+Q When should you call a plumber? a clogged aerator / *sewage or a hidden leak / a loose stopper ! Some jobs carry real risk.
+Q What does food coloring in the tank reveal? *a leaking flapper / hard water / low pressure ! Color appears in the bowl.
+W Shutoff map
++ draw: My home with every water shutoff marked | 12
+W Fixture check
++ table: Fixture, Drips?, Drains well?, Shutoff works?, Action | 8
+W In a water emergency > Post this where others can see it.
++ card: Main shutoff is; Turn it this way; Plumber; Landlord or insurance; Also turn off | 1
++ check: Shut off water; Turn off power if water is near it; Move people and valuables; Call for help; Take photos
+# electrical-safety-education | Electrical Safety Education | b | 3-8 | in | home | 0-15 | q | practical,home,safety | hazard spotting,home systems | winter,spring,summer,autumn
+D Understand the power in your walls and respect its limits.
+M Complete a home electrical safety check, learn your panel, and fix hazards that need no wiring.
+F You learned to respect electricity, and to spot trouble early.
+O Explain volts, amps, and watts; Label a panel; Find hazards; Know what belongs to an electrician
+T Flashlight; Notebook; Labels; Outlet tester; Fresh batteries
+a electrical safety
+B Homes began to get electric light in the 1880s, and accidents soon followed. The first National Electrical Code came out in 1897. Edith Clarke, the first woman in the United States to work as an electrical engineer, invented a calculator in the 1920s that made it easier to manage long power lines. Many safety rules since then were written because someone was hurt.
+V Circuit = a loop that electricity travels; Volt = a measure of electrical push; Amp = a measure of flow; Watt = the power used, which is volts times amps; Breaker = a switch that shuts off an overloaded circuit; GFCI = an outlet that cuts power quickly to prevent shock; AFCI = a breaker that detects dangerous sparks; Ground = a safe path for stray current
+K Adding up a circuit: A 15-amp circuit at 120 volts carries 1,800 watts, but steady loads should stay under 1,440. A space heater alone may use 1,500.
+K Reading a panel: Open the door, never the metal cover behind it. Label each breaker by turning it off and seeing what stops. A tripped one sits in the middle. Push it fully off, then on.
+K Testing a GFCI: Press test, and power should stop. Press reset, and it returns. Do it once a month in kitchen, bath, garage, and outdoors.
+K Spotting trouble: Warm plates, buzzing, burning smell, flickering, or a breaker that trips again and again all mean stop using it and call an electrician.
+R Learn the terms: Explain volts, amps, and watts in your own words.
+R Label your panel: Work with another person if you can.
+R Check your home: Use the safety checklist in every room.
+R Fix the simple things: Move cords, replace a power strip, or test alarms.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Watt hunt: Add up the watts on one kitchen circuit.
+G Outage kit: Put a flashlight, batteries, radio, and charged power bank in one place.
+C Teach a safety talk: Share five electrical hazards with your household or a group.
+E It is not only voltage that hurts. A current far below one amp can stop a heart.
+E Birds sit safely on a wire because they touch only one line and no path to the ground.
+L You will prevent fires, choose the right cord, and talk clearly with an electrician.
+S This badge teaches awareness and not wiring. Leave outlets, switches, panels, and fixtures to a licensed electrician. Never touch a person who is being shocked. Cut the power first and call 911. Stay thirty-five feet or more from downed lines. Keep electricity away from water. Do not plug heaters into power strips, and run generators only outdoors, twenty feet from the house.
+Q What is a watt? a push / *volts times amps / a wire ! It measures power used.
+Q What does a warm outlet plate mean? *stop using it and call an electrician / it is normal / it needs paint ! Heat is a warning.
+Q What should you do first if someone is being shocked? pull them away / *cut the power / pour water ! Touching them could hurt you too.
+Q Where does a space heater plug in? a power strip / an extension cord / *directly into the wall ! Strips can overheat.
+W Room by room
++ table: Look for, Kitchen, Bath, Bedroom, Living room | Cords in good shape; No cords under rugs; No overloaded strips; GFCI near water; Plates cool; Heater clear by three feet
+W Panel map
++ table: Breaker, Amps, What it controls | 14
+W Will it fit? > Multiply 120 by the amps, then add the watts.
++ table: Circuit, Amps, Safe steady load, Things on it, Total watts | 5
+# bicycle-maintenance | Bicycle Maintenance | b | 4-12 | both | home | 10-50 | e | practical,sports,outdoors | tool use,bike repair | spring,summer,autumn
+D Keep your bike quiet, quick, and ready to go.
+M Learn the safety check, fix a flat tire, and clean and oil a drivetrain.
+F You learned to keep two wheels rolling without waiting for rescue.
+O Do an ABC check; Fix a flat; Clean and oil a chain; Adjust brakes and seat
+T Tire levers; Pump with gauge; Spare tube or patch kit; Hex wrenches; Chain oil; Rags; Degreaser
+B In the 1890s, the bicycle gave women a new sort of freedom. Susan B. Anthony said it had done more to emancipate women than anything else in the world, and Annie Londonderry cycled around much of the globe in 1894 and 1895. Maria Ward wrote a book in 1896 that told women to learn to repair their own machines. Her advice still holds.
+V PSI = pounds per square inch, a measure of tire pressure; Presta = a narrow valve with a small locking nut; Schrader = a wide valve like the one on a car tire; Bead = the edge of a tire that grips the rim; Derailleur = the part that moves the chain between gears; Cassette = the stack of gears on the back wheel; Headset = the bearings that let the fork turn; Chain stretch = wear that makes a chain longer
+K ABC check: Check Air, Brakes, and Chain before every ride. Squeeze tires, pull both levers, spin the wheels, and see that quick releases are closed.
+K Fixing a flat: Let out the air, pry one side of the tire off with levers, and pull out the tube. Run a cloth carefully inside the tire to find the cause. Put in a slightly inflated tube, work the bead back by hand, check for pinches, and inflate.
+K Cleaning a chain: Wipe it, scrub with degreaser, rinse lightly, and dry. Put one drop of oil on each link, turn the pedals, and wipe off all you can.
+K Fitting the seat: Sit with your heel on the pedal at its lowest point. Your leg should be straight. With the ball of your foot there, your knee will bend slightly.
+R Learn the parts: Name at least twelve.
+R Do the ABC check: Use it before five rides.
+R Fix a flat: Do the whole job once, even with a good tire.
+R Clean and oil: Finish a full drivetrain cleaning.
+R Adjust: Set the seat and brake pads, and have a shop check your first brake work.
+G Ride kit: Pack a tube, levers, small pump, multi-tool, gloves, and a five-dollar bill, which can also patch a cut tire.
+G Friend's tune-up: Clean and check a bike for someone else and send it to a shop if you find a problem.
+C Volunteer wrench: Help at a community bike shop or repair clinic.
+E A well-kept chain passes on around 97 percent of your pedaling effort.
+E The left pedal is threaded backward so that riding does not loosen it.
+L Fixing one machine makes you braver about the next.
+S Keep fingers away from moving spokes, gears, and disc brakes, which can be hot or sharp. Wear glasses and gloves. Never get oil on rims or discs. Do not ride until the brakes and wheels are secure. Leave carbon frames, forks, and hydraulic brakes to a mechanic. Wear a helmet.
+Q What does ABC stand for? always be careful / *air, brakes, chain / adjust, bolt, clean ! It takes less than a minute.
+Q Why feel inside the tire before you put in a new tube? *to find what caused the flat / to clean it / to dry it ! A thorn left behind will strike again.
+Q What should you do after oiling the chain? add more / *wipe off the extra / rinse it ! Extra oil catches grit.
+W Name the parts
++ draw: My bike with twelve parts labeled | 13
+W ABC ride log
++ table: Date, Air, Brakes, Chain, Problem found | 8
+W Service record
++ table: Date, Miles or months, Work done, Parts used, Next | 7
+# food-safety | Food Safety | b | 3-8 | in | home | 0-20 | q | practical,cooking,learning | safe cooking,storage | winter,spring,summer,autumn
+D Keep the people at your table well with a few simple habits.
+M Learn the four steps of food safety, test your kitchen, and cook a meal using a thermometer.
+F You learned the quiet habits that keep a table safe.
+O Clean, separate, cook, and chill; Use a thermometer; Store food correctly; Read date labels
+T Food thermometer; Refrigerator thermometer; Two cutting boards; Labels; Marker
+a food safety
+B In 1906 Upton Sinclair's novel The Jungle shocked readers with its picture of meatpacking, and laws soon followed. Mary Engle Pennington, a chemist who signed her application M. E. Pennington so that no one would know she was a woman, went on to lead government research on keeping food cold. Safe milk, eggs, and refrigerated rail cars owe a great deal to her.
+V Danger zone = 40 to 140 degrees Fahrenheit, where germs multiply quickly; Cross-contamination = germs moving from one food to another; Pathogen = a germ that causes illness; Perishable = food that spoils quickly; Best by = a date about quality, not safety; Internal temperature = the heat at the center of food; Recall = a notice to stop using a product
+K Using a thermometer: Put the tip in the thickest part, away from bone. Poultry needs 165 degrees Fahrenheit, ground meat 160, and whole cuts of beef, pork, or lamb 145 with three minutes of rest. Heat leftovers to 165.
+K Separating: Use one board for raw meat and one for everything else. Store raw meat on the lowest shelf. Never rinse raw chicken, since it sprays germs.
+K Chilling: Refrigerate within two hours, or one hour if it is hotter than 90 degrees outside. Use shallow containers. Set the refrigerator at 40 or below and the freezer at 0.
+K Reading dates: Except on infant formula, most dates are about quality. Use smell and sight for quality, but remember that harmful germs often have neither.
+R Learn the four steps: Explain clean, separate, cook, and chill.
+R Test your kitchen: Check refrigerator and freezer temperatures for three days.
+R Reorganize: Set up safe shelves and label leftovers.
+R Cook by temperature: Make one meal with a thermometer.
+R Pass the quiz: Take the badge quiz when you feel ready.
+G Check the thermometer: Put it in ice water, where it should read 32 degrees.
+G Hand-washing test: Rub a little oil and cinnamon on your hands and see how long it takes to wash off.
+C Safe party plan: Write a food safety plan for a picnic or potluck.
+E Rice left out overnight can make you ill even after it is reheated, because some toxins survive cooking.
+E In kitchen studies, the sponge is often one of the germiest things in the house.
+L These habits matter most when you cook for babies, older people, or anyone who is ill or pregnant.
+S Wash your hands for twenty seconds. Do not cook for others while you have vomiting or diarrhea, or for two days after. When in doubt, throw it out. Get medical care for bloody diarrhea, high fever, signs of dehydration, or trouble breathing or seeing. This badge does not replace a food handler license.
+Q What is the safe temperature for chicken? 140 / 150 / *165 ! Check the thickest part.
+Q What is the danger zone? below 32 / *40 to 140 degrees / above 200 ! Germs multiply quickly there.
+Q Where should raw meat go in the refrigerator? the top shelf / *the bottom shelf / the door ! Drips cannot reach other food.
+Q Should you rinse raw chicken? yes / *no, it spreads germs / only in cold water ! Cooking is what kills them.
+W Temperature card > Cut out and keep by the stove.
++ table: Food, Safe temperature, Mine reached | Poultry; Ground meat; Whole cuts plus three minutes rest; Fish; Egg dishes; Leftovers
+W Kitchen check
++ check: Refrigerator at 40 or below; Freezer at 0; Raw meat on the bottom shelf; Two cutting boards; Leftovers labeled; Clean dishcloths; Soap by the sink; Thermometer works
+W Refrigerator map
++ draw: Shelves and drawers with what belongs in each | 11
+# map-reading | Map Reading | b | 4-10 | both | anywhere | 0-20 | s | practical,outdoors,travel,learning | map skills,observation | spring,summer,autumn
+D Learn the language of maps, from city streets to mountain contours.
+M Use three kinds of maps, read contour lines, and follow a paper map on an outing.
+F You opened a map and found the world waiting there.
+O Use a legend and scale; Read contours; Give grid references; Compare maps with the ground
+T Paper street map; Topographic map from the USGS; Ruler; String; Pencil
+a maps
+B A clay tablet from Babylon shows the world as a disk ringed by water. Marshall Islanders made stick charts of ocean swells. In the 1950s, Marie Tharp mapped the ocean floor and found a great rift that helped prove the continents move. A colleague had first dismissed her idea as girl talk. Every map chooses what to show and what to leave out.
+V Legend = the key that explains symbols; Scale = how map distance compares to real distance; Contour line = a line joining points of the same height; Contour interval = the change in height between lines; Relief = the ups and downs of land; Projection = a way of showing a round Earth on flat paper; Compass rose = the symbol that shows directions; Declination = the angle between true north and magnetic north
+K Using scale: On a 1 to 24,000 map, one inch is 2,000 feet. Lay string along a winding trail, then measure the string against the scale bar.
+K Reading contours: Lines close together mean steep and far apart mean gentle. V shapes that point uphill are valleys. V shapes that point downhill are ridges. Closed circles are usually hilltops.
+K Matching the map: Turn it until roads or landmarks line up with what you see. Find yourself, then name three things around you.
+K Questioning a map: Ask who made it, when, for what, and whose places or names are missing.
+R Study a legend: Learn twenty symbols.
+R Measure distance: Work out three routes with the scale.
+R Read the land: Find a hill, valley, ridge, and steep slope on a topographic map.
+R Use it outside: Follow a paper map for at least a mile.
+R Make a map: Draw your own neighborhood with title, legend, scale, and north arrow.
+G Potato mountain: Slice half a potato into level layers, trace each one, and you will have drawn a contour map.
+G Old and new: Compare a century-old map of your town with a new one.
+C Story map: Map a memory, a smell, or a sound rather than streets.
+E Some mapmakers added false streets to catch people who copied them.
+E Greenland looks as large as Africa on many wall maps. Africa is really about fourteen times larger.
+L A paper map never loses its signal, and reading one builds a sense of place that voice directions do not.
+S Do not rely on this badge alone for remote travel. Carry a charged phone, water, and a light, and tell someone your route. Stop walking when you look at a map, and pull over when you drive.
+Q What do close contour lines mean? flat ground / *a steep slope / water ! Height changes quickly there.
+Q What does a legend do? tells a myth / *explains the symbols / shows the date ! Always read it first.
+Q Why is Greenland too large on some maps? ice / *the projection stretches areas near the poles / a printing error ! A round world cannot lie flat without distortion.
+W Symbol hunt
++ table: Symbol, Draw it, Meaning, Found on my map at | 10
+W How far?
++ table: From, To, Inches on map, Real distance, Checked | 6
+W My neighborhood map
++ draw: Title, legend, scale, and north arrow | 16
+# basic-car-troubleshooting | Basic Car Troubleshooting | b | 3-10 | out | home | 0-60 | s | practical,safety,learning | problem solving,car care | winter,spring,summer,autumn
+D Learn what warning lights, noises, and smells are trying to tell you.
+M Learn to describe common car problems, practice a tire change and jump start, and write a roadside plan.
+F You learned to listen to a car and keep a cool head.
+O Read warning lights; Describe a symptom clearly; Change a tire and jump a battery; Stay safe at the roadside
+T Owner's manual; Jump cables or starter; Jack and lug wrench; Tire gauge; Flashlight; Reflective triangles; Gloves
+a car trouble
+B Dorothy Levitt, a British racing driver, wrote a handbook for women motorists in 1909. She advised them to carry a small mirror to see behind them, years before cars came with one. During the Second World War, the future Queen Elizabeth II trained as a truck mechanic. Curiosity under the hood has a long pedigree.
+V Dashboard light = a symbol that reports a condition; Alternator = the part that charges the battery while driving; Coolant = the fluid that keeps an engine from overheating; Lug nut = a nut that holds a wheel on; OBD-II = the port where a scanner reads trouble codes; Tread wear bar = a raised strip that shows when a tire is done; Diagnostic fee = the charge for finding a problem; Hybrid or EV battery = a high-voltage pack that only trained people should touch
+K Reading lights: Red means stop as soon as it is safe. Yellow means have it checked soon. A flashing check engine light means stop driving hard and get help.
+K Describing trouble: Tell when it began, how fast, hot or cold, turning or braking, and whether it is a squeal, grind, click, or clunk. A phone recording helps.
+K Changing a tire: Park on level ground, set the brake, and loosen lug nuts before you lift. Use the jack point in the manual. Tighten in a star pattern, lower, and tighten again.
+K Jump starting: Red to dead, red to good, black to good, and the last black to bare metal away from the dead battery. Start the good car, wait, then try yours. Remove in reverse. Check the manual first.
+R Learn your manual: Find warning lights, jack points, and fluid types.
+R Do a monthly check: Look at tires, oil, coolant when cold, and lights.
+R Practice: Change a tire or do a full walk-through with someone experienced.
+R Learn to jump start: Do or walk through each step in order.
+R Write a plan: Make a roadside card and pack a kit.
+G Noise diary: Drive without the radio for a week and note any new sounds.
+G Find a mechanic: Visit two shops, ask about certification and written estimates, and choose one before you need it.
+C Scan it: Use an inexpensive code reader and research what one code means.
+E A quarter held upside down in the tread is a handy check. If you can see the top of Washington's head, it is time to shop for tires.
+E Cold weather can cut a battery's power by a third or more.
+L A clear description often saves an hour of labor, and it helps you be taken seriously.
+S Never get under a car held up only by a jack. Do not open a hot radiator. Keep sleeves and hair from belts. Batteries give off explosive gas, so no flames. Do not touch orange high-voltage cables in hybrids and electric cars. On a busy road, stay buckled in or stand behind a barrier, and call for help rather than change a tire beside traffic.
+Q What does a red warning light mean? drive home / *stop as soon as it is safe / fill the tank ! Red is urgent.
+Q When should you loosen lug nuts? *before you lift the car / after you lift it / never ! The ground keeps the wheel from spinning.
+Q Where does the last black clamp go? the dead battery / *bare metal away from the battery / the good battery ! It keeps sparks from battery gas.
+W What the lights mean > Draw the symbols from your own manual.
++ table: Symbol, Name, Color, What to do | 9
+W Describe the trouble
++ card: What I noticed; When it began; Hot or cold; Speed; Sound or smell; Lights | 2
+W Roadside card and kit
++ card: Roadside help number; Policy number is kept; Tire size; Mechanic; Person to call | 1
++ check: Cables or jump pack; Triangles; Flashlight; Gloves; Water; Blanket; First aid kit; Tire gauge; Phone charger
+# sewing-pattern-reading | Sewing Pattern Reading | b | 4-12 | in | home | 5-30 | e | practical,crafts,fiber | pattern reading,measuring | winter,spring,summer,autumn
+D Crack the code of tissue paper, notches, and grain lines.
+M Learn pattern markings, choose a size by measurement, and cut and sew one simple pattern.
+F You turned thin paper and small symbols into something real.
+O Read an envelope; Choose a size by measurements; Follow markings; Lay out and cut accurately
+T Beginner pattern; Fabric and thread; Tape measure; Fabric shears; Pins; Chalk; Iron
+a sewing patterns
+B Ellen Demorest sold paper patterns through her shop and magazine in the 1850s and 1860s, and employed Black and white women on equal terms at a time when few did. Ebenezer Butterick began selling patterns in graded sizes in 1863. Suddenly a good fit was no longer only for those with a dressmaker. Independent designers now share printable patterns in a far wider range of sizes.
+V Grain line = the arrow that must run along the lengthwise threads; Notch = a small mark that shows where pieces meet; Seam allowance = the space between stitching and edge; Dart = a stitched fold that shapes cloth; Ease = the extra room in a garment; Selvage = the finished edge of the cloth; Nap = a surface that looks different up and down, such as velvet; Muslin = a test version in plain cloth
+K Reading the envelope: Find the level, sizes, yardage for your fabric width, suggested fabrics, and notions. Only stretchy cloth will do if it says knits only.
+K Choosing a size: Measure over light clothing and compare with the pattern's chart, not your store size. They often differ by several sizes and mean nothing about you. Pick by bust or hip, whichever the shape depends on.
+K Laying out: Wash and press the fabric. Line up the grain arrow so that both ends are the same distance from the selvage. Put pieces marked on fold right against the fold. Check twice before you cut.
+K Marking: Snip notches outward or make tiny clips. Copy darts and dots with chalk or tailor's tacks before you take the paper off.
+R Decode an envelope: List everything it tells you.
+R Learn the symbols: Match at least ten markings.
+R Measure: Record your measurements and choose a size.
+R Lay out and cut: Work on the correct grain.
+R Sew it: Finish a simple item, such as an apron, skirt, or pajama trousers.
+G Apron from a pattern: Pick one with few pieces to learn the path from paper to finish.
+G Pattern puzzle: Name each piece of a shirt by its shape alone.
+C Alter it: Change a length, add a pocket, or blend between two sizes.
+E Early patterns were often one size with no printed lines, only punched holes.
+E The curved lines for several sizes on one sheet are called nested sizes.
+L Following a diagram step by step helps with furniture kits, knitting, and house plans.
+S Cut on a steady surface and keep shears closed when idle. Pick up all pins, since bare feet and pets find them. Watch the iron. Speak kindly about numbers on a tape, because they are only tools for fit.
+Q What must the grain line follow? the cut edge / *the lengthwise threads / the pattern's text ! Off-grain clothes twist.
+Q What do notches show? where to add buttons / *where pieces match / mistakes ! They line up seams.
+Q How do you choose a size? by store size / *by measurements / by height only ! Pattern sizes follow their own chart.
+W Envelope detective
++ table: Find, What it says | Pattern number; Level; Size range; Fabric types; Yardage for my size; Notions; Nap or no nap
+W Marking match > Draw each one from your own pattern.
++ table: Marking, Draw it, What I do | Grain line; Place on fold; Single notch; Double notch; Dart; Dot; Lengthen or shorten here; Button and buttonhole
+W Fit notes
++ table: Measurement, Mine, Pattern, Change | Bust or chest; Waist; Hip; Back length; Sleeve; Finished length
+# public-speaking | Public Speaking | b | 5-15 | in | anywhere | 0-20 | s | practical,social,writing | speaking,organizing ideas | winter,spring,summer,autumn
+D Find your voice, then let the room hear it.
+M Prepare and deliver three short talks, at least one of them in front of five or more people.
+F You stood up, spoke clearly, and were heard.
+O Shape a message; Open and close well; Use voice and body; Work with nerves
+T Notecards; Timer; Phone to record; Water
+a public speaking
+B In 1851 Sojourner Truth spoke in Akron, Ohio, and changed the room. The famous line Ain't I a woman appears only in a later version, written by someone else, so historians read it with care. In the 1800s, a woman who spoke to a mixed crowd could be shouted down. Angelina Grimké did it anyway, and became the first woman to address an American state legislature, in 1838.
+V Thesis = your main point in one sentence; Hook = an opening that earns attention; Signpost = words that tell listeners where you are; Pace = how fast you speak; Projection = sending your voice to the back of the room; Filler = um, like, and so; Call to action = what you ask people to do; Cadence = the rise and fall of speech
+K Building a talk: Write one sentence you want people to remember. Add three points to support it. Open with a story, question, or surprising fact, and end by returning to it.
+K Using notes: Write key words on cards, not sentences. Number them. Know your first and last lines by heart.
+K Using voice and body: Stand on both feet, breathe low, and look at one person for a full thought. Slow down more than feels natural, and pause after something important.
+K Working with nerves: Arrive early and stand where you will speak. Breathe out longer than you breathe in. Most of it does not show.
+R Study speakers: Watch two speeches and note structure and pauses.
+R Write one talk: Use an opening, three points, and a close.
+R Practice aloud: Do it at least five times and record one.
+R Give three talks: Begin small, and speak to five or more at least once.
+R Ask for feedback: Learn one strength and one thing to work on.
+G Two-minute topics: Draw a random word and speak on it for two minutes.
+G A toast: Write and deliver a short toast for someone you admire.
+C Join a club: Visit a speaking group such as Toastmasters, or speak at a public meeting.
+E Listeners rarely notice a skipped line, since only you have seen your notes.
+E In many surveys, speaking in public ranks among the most common fears.
+L You will be clearer in meetings, medical appointments, and hard conversations.
+S Do not drink or take a new medicine to calm nerves. If fear stops you in daily life, a counselor can really help. Rest a hoarse voice. Check facts and give credit. Share personal stories only when you feel steady telling them.
+Q What should you write first? jokes / *the one sentence people should remember / the title slide ! All else supports it.
+Q What works best on notecards? full sentences / *key words / nothing ! You will look up more often.
+Q What does a pause do? shows a mistake / *lets an idea sink in / wastes time ! It feels longer to you than to them.
+W Talk builder
++ table: Part, My words, Seconds | Hook; Main sentence; Point one; Point two; Point three; Return and close
+W Practice log
++ table: Take, Time, What went well, One thing to change | 6
+W Feedback cards > Hand these to friendly listeners.
++ card: I remember; You were strongest when; Next time, try | 4
+# basic-computer-skills | Basic Computer Skills | b | 5-15 | in | anywhere | 0-20 | s | practical,learning | computer use,online safety | winter,spring,summer,autumn
+D Get comfortable with files, email, documents, and safe searching.
+M Learn core computer tasks, make three useful documents, and pass your own online safety check.
+F You took charge of the machine, and it now works for you.
+O Manage files; Write and format documents; Use a simple spreadsheet; Stay safe online
+T Computer; Internet access at home or a library; Notebook
+a computers
+B Ada Lovelace wrote notes in 1843 about how a machine might follow instructions, and she is often called the first programmer. In 1945, six women programmed the ENIAC, an early electronic computer, without a manual. At the ceremony to introduce it, nobody introduced them. Grace Hopper made programming languages closer to English. Computers used to be a job title, held largely by women.
+V File = one saved item; Folder = a container for files; Browser = the program used to visit websites; Tab = one open page in a browser; Shortcut = keys pressed together to do a task; Cell = one box in a spreadsheet; Phishing = a fake message meant to steal information; Update = a new version that fixes problems; Cloud = storage reached through the internet
+K Everyday shortcuts: On Windows, hold Control with C to copy, V to paste, Z to undo, S to save, and F to find. On a Mac use Command. Learn one a day.
+K Finding lost files: Look at recent files, then search by name or word. Next time, name it clearly and choose the folder when you save.
+K Using a spreadsheet: Type numbers in a column. In the cell below, type =SUM( then select the numbers, close the bracket, and press Enter.
+K Checking a message: Look at the real sender address, hover over links, and ask whether it hurries or frightens you. When unsure, go to the company's site yourself.
+R Set up: Adjust text size, brightness, and other settings that suit you.
+R Manage files: Create, name, move, find, and back up files.
+R Make three documents: Try a letter, a budget or list, and a flyer or slide.
+R Communicate: Send an email with an attachment and join or practice a video call.
+R Safety check: Update your device, strengthen passwords, and spot three signs of a scam.
+G Household budget sheet: Make a small spreadsheet that adds itself.
+G Shortcut card: Write your ten most useful shortcuts on a card by the screen.
+C Try a little code: Complete a free beginner lesson and make a page or picture.
+E In 1947 Grace Hopper's team taped a real moth into their logbook as the first actual case of a bug being found.
+E A restart fixes a surprising number of problems, because it clears out stuck programs.
+L Forms, health records, jobs, and faraway friends all come within easier reach.
+S No real company will call to say that your computer has a virus. Hang up. Never give remote control, gift card numbers, or sign-in codes to a stranger. Sign out of shared computers. Look away every twenty minutes, and set your screen at eye level. Ask a librarian for help, since many offer free classes.
+Q Which keys undo a mistake on Windows? Control and C / *Control and Z / Control and P ! It often works several times over.
+Q What is phishing? a hobby / *a fake message that tries to steal information / a file type ! It often seems urgent.
+Q What should you do if a caller says your computer is infected? give them access / *hang up / pay them ! It is a common scam.
+W Shortcut practice
++ table: Task, Keys on my computer, Practiced | Copy; Paste; Undo; Save; Find; Print; Switch windows; Select all; New tab; Close tab
+W Real or fake? > Look at messages you have received, without clicking.
++ table: Message, Sender looks right?, Rushes me?, Asks for, Real or fake | 6
+W Skills ladder
++ check: Make a folder; Name and move a file; Find a lost file; Attach a file; Add up a column; Change text size; Update the system; Join a video call; Back up a file; Sign out
