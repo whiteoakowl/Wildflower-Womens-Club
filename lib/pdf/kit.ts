@@ -19,7 +19,7 @@ type Face1 = { font: PDFFont; has: Set<number> };
 /** Challenge patches come in many outlines. Their print files are see-through PNGs instead of round pictures on white. */
 const SHAPED = /^\/patches\/(?:print\/)?(?:the-(?:collector|explorer|maker|homesteader|community-heart|well-rounded-wildflower)|(?:winter-wonders|spring-awakening|summer-adventures|autumn-traditions))\.\w+$/;
 export class Kit {
-  doc!: PDFDocument; page!: PDFPage; y = 0; ink = false; footer = ''; number = false; private n = 0; private fonts = new Map<Face, Face1[]>(); private images = new Map<string, PDFImage | null>();
+  doc!: PDFDocument; page!: PDFPage; y = 0; ink = false; footer = ''; /** Printed at the top of each page. */ header = ''; number = false; n = 0; /** Page height, and how much larger to set type that will be shrunk to a half page. */ h = H; z = 1; private fonts = new Map<Face, Face1[]>(); private images = new Map<string, PDFImage | null>();
   private load: Loader; constructor(load: Loader) { this.load = load; }
   static async create(load: Loader, o: { title: string; footer?: string; ink?: boolean; text?: string }) {
     const k = new Kit(load); k.doc = await PDFDocument.create(); k.doc.registerFontkit(fontkit as any); k.ink = Boolean(o.ink); k.footer = o.footer ?? '';
@@ -54,19 +54,20 @@ export class Kit {
     } return lines;
   }
   add(o: { bare?: boolean; w?: number; h?: number } = {}) {
-    this.page = this.doc.addPage([o.w ?? W, o.h ?? H]); this.y = (o.h ?? H) - M; this.n++;
+    this.page = this.doc.addPage([o.w ?? W, o.h ?? this.h]); this.y = (o.h ?? this.h) - M; this.n++;
+    if (!o.bare && this.header) this.draw(this.header, M, this.h - 38, 9.5, 'body', C.soft);
     if (!o.bare) { this.page.drawLine({ start: { x: M, y: 44 }, end: { x: (o.w ?? W) - M, y: 44 }, thickness: 0.6, color: this.ink ? hex('#999999') : C.line }); this.draw(this.footer, M, 30, 9.5, 'body', C.soft); const s = String(this.n); this.draw(s, (o.w ?? W) - M - this.width(s, 'bold', 9.5), 30, 9.5, 'bold', C.soft); }
     return this;
   }
   room(h: number) { if (this.y - h < 62) this.add(); return this; }
   text(t: string, o: { size?: number; face?: Face; color?: RGB; gap?: number; x?: number; max?: number; lead?: number } = {}) {
-    const size = o.size ?? 12.5, face = o.face ?? 'body', x = o.x ?? M, lead = size * (o.lead ?? 1.36);
+    const size = (o.size ?? 12.5) * this.z, face = o.face ?? 'body', x = o.x ?? M, lead = size * (o.lead ?? 1.36);
     for (const para of String(t ?? '').split(/\n{2,}/)) { if (!para.trim()) continue; for (const l of this.wrap(para.trim(), o.max ?? W - M - x, size, face)) { this.room(lead); this.y -= lead; this.draw(l, x, this.y + size * 0.25, size, face, o.color ?? C.ink); } this.y -= o.gap ?? size * 0.6; } return this;
   }
-  heading(t: string, size = 25) { this.room(size * 3); this.text(t, { size, face: 'display', color: C.forest, lead: 1.12, gap: 9 }); return this; }
+  heading(t: string, size = 25) { this.room(size * 3 * this.z); this.text(t, { size, face: 'display', color: C.forest, lead: 1.12, gap: 9 }); return this; }
   rules(count: number, gap = 25) { for (let i = 0; i < count; i++) { if (this.y - gap < 62) { if (i === 0) this.add(); else return this; } this.y -= gap; this.page.drawLine({ start: { x: M, y: this.y }, end: { x: W - M, y: this.y }, thickness: 0.7, color: this.ink ? hex('#aaaaaa') : C.line }); } this.y -= 10; return this; }
   list(items: string[], mark: 'dot' | 'box' = 'dot') {
-    for (const i of items) { const lines = this.wrap(i, W - M * 2 - 24, 12.5); this.room(lines.length * 17 + 4); lines.forEach((l, n) => { this.y -= 17; if (!n) { if (mark === 'box') this.page.drawRectangle({ x: M + 1, y: this.y, width: 12, height: 12, borderWidth: 1.1, borderColor: this.col(C.forest) }); else this.page.drawCircle({ x: M + 7, y: this.y + 6.5, size: 2.4, color: this.col(C.plum) }); } this.draw(l, M + 24, this.y + 2.5, 12.5); }); this.y -= 7; } return this;
+    const z = this.z; for (const i of items) { const lines = this.wrap(i, W - M * 2 - 24, 12.5 * z); this.room(lines.length * 17 * z + 4); lines.forEach((l, n) => { this.y -= 17 * z; if (!n) { if (mark === 'box') this.page.drawRectangle({ x: M + 1, y: this.y, width: 12, height: 12, borderWidth: 1.1, borderColor: this.col(C.forest) }); else this.page.drawCircle({ x: M + 7, y: this.y + 6.5, size: 2.4, color: this.col(C.plum) }); } this.draw(l, M + 24, this.y + 2.5, 12.5 * z); }); this.y -= 7; } return this;
   }
   async image(src?: string | null) {
     if (!src) return null; if (!this.images.has(src)) { let img: PDFImage | null = null; try { const b = await this.load(src); if (b) img = b[0] === 0x89 ? await this.doc.embedPng(b) : b[0] === 0xff ? await this.doc.embedJpg(b) : null; } catch { img = null; } this.images.set(src, img); } return this.images.get(src)!;
@@ -80,10 +81,18 @@ export class Kit {
   async save() { return this.doc.save(); }
 }
 export { C, BlendMode };
-/** Lays finished Letter pages two-up on landscape sheets, ordered for folding and stapling. */
+/** Lays finished pages two-up on landscape Letter sheets, ordered for folding and stapling. */
 export async function booklet(bytes: Uint8Array) {
   const src = await PDFDocument.load(bytes), out = await PDFDocument.create(), n = src.getPageCount(), total = Math.ceil(n / 4) * 4, em = await out.embedPdf(src, src.getPageIndices()), order: [number, number][] = [];
   for (let i = 0; i < total / 2; i++) order.push(i % 2 ? [i, total - 1 - i] : [total - 1 - i, i]);
-  for (const [a, b] of order) { const p = out.addPage([H, W]), k = Math.min(H / 2 / W, W / H); [a, b].forEach((x, i) => { if (x < n) p.drawPage(em[x], { x: (i * H) / 2 + (H / 2 - W * k) / 2, y: (W - H * k) / 2, width: W * k, height: H * k }); }); }
+  for (const [a, b] of order) { const p = out.addPage([H, W]); [a, b].forEach((x, i) => { if (x >= n) return; const e = em[x], k = Math.min(H / 2 / e.width, W / e.height); p.drawPage(e, { x: (i * H) / 2 + (H / 2 - e.width * k) / 2, y: (W - e.height * k) / 2, width: e.width * k, height: e.height * k }); }); }
   out.setTitle((src.getTitle() ?? 'Booklet') + ' (booklet: print double-sided, flip on short edge)'); return out.save();
+}
+/** The height of a page that keeps Letter width but shrinks to exactly half a sheet. */
+export const HALF = (W * W) / (H / 2);
+/** Shrinks finished pages to half a Letter sheet, one to a page. */
+export async function half(bytes: Uint8Array) {
+  const src = await PDFDocument.load(bytes), out = await PDFDocument.create(), em = await out.embedPdf(src, src.getPageIndices());
+  for (const e of em) { const p = out.addPage([H / 2, W]), k = Math.min(H / 2 / e.width, W / e.height); p.drawPage(e, { x: (H / 2 - e.width * k) / 2, y: (W - e.height * k) / 2, width: e.width * k, height: e.height * k }); }
+  out.setTitle(src.getTitle() ?? 'Half pages'); return out.save();
 }

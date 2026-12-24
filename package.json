@@ -17,7 +17,9 @@
     "test:e2e": "node tests/e2e/run.mjs",
     "passport:build": "node scripts/build-passport.mjs",
     "art:passport": "node scripts/art/render-passport.mjs",
-    "art:expansion": "node scripts/art/render-expansion.mjs"
+    "art:expansion": "node scripts/art/render-expansion.mjs",
+    "art:extras": "node scripts/art/extras.mjs",
+    "expansion:build": "node scripts/build-expansion.mjs"
   },
   "dependencies": {
     "@fontsource/alegreya": "^5.3.1",
