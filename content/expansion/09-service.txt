@@ -1,0 +1,409 @@
+@ service
+# senior-companion | Senior Companion | b | 6-20 | in | community | 0-15 | s | service,social | listening,friendship | winter,spring,summer,autumn
+D Offer steady friendship to an older neighbor.
+M Visit or call an older adult at least six times, with their full agreement, and learn from their company.
+F You gave the gift of time, and received stories in return.
+O Listen well; Respect independence; Plan visits both of you enjoy; Know when to involve others
+T Calendar; Large-print cards or puzzles; Notebook; Phone
+a companionship
+B Many older adults live alone, and being cut off from others is linked with poorer health. In 2023 the US Surgeon General called loneliness a public health concern. The AmeriCorps Seniors program has matched older volunteers with other older adults since the 1970s. The best of these friendships run both ways.
+V Companionship = friendly time spent together; Isolation = having little contact with other people; Respite = a short rest for a caregiver; Boundary = a clear limit that protects both people; Active listening = giving full attention and checking what you heard; Independence = making one's own choices
+K Listening: Sit at eye level, face the person, and leave silences. Ask, then what happened? Do not hurry to fix things or correct small details.
+K Planning a good visit: Ask what they enjoy. Bring a simple shared activity such as sorting photos, potting herbs, or reading aloud.
+K Honoring independence: Ask before you help. Say, would you like a hand with that? Speak to them and not to the person beside them.
+K Setting boundaries: Agree on days, length, and what you will not do, such as money, medicine, or lifting.
+R Make a connection: Use a local agency, faith group, or someone you know.
+R Agree on a plan: Choose days, length, and activities together.
+R Visit or call six times: Keep every promise you make.
+R Learn something: Ask about a skill, place, or time they know well.
+R Reflect: Write what the friendship is teaching you, keeping private things private.
+G Story recipe: Cook or write down a favorite dish together with the tale behind it.
+G Music hour: Play songs from when they were twenty and listen to what comes back.
+C Keep going: Continue for three more months.
+E Music from our teens and twenties tends to be remembered especially well.
+E Regular time with others may support memory and mood as we age.
+L You will practice patience and presence, and see your own later years more clearly.
+S Join a program that screens and trains volunteers when you can. Never handle money, passwords, medicine, or lifting. Tell a program leader or family member about falls, confusion, or empty cupboards. If you suspect abuse or neglect, contact Adult Protective Services, or 911 in an emergency. Stay home when you are ill.
+Q What is best to say before helping? let me do it / *would you like a hand / sit down ! It keeps the choice with them.
+Q What should a companion not handle? conversation / *money and medicine / puzzles ! It protects you both.
+Q What is active listening? *full attention and checking what you heard / waiting to talk / taking notes for others ! People feel it at once.
+W Getting to know each other > Share your own answers too.
++ table: Question, They said, I said | Favorite season; A song; A meal; A place; Something they are proud of; How they like to be helped
+W Visit log > Leave out private details.
++ table: Date, Minutes, What we did, Next time | 8
+W What I am learning
++ Something I did not know before | 5
++ Something we laughed about | 4
+# literacy-volunteer | Literacy Volunteer | b | 8-25 | in | community | 0-20 | s | service,reading | tutoring,reading aloud | autumn,winter,spring
+D Help someone take one more step into reading.
+M Volunteer for at least eight hours in a literacy program, reading buddy effort, or book drive with a clear purpose.
+F You opened a book beside someone and made room for them.
+O Support a reader kindly; Choose the right book; Read aloud with life; Protect a learner's dignity
+T Program training; Books; Notebook; Library card
+a literacy
+B Laws in many Southern states once made it a crime to teach enslaved people to read, and many learned in secret. In the 1950s, Septima Clark and Bernice Robinson built Citizenship Schools that taught adults to read and pass unfair voter tests. Today millions of adults in the United States have trouble with everyday reading, often for reasons that have nothing to do with ability.
+V Literacy = being able to read, write, and use written information; Phonics = matching letters with sounds; Fluency = reading smoothly and with meaning; Comprehension = understanding what is read; Sight word = a word known at a glance; Dyslexia = a learning difference that makes reading harder; ESOL = English for speakers of other languages
+K Helping with a hard word: Wait five seconds. Suggest looking at the first sound or reading to the end of the sentence. Then give the word and move on.
+K Choosing a book: Have the reader open to any page. If they stumble on more than five words, it may suit reading together. Follow their interests, and give adults books meant for adults.
+K Reading aloud: Practice first. Slow down, use your face, pause before turning the page, and ask what they think will happen.
+K Praising well: Name what they did. You went back and fixed that yourself is worth more than good job.
+R Find a program: Contact a library, school, or adult literacy center.
+R Get trained: Attend orientation and pass any screening.
+R Serve eight hours: Tutor, read aloud, or support the program.
+R Prepare: Plan at least two sessions with a goal and an activity.
+R Reflect: Write what helped, and thank the learner or team.
+G Book bundle: Gather good books in needed languages and reading levels for a named group.
+G Labels and signs: Make picture and word labels for a classroom or community pantry.
+C Record a book: Volunteer to record or check texts for readers with visual or print disabilities.
+E Reading aloud helps adults too, and many people who learned late say they first heard a story they loved.
+E Bernice Robinson was a beautician before she became the first Citizenship School teacher.
+L Patient teaching improves how you explain anything to anyone.
+S Follow all screening and safety rules, and meet in public or supervised places. Keep a learner's progress private and never share photos without permission. Do not diagnose a learning difference. Tell the coordinator if you are worried.
+Q What should you do when a reader is stuck? say it at once / *wait, give a hint, then help / close the book ! Time builds confidence.
+Q Which praise helps most? you are so smart / *you went back and fixed that word / finally ! It names a skill.
+Q What books suit adult learners? baby books / *books about adult interests / none ! Respect matters.
+W Session plan
++ card: Learner's goal; Book; Warm-up; New skill; Fun finish; Next time | 3
+W Hours and notes
++ table: Date, Hours, What we did, What helped | 7
+W A read-aloud I practiced
++ table: Page, Voice or pause, Question to ask | 7
+# community-art-project | Community Art Project | i | 10-30 | both | community | 10-100 | e | service,art,creative,social | facilitation,planning | spring,summer,autumn
+D Make art with your neighbors that belongs to everyone.
+M Help plan and complete a shared artwork with at least five people and permission for the space.
+F You helped a community make something none of you could have made alone.
+O Invite many voices; Get permission and plan costs; Run a welcoming work session; Care for finished work
+T Sketch paper; Suitable paint or materials; Written permission; Drop cloths; Sign-up sheet
+B In the 1930s, public programs hired artists to paint murals in post offices and schools. Chicano and Black muralists of the 1960s and 1970s, including those who painted Chicago's Wall of Respect, turned city walls into history lessons. Judy Baca led more than four hundred young people in painting the Great Wall of Los Angeles, which runs half a mile.
+V Public art = art made for shared space; Mural = a large picture on a wall; Facilitator = a person who guides a group; Stakeholder = anyone affected by a project; Mock-up = a small version that shows the plan; Scale up = to enlarge a design with a grid; Maintenance plan = who will care for it, and how
+K Listening first: Ask what the place means to people, what should be remembered, and what should not be shown. Hold a drop-in table where people can draw or write.
+K Getting permission: Get it in writing from the owner. Ask the city about rules, insurance, and access. Agree on how long the work will stay.
+K Working with a group: Offer jobs for every ability, such as mixing, tracing, painting low, bringing water, and greeting. Show each one, then step back.
+K Enlarging a design: Draw a grid on the sketch and a larger grid on the wall, then copy one square at a time.
+R Gather a team: Include people who live or work near the site.
+R Listen: Collect ideas from at least ten neighbors.
+R Design and permit: Agree on a mock-up and get written permission.
+R Make it: Hold at least one work session open to all.
+R Celebrate and maintain: Credit everyone and write a care plan.
+G Chalk day: Invite neighbors to fill a permitted sidewalk with chalk drawings on one theme.
+G Paper quilt: Give each household a square and hang the finished quilt in a library.
+C Tell its history: Make a plaque, web page, or audio guide in the languages your neighbors speak.
+E Many of Chicago's early community murals were painted without city money or permission.
+E Mosaics made from donated china let people give a piece of their own story.
+L Leading by listening is a skill you can use on any committee or team.
+S Use low-odor, non-toxic paint and good ventilation. Test old walls for lead. Leave scaffolding and lifts to trained people. Guard the work area from traffic. Get written consent for photos and guardians' permission for minors. Pay professional artists fairly.
+Q What should come before a design? paint / *listening to the community / a ribbon cutting ! The work belongs to them.
+Q How do you enlarge a sketch? *with a grid / with a guess / by phone ! You copy one square at a time.
+Q What is a maintenance plan? a price list / *who will care for the art, and how / a paint brand ! It keeps the work from being neglected.
+W Neighbors' ideas
++ table: Idea or memory, From, Color or image it suggests | 10
+W Grid and mock-up
++ draw: Our design with a grid | 14
+W Project plan
++ table: Task, Who, By when, Cost, Done | Permission; Materials; Invitations; Work day; Cleanup; Celebration; Care plan
+# adopt-a-highway | Adopt a Highway | b | 6-16 | out | community | 0-20 | e | service,outdoors,teamwork | event planning,safety | spring,summer,autumn
+D Join a team that keeps a stretch of road clean, by the rules.
+M Take part in at least two official roadside cleanups and record what you removed.
+F You made a stretch of road a little kinder to look at.
+O Learn the program rules; Hold a safety talk; Sort litter; Use data to prevent it
+T Safety vest; Sturdy gloves; Closed shoes; Trash bags; Grabber; Water; First aid kit
+a roadside cleanup
+B In 1984 James Evans, a highway engineer in Texas, saw litter blowing from a pickup truck and began asking groups to care for stretches of road. A civic club in Tyler, Texas, adopted the first two miles in 1985. The idea spread to nearly every state and several other countries.
+V Right-of-way = the public land along a road; Litter survey = a count of what is found; Microplastic = plastic broken into tiny pieces; Storm drain = an opening that carries street water to streams; Spotter = a person who watches traffic; Hazardous waste = items that need trained handling
+K Signing up: Contact your state transportation department or city program. If a full adoption is too much, join a group or adopt a street, park, or stream.
+K Holding a safety talk: Go over the area, traffic, what not to touch, who has the first aid kit, and the signal to stop.
+K Working the road: Face traffic, stay well off the pavement, work in pairs, and never cross lanes. Leave heavy bags where the program says.
+K Learning from litter: Count by type. If most is from one shop or one spot, a bin, sign, or friendly talk may help more than another cleanup.
+R Join a program: Sign up and finish required training.
+R Prepare: Check gear, weather, and the safety plan.
+R Complete two cleanups: Follow the rules each time.
+R Record the haul: Count bags and main types.
+R Act on it: Suggest one way to prevent litter.
+G Trash audit poster: Turn your counts into a picture for the neighborhood.
+G Glove box kit: Keep a bag, gloves, and wipes in the car for safe stops at parks and trailheads.
+C Lead a crew: Organize a cleanup with at least five people.
+E Cigarette butts are among the most littered items in the world, and their filters are plastic.
+E Litter on a street can wash through a storm drain into a river without any treatment.
+L It is organizing at its simplest. You find a problem, gather people, count, and improve.
+S Never clean a roadside on your own or outside an official program. Wear a bright vest and work only in daylight and dry weather. Do not touch needles, chemicals, batteries, sealed bottles of liquid, or dead animals. Mark the spot and report it. Watch for ticks, snakes, wasps, and heat. No headphones.
+Q Which way should you face as you work? *toward traffic / away from traffic / it does not matter ! You need to see what is coming.
+Q What should you do with a needle? pick it up / *leave it and report it / bury it ! Trained staff will handle it.
+Q Where does most storm drain water go? to a treatment plant / *straight to streams and rivers / nowhere ! Litter goes along with it.
+W Safety talk
++ check: Vests, gloves, and shoes checked; Partners chosen; Boundaries shown; Do-not-touch list read; First aid kit and phone located; Stop signal agreed; Water packed
+W Litter count
++ table: Item, First cleanup, Second cleanup | Drink containers; Food wrappers; Cigarette butts; Bags; Paper; Vehicle parts; Other; Total bags
+W Stretch map
++ draw: The road with hot spots, bins, and drains | 10
+# wildlife-conservation-helper | Wildlife Conservation Helper | b | 6-20 | out | community | 0-40 | s | service,nature,animals | field recording,habitat care | spring,summer,autumn,winter
+D Give a few hours to the wild creatures that share your home ground.
+M Volunteer at least eight hours with a conservation group and improve one patch of habitat.
+F You made room for wild neighbors.
+O Learn local species and threats; Collect useful data; Improve habitat; Help without harm
+T Gloves; Boots; Binoculars if you have them; Field guide; Notebook; Water
+a wildlife conservation
+B In 1896 Harriet Hemenway and Minna Hall held tea parties in Boston to persuade friends to stop wearing hats with wild bird feathers. Their effort became Massachusetts Audubon and helped lead to bird protection laws. Rosalie Edge later bought a Pennsylvania mountain where hawks were being shot, and Hawk Mountain became the first refuge for birds of prey.
+V Habitat = the place that gives a living thing food, water, shelter, and space; Native = belonging to a place naturally; Invasive species = an introduced species that causes harm; Corridor = a strip that links habitats; Citizen science = research helped by volunteers; Threatened = likely to become endangered; Biodiversity = the variety of life in a place
+K Finding the right work: Look to land trusts, state wildlife agencies, nature centers, and Audubon chapters. Ask what they need most.
+K Recording data: Write date, time, weather, place, and count, even if the count is zero. Zeros matter to science.
+K Improving habitat: Offer the four needs, which are food, water, shelter, and places to raise young. Native plants do most of this at once.
+K Helping without harm: Most baby birds on the ground and fawns lying alone are not lost. Watch from far off and call a licensed rehabilitator before you act.
+R Learn: Study three local species in trouble and why.
+R Join in: Sign up with a group and complete its training.
+R Serve eight hours: Monitor, plant, pull invasive plants, or help at events.
+R Improve a patch: Work on a yard, balcony, park, or schoolyard with permission.
+R Share: Report your data or teach someone what you learned.
+G Safe glass: Mark a large window with dots two inches apart so that birds can see it.
+G Leave the leaves: Keep one corner wild through the winter for moths, bees, and toads.
+C Year of counts: Take part in the Christmas Bird Count, Great Backyard Bird Count, or another yearly survey.
+E Researchers estimate that up to a billion birds die from hitting windows in the United States each year.
+E Fireflies need dark nights and damp leaf litter, so switching off a light can help.
+L Small steady efforts by ordinary people have already brought species back.
+S Never handle wild animals, nests, or eggs. Bats, raccoons, skunks, and foxes can carry rabies. Follow training for tools and never use herbicide without instruction. Dress for ticks, sun, and weather, and stay with your group. Do not post locations of rare species.
+Q What should you do with a fawn lying alone? take it home / *leave it and call an expert if you are worried / feed it milk ! Its mother is usually near.
+Q Why record a count of zero? to fill the page / *absence is useful data / you should not ! It helps show where species are missing.
+Q What do most native plants provide? *food and shelter for local wildlife / plastic / only shade ! They evolved together.
+W Species in trouble
++ card: Species; Where it lives here; Main threats; Who is helping; What I can do | 3
+W Field record
++ table: Date and time, Weather, Place, Species, Count | 9
+W Habitat check
++ table: Need, What is here now, What I will add | Food; Water; Shelter; Places for young; Safe from pets; Dark at night; No pesticides
+# pollinator-garden-volunteer | Pollinator Garden Volunteer | b | 6-20 | out | garden | 0-50 | e | service,gardening,nature | planting,observation | spring,summer,autumn
+D Help grow a garden that hums.
+M Give at least eight hours to a public or shared pollinator garden and count its visitors.
+F You planted a welcome for bees, butterflies, and moths.
+O Choose native plants for three seasons; Prepare and care for a bed; Identify pollinator groups; Protect nesting places
+T Gloves; Trowel; Native plants or seed; Water; Notebook; Camera
+a pollinator gardens
+B About three out of four kinds of flowering plants depend on animals to move their pollen. North America has around four thousand species of native bees, and most live alone in the ground or in hollow stems. Honeybees came with European settlers. Monarch butterflies need milkweed for their young, and milkweed has disappeared from many farms and roadsides.
+V Pollination = moving pollen so that seeds can form; Nectar = the sweet liquid that flowers offer; Host plant = a plant that young insects must eat; Solitary bee = a bee that nests alone; Succession bloom = having something in flower all season; Cultivar = a plant selected by people for certain traits; Pesticide drift = spray that blows where it should not go
+K Choosing plants: Aim for three kinds in bloom in spring, summer, and autumn. Plant in clumps at least three feet wide, and choose plants native to your region over double-petaled types.
+K Preparing a bed: Remove grass by digging or by covering with cardboard for several months. Do not add much fertilizer, since most natives like lean soil.
+K Caring for it: Water in the first year, weed often, and cut stems back in spring to between eight and twenty-four inches, so bees can nest inside.
+K Counting visitors: Watch one clump for five minutes on a warm, calm day. Sort into bumble bee, other bee, butterfly or moth, fly, beetle, and hummingbird.
+R Find a garden: Contact a park, school, Extension office, or community garden.
+R Learn the plants: Identify ten by leaf and flower.
+R Work eight hours: Plant, weed, water, or maintain.
+R Count pollinators: Do at least five timed counts.
+R Teach: Make a sign or talk with visitors about one plant and its insect.
+G Bee bank: Leave a sunny patch of bare, sandy soil for ground-nesting bees.
+G Seed packets: Collect ripe native seed with permission and fold labeled packets to share.
+C Start one: Help create a new bed, however small, with a care plan for three years.
+E Bumble bees shake pollen loose by buzzing at just the right pitch, which tomatoes and blueberries need.
+E Goldenrod gets blamed for hay fever, but the culprit is usually ragweed, which blooms at the same time.
+L The food on your plate and the birds at your window both depend on insects.
+S People with sting allergies should ask a clinician and carry prescribed medicine. Move slowly and wear shoes. Never use insecticide, and ask nurseries whether plants were treated with it. Milkweed sap hurts eyes, so wear gloves. Drink water and wear a hat.
+Q Where do most native bees live? in hives / *alone, in soil or stems / in houses ! Most do not make honey.
+Q What must monarch caterpillars eat? roses / *milkweed / grass ! It is their only host plant.
+Q Why plant in clumps? *insects find them more easily / it uses less water / it looks strict ! They save energy between flowers.
+W Bloom calendar
++ table: Plant, Spring, Summer, Autumn, Helps whom | 9
+W Five-minute counts
++ table: Date and weather, Flower, Bumble bees, Other bees, Butterflies and moths, Others | 6
+W Garden map
++ draw: Beds, clumps, paths, water, and nesting spots | 12
+# foster-a-shelter-animal | Foster a Shelter Animal | i | 20-60 | in | home | 0-60 | r | service,animals | animal care,routine | winter,spring,summer,autumn
+D Give an animal a safe landing place on the way to a forever home.
+M Foster an animal through a registered shelter or rescue, follow its care plan, and help it move on well.
+F You gave an animal a home for a while, and that made all the difference.
+O Prepare a safe space; Read stress signals; Follow a care plan; Say goodbye well
+T Supplies from the shelter; Separate room or crate; Bedding; Bowls; Notebook; Emergency contacts
+a fostering
+B In 1869 Caroline Earle White and other women in Philadelphia founded a group that opened what is often called the first humane shelter in the United States. Foster homes now care for animals too young, sick, or frightened to thrive in a kennel. They open up space, and they give shelters a clearer picture of an animal's true nature.
+V Decompression = quiet time for an animal to settle; Quarantine = keeping an animal apart to prevent disease; Socialization = helping an animal feel safe with people and places; Bottle baby = a very young animal that must be hand-fed; Foster fail = the fond term for a foster parent who adopts; Resource guarding = growling or snapping to protect food or toys
+K Preparing a room: Choose a small, quiet space. Put away cords, plants, medicine, and small objects. Set up a hiding place, water, bedding, and a litter box or walking plan.
+K The first days: Many foster groups use the rule of three. It takes about three days to calm down, three weeks to learn the routine, and three months to feel at home.
+K Reading stress: Watch for hiding, flat ears, a tucked tail, lip licking, panting, or not eating. Give space and let the animal come to you.
+K Helping it get adopted: Take clear photos at eye level, and write an honest, warm profile that says who would suit it.
+R Learn and apply: Talk with a shelter and be honest about your home and time.
+R Prepare: Set up a safe space and get agreement from your household.
+R Foster: Care for the animal for the agreed time, and follow the plan.
+R Keep records: Track food, medicine, behavior, and visits.
+R Help it move on: Write a profile, then submit a short summary with your records.
+G Comfort kit: Sew a blanket or toy that can go with the animal to its new home.
+G Profile portrait: Take ten good photos in window light and choose the best three.
+C Hard to place: Foster a senior, shy, or medical-needs animal with full support from the shelter.
+E Cats that hide often come out sooner if someone sits nearby and reads aloud.
+E Some shelters run a day-out program, where one walk and a nap on a sofa can lower a dog's stress.
+L You learn to love well, do your duty, and let go.
+S Work only through a licensed shelter or registered rescue. Keep fosters apart from your own pets as directed, usually for two weeks, and be sure yours are vaccinated. Never leave a new animal alone with children. Call the shelter's veterinarian for illness, and get medical care for any bite. Pregnant people should not clean litter boxes. Check your lease and allergies first.
+Q About how long does an animal need to begin to calm down? *three days / three minutes / one year ! Settling fully takes much longer.
+Q What does a tucked tail often mean? joy / *stress or fear / hunger ! Give space.
+Q Who should decide on medical care? the internet / *the shelter and its veterinarian / a neighbor ! The animal is legally in their care.
+W Before I say yes
++ check: Everyone at home agrees; My lease allows it; I have a separate room; My pets are vaccinated; I have time each day; I can drive to the clinic; I can say goodbye
+W Daily care log
++ table: Date, Food and water, Medicine, Litter or walks, Mood and behavior | 10
+W Adoption profile
++ card: Name; Age and size; Best qualities; Needs; Ideal home; A true story | 1
++ draw: Paste or draw a portrait | 8
+# assemble-care-packages | Assemble Care Packages | b | 4-12 | in | home | 20-100 | e | service,crafts,social | organizing,thoughtful giving | autumn,winter,spring
+D Pack comfort into a box, and send it where it is truly wanted.
+M Assemble and deliver at least five care packages for a group that has told you what it needs.
+F You packed care into a box and sent it out into the world.
+O Ask before you give; Build a useful kit; Pack and label well; Protect dignity
+T Boxes or bags; Requested supplies; Labels; Notecards; Packing list; Tape
+B In 1945, twenty-two American groups joined to send food parcels to families in Europe after the war. The boxes were called CARE Packages, and the name has stuck for any parcel sent with love. Millions were delivered. The best ones held what people asked for, and not what others wished to clear out.
+V Needs list = what a group has asked for; Expiration date = when an item should no longer be used; In-kind gift = a gift of goods rather than money; Dignity = the worth every person has; Kit = a set of items packed for one purpose; Drop-off = the agreed place and time for delivery
+K Asking first: Call the group. Find out who receives the packages, what is needed, what is not allowed, and when to bring them.
+K Building a kit: Choose one purpose, such as first night in a new home, hospital stay, winter warmth, or new baby. Buy new and full-size basics where you can.
+K Packing: Put heavy items at the bottom, bag liquids, fill gaps with useful things such as socks, and tape a list inside the lid.
+K Writing the note: Keep it short, warm, and free of advice or pity. We are glad you are here works well. Sign with a first name or your group's name only.
+R Choose a partner: Speak with someone at the organization.
+R Plan: Write a needs list, budget, and timeline.
+R Gather: Collect or buy items and check dates.
+R Assemble: Pack at least five matching kits with notes.
+R Deliver and learn: Ask what worked and what to change.
+G Period kits: Pack pads, clean underwear, and wipes in a small zip pouch for a shelter or school.
+G Mug of comfort: Fill a mug with tea, soup mix, and a hand-knit cozy for a caregiver.
+C Packing party: Host an assembly line with friends and double your number.
+E The first CARE Packages were surplus army food parcels meant for soldiers.
+E Socks and underwear are among the things most requested by shelters, and the least often given.
+L Learning to ask what would help is the root of all good giving.
+S Do not send homemade food, open items, or medicine unless the group says you may. Check dates and allergens. Avoid strong scents. Follow mail rules. Protect privacy, and never ask for photos of the people who receive packages.
+Q What should you do first? shop / *ask what is needed / decorate boxes ! Unwanted gifts create work.
+Q Which is the best note? cheer up / *we are glad you are here / you should be grateful ! It gives warmth without advice.
+Q What do shelters often need most? *socks and underwear / old magazines / fancy soap ! They are seldom donated.
+W Needs and plan
++ table: Question, Answer from the group | Who receives them; Most needed; Not allowed; How many; Where and when; Contact person
+W Packing list
++ table: Item, Number per kit, Total, Have, Cost | 10
+W Notes to tuck inside
++ card: A few kind words | 6
+# visit-a-nursing-home | Visit a Nursing Home | b | 4-12 | in | community | 0-20 | s | service,social,music | visiting,listening | autumn,winter,spring
+D Bring company, music, or a game to people in long-term care.
+M Make at least four visits through the activities office and share one activity.
+F You walked in as a visitor and left as a friend.
+O Work with staff; Greet and approach with respect; Adapt activities; Understand memory loss
+T Activity supplies; Large-print materials; Name tag; Notebook
+a visiting
+B More than a million people in the United States live in nursing homes. Many outlive their friends or have families far away. In 1987 the Nursing Home Reform Act set out residents' rights, among them dignity, privacy, and the choice to join in or not. A nursing home is a home, and you are a guest in it.
+V Resident = a person who lives in the home; Activities director = the staff person who plans events; Dementia = a group of conditions that affect memory and thinking; Validation = responding to the feeling and not correcting the facts; Ombudsman = a person who speaks up for residents; Reminiscence = remembering and sharing the past
+K Arriving: Knock, wait, and say your name each time. Come to eye level. Ask whether it is a good time, and accept no gladly.
+K Talking with someone who has memory loss: Keep sentences short. Ask what they think rather than do you remember. If they are in another time, go there with them.
+K Leading an activity: Choose something with success built in, such as singing, flower arranging, or sorting buttons and cloth by color. Watch faces and change course.
+K Saying goodbye: Tell them five minutes before you go. Only promise a return if you are sure.
+R Contact the home: Finish its orientation and health rules.
+R Plan with staff: Learn who would welcome a visitor.
+R Visit four times: Stay at least thirty minutes.
+R Share an activity: Adapt it for hearing, sight, and movement.
+R Reflect: Write about a moment that stayed with you, without names.
+G Sing-along sheet: Print ten familiar songs in 24-point type and hand them round.
+G Window garden: Plant herbs or paperwhites in pots that can be smelled and touched.
+C Adopt a hall: Keep a monthly visit going for six months.
+E Songs often stay when names are gone, and some people with dementia can sing every word.
+E Research suggests that touch and scent can bring back old memories.
+L You will learn to be with people just as they are, without an agenda.
+S Stay away if you are ill, wash your hands, and follow mask rules. Never move, feed, or give medicine to a resident. Ask before you bring food, flowers, or animals. Do not take or post photos. Tell staff about any worry, and contact the long-term care ombudsman if you see mistreatment.
+Q What should you do before going into a room? *knock and wait / turn on the light / speak loudly ! It is their home.
+Q What is better than do you remember? *tell me about / you already said that / try harder ! It takes away the test.
+Q Who plans events in most homes? the cook / *the activities director / visitors ! They know each person's needs.
+W Conversation starters
++ table: Topic, My question, What I heard, without names | First job; Music; Gardens; Cooking; Animals; Weather and seasons
+W Activity plan
++ card: Activity; Supplies; For low vision; For little movement; For quiet people; How it went | 2
+W Visit log
++ table: Date, Minutes, Activity, A good moment | 6
+# community-history-preservation | Community History Preservation | b | 8-25 | both | community | 0-30 | e | service,history,organizing | archiving,interviewing | winter,spring,summer,autumn
+D Save a piece of your town's story before it slips away.
+M Work with a local group to record, scan, or preserve one part of community history and make it available to others.
+F You kept a story from being lost.
+O Handle old materials; Record an oral history; Describe and label records; Share with permission
+T Clean dry hands or nitrile gloves; Pencil; Acid-free folders; Scanner or phone; Recorder; Release forms
+B History is often kept by neighbors. Arturo Schomburg, told as a child in Puerto Rico that Black people had no history, collected thousands of books and papers that became a great research library in Harlem. Small towns, churches, unions, and clubs have their own attics full of memory. Much of it is lost in a single house clearing.
+V Archive = a place that keeps original records; Acid-free = paper that will not yellow what it touches; Oral history = a recorded interview about lived experience; Release form = signed permission to keep and share; Metadata = the who, what, where, and when of a record; Provenance = where an item came from; Digitize = to make a digital copy
+K Handling old things: Work on a clean table with pencils only. Support pages from beneath. Remove rusty clips gently, and never laminate or tape.
+K Scanning: Clean the glass, scan at 600 dots per inch for small photos, and save as TIFF or high-quality JPEG. Name files by date and subject.
+K Recording an interview: Choose a quiet room, test the sound, and state names, date, and place at the start. Ask open questions and let the person finish.
+K Describing: Write who, what, where, when, and who gave it. Use the names people use for themselves, and mark a guess with a question mark.
+R Find a partner: Meet with a library, historical society, or community group.
+R Choose a project: Agree on something small enough to finish.
+R Do the work: Give at least eight hours to scanning, labeling, or interviewing.
+R Get permission: Use signed releases.
+R Share: Place copies where the public or community can find them.
+G Then and now: Rephotograph three old street scenes from the same spot.
+G Shoebox rescue: Sort, label, and store one family's or club's box of photos.
+C Missing voices: Find out whose stories the local archive lacks, and ask how you can help.
+E Newspaper clippings yellow quickly because cheap paper is full of acid.
+E Pencil lasts better than most ink and does no harm if it gets wet.
+L Careful labels and clear permission will improve your own family records too.
+S Wear a mask with moldy or dusty materials, and ask an expert about mold. Old nitrate film can catch fire, so do not store or scan it yourself. Lift boxes safely. Respect a request for privacy, and stop an interview if it becomes distressing.
+Q What should you write with near old papers? pen / marker / *pencil ! Ink can stain forever.
+Q What should you never do to an old document? *laminate it / put it in a folder / photograph it ! Heat and plastic do lasting harm.
+Q What is a release form for? *permission to keep and share / a refund / a library card ! It protects the storyteller.
+W Item description
++ card: Title; Who or what; Where; When; Given by; Condition; Permission | 5
+W Interview plan
++ table: Topic, Open question, Follow-up | 8
+W Project log
++ table: Date, Hours, Items done, Questions to ask | 7
+# help-a-new-neighbor | Help a New Neighbor | b | 3-10 | both | community | 0-30 | s | service,social,cooking | hospitality,local knowledge | winter,spring,summer,autumn
+D Welcome someone who has just arrived, from across town or across the world.
+M Welcome a new neighbor in person, share a useful local guide, and check in at least twice more.
+F You turned a stranger's street into a neighborhood.
+O Make a warm first visit; Create a local guide; Offer help without pressure; Welcome across languages
+T Notecard; Small gift; Local map; Phone; Printed guide
+a welcoming a neighbor
+B Bread and salt have greeted new households in Slavic, Jewish, and German homes for centuries. In 1928 the Welcome Wagon company began sending hostesses with baskets to new families in Memphis. Many towns also have groups that help refugees and immigrants settle in. Moving is hard on almost everyone, and one friendly face can change how a place feels.
+V Hospitality = welcoming others with care; Resettlement = helping refugees begin life in a new place; Interpreter = a person who carries spoken words between languages; Block contact = a neighbor willing to pass on news; Mutual aid = neighbors helping each other as equals
+K Making a first visit: Go in daylight, knock, step back, and keep it to five minutes. Say your name, where you live, and one useful fact. Leave a card.
+K Writing a local guide: Include trash day, the nearest library, good groceries, bus lines, clinics, parks, and who to call about the street. Add one joy that only locals know.
+K Offering help: Be specific. I am going to the store on Saturday, can I bring you anything? is easier to answer than let me know if you need something.
+K Sharing across languages: Use short sentences, a translation app, drawings, and patience. Learn how to say welcome, and how to say their names properly.
+R Notice: Find out who is new on your street, building, or in your community.
+R Make a guide: Write one page of local help.
+R Visit: Introduce yourself with a card or small gift.
+R Check in twice: Follow up in the next month.
+R Connect them: Introduce them to one other person or group.
+G Welcome basket: Pack a map, tea towel, light bulb, local treat, and your number.
+G Porch hour: Invite nearby households to a short, simple gathering with lemonade.
+C Welcome team: Join or start a welcome group through a block, building, or refugee agency.
+E People who know even a few neighbors by name often feel safer where they live.
+E In some places, a new neighbor is the one who calls first, so do not be offended by either custom.
+L Neighbors who know each other cope better with storms, illness, and lost cats.
+S Meet outside or at the door, and tell someone where you are. Do not pry into immigration status, faith, money, or reasons for moving, and do not share what you learn. Ask about allergies before giving food. Respect a wish for privacy.
+Q How long should a first visit be? *about five minutes / two hours / all day ! Moving in is tiring.
+Q Which offer is easiest to accept? let me know / *I am going to the store Saturday, what can I bring / good luck ! It is specific.
+Q What should you not ask about? trash day / *immigration status / coffee shops ! Let people share what they choose.
+W Our neighborhood guide
++ table: Need, Where, Tip | Groceries; Library; Trash and recycling; Bus or parking; Clinic and pharmacy; Park; Best bakery; Who to call
+W Welcome cards
++ card: Welcome; My name; Where I live; How to reach me; One local joy | 4
+W Street map of names > Share only with permission.
++ draw: Homes, names, and who has offered help | 11
+# organize-a-community-swap | Organize a Community Swap | i | 10-25 | both | community | 0-60 | e | service,organizing,social,sustainability | event planning,sorting | spring,summer,autumn
+D Fill a room with good things looking for new homes.
+M Plan and run a swap with at least ten people and find a good home for what is left.
+F You turned what was too much for some into just enough for others.
+O Choose fair rules; Plan space and volunteers; Sort and display; Handle leftovers and thanks
+T Tables; Racks; Signs; Sign-up sheet; Boxes; Tape; Snacks; Donation plan
+a a swap
+B Trading came long before money. In wartime Britain, clothing exchanges run by the Women's Voluntary Service helped families dress growing children. Today's swaps cover clothes, seeds, tools, books, toys, and sports gear. The average American throws away many pounds of clothing each year, and most of it could have been worn again.
+V Swap = trading goods without money; Barter = direct trade of one thing for another; Token = a ticket that stands for an item; Circular economy = keeping things in use as long as possible; Textile recycling = turning worn cloth into new material; Greeter = a person who welcomes and explains
+K Setting rules: State what to bring, the condition, a limit, and how trade works. The simplest rule is bring what you can and take what you need.
+K Laying out the room: Put the check-in table by the door, sort by type and size, leave wide paths, and set up a mirror and a try-on corner.
+K Finding helpers: You need greeters, sorters, runners, and a cleanup crew. Write each job on a card.
+K Closing well: Line up a charity, seed library, or textile recycler before the day, and fix the pickup time.
+R Choose a focus: Pick a type of item, date, and accessible place.
+R Set the rules: Write one friendly page.
+R Invite and recruit: Bring in at least ten people and three helpers.
+R Run it: Check in, sort, swap, and tidy.
+R Count and share: Record items swapped and where the leftovers went.
+G Seed swap: Share labeled seed packets in late winter with a planting chat.
+G Book and puzzle table: Set up a mini swap at work, a library, or a building lobby.
+C Repair corner: Invite people who can mend, sharpen, or fix to help guests on the spot.
+E Seed swaps have helped save old garden varieties that companies no longer sell.
+E Giving an item a second owner can nearly halve its yearly share of the resources used to make it.
+L Event planning is a chain of small lists, and now you have them.
+S Do not accept recalled items, car seats, cribs, used helmets, medicine, or opened food and cosmetics. Check for bedbugs. Keep aisles clear, know the exits, and lift with help. Ask the venue about insurance. Offer pickup for people who cannot attend, and keep the event free for all.
+Q Which item should a swap refuse? books / *used car seats / scarves ! Their safety cannot be checked.
+Q When should you plan for leftovers? *before the event / a week later / never ! It keeps you from filling your own garage.
+Q What helps shy guests most? loud music / *a greeter who explains / no signs ! People like to know how it works.
+W Swap plan
++ table: Detail, Plan | Focus; Date and place; Rules; Helpers; Supplies; Rain plan; Where leftovers go
+W Room layout
++ draw: Check-in, tables, try-on, paths, and exits | 12
+W Results
++ table: Type, Came in, Went home, Donated or recycled | 7
++ What I would do next time | 4

@@ -1,0 +1,345 @@
+@ reading
+# shakespeare-explorer | Shakespeare Explorer | b | 8-20 | in | anywhere | 0-30 | s | reading,creative | close reading,performance | winter,spring,summer,autumn
+D Read, watch, and speak Shakespeare without fear.
+M Read one play, see it performed live or on film, and speak a speech aloud.
+F You spoke words that have crossed four hundred years, and made them your own.
+O Follow verse and prose; Untangle an old phrase; Compare page and stage; Perform a short speech
+T A play in an edition with notes; Film, audio, or theater ticket; Pencil; Notebook
+a Shakespeare
+B William Shakespeare was born in Stratford-upon-Avon in 1564 and worked in London as an actor, writer, and part owner of a theater company. Plays at the Globe were held in daylight before a noisy crowd. Boys played the women's roles, since women were not allowed on public stages in England until 1660. Two of his fellow actors gathered his plays in the First Folio in 1623 and saved many from being lost.
+V Iambic pentameter = a line of ten syllables that beats like a heart, soft then strong; Soliloquy = a speech given while alone on stage; Aside = words meant for the audience and not other characters; Folio = a large book made from sheets folded once; Prose = ordinary writing without a set beat; Tragedy = a play that ends in downfall; Comedy = a play that ends in union, often a wedding; Groundling = a person who stood to watch near the stage
+K Reading a hard line: Read to the punctuation, not the end of the line. Find the verb, find who is doing it, and put the words into ordinary order. Then read the original again.
+K Hearing the beat: Tap five strong beats as you speak. Notice where the beat breaks, because something in the character has shifted.
+K Watching for thou and you: Friends, lovers, and masters speaking to servants often say thou. You is more formal. A sudden change shows love, anger, or insult.
+R Choose a play: Try Much Ado About Nothing, Macbeth, or Twelfth Night first.
+R Read it: Take it a scene at a time and keep a list of who is who.
+R See it: Watch a full performance and compare one scene with the text.
+R Study a speech: Put ten to twenty lines into your own words.
+R Speak it: Perform or record it for yourself, a friend, or a group.
+G Kitchen table reading: Share out the parts of one act among friends.
+G Insult and compliment cards: Collect ten of each from the play and use them with kindness.
+C Many Macbeths: Compare two very different productions, perhaps one from another country.
+E Phrases such as wild goose chase and heart of gold appear in his plays.
+E The Globe burned down in 1613 when a stage cannon set its thatched roof on fire.
+L Reading him slowly teaches you to handle any dense text, from contracts to poems.
+S The plays hold violence, prejudice, and grief. Choose what suits you, pause when needed, and talk about views that are hard to accept today.
+Q What is a soliloquy? a duel / *a speech spoken alone on stage / a song ! It lets us hear private thoughts.
+Q How many strong beats are in a line of iambic pentameter? three / *five / ten ! There are ten syllables and five stresses.
+Q What did the First Folio do? *kept many plays from being lost / listed actors' pay / banned comedies ! It was printed in 1623.
+W Who is who
++ table: Character, Wants, Fears, Linked to | 9
+W Then and now > Put these into your own words.
++ table: Shakespeare's line, Act and scene, In my words | 6
+W Speech map > Copy your speech. Mark beats, breaths, and the word that matters most in each line.
++ My speech | 16
+W Page and stage
++ table: Moment, How I pictured it, How they played it | 5
+# ancient-civilizations | Ancient Civilizations | b | 8-20 | in | anywhere | 0-30 | s | reading,learning,travel | research,comparison | winter,spring,summer,autumn
+D Visit cities of clay, stone, and story across five continents.
+M Study three ancient civilizations from different regions and compare how people lived.
+F You traveled thousands of years and found people a good deal like yourself.
+O Place civilizations on a timeline; Compare writing, food, and rule; Weigh evidence; Notice who is left out
+T Library books or museum websites; Map; Notebook; Colored pencils
+B Cities rose separately in several parts of the world. Sumerians pressed wedge-shaped writing into clay in Mesopotamia. Egypt grew along the Nile. The Indus cities of Harappa and Mohenjo-daro had drains and even streets. The Shang in China wrote questions on bone, Caral stood in Peru about five thousand years ago, and Nubian kings and queens ruled at Kerma, Napata, and Meroe.
+V Artifact = an object made or used by people; Archaeology = the study of past life through what is left behind; Cuneiform = wedge-shaped writing from Mesopotamia; Hieroglyph = a picture sign used in writing; Dynasty = a line of rulers from one family; Irrigation = bringing water to fields; Ziggurat = a stepped temple tower; BCE = before the common era
+K Building a timeline: Draw one line for each region and stack them. You will see that the pyramids at Giza were already ancient when Cleopatra lived.
+K Questioning evidence: Stone lasts and cloth does not. Kings had scribes and farmers did not. Ask what kinds of lives would leave no trace.
+K Comparing fairly: Use the same questions for each place, such as food, homes, writing, belief, women's lives, and trade.
+R Choose three: Take them from at least two continents.
+R Make a timeline: Mark five events for each.
+R Study daily life: Learn about food, homes, work, and women's lives.
+R Look at an object: Find one artifact in a museum collection and describe it in detail.
+R Compare: Write or present what they shared and how they differed.
+G Clay letter: Press a short message into clay with a cut straw in the style of cuneiform.
+G Ancient supper: Cook lentils, flatbread, and dates, and learn which foods belong to which place.
+C Return the artifact?: Read both sides of a real case about museum objects and their homelands, and write your view.
+E Enheduanna, a priestess in the city of Ur, signed her poems more than 4,200 years ago. She is the first author known by name.
+E Women in ancient Egypt could own land, run a business, and go to court.
+L Seeing how water, food, and trade shape a society helps you understand news from anywhere.
+S Buy no ancient objects, because looting destroys history. Do not collect artifacts from the ground, since this is often illegal. Leave them in place and report them to a state archaeologist or land manager. Treat human remains and living descendants with respect.
+Q Who is the first author known by name? Homer / *Enheduanna / Cleopatra ! She wrote hymns in Ur.
+Q What is cuneiform? *wedge-shaped writing / a temple / a kind of boat ! It was pressed into wet clay.
+Q Why do we know less about farmers than kings? they did not exist / *they left fewer lasting records / they moved often ! Evidence favors the powerful.
+W Three civilizations
++ table: Question, First, Second, Third | Where and when; Food; Homes; Writing; Belief; Women's lives; Trade; What ended or changed it
+W Timeline
++ table: Date, Region, Event | 12
+W Artifact study
++ card: Object; Where found; Made of; What it may show; What we cannot know | 2
++ draw: The object | 8
+# world-religions-and-cultures | World Religions and Cultures | b | 8-20 | both | anywhere | 0-30 | s | reading,learning,travel | respectful inquiry,comparison | winter,spring,summer,autumn
+D Learn with an open heart how people around the world mark what is sacred.
+M Study five traditions, attend or watch one public observance as a respectful guest, and speak with someone about what theirs means to them.
+F You listened first, and the world grew larger.
+O Describe five traditions fairly; Tell belief from practice; Visit a sacred place with courtesy; Avoid sweeping statements
+T Library books; Calendar; Notebook; Modest clothing for visits
+a religions and cultures
+B Most people in the world identify with a religious tradition, and many others live by philosophies or family customs. Christianity, Islam, Hinduism, Buddhism, Sikhism, and Judaism are among those most often taught. There are also Baha'i, Jain, Shinto, Taoist, Yoruba, and many Indigenous traditions, each with its own depth. No tradition speaks with a single voice.
+V Sacred = set apart as holy; Pilgrimage = a journey to a holy place; Scripture = writings held as sacred; Ritual = a set of meaningful actions; Secular = not religious; Interfaith = among people of different faiths; Fast = to go without food for a time; Denomination = a branch within a religion
+K Learning fairly: Read what members say about themselves first. Say many or some rather than all. Notice differences by place, family, and generation.
+K Being a guest: Look up the customs or call ahead. Ask about dress, head covering, shoes, seating, and photos. Sit quietly, stand when others do if you are comfortable, and do not take part in rites meant only for members.
+K Asking kindly: Try, what does this day mean to your family, or what do you wish people knew? Let people pass on any question.
+R Choose five traditions: Include at least one new to you.
+R Study each: Learn origins, texts or stories, practices, and a holy day.
+R Be a guest: Attend a public service, festival, or open house, or watch a broadcast with an introduction.
+R Have a conversation: Listen to someone's experience with their permission.
+R Reflect: Write what you learned about others and about your own assumptions.
+G Calendar of light: Mark holy days for a year and learn why some dates move.
+G Shared table: Learn why certain foods matter in one tradition and cook a dish that is open to all.
+C Interfaith service: Join a meal, garden, or repair project hosted by several communities.
+E The Islamic calendar follows the Moon, so Ramadan moves about eleven days earlier each year.
+E The Golden Rule, treating others as you wish to be treated, appears in some form in many traditions.
+L It makes you a better neighbor, host, traveler, and coworker.
+S This badge asks for respect and not for a change in belief. Never record or photograph a service without permission. Do not copy closed ceremonies or wear sacred items as costume. If a conversation becomes uncomfortable or pressing, you may thank the person and leave.
+Q What does secular mean? very old / *not religious / secret ! A secular event may still honor tradition.
+Q Which is the most careful sentence? they all believe this / *many people in this tradition do this / everyone knows this ! Traditions hold many voices.
+Q Why does Ramadan move each year? it is chosen by vote / *its calendar follows the Moon / it follows the weather ! A lunar year is about eleven days shorter.
+W Five traditions
++ table: Tradition, Began where, Stories or texts, A practice, A holy day | 5
+W Guest notes
++ card: Where I went; How I prepared; What I saw and heard; What I did not understand; My thank you | 2
+W Before and after
++ table: What I assumed, What I learned, Who taught me | 6
+# women-in-history | Women in History | b | 8-20 | both | anywhere | 0-25 | s | reading,history,service | research,storytelling | winter,spring,summer,autumn
+D Find the women who were there all along, and tell their stories well.
+M Research six women from different times and walks of life, and share one little-known story in public.
+F You put her name back on the page.
+O Find sources beyond the famous names; Read a primary source; Notice gaps in the record; Tell a true story well
+T Library access; Notebook; Copies of letters or photographs; Poster board or slides
+a women's history
+B For centuries, history books said little about women. That was not because they did little. In the 1970s, scholars such as Gerda Lerner helped build women's history as a field of study, and a weeklong celebration in Sonoma County, California, grew into Women's History Month in March 1987.
+B Even women's history has left people out. Black, Indigenous, Asian, Latina, disabled, working-class, and LGBTQ women are often missing from the best-known accounts, so a good search goes wide.
+V Suffrage = the right to vote; Primary source = something made at the time; Oral history = recorded memories of people who were there; Archive = a place that keeps original records; Maiden name = a surname used before marriage; Coverture = the old rule that a wife had no separate legal identity; Attribution = giving credit for work
+K Searching by every name: Women may appear under a maiden name, a husband's name, initials, or a pen name. Try them all, and look under family, club, church, and workplace.
+K Reading a letter: Note who wrote it, to whom, why, and what they might leave out. Copy one line that brings the writer to life.
+K Telling it fairly: Give the setting, use at least two sources, and include flaws. A real person is more interesting than a perfect one.
+R Choose six women: Include different centuries, places, and kinds of work.
+R Research each: Use at least two reliable sources.
+R Work with one primary source: A letter, photo, diary, or recipe book will do.
+R Look close to home: Make one of the six a local woman or a family member.
+R Share a story: Give a talk, make a display, or correct or improve a public record.
+G Dinner party of history: Plan seats for six women and the questions you would ask.
+G Name on the map: List streets, schools, and statues in your town and count how many honor women.
+C Record an elder: Capture a woman's own story on audio with her written permission.
+E The 19th Amendment passed in 1920, but many Black, Native, and Asian American women were kept from voting for decades longer.
+E Before 1974, a bank in the United States could refuse a woman credit without a man's signature.
+L Finding missing people in records makes you a sharper reader of what any source leaves out.
+S Some stories hold violence and loss, so go gently. Ask permission before sharing a living person's story, and respect a no. Check quotations, since many online are invented.
+Q What does suffrage mean? suffering / *the right to vote / a kind of job ! It comes from a Latin word for a vote.
+Q Why search under a husband's name? *many records listed wives that way / it is polite / it is faster ! Mrs. John Smith may be all the page gives.
+Q When did Women's History Month become national in the United States? 1920 / 1945 / *1987 ! It began as a local week.
+W Her story
++ card: Name; Lived; Work; Obstacle; What she changed; Two sources | 6
+W Primary source study
++ table: Question, My answer | What is it?; Who made it and when?; For whom?; What does it show?; What is left out?; What will I check next?
+W Women on my local map
++ table: Place or statue, Named for, A woman?, Who else could be honored | 9
+# famous-inventors | Famous Inventors | b | 6-15 | in | anywhere | 0-25 | s | reading,learning,creative | research,problem solving | winter,spring,summer,autumn
+D Learn how inventions really happen, then sketch one of your own.
+M Study five inventors, including at least two women, and take a small idea of your own to a working model.
+F You studied the great tinkerers and then joined them.
+O Tell a myth from a record; Trace an invention's many hands; Read a patent; Test and improve an idea
+T Notebook; Library or patent database; Cardboard, tape, and string; Scissors
+a inventors
+B The story of a lone genius is usually wrong. The light bulb had many makers before Edison's laboratory found a long-lasting one, and Lewis Latimer improved its carbon filament. Madam C. J. Walker built a national hair care company. Hedy Lamarr shared a patent for a radio method related to later wireless technology. Mary Anderson patented a windshield wiper in 1903, long before car makers wanted it.
+V Patent = a legal right to an invention for a limited time; Prototype = an early working model; Iteration = an improved version after a test; Prior art = proof that something was already known; Trademark = a protected name or symbol; Claim = the part of a patent that says what is new; Assignee = the person or company that owns the patent
+K Checking a story: Ask who else was working on it, who paid, who was left off the patent, and what came before. Look for the actual patent number.
+K Reading a patent: Start with the drawings, then the first claim. Google Patents and the US Patent and Trademark Office let you search for free.
+K Making a prototype: Write the problem in one sentence, build the cheapest version you can, watch someone use it without explaining, and change one thing.
+R Study five inventors: Include at least two women and one person of color.
+R Trace one invention: Make a chain of at least four people or steps.
+R Read a patent: Explain its main claim in plain words.
+R Find a problem: List ten daily annoyances and choose one.
+R Build and test: Make a model, test it with one other person, and improve it once.
+G Take it apart: Open a broken, unplugged, battery-free gadget and draw how it works.
+G Kitchen patents: Find patents for three tools in your kitchen drawer.
+C Pitch it: Explain your idea to a small group in two minutes and take questions.
+E Josephine Cochrane invented a successful dishwasher because she was tired of chipped china.
+E In 1809 Mary Kies received one of the first US patents given to a woman, for weaving straw with silk.
+L Describing a problem clearly is the hardest and most useful part of solving it.
+S Never open microwaves, televisions, or anything with large capacitors, even unplugged, since they can hold a deadly charge. Wear eye protection. Be careful with companies that promise to patent your idea for a big fee, and check them with the Federal Trade Commission.
+Q What does a patent give? fame forever / *a legal right for a limited time / free tools ! In return, the idea is made public.
+Q What is a prototype? *an early working model / a finished product / a lawsuit ! It is meant to be changed.
+Q Who improved the carbon filament for light bulbs? *Lewis Latimer / Mary Anderson / Alexander Graham Bell ! He also drew patents for others.
+W Inventor file
++ card: Inventor; Problem noticed; Invention; Who helped; What stood in the way; Myth or fact I checked | 5
+W Annoyance list
++ table: What bothers me, Who else it bothers, What people do now, An idea | 10
+W Prototype tests
++ table: Version, What I changed, What happened, Next change | 5
++ draw: My invention with labels | 9
+# philosophy-explorer | Philosophy Explorer | b | 6-15 | in | anywhere | 0-20 | s | reading,learning,writing | reasoning,discussion | winter,spring,summer,autumn
+D Ask big questions and learn to think them through with others.
+M Read short works by four thinkers from different traditions and lead one thoughtful conversation.
+F You asked good questions and were brave enough to change your mind.
+O Build a clear argument; Spot common fallacies; Compare traditions; Discuss disagreement with care
+T Short readings; Notebook; A friend or group; Tea, if you like
+a philosophy
+B Philosophy means love of wisdom. In Athens, Socrates taught by asking questions until people saw what they did not know. In China, Confucius wrote of duty and ritual, and the Daodejing praised yielding like water. The Upanishads, Buddhist teachers, Ibn Sina, and Akan and Yoruba proverbs asked about self, mind, and right living too.
+B Women thinkers were often left out. Hypatia taught in Alexandria, Mary Wollstonecraft argued for women's education in 1792, and Simone de Beauvoir and bell hooks changed how we think about freedom, gender, and love.
+V Argument = reasons given to support a conclusion; Premise = a statement an argument starts from; Fallacy = an error in reasoning; Ethics = the study of right and wrong; Epistemology = the study of knowledge; Metaphysics = the study of what is real; Socratic method = teaching through questions; Thought experiment = an imagined case that tests an idea
+K Laying out an argument: Write each reason on its own line, then the conclusion. Ask whether each reason is true, and whether the conclusion really follows.
+K Spotting fallacies: Watch for attacking the person, offering only two choices, twisting someone's view into a weaker one, and saying something is right because it is old or popular.
+K Discussing well: Restate the other person's view until they agree you have it, then answer. Say, what would change your mind?
+R Read four thinkers: Take them from at least three traditions or centuries.
+R Map an argument: Break one reading into premises and a conclusion.
+R Test an idea: Write about one thought experiment, such as the Ship of Theseus.
+R Lead a conversation: Host a talk with at least one other person using three open questions.
+R Write your view: One page on a question you care about, with the best point against it.
+G Question jar: Fill a jar with twenty open questions and draw one at supper.
+G A week with an idea: Try to live by one teaching for seven days and record what happens.
+C Change your mind: Write about a time that good reasons moved you.
+E Socrates wrote nothing down. We know him mostly through his student Plato.
+E Marcus Aurelius wrote his famous Meditations as private notes to himself.
+L Clear thinking helps with votes, purchases, family decisions, and hard conversations.
+S Big questions about death, meaning, or suffering can stir strong feelings. Pause when you need to and talk with someone you trust. In the United States you can call or text 988 at any time for support in a crisis.
+Q What is a premise? a building / *a statement an argument starts from / a conclusion ! Good arguments need true ones.
+Q Which is a fallacy? asking for evidence / *attacking the person and not the idea / changing your mind ! It avoids the real question.
+Q How did Socrates teach? long speeches / *asking questions / written exams ! It is called the Socratic method.
+W Argument map
++ table: Reason, True or not?, Why I think so | 5
++ Conclusion, and does it follow? | 3
+W Four thinkers
++ card: Thinker and time; Big question; Main idea; A line I liked; My objection | 4
+W Fallacy hunt > Collect real ones from advertising, news, and your own thoughts.
++ table: Where I found it, What was said, What is wrong with it | 7
+# folklore-and-fairy-tales | Folklore and Fairy Tales | b | 6-15 | in | anywhere | 0-20 | s | reading,creative,writing | story analysis,storytelling | autumn,winter
+D Follow a story through the woods, across borders, and home again.
+M Read tales from at least four cultures, compare versions of one story, and tell a tale aloud from memory.
+F You kept an old story alive by telling it.
+O Compare variants; Recognize motifs; Learn who collected the tales; Tell a story without a script
+T Folktale collections; Notebook; Index cards; A listener
+a folklore
+B Folktales were told aloud long before they were printed. Ye Xian, a Cinderella-like story, was written down in China in the 800s. Jacob and Wilhelm Grimm first published their collection in 1812, and many of their best stories came from women such as Dorothea Viehmann. French writer Marie-Catherine d'Aulnoy gave us the term fairy tale in the 1690s. Zora Neale Hurston, a trained anthropologist, recorded the tales of Black communities in Florida, where she grew up.
+V Motif = a small repeated story piece, such as a magic helper; Variant = a different version of the same tale; Trickster = a clever figure who breaks rules; Oral tradition = stories passed on by voice; Cautionary tale = a story meant to warn; Tale type = a numbered group of similar stories; Literary fairy tale = one invented by a known author
+K Comparing variants: Make a chart of the hero, the trouble, the helper, the test, and the ending. Small changes show what each teller cared about.
+K Finding motifs: Watch for threes, forbidden doors, youngest children, talking animals, and promises. Then look for them in films.
+K Telling a tale: Learn it as pictures, not words. Memorize only the first and last line. Look at your listener, slow down at the scary part, and trust silence.
+R Read widely: Finish at least eight tales from four cultures.
+R Compare one story: Study three versions, such as Cinderella or Red Riding Hood.
+R Learn about a collector: Find out whose voices they recorded and whether they gave credit.
+R Learn a tale by heart: Practice it as a string of scenes.
+R Tell it: Share it aloud with at least one person.
+G Story map: Draw the path of a tale through its woods, houses, and tests.
+G Turn it around: Retell a tale from the point of view of the wolf, the stepmother, or the spindle.
+C Family lore: Collect three stories, sayings, or superstitions from relatives.
+E In early Grimm versions, some cruel stepmothers were the child's own mother.
+E Anansi the spider traveled with enslaved Akan people from West Africa to the Caribbean and the American South.
+L A person who can tell a story well can teach, comfort, and persuade.
+S Old tales can be violent or carry prejudice. Read ahead before sharing with children. Some stories belong to a certain people or season and are not for anyone to tell, so ask, learn, and give credit.
+Q What is a motif? a moral / *a repeated story piece / a kind of forest ! Magic helpers and sets of three are examples.
+Q Who gave us the term fairy tale? Walt Disney / *Marie-Catherine d'Aulnoy / Aesop ! She wrote in France in the 1690s.
+Q What is the best way to learn a tale for telling? memorize each word / *learn it as a series of pictures / read it from a phone ! It lets you respond to your listener.
+W Three versions
++ table: Part, Version 1, Version 2, Version 3 | Place and time; Hero; Trouble; Helper; Test; Ending; What it values
+W Motif collector
++ table: Motif, Tale, Where else I have seen it | 9
+W Storyteller's map > Draw six scenes and write only a few words under each.
++ draw: Scenes 1 to 6 | 13
++ My first line and my last line | 4
+# genealogy-research | Genealogy Research | b | 10-30 | in | anywhere | 0-40 | s | reading,history,organizing | records research,interviewing | winter,spring,summer,autumn
+D Follow your family, or another person's, back through names, dates, and documents.
+M Build a tree of at least three generations with a source for every fact, and record one family story.
+F You traced the threads that lead to you, or to someone you honor.
+O Interview relatives; Search common records; Cite each fact; Protect privacy
+T Pedigree chart; Folders or free software; Library access to databases; Recorder; Pencil
+B People have kept family lines for law, faith, land, and pride. Alex Haley's Roots, and the 1977 television series, sent many Americans looking for their own past. Some searches meet a wall. Records of enslaved people often gave no surname, and the 1870 census is the first to name most formerly enslaved Black Americans. Adoption, name changes, war, and lost courthouses also leave gaps.
+B Family is wider than blood. You may trace birth, adopted, foster, or chosen family, or research a neighbor or historical figure instead.
+V Pedigree chart = a chart of direct ancestors; Collateral line = brothers, sisters, and cousins; Census = an official count of people; Vital record = a birth, marriage, or death record; Citation = a note telling where a fact came from; Enumerator = the person who took the census; Naturalization = becoming a citizen; Brick wall = a point where the trail seems to stop
+K Starting with yourself: Write what you know and work backward one generation at a time. Never copy an online tree without checking it.
+K Interviewing: Bring photographs, ask open questions, and let silences stretch. Try, what did the kitchen smell like? Get permission before you record or share.
+K Searching the census: US census records are opened to the public after 72 years. Check spelling variations and look at the neighbors on the page, who are often kin.
+K Citing: Write the record type, place, date, page, and where you found it. A fact with no source is only a clue.
+R Fill in what you know: Complete a chart as far as you can.
+R Interview someone: Record at least one conversation or written exchange.
+R Find five records: Use at least three types.
+R Solve one puzzle: Compare sources that disagree and explain which you trust.
+R Share: Make a chart, booklet, or display with sources, leaving out private details of living people.
+G Photo detective: Date an old photograph from clothing, card style, and studio name.
+G Heirloom story card: Write the history of one object and tuck it with the object.
+C Break a wall: Use land, church, newspaper, or military records to go one generation farther.
+E Most of the 1890 US census was damaged by fire in 1921 and later destroyed.
+E The Library of Congress Chronicling America site lets you search millions of old newspaper pages for free.
+L Sorting facts from family legend is good practice for judging any claim.
+S Searching can bring surprises about parentage, loss, or harm. Go slowly and be kind. DNA tests share information about your relatives, so read the privacy terms and think first. Do not publish birth dates, addresses, or mothers' maiden names of living people.
+Q Where should you begin? with a famous ancestor / *with yourself, working backward / with a coat of arms ! Each step proves the next.
+Q When are US census records opened to the public? after 10 years / *after 72 years / never ! It protects privacy.
+Q What is a fact without a source? *a clue / proof / a record ! It still has to be checked.
+W Three generations
++ draw: A tree with names, dates, and places | 14
+W Interview questions
++ table: My question, What they said, To check | 8
+W Research log
++ table: Date, Looking for, Where I searched, What I found, Citation | 9
+# science-experimenter | Science Experimenter | b | 6-15 | in | home | 0-25 | s | learning,nature | experiment design,measuring | winter,spring,summer,autumn
+D Ask a question, change one thing, and see what happens.
+M Carry out four home experiments, and design at least one of them yourself with a fair test.
+F You asked nature a fair question and wrote down the answer.
+O Write a testable question; Control variables; Record data honestly; Draw a careful conclusion
+T Notebook; Kitchen scale; Thermometer; Ruler; Jars; Household materials; Safety glasses
+a science
+B Ibn al-Haytham, who studied light in Cairo about a thousand years ago, insisted that ideas be tested. In the 1880s, Agnes Pockels, who was kept from university, studied surface tension with dishwater at her kitchen sink in Germany. Her work was published in the journal Nature and helped found a field. Good science has often begun at home.
+V Hypothesis = a testable guess with a reason; Variable = something that can change; Control = the version left unchanged for comparison; Data = recorded measurements or observations; Trial = one run of a test; Bias = a leaning that affects results; Surface tension = the pull that makes water act as though it has a skin; Conclusion = what the evidence supports
+K Writing a question: Use this pattern. How does changing one thing affect something I can measure? Does salt water freeze slower is better than why is ice cold.
+K Making it fair: Change only one variable. Keep amount, time, and place the same, and include a control. Repeat at least three times and take the average.
+K Recording honestly: Write results as they happen, including failures. Never erase a strange number. Mark it and look into it.
+R Set up a notebook: Date and number each page.
+R Try three guided experiments: Use the projects here or a trusted source.
+R Design your own: Write the question, variables, and steps.
+R Run it three times: Make a table and a graph.
+R Explain it: Tell someone what you found and what you would test next.
+G Pepper and soap: Sprinkle pepper on water and touch it with a drop of dish soap to see surface tension break.
+G Red cabbage indicator: Use cooled cabbage water to test vinegar, lemon, baking soda, and soap, each in its own cup.
+G Yeast race: Mix yeast with warm water and compare sugar, flour, and nothing at all by measuring the foam.
+C Citizen scientist: Join a project on Zooniverse, eBird, or CoCoRaHS for two weeks.
+E Agnes Pockels's homemade trough inspired tools that laboratories still use.
+E A surprising result repeated by nobody is only a mystery. Repetition is what makes it science.
+L Changing one thing at a time is the best way to fix a recipe, a sleeping habit, or a noisy car.
+S Wear eye protection. Never mix cleaning products or taste an experiment, and use containers not meant for food. Keep heat, glass, and hot water under control. Do not grow unknown microbes from surfaces. Stop if anything smokes, smells harsh, or gets hot when you did not expect it.
+Q How many variables should you change at a time? *one / three / all ! Otherwise you cannot tell what mattered.
+Q What is a control? the person in charge / *the unchanged version for comparison / a dial ! It shows what happens without your change.
+Q What should you do with an odd result? erase it / *record it and look into it / change it to fit ! It may be the most interesting part.
+W Fair test planner
++ My question | 2
++ I think this will happen, because | 3
++ table: Variable, Mine | What I will change; What I will measure; What stays the same; My control
+W Data table
++ table: Version, Trial 1, Trial 2, Trial 3, Average | 6
+W Graph paper
++ draw: Label both sides, then plot my averages | 14
+W Four experiments
++ card: Question; What I did; What happened; What I think it means | 4
+# great-works-of-art | Great Works of Art | b | 6-15 | both | anywhere | 0-30 | s | reading,art,travel | slow looking,art history | winter,spring,summer,autumn
+D Look longer at paintings, sculpture, and textiles until they start to talk back.
+M Spend real time with ten works from different cultures, and curate a small exhibit of your own.
+F You gave great art the one thing it asks for, which is your time.
+O Look before you read; Use the words of line, color, and composition; Place a work in its time; Defend an opinion
+T Museum visit or online collections; Notebook; Colored pencils; Timer
+B The list of great works has changed with the people making it. Museums long favored European painting by men. Other masters were always at work, among them the bronze casters of Benin, Persian miniature painters, Japanese printmakers, and the quilters of Gee's Bend, Alabama. Artemisia Gentileschi painted powerful heroines in the 1600s, and was nearly forgotten for three centuries.
+V Composition = how the parts are arranged; Medium = what a work is made from; Perspective = a way of showing depth; Chiaroscuro = strong contrast of light and dark; Provenance = the record of ownership; Iconography = symbols and their meanings; Curator = a person who chooses and explains works for display; Patron = a person who pays for art
+K Slow looking: Set a timer for five minutes. List what you see, not what you think it means. In the third minute you will notice things you missed.
+K Reading composition: Squint to find the darkest and lightest shapes. Trace where your eye goes first, second, and last. Ask how the artist led you.
+K Asking about the setting: Who paid for it, where did it hang, who made it, and who was meant to see it? How did it come to be where it is now?
+R Choose ten works: Include five cultures or regions and at least three women.
+R Look slowly: Spend five minutes or more with each.
+R Study three deeply: Read about their makers, methods, and times.
+R Copy one: Make a quick sketch to learn how it is built.
+R Curate: Gather six works around a theme and write short labels.
+G One work, three moods: Visit or view the same work on three days and note what changes.
+G Postcard museum: Hang a tiny exhibit of prints or postcards on a door or shelf.
+C Guide someone: Lead a friend through three works by asking only questions.
+E Most museum visitors look at a work for less than thirty seconds.
+E Mona Lisa became world famous partly because it was stolen in 1911.
+L Slow looking builds attention, and attention is the root of nearly every other skill.
+S Keep an arm's length from works, leave bags at the desk, and ask about sketching and photos. Large museums tire the feet, so rest often. Some images show violence or nudity, and you may skip any you like.
+Q What does composition mean? the frame / *how the parts are arranged / the price ! It guides your eye.
+Q What should you do first with a work of art? read the label / *look for yourself / take a photo ! Your own eyes come before the facts.
+Q What is chiaroscuro? *strong light and dark contrast / a type of clay / a museum guide ! It gives drama and depth.
+W Slow looking
++ table: Minute, What I notice now | 1; 2; 3; 4; 5
++ Now I think it may be about | 4
+W Ten works
++ table: Work, Artist or people, Place and date, Medium, One word for it | 10
+W My exhibit
++ Title and theme | 2
++ card: Work; Label in forty words or fewer | 6

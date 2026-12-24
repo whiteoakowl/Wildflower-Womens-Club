@@ -1,0 +1,408 @@
+@ home
+# furniture-restoration | Furniture Restoration | i | 8-30 | both | home | 15-90 | e | home,crafts | sanding,finishing | spring,summer,autumn
+D Bring a tired chair or table back to daily use.
+M Assess, repair, and refinish one piece of wooden furniture.
+F You gave a worn piece another lifetime of use.
+O Judge whether to refinish; Repair loose joints; Strip or sand safely; Apply an even finish
+T Wooden piece; Wood glue; Clamps; Sandpaper in 100, 150, and 220 grit; Finish; Respirator or mask; Gloves; Lead test swabs
+B Thrift and pride have kept furniture in repair for centuries. In American homes, milk paint, shellac, and wax were common finishes before modern varnish. Shellac comes from a resin made by lac insects in India and Thailand. Not every old piece should be refinished. An original surface can be part of its story and value.
+V Patina = the soft surface that comes with age and use; Veneer = a thin layer of fine wood over a plainer one; Mortise and tenon = a joint where a tongue fits a slot; Grit = the coarseness of sandpaper; Shellac = a natural resin finish; Tack cloth = a sticky cloth that lifts dust; Cure = to harden fully
+K Assessing: Wobble it, turn it over, and look for maker's marks, veneer, insect holes, and earlier repairs. If it may be valuable, ask an appraiser before you do anything.
+K Testing a finish: Try alcohol on a hidden spot. If it softens, it is shellac. If only lacquer thinner softens it, it is lacquer. If neither does, it is probably varnish or a modern finish.
+K Fixing a loose joint: Take it apart gently, scrape off old glue, dry fit, glue, and clamp until square. Wipe extra glue with a damp cloth.
+K Finishing: Sand along the grain from coarse to fine, remove all dust, and use several thin coats. Sand lightly between them.
+R Choose and assess: Record its condition with photos.
+R Test for lead: Check any painted piece that may be from before 1978.
+R Clean and repair: Tighten or reglue what is loose.
+R Prepare the surface: Clean, strip, or sand as needed.
+R Finish and care: Apply a finish, let it cure, and write care notes.
+G Clean first: Wash with mild soap, dry, and wax a dull piece. Often that is all it needs.
+G Drop-in seat: Replace the foam and cloth on a dining chair with a staple gun.
+C Match a missing part: Make a simple replacement knob, slat, or drawer runner.
+E Many drawers from before 1860 have only a few uneven dovetails, because they were cut by hand.
+E White rings on a table are usually moisture trapped in the finish, not in the wood.
+L A person who can repair a chair owes much less to the furniture store.
+S Paint from before 1978 may contain lead. Do not sand or heat it. Hire a certified professional or follow EPA lead-safe steps. Avoid strippers with methylene chloride, work outdoors or with strong ventilation, and wear a respirator and gloves. Rags with oil finish can catch fire by themselves, so lay them flat outside to dry or keep them in water in a sealed metal can.
+Q What should you check before sanding old paint? its price / *whether it contains lead / its smell ! Lead dust is poisonous.
+Q Why are oily rags dangerous? they stain / *they can heat up and catch fire / they attract mice ! Drying oils give off heat.
+Q Which way should you sand? in circles / *with the grain / across the grain ! Scratches will not show.
+W Before I begin
++ table: Part, Condition, Repair needed, Tools | 8
++ draw: The piece from the front, with trouble spots marked | 9
+W Finish test
++ table: Finish, Coats, Dry time, Look, Water drop after a day | 5
+W Restoration diary
++ table: Date, What I did, Hours, Cost, Note | 8
+# room-makeover | Room Makeover | b | 10-40 | in | home | 0-200 | e | home,creative | planning,painting | winter,spring,summer,autumn
+D Rethink one room so that it works for the life you live now.
+M Plan and finish a makeover of one room on a budget you set yourself.
+F You changed a room, and it now takes better care of you.
+O Set a purpose for a room; Measure and map; Plan a budget; Carry out a project in stages
+T Tape measure; Graph paper; Painter's tape; Paint supplies if needed; Notebook; Donation boxes
+B Rooms have never stood still. The parlor saved for best gave way to the living room in the early 1900s, and magazines such as the Ladies' Home Journal took part in that change. Kitchens grew smaller and more scientific, then opened up. You may decide what your own rooms are for.
+V Focal point = the spot that draws the eye first; Traffic path = the route people walk through a room; Scale = how sizes relate to each other; Primer = a base coat that helps paint stick; Cutting in = painting a neat line along an edge; Task lighting = light for a certain activity; Undertone = the quiet color beneath a main color
+K Asking the room: List what happens there, what should, and what gets in the way. Choose three words for how it should feel.
+K Mapping: Measure walls, doors, windows, outlets, and furniture. Draw it at a quarter inch to the foot, cut out paper furniture, and move that first. Leave about three feet for a main path.
+K Choosing color: Buy samples and paint large cards. Look at them in the morning, at noon, and under lamps for two days.
+K Working in order: Clear, clean, repair, prime, paint the ceiling, then walls, then trim. Then furniture, light, and small things.
+R Set the purpose: Write a short brief for the room.
+R Measure and map: Try at least two layouts on paper.
+R Budget: Set a limit and list what you can reuse or borrow.
+R Do the work: Complete the changes in stages.
+R Review: Live with it a week and adjust one thing.
+G Free makeover: Shop your own home by swapping lamps, rugs, and art among rooms.
+G One wall: Paint or paper a single wall or the back of a bookcase.
+C Reuse only: Complete the room using only secondhand or repaired items.
+E Moving a mirror across from or beside a window can brighten a dark room more than a new lamp.
+E Paint looks darker once it dries and covers a whole wall.
+L Turning a vague wish into a purpose, plan, and budget works for much more than rooms.
+S Test paint from before 1978 for lead before you sand or scrape. Open windows, take breaks, and use low-odor paint. Move heavy things with sliders and a helper. Keep ladders on level ground. Anchor tall furniture to studs. Leave wiring and structural walls to licensed professionals, and ask your landlord before you begin.
+Q What should you decide first? paint color / *what the room is for / the rug ! Purpose guides every other choice.
+Q What order is best for painting? trim, walls, ceiling / *ceiling, walls, trim / walls, ceiling, trim ! Drips fall on unfinished parts.
+Q How wide should a main path be? one foot / *about three feet / eight feet ! People need space to pass.
+W Room brief
++ table: Question, Answer | Who uses it; What happens here; What gets in the way; Three feeling words; What must stay; My limit
+W Floor plan > One square is six inches.
++ draw: Layout with doors, windows, and outlets | 16
+W Budget and order of work
++ table: Task, Have it, Borrow it, Buy it, Cost, Done | 9
+# interior-decorating | Interior Decorating | b | 8-20 | in | home | 0-100 | e | home,creative,art | color,arranging | winter,spring,summer,autumn
+D Learn how color, light, and arrangement make a home feel like yours.
+M Study the basics, build a scheme board, and decorate two areas so that they feel related.
+F You learned to arrange a home by eye and by heart.
+O Use a color wheel; Layer light and texture; Hang and group objects; Find your own style
+T Color wheel or paint cards; Fabric scraps; Poster board; Tape measure; Level; Picture hooks
+B Edith Wharton co-wrote The Decoration of Houses in 1897 and argued for simplicity and good proportion. Elsie de Wolfe swapped dark Victorian rooms for light paint and chintz, and is often called the first professional decorator in America. Dorothy Draper followed with bold color.
+V Analogous colors = neighbors on the color wheel; Complementary colors = opposites on the color wheel; Value = how light or dark a color is; Balance = visual weight spread around a space; Texture = how a surface feels or seems to feel; Vignette = a small arranged group; Layered lighting = general, task, and accent light together
+K Building a scheme: Start with something you love that has several colors, such as a rug, scarf, or plate. Use about 60 percent of a main color, 30 of a second, and 10 of an accent.
+K Layering light: Give each room at least three sources at different heights. Warm bulbs near 2700 kelvin suit evening rooms.
+K Hanging art: Put the center of the picture near 57 inches from the floor. Over a sofa, leave six to eight inches and keep the group about two-thirds of the sofa's width.
+K Making a vignette: Group three or five objects of different heights, overlap them slightly, and add something living and something with a story.
+R Find your style: Collect fifteen images and name what they share.
+R Make a scheme board: Include colors, textures, and one pattern.
+R Practice: Arrange one shelf or table three ways and photograph each.
+R Decorate two areas: Link them with a color, texture, or shape.
+R Explain: Write why your choices work.
+G Paper picture wall: Tape paper cutouts of your frames to the wall before you make a hole.
+G Pillow play: Combine one large, one medium, and one small pattern in shared colors.
+C For someone else: Help a friend with a small space and listen more than you talk.
+E A room with only one overhead light often feels flat, because light without shadow hides texture.
+E Our eyes read a group of odd numbers as more relaxed than an even pair.
+L Arranging is really editing. It teaches you to see what is enough.
+S Use anchors and hooks rated for the weight, and check for wires and pipes before you drill. Keep fabric away from heaters and bulbs. Tie up blind cords and secure tall furniture where children visit. Skip rugs that slide.
+Q What are complementary colors? *opposites on the wheel / neighbors on the wheel / shades of gray ! They make each other look brighter.
+Q About how high should the center of a picture be? 30 inches / *57 inches / 90 inches ! It is near average eye level.
+Q How many light sources make a room feel layered? one / *at least three / none ! Different heights matter too.
+W My style in words
++ table: Image I like, Colors, Shapes, Feeling | 8
+W Color scheme > Color the largest space with the main color.
++ draw: 60, 30, and 10 | 10
+W Three ways to arrange a shelf
++ table: Version, What I grouped, What worked, What I took away | 3
+# create-a-family-command-center | Create a Family Command Center | b | 3-10 | in | home | 0-60 | e | home,organizing | planning,habit building | winter,spring,summer,autumn
+D Set up one calm spot where the household's days and papers come together.
+M Create a command center, use it for four weeks, and adjust it with everyone who lives there.
+F You built the quiet engine that keeps a household running.
+O Map what gets lost and why; Build a shared calendar; Give papers one path; Hold a weekly check-in
+T Calendar or whiteboard; Hooks; Trays or folders; Pens; Labels; Clock
+a a command center
+B Catharine Beecher wrote in the 1840s that running a home was skilled work that deserved study. Lillian Gilbreth, an engineer and mother of twelve, carried the idea further in the 1920s. She studied steps and motion, and designed a small planning desk for the kitchen with a clock, bills, and a telephone. A command center is a grandchild of that desk. It works for one person, roommates, or a large family.
+V Landing zone = the place things go when you come in; Inbox = one tray for papers that need a decision; Visual cue = something you see that reminds you; Bottleneck = the point where things pile up; Default = what happens if nobody decides; Weekly review = a short look at the week ahead
+K Finding the bottleneck: For three days, note each time someone says where is or did you know. That list is your design brief.
+K Choosing a spot: Put it where people already pause, near the door or kitchen. Hang it at a height everyone can reach.
+K Handling paper: Every sheet goes to act, file, or recycle. Empty the inbox once a week.
+K Meeting for fifteen minutes: Look at the week, share the chores, choose meals, and ask what would help.
+R Observe: Track lost things and missed messages for three days.
+R Plan together: Ask each person what they need.
+R Build it: Include a calendar, inbox, landing zone, and list.
+R Use it for four weeks: Hold a weekly check-in.
+R Improve it: Change at least one part and note why.
+G Launch hooks: Give each person a hook and basket by the door.
+G Dinner deck: Write favorite meals on cards and deal out the week.
+C Share the load: List every hidden task in the house and divide it fairly.
+E Lillian Gilbreth is often credited with shelves inside refrigerator doors and the foot-pedal trash can.
+E A system with fewer steps nearly always beats a prettier one.
+L When everyone can see the plan, no one person has to carry it all in their head.
+S Do not post passwords, account numbers, spare key details, or travel dates where visitors can see them. Keep medicine out of reach of children. Mount boards into studs or with proper anchors.
+Q Where should a command center go? a spare closet / *where people already pause / the attic ! A plan nobody sees does not work.
+Q What are the three choices for a paper? stack, hide, forget / *act, file, or recycle / fold, cut, glue ! Each sheet needs a decision.
+Q What makes a system last? *few steps and regular use / fancy bins / strict rules ! Simple habits stick.
+W Three days of where is it
++ table: What was lost or missed, When, Why, What would help | 9
+W Design my center
++ draw: Wall or door layout with sizes | 12
+W Weekly check-in
++ table: Week, What is coming, Who does what, Meals, What would help | 4
+# seasonal-home-decorating | Seasonal Home Decorating | b | 4-12 | in | home | 0-50 | e | home,crafts,nature | arranging,natural crafts | winter,spring,summer,autumn
+D Bring each season indoors with branches, light, and handmade touches.
+M Decorate for two different seasons using mostly natural, reused, or handmade things.
+F You let the seasons come in and sit down.
+O Gather materials responsibly; Make a wreath or centerpiece; Store decorations well; Create a seasonal rhythm
+T Pruners; Natural materials; Wire or twine; Grapevine or wire ring; Vases; Labeled boxes
+B People have brought greenery inside in midwinter for thousands of years. Romans hung laurel for Saturnalia, and holly and ivy later joined Christian celebrations. Kadomatsu made of pine and bamboo stand at doors for the Japanese New Year. Haft-sin tables welcome spring at Nowruz, and marigolds light the way on Day of the Dead.
+V Wreath = a ring of leaves, flowers, or other materials; Garland = a long string of decoration; Swag = a hanging bundle, thick at one end; Centerpiece = the arrangement in the middle of a table; Forcing = coaxing branches or bulbs to bloom early; Everlasting = a flower that keeps its color when dried
+K Gathering with care: Collect fallen cones and prune where the plant can spare it. Ask before you cut on someone's land, and leave rare plants and berries that birds need.
+K Building a wreath: Tie small bundles, lay each one over the stems of the last, and wrap with wire, always in the same direction.
+K Forcing branches: Cut forsythia or cherry in late winter, slit the stem ends, stand them in cool water, and change it every few days. Blooms take one to three weeks.
+K Storing: Sort by season, wrap breakables, and write contents and a small sketch on the box.
+R Look at each season: List colors, scents, and foods that mean each one to you.
+R Make two handmade pieces: Try a wreath, garland, or centerpiece.
+R Decorate for two seasons: Choose one main spot, such as a mantel or table.
+R Use what you have: Keep a list of reused and natural items.
+R Store well: Pack one season so that next year is easy.
+G Season bowl: Keep one bowl on the table and change what is in it each month.
+G Dried citrus: Bake thin orange slices at 200 degrees Fahrenheit for two to three hours and string them.
+C Other calendars: Learn how a different culture welcomes a season and, if invited, take part.
+E Pine cones close when the air is damp and open when it is dry.
+E In the United States it is against the law to keep most wild bird nests and feathers, so admire them where they are.
+L Marking the seasons gives a year its shape and gives you small things to look forward to.
+S Keep greenery watered and away from candles and heaters. Mistletoe, holly berries, yew, and lilies can poison children or pets, and lilies are deadly to cats. Use lights rated for where you put them, and turn them off at night. Shake insects from anything you bring in.
+Q Which way should wreath bundles face? each one different / *all the same direction / toward the center ! It covers the stems.
+Q What is forcing? pushing a door / *coaxing early bloom / drying herbs ! Cool water and warmth wake the buds.
+Q Which plant is deadly to cats? pine / *lily / wheat ! Even pollen can cause kidney failure.
+W Season wheel > Fill each quarter with colors, scents, foods, and plants.
++ draw: Winter, spring, summer, autumn | 14
+W Decoration plan
++ table: Spot, Season, Natural, Reused, Handmade | 7
+W What is in the box
++ card: Season; Contents; Fix before next year; Idea for next time | 4
+# organize-a-digital-life | Organize a Digital Life | b | 6-15 | in | home | 0-60 | s | home,organizing,learning | file management,online safety | winter,spring,summer,autumn
+D Tidy your files, photos, and accounts, and make them safe.
+M Set up a simple file system, back up what matters, and secure your five most important accounts.
+F You put your digital house in order and locked the doors.
+O Name and sort files; Follow the 3-2-1 backup rule; Strengthen passwords; Reduce noise
+T Computer or phone; External drive or cloud storage; Notebook; Password manager if you like
+a digital organizing
+B One of the first photographs shared from a mobile phone, of a newborn baby, was sent in 1997. Today many of us hold tens of thousands. Early computer files and web pages have already been lost because no one kept a copy in a format that still opens. A little order now is a gift to your future self and to whoever may one day need to find things.
+V Backup = a second copy kept somewhere else; Cloud = storage on distant computers reached through the internet; Two-factor authentication = a second proof when you sign in; Passphrase = a long password made of several words; Phishing = a fake message meant to steal information; Metadata = details stored with a file, such as date and place; Legacy contact = a person you name to manage an account later
+K Naming files: Begin with the date written as year, month, day. For example, 2027-03-14-water-heater-receipt. They will sort themselves.
+K Building folders: Keep to about seven main folders, such as Home, Money, Health, Work, Photos, Projects, and Archive.
+K Backing up: Keep three copies on two kinds of storage with one away from home. Then test one by opening a file from it.
+K Securing accounts: Use a different long passphrase for every account. Turn on two-factor sign-in, beginning with email, since it can reset everything else.
+R Take stock: List devices, accounts, and where your photos live.
+R Set up folders: Move current files into them.
+R Tidy one large area: Clear downloads, email, or a year of photos.
+R Back up and test: Prove that you can restore one file.
+R Secure five accounts: Start with email and banking.
+G Photo ten: Delete the poor ones and star the ten best from one month.
+G Unsubscribe hour: Leave twenty mailing lists and turn off ten alerts.
+C Digital letter: Write directions for a trusted person on how to find your accounts, without writing the passwords in it.
+E Length matters more than odd symbols. Four or five random words can be stronger than a short scramble.
+E Deleting a file seldom erases it at once. The space is only marked as free.
+L You will find papers in seconds, lose fewer memories, and be a harder target for thieves.
+S Never share a sign-in code with anyone who calls or writes to you. Type web addresses yourself and do not follow links in surprise messages. Before you give away a device, sign out and do a factory reset. Never store passwords in a plain note.
+Q What does the 3-2-1 rule mean? three passwords, two emails, one phone / *three copies, two kinds of storage, one away from home / three photos a day ! It protects against loss, theft, and fire.
+Q Which account should you secure first? a game / *your email / a recipe site ! It can be used to reset the others.
+Q How should file dates be written so they sort well? March 14 / *2027-03-14 / 14th ! Year first keeps the order.
+W Digital map > Never write passwords on this page.
++ table: Device or account, What is on it, Backed up?, Two-factor on? | 10
+W Folder plan
++ draw: My folder tree with no more than seven main branches | 11
+W Seven-day tidy
++ table: Day, Task, Minutes, Items cleared | Downloads; Desktop; Email lists; Photos; Apps; Backup; Accounts
+# create-a-household-binder | Create a Household Binder | b | 4-12 | in | home | 5-30 | e | home,organizing | record keeping,planning | winter,spring,summer,autumn
+D Gather the facts of your home into one book that anyone you trust could use.
+M Build a household binder with at least eight sections, and test it with someone else.
+F You wrote the book on your own home.
+O Decide what belongs; Protect sensitive facts; Write clear home instructions; Keep it current
+T Three-ring binder; Dividers; Sheet protectors; Hole punch; Pen; Safe place to store it
+a a household binder
+B For centuries, women kept receipt books that mixed recipes, remedies, accounts, and cleaning tips, and passed them on. Many are now in libraries, where they tell historians about daily life. In 1796, Amelia Simmons published the first known American cookbook. Your binder joins a long shelf.
+V Receipt book = an old name for a handwritten household book; Emergency contact = a person to call in trouble; Shutoff = the valve or switch that stops water, gas, or power; Inventory = a list of what you own; Power of attorney = a legal paper that lets someone act for you; Beneficiary = a person named to receive something
+K Choosing sections: Start with emergency, contacts, home systems, maintenance, medical, pets, insurance, and documents list.
+K Writing instructions: Imagine a kind stranger is staying in your home. Say where, how, and what to do if it does not work. Add photos of the shutoffs.
+K Protecting private facts: Write where a document is, not its number. Lock the binder away, and keep passwords somewhere else.
+R Outline: Choose at least eight sections.
+R Fill in the emergency page: Put it first.
+R Record home systems: Note shutoffs, filters, models, and service people.
+R Add people and pets: Include doctors, allergies, and care notes.
+R Test it: Ask someone to find three things without your help, then fix what was unclear.
+G House sitter sheet: Write one page covering keys, plants, pets, trash day, and Wi-Fi for guests.
+G Appliance photos: Photograph the model plate on each appliance and list them.
+C Twin copy: Keep a second, sealed copy with someone you trust or in a safe deposit box.
+E Some surviving household books hold the handwriting of four generations.
+E In a real leak, most people lose time looking for the shutoff.
+L In illness, travel, or storm, a clear binder lets others help you well.
+S Your binder is a target for identity theft. Do not write Social Security numbers, full account numbers, or passwords in it. Keep it locked but reachable, and tell one trusted person where it is. This is not legal advice, so ask a lawyer about wills and powers of attorney.
+Q What goes on the first page? recipes / *emergency information / warranties ! You may need it in a hurry.
+Q What should never be written in it? the dentist's name / *passwords and full account numbers / trash day ! A lost binder could cause real harm.
+Q How do you know it works? it looks nice / *someone else can use it / it is thick ! A test shows the gaps.
+W Emergency page
++ table: Need, Name and number | Emergency services; Poison Control 1-800-222-1222; Neighbor with a key; Doctor; Veterinarian; Electric company; Gas company; Water company; Insurance agent
++ Our meeting place and address for responders | 2
+W Home systems
++ table: System, Where it is, How to shut it off, Who to call | Water main; Water heater; Gas; Electric panel; Furnace or boiler; Smoke alarms
+W Yearly update
++ check: Phone numbers; Medicines and allergies; Insurance; Pet records; Model numbers; Where papers are kept; Trusted person told
+# laundry-mastery | Laundry Mastery | b | 3-10 | in | home | 0-25 | s | home,practical | stain removal,fabric care | winter,spring,summer,autumn
+D Get clothes clean, keep them longer, and take the mystery out of the care label.
+M Learn care symbols and stain treatment, test four stains, and hand wash one delicate item.
+F You learned to care for cloth so that it lasts.
+O Read care labels; Treat common stains; Hand wash and dry flat; Use less water, heat, and soap
+T Enzyme detergent; White vinegar; Mild soap; Soft brush; White cloths; Drying rack; Fabric scraps
+a laundry
+B Laundry once filled a whole day or more. Water was hauled, heated, and wrung by hand, and many Black women in Southern cities earned a living as washerwomen. In 1881, thousands in Atlanta went on strike for fair pay and won respect for their work. Electric washers spread in American homes during the twentieth century, and changed how women spent their time.
+V Enzyme = a protein in detergent that breaks down stains; Tannin stain = a mark from coffee, tea, or wine; Protein stain = a mark from blood, egg, or milk; Bleeding = loose dye moving into water; Felting = wool shrinking and matting; Agitation = the motion that loosens dirt; Pilling = tiny balls of worn fiber
+K Reading care symbols: The tub means washing, the triangle bleach, the square drying, the iron ironing, and the circle dry cleaning. A cross means do not. Dots mean heat, and more dots mean hotter.
+K Treating stains: Act quickly, blot from the outside in, and rinse from the back. Use cold water for blood. Use dish soap for grease. Check before you dry, because heat sets stains.
+K Loading well: Sort by color, weight, and dirt. Fill loosely to about three-quarters. Most loads need only one or two tablespoons of detergent.
+K Hand washing wool: Use cool water and mild soap, press without rubbing, support the weight, roll in a towel, and dry flat.
+R Decode labels: Read ten labels in your own closet.
+R Sort well: Do a full week of laundry with a clear system.
+R Test stains: Try treatments on four stains on scrap cloth.
+R Hand wash: Clean one delicate item and dry it flat.
+R Write your guide: Post a one-page chart by the washer.
+G Sweater care day: Wash, de-pill, reshape, and store knits with cedar.
+G Washer check: Clean the filter, gasket, and dryer vent, and run a hot empty cycle.
+C Line dry: Skip the dryer for two weeks and compare the look and feel of your clothes.
+E Most of the energy used by a washer goes to heating water, so cold washing saves a good deal.
+E Using too much detergent leaves clothes stiff and dull, because it does not rinse out.
+L Good care can double the life of clothing, which is kind to your purse and to the planet.
+S Never mix bleach with ammonia or vinegar. Clean the lint screen after each load and the vent at least once a year, since lint causes fires. Never dry items with oil, gasoline, or solvent on them. Keep detergent pods locked away from children, and call Poison Control at 1-800-222-1222 if one is swallowed.
+Q What water is best for fresh blood? hot / *cold / boiling ! Heat sets protein stains.
+Q What does a triangle mean on a label? ironing / *bleaching / drying ! A crossed triangle means do not bleach.
+Q Why check a stain before you dry it? *heat can set it / it dries faster / to save soap ! It is much harder to remove later.
+W Care symbols
++ table: Symbol, Draw it, What it means | Wash tub; Tub with hand; Triangle; Square with circle; Iron with one dot; Circle; Any symbol crossed out
+W Stain laboratory
++ table: Stain, Treatment, Minutes, After washing | Tea or coffee; Oil; Tomato; Grass
+W My laundry chart
++ table: Load, Water, Cycle, Detergent, Dry how | 7
+# master-the-sewing-machine | Master the Sewing Machine | b | 8-25 | in | home | 10-60 | e | home,crafts,fiber | machine sewing,troubleshooting | winter,spring,summer,autumn
+D Get to know your machine so well that you can fix most of its complaints yourself.
+M Learn to thread, adjust, and clean a machine, sew a stitch sampler, and finish two useful projects.
+F You and your machine now understand each other.
+O Thread and wind correctly; Balance tension; Sew straight, curved, and buttonhole stitches; Care for the machine
+T Sewing machine and manual; Needles in several sizes; Good thread; Cotton scraps; Seam ripper; Small brush; Machine oil if the manual calls for it
+a the sewing machine
+B Elias Howe patented a lockstitch machine in 1846, and Isaac Singer's company sold a practical one on installment plans that families could manage. Some feared it would end jobs for seamstresses. In factories it often meant long hours and low pay, and the Triangle Shirtwaist fire of 1911, which killed 146 workers, led to new safety laws. At home it gave many people a trade and some independence.
+V Bobbin = the small spool that holds the lower thread; Presser foot = the part that holds cloth down; Feed dogs = the teeth that move the cloth; Tension = how tightly thread is held; Lockstitch = a stitch made from two threads; Selvage = the finished edge of fabric; Backstitch = a few reverse stitches that lock a seam; Zigzag = a side-to-side stitch
+K Threading: Raise the presser foot first so that thread can slip between the tension discs. Follow the numbers on the machine, then draw up the bobbin thread.
+K Choosing a needle: Use size 80/12 for most cotton, 70/10 for light cloth, and 90/14 to 100/16 for denim. Ballpoint is for knits. Put in a new one after about eight hours of sewing.
+K Balancing tension: Sew with two thread colors. If top thread shows below, tighten the top a little. If bobbin thread shows above, loosen the top. Rethread before you change anything.
+K Steering: Guide the cloth lightly and let the feed dogs pull it. Look at the seam guide, not the needle.
+R Meet your machine: Label its parts from the manual.
+R Thread and wind: Do it five times until it is easy.
+R Make a sampler: Sew straight, zigzag, curved, and corner seams and a buttonhole.
+R Finish two projects: Choose useful items of your own.
+R Clean and care: Brush out lint, change the needle, and log it.
+G Pillowcase: Sew one with French seams from a yard and a quarter of cotton.
+G Boxed tote: Make a sturdy bag with square corners and strong straps.
+C Difficult cloth: Sew a sample with knit, denim, or a zipper and note the settings.
+E A great many problems disappear when you rethread the machine and change the needle.
+E Early Singer machines are so sturdy that many over a hundred years old still sew.
+L You can hem, mend, and make, and you will be less afraid of any machine with a manual.
+S Keep fingers away from the needle and your hair tied back. Turn off and unplug the machine before you change a needle, clean, or oil it. Do not sew over pins. Wear glasses in case a needle breaks. Take a break every half hour and keep cords out of the walkway.
+Q What should you do first when stitches look wrong? buy a new machine / *rethread and change the needle / sew faster ! It fixes most trouble.
+Q Why raise the presser foot to thread? *it opens the tension discs / it looks better / it stops the motor ! Thread must sit between them.
+Q What moves the cloth? your hands / *the feed dogs / the bobbin ! You only steer.
+W Name the parts
++ draw: My machine with at least ten parts labeled | 12
+W Stitch sampler record > Staple your samples to the back.
++ table: Fabric, Needle, Stitch length, Tension, Result | 9
+W Trouble finder
++ table: Problem, First thing to try, What worked | Thread nests under cloth; Skipped stitches; Needle breaks; Puckered seams; Thread snaps
+# learn-to-use-hand-tools | Learn to Use Hand Tools | b | 5-15 | both | home | 10-60 | s | home,practical | measuring,tool use | winter,spring,summer,autumn
+D Get comfortable with a hammer, saw, level, and screwdriver.
+M Learn eight hand tools and use them to build or repair two things.
+F You picked up the tools and learned to trust your own hands.
+O Name and choose tools; Measure and mark accurately; Drive, cut, and fasten; Store and care for tools
+T Claw hammer; Screwdrivers; Tape measure; Level; Hand saw; Pliers; Adjustable wrench; Utility knife; Safety glasses; Scrap wood
+a hand tools
+B The oldest stone tools are more than three million years old. In the Second World War, millions of women, including the shipyard and aircraft workers called Rosies, learned trades they had been told were beyond them. When the war ended many were sent home, though they kept what they knew. Anyone can learn these skills at any age, with patience and scrap wood.
+V Kerf = the slot a saw blade cuts; Pilot hole = a small hole that guides a screw; Stud = an upright board inside a wall; Torque = turning force; Square = at an exact right angle; Plumb = perfectly upright; Level = perfectly flat; Flush = even with the surface around it
+K Measuring: Hook the tape, read it straight on, and mark with a sharp V. Measure twice. Learn the sixteenth marks on a ruler.
+K Hammering: Hold it near the end of the handle. Start the nail with taps, move your fingers away, then swing from the elbow and let the weight work.
+K Driving screws: Fit the tip to the screw exactly. Drill a pilot hole slightly thinner than the screw so that wood does not split. Push firmly as you turn.
+K Sawing: Clamp the wood. Begin with a few short pulls backward to make a groove, then use long, light strokes. Support the piece that will fall.
+R Meet the tools: Learn the name and use of at least eight.
+R Practice marking and cutting: Cut three pieces within a sixteenth of an inch.
+R Practice fastening: Drive ten nails and ten screws straight.
+R Build one thing: Finish a small project from wood.
+R Fix one thing: Repair something in your home.
+G Garden kneeler or step: Build a simple low box and test that it is level and strong.
+G Hang it straight: Mount a shelf or picture using a level and proper anchors.
+C Tool library: Borrow from or help at a tool-lending library, or start a small sharing list with neighbors.
+E The two-by-four you buy really measures one and a half by three and a half inches.
+E Many claw hammers have changed very little in shape since Roman times.
+L A small bag of tools and the skill to use them will save calls, money, and patience.
+S Wear safety glasses and closed shoes. Clamp your work and keep hands behind the blade. Cut away from yourself. Check for wires and pipes before going into a wall. Use the right tool, retire broken handles, and store blades covered and out of children's reach. Never work when tired.
+Q Why drill a pilot hole? *to keep wood from splitting / for decoration / to save screws ! It clears space for the screw.
+Q What does plumb mean? *perfectly upright / purple / full of water ! Check it with a level or a weighted string.
+Q Where should you hold a hammer? near the head / *near the end of the handle / with both hands ! It gives a stronger, steadier swing.
+W Tool cards
++ card: Tool; Used for; How to hold it; Safety; Care | 6
+W Ruler practice > Draw lines of these lengths, then check them.
++ table: Length, My line measured, Off by | 3 1/4 inches; 2 5/8 inches; 4 1/16 inches; 1 7/8 inches; 5 1/2 inches
+W Project plan
++ draw: Sketch with measurements | 10
++ table: Part, Length, Width, Number | 6
+# create-a-home-maintenance-calendar | Create a Home Maintenance Calendar | b | 3-10 | both | home | 0-30 | s | home,organizing,practical | planning,home systems | winter,spring,summer,autumn
+D Catch small problems early with a simple plan for the year.
+M Walk through your home, make a twelve-month calendar, and complete one full season of tasks.
+F You learned what your home needs, and when.
+O Inspect a home from top to bottom; Match tasks to seasons; Know what to leave to professionals; Keep useful records
+T Notebook; Flashlight; Calendar; Ladder if safe; Basic tools; Home manuals
+a a home maintenance calendar
+B Farm families once hung almanacs by the kitchen door and planned chores around frost, moon, and harvest. Benjamin Banneker, a Black astronomer and farmer from Maryland, published his own almanacs in the 1790s. A house still has its seasons. Water, heat, and time wear at it a little each day.
+V Weatherstripping = material that seals gaps around doors and windows; Caulk = a flexible filler for joints; Flashing = thin metal that keeps water out of roof joints; Sump pump = a pump that clears water from a basement; Anode rod = a part that protects a water heater from rust; GFCI = an outlet that shuts off quickly to prevent shock; Gutter = the channel that carries water off a roof
+K Walking through: Go room by room and then outside. Look for stains, cracks, soft spots, smells, and sounds. Water is the first enemy, so follow where it goes.
+K Setting the rhythm: Test alarms monthly. Change filters every one to three months. Clean gutters in late spring and autumn. Flush the water heater yearly as the manual says.
+K Knowing your limits: Hire licensed people for gas, major electrical work, roofs, and anything structural. Call early, before the season is busy.
+R Inspect: Complete an indoor and outdoor walk-through.
+R Learn your systems: Find ages, filter sizes, and shutoffs.
+R Build the calendar: Give each month no more than four tasks.
+R Do one season: Complete it and record dates and costs.
+R Set reminders: Choose a method you will really use.
+G Draft hunt: On a windy day, hold a strip of tissue near windows and doors and seal two leaks.
+G Drain day: Clean every drain and stopper with a plastic hair catcher.
+C Five-year look: List the age of your roof, appliances, and heating, and plan savings for what comes next. Renters can make a request list for the landlord.
+E One faucet that drips once a second can waste more than three thousand gallons in a year.
+E Clean refrigerator coils and good door seals help it use less power.
+L Small regular care beats large sudden repair in homes, health, teeth, and friendships.
+S Turn off power at the panel before you touch fixtures. Use a stable ladder with someone near, and stay off the roof. If you smell gas, leave at once and call from outside. Test for lead and asbestos before you disturb old paint or insulation. Fit carbon monoxide alarms on each level.
+Q How often should smoke alarms be tested? *monthly / every five years / never ! Replace the whole unit after ten years.
+Q What causes the most home damage over time? dust / *water / light ! Follow where it goes.
+Q What should you do if you smell gas? find the leak / light a match / *leave and call from outside ! Do not touch switches.
+W Walk-through
++ table: Area, What I found, Urgent soon or later, Who does it | Kitchen; Bathroom; Bedrooms; Basement or crawl space; Attic; Roof from the ground; Gutters; Doors and windows
+W My twelve months
++ table: Month, Tasks, Done | January; February; March; April; May; June; July; August; September; October; November; December
+W Service record
++ table: Date, Work done, Who did it, Cost, Next due | 9
+# host-a-dinner-party | Host a Dinner Party | b | 5-14 | in | home | 25-100 | e | home,cooking,social | hosting,menu planning | winter,spring,summer,autumn
+D Gather people around a table and enjoy your own party.
+M Plan and host a dinner for at least three guests, with a timeline you can follow calmly.
+F You opened your door, set the table, and made people feel at home.
+O Plan a menu you can manage; Work back from serving time; Set a welcoming table; Look after guests
+T Menu; Shopping list; Table settings; Serving dishes; Timer; Thank-you notes
+a hosting
+B Rules for dining have changed with every age. Forks were once thought silly, and Victorian tables could hold a dozen pieces of silver for one person. During Prohibition, small cocktail parties at home became popular. In 1950s Montgomery, Alabama, Georgia Gilmore cooked to raise money for the civil rights movement, and showed that a good meal can feed both people and a cause.
+V Mise en place = having everything ready before you cook; Course = one part of a meal; Buffet = guests serve themselves; Family style = dishes are passed at the table; Tablescape = the way a table is decorated; RSVP = please reply, from a French phrase; Cross-contact = when an allergen touches another food
+K Choosing a menu: Cook one hot dish, make one ahead, and buy one. Never try more than one new recipe. Ask about allergies and diets when you invite.
+K Building a timeline: Begin at serving time and work back. Include resting meat, warming plates, and thirty minutes for yourself.
+K Setting the table: Fork on the left, knife and spoon on the right with the blade in. Glass above the knife. Keep flowers lower than eye level.
+K Hosting: Greet each person, offer a drink, introduce two people through something they share, and start the talk with an open question.
+R Invite: Choose the date and guests, and ask about food needs.
+R Plan: Write the menu, shopping list, and timeline.
+R Prepare: Do at least half the work a day ahead.
+R Host: Serve the meal and sit down with your guests.
+R Follow up: Write thank-yous and notes for next time.
+G Soup supper: Serve one big pot, good bread, and a salad that guests bring.
+G Question cards: Write ten gentle questions and put one under each plate.
+C Themed table: Build the evening around a book, garden, place, or decade.
+E Georgia Gilmore's secret kitchen club sold food to help fund the Montgomery bus boycott.
+E Guests remember how they felt long after they forget what was served.
+L Planning backward from a deadline works for travel, projects, and any event.
+S Keep hot food above 140 degrees Fahrenheit and cold food below 40, and put leftovers away within two hours. Take allergies seriously, and use clean boards and spoons. Offer good drinks without alcohol, and see that no one drives after drinking. Watch candles near sleeves, hair, and napkins.
+Q How should you build a cooking timeline? start at breakfast / *work back from serving time / guess ! It shows what has to begin first.
+Q How many new recipes are wise for a party? *one at most / five / all of them ! You want time with your guests.
+Q When should you ask about allergies? at dessert / *when you invite people / never ! You need time to plan.
+W Party plan
++ table: Detail, My plan | Date and time; Guests; Food needs; Menu; Drinks; Table; Music
+W Countdown
++ table: When, What to do, Done | One week before; Two days before; Day before; Morning; Two hours; One hour; Thirty minutes; Serving time
+W Seating and settings
++ draw: The table with names and one full place setting | 10
+W Host's notes
++ What people loved, and what I will change | 6
