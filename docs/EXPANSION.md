@@ -25,7 +25,7 @@
 
 ## Which document is which
 
-- **Guidebook**: pages to read. Pages to write on are left out (`WRITE_ON` in `lib/booklets.ts`).
+- **Guidebook**: pages to read. Pages to write on, projects, challenges, the checklist, and the certificate are left out, because each has a booklet of its own (`lib/booklets.ts`). A test fails if a page is ever in two documents.
 - **Worksheets**: letter-size sheets with no cover, one to a page. The first 135 badges and the six challenges were stored with a title and blank lines, so `content/worksheets.json` holds their layouts and `lib/sheets.ts` applies them. Once an administrator saves a worksheet in the guide editor, the saved one is used.
 - **Booklets**: each has its own cover, and half-page is the usual size.
 - **Thread guides** are for administrators only: Admin, Badge library, a category, Thread guide. The migration `20261226000100_thread_guides_admin_only.sql` closes the table to members as well.
