@@ -1,0 +1,370 @@
+@ travel
+# covered-bridge-explorer | Covered Bridge Explorer | b | 4-12 | out | destination | 0-40 | e | travel,history,nature | observation,sketching | spring,summer,autumn
+D Track down old timber bridges and learn what holds them up.
+M Visit at least two covered bridges, identify the truss in each, and record their stories.
+F You crossed old timbers and learned to read the work of their builders.
+O Explain why bridges were covered; Recognize common trusses; Research a local structure; Visit a historic site gently
+T Notebook; Camera; Tape measure; Local map; Flashlight
+a covered bridges
+B A roof was never there for romance. Uncovered wooden bridges rotted within ten or twenty years, but a covered one could last a century or more. Thousands were built in the United States during the 1800s. Fewer than a thousand remain. Pennsylvania has the most, followed by Ohio.
+B Many builders are well remembered, among them Theodore Burr, Ithiel Town, and Horace King, a master bridge builder in the South who was born into slavery and later served in the Alabama legislature.
+V Truss = a frame of triangles that carries weight; King post = the simplest truss, with one center post; Lattice = a truss of crisscrossed planks; Burr arch = an arch joined to a truss; Portal = the entrance to a bridge; Abutment = the support at each end; Span = the distance between supports; Trunnel = a wooden peg, from tree nail
+K Reading a truss: Stand inside and look at the side walls. One triangle around a center post is a king post. A crisscross like garden trellis is a town lattice. A great curve along the wall is a Burr arch.
+K Researching: Look for a date on the portal, then check the state register of historic places or the local historical society.
+K Sketching structure: Draw only the main lines first. Count the panels between posts, then add the roof and siding.
+R Find them: Map covered bridges you can reach.
+R Visit two: Spend at least twenty minutes at each.
+R Identify the truss: Draw or photograph the frame.
+R Research a story: Learn who built one bridge and what nearly ended it.
+R Share: Make a page, map, or small display.
+G Craft stick truss: Build two small model bridges, one with triangles and one without, and see which holds more books.
+G Driving loop: Plan a half-day route that links bridges, a picnic spot, and a small town.
+C Help one stand: Give an hour or a small gift to a group that looks after a historic bridge.
+E Some towns charged a toll, and a fine for crossing faster than a walk, because trotting horses shook the frame.
+E They are often called kissing bridges, since the shade gave couples a private minute.
+L Once you see triangles holding up a bridge, you will notice them in roofs, cranes, and bicycles.
+S Watch for cars, since bridges are narrow and dark. Obey weight and height limits. Do not climb the trusses or walk on loose planks. Riverbanks are slick. Park well off the road.
+Q Why were bridges covered? *to protect the timbers from weather / to hide travelers / to keep horses warm ! Dry wood lasts far longer.
+Q Which shape gives a truss its strength? square / circle / *triangle ! It cannot be pushed out of shape.
+Q What is a trunnel? a small tunnel / *a wooden peg / a toll taker ! The word comes from tree nail.
+W Bridge record
++ card: Name; Water it crosses; Year built; Builder; Truss type; Length; Condition | 3
+W Truss sketches
++ draw: King post, lattice, and arch, with arrows showing push and pull | 12
+W Bridge timeline
++ table: Year, What happened, Source | 7
+# historic-cemetery-explorer | Historic Cemetery Explorer | b | 4-10 | out | destination | 0-20 | e | travel,history | reading stones,research | spring,summer,autumn
+D Walk quietly among old stones and learn the lives and art they hold.
+M Visit two historic cemeteries, record symbols and epitaphs, and research one person's life.
+F You listened to quiet places and brought a forgotten name back into the light.
+O Read gravestone symbols; Date a stone by its style; Research a life; Visit with respect
+T Notebook; Camera; Small mirror or flashlight; Water; Soft brush only if permitted
+a historic cemeteries
+B Early New England stones carry winged skulls that softened over time into winged faces and later into willows and urns. In 1831 Mount Auburn Cemetery in Massachusetts opened as a garden for the dead, and people came to walk and picnic. It helped inspire public parks.
+B Not everyone was given a stone. Many burial grounds of enslaved people, poor families, and immigrants were unmarked or built over. Volunteers and descendants across the country are now working to find and protect them.
+V Epitaph = words written in memory on a stone; Headstone = the marker at the head of a grave; Cenotaph = a monument to someone buried elsewhere; Obelisk = a tall four-sided pillar; Willow and urn = a symbol of mourning from the early 1800s; Sexton = a person who cares for a churchyard; Consort = an old word for a wife who died before her husband; Relict = an old word for a widow
+K Reading a worn stone: Use a mirror or flashlight to throw light across the face from the side. Take a photo and raise the contrast. Never use chalk, shaving cream, or wire brushes.
+K Dating by style: Dark slate with a winged skull suggests the 1700s. White marble with willows suggests the early to middle 1800s. Granite became common in the late 1800s.
+K Finding a life: Begin with the name and dates. Then try census records, old newspapers, city directories, and the local historical society.
+R Learn the etiquette: Read the rules and hours for each place.
+R Visit two cemeteries: Choose different ages or traditions if you can.
+R Record ten symbols: Draw or photograph them and look up possible meanings.
+R Research one person: Write a short life story with at least two sources.
+R Give something back: Tidy litter, transcribe stones for a database, or thank the caretakers.
+G Symbol dictionary: Draw a small guide to the symbols near you.
+G Life in numbers: Record twenty sets of dates from one decade and look for patterns, such as an epidemic year.
+C Preservation workshop: Learn from trained conservators how stones are cleaned safely.
+E A carved hand pointing up usually shows hope of heaven, not a direction for visitors.
+E Pennies on the stone of Benjamin Franklin in Philadelphia recall his famous saying about saving.
+L Learning to find one ordinary person in old records prepares you to trace your own family.
+S Watch for sunken ground, leaning stones, snakes, and wasps. Never lean on or lift a marker. Do not make rubbings, since they damage old stone. Keep a distance from funerals and mourners. Do not post locations of fragile or unmarked burial grounds without asking the community that cares for them.
+Q What is an epitaph? a flower / *words in memory on a stone / a type of tomb ! It may be a verse or a single line.
+Q What is safe for reading a worn stone? chalk / shaving cream / *light from the side ! Shadows show the letters without harm.
+Q What does a winged skull suggest about age? *the 1700s / the 1990s / ancient Rome ! It was common in colonial New England.
+W Stone record
++ card: Name and dates; Stone and shape; Symbols; Epitaph; What I wonder | 4
+W Symbol finder
++ table: Symbol, Possible meaning, Where I saw it, Date on the stone | Willow and urn; Winged face; Lamb; Clasped hands; Anchor; Ivy; Broken column; Open book
+W One life
++ table: Year, Event, Source | 7
++ What I would ask this person | 4
+# visit-a-planetarium | Visit a Planetarium | b | 3-6 | in | destination | 5-30 | s | travel,learning,nature | sky knowledge,observation | winter,spring,summer,autumn
+D Lean back under a dome and take a tour of the night sky.
+M Visit a planetarium or join a live dome or online sky show, then find three of its stars outdoors.
+F You learned the sky under a dome, then found it waiting outside.
+O Describe how a planetarium works; Name seasonal constellations; Use a star map; Compare the show with the real sky
+T Notebook; Red light or flashlight covered with red film; Star map; Warm layers
+a planetariums and the night sky
+B In 1923 the Zeiss company in Germany showed the first modern projector planetarium, and people called it the Wonder of Jena. Chicago's Adler Planetarium opened in 1930 as the first in the Western Hemisphere. NASA later trained Apollo astronauts in a planetarium so that they could steer by the stars if their computers failed.
+V Dome = the curved ceiling that serves as a sky; Constellation = one of 88 official areas of the sky; Asterism = a familiar star pattern such as the Big Dipper; Zenith = the point straight overhead; Horizon = the line where sky meets land; Ecliptic = the path the Sun and planets seem to follow; Magnitude = a measure of brightness, where lower is brighter
+K Getting the most from a show: Arrive early, choose a seat toward the back or middle, and pick three things to remember. Ask the presenter a question afterward.
+K Using a star map: Set it to the date and time, face a direction, and hold the map so that this direction is at the bottom. Begin with one bright star and hop from there.
+K Seeing in the dark: Give your eyes twenty minutes without white light. Look a little to the side of faint objects to see them better.
+R Prepare: Write three questions about the sky.
+R See a show: Attend in person, or join a live or recorded dome show if none is near.
+R Record it: Draw two constellations from the show.
+R Go outside: Find at least three stars, planets, or patterns within two weeks.
+R Compare: Write what the dome showed that your own sky could not, and the reverse.
+G Constellation can: Poke a star pattern in the bottom of a can and shine a light through it.
+G Sky from my door: Draw your horizon and mark where the Moon rises on three nights.
+C Many skies: Learn star stories from two cultures, using sources from those communities.
+E The North Star stays almost still while other stars circle it, and people escaping slavery used it to find the way north.
+E Some planetariums travel. They are inflatable domes that fit in a school gym.
+L Knowing a few stars makes any dark place feel more familiar.
+S Dome shows can cause motion sickness or trouble for those sensitive to flashing lights, so ask first and sit at the back. For stargazing, choose safe footing, dress warmly, and go with someone. Never look at the Sun without certified eclipse viewers.
+Q How many official constellations are there? 12 / *88 / 365 ! They cover the whole sky.
+Q How long do eyes need to adjust to the dark? one minute / *about twenty minutes / two hours ! White light resets the clock.
+Q Which is brighter? *magnitude 1 / magnitude 4 / magnitude 6 ! Lower numbers mean brighter.
+W Before and after
++ table: My question, What I learned at the show, What I still wonder | 5
+W Draw and connect
++ draw: Two constellations with their brightest stars named | 13
+W Under the real sky
++ table: Date and time, Direction, What I found, How dark | 6
+# visit-an-aquarium | Visit an Aquarium | b | 3-6 | in | destination | 0-45 | s | travel,animals,nature | observation,conservation | winter,spring,summer,autumn
+D Spend a slow, blue afternoon with animals that live under water.
+M Visit an aquarium, observe four animals closely, and take one step for healthier water.
+F You slowed down and learned to look through the glass.
+O Notice adaptations; Compare habitats; Choose a responsible aquarium; Connect home habits to water health
+T Notebook; Pencil; Watch; Quiet shoes
+a aquatic animals
+B In the 1830s, French scientist Jeanne Villepreux-Power built glass tanks to study living octopuses and is often called the mother of aquariums. The first public aquarium opened at the London Zoo in 1853. Good modern aquariums also rescue animals, breed threatened species, and do research.
+V Adaptation = a feature that helps a living thing survive; Bioluminescence = light made by a living thing; Estuary = where a river meets the sea; Invertebrate = an animal without a backbone; Coral bleaching = coral losing its colorful algae under stress; Schooling = fish moving together; Swim bladder = a gas-filled organ that helps fish float; Accreditation = a check against set standards
+K Watching closely: Choose one tank and stay for ten minutes. Note where each animal spends its time, how it moves, and what it does when others come near.
+K Seeing adaptations: Look at mouth, eyes, fins, and color. A mouth on the underside often means a bottom feeder. A forked tail suggests a steady, fast swimmer.
+K Choosing well: Check for accreditation by the Association of Zoos and Aquariums, and look for clear signs about rescue, care, and where animals came from.
+R Plan: Choose an aquarium and read about its standards.
+R Watch four animals: Include at least one invertebrate.
+R Compare two habitats: Note temperature, light, plants, and animals.
+R Ask a question: Speak with staff or a volunteer.
+R Act for water: Change one habit, such as seafood choices, litter, or lawn chemicals.
+G Fish shape hunt: Draw five body shapes and guess the way of life that goes with each.
+G Seafood card: Look up three fish you eat in a sustainable seafood guide.
+C Local water: Visit a nearby pond, creek, or shore and list the living things you find.
+E An octopus has three hearts and blue blood.
+E Corals are animals, and many of them build their skeletons grain by grain over centuries.
+L Slow looking is a skill, and clean water begins in ordinary kitchens and gardens.
+S Follow touch pool rules, use two wet fingers, and wash hands after. Do not tap glass or use flash. Weekday mornings and quiet hours are gentler for anyone bothered by crowds. Floors can be slippery.
+Q What is an invertebrate? a fish / *an animal without a backbone / a plant ! Jellies, octopuses, and crabs are all examples.
+Q What does a downward-facing mouth suggest? *feeding from the bottom / flying / sleeping upright ! Body shape gives clues.
+Q What is coral? a plant / a rock / *an animal ! Tiny polyps build the reef.
+W Four close looks
++ card: Animal; Habitat; Body shape and mouth; What it did in ten minutes; My question | 4
+W Habitats compared
++ table: Feature, First habitat, Second habitat | Light; Temperature; Plants or coral; Animals; Dangers they face
+W Design a sea creature
++ draw: An animal suited to a dark, cold, deep place | 11
+# visit-a-zoo | Visit a Zoo | b | 3-7 | out | destination | 0-40 | s | travel,animals,learning | observation,conservation | spring,summer,autumn
+D See a zoo with a scientist's patience and a kind, questioning mind.
+M Visit an accredited zoo or sanctuary, complete three timed observations, and learn about one conservation program.
+F You watched patiently, asked good questions, and cared about the answers.
+O Record behavior without guessing; Judge an exhibit from the animal's view; Learn how breeding programs work; Weigh different opinions
+T Notebook; Watch; Water; Hat; Map of the grounds
+a zoo animals
+B Kings once kept menageries to show power. Public zoos opened in the 1700s and 1800s, often with bare cages, and some even displayed human beings, a cruelty now widely condemned. Accredited zoos today focus on welfare and conservation. Zoo breeding helped return the Arabian oryx, the California condor, and the black-footed ferret to the wild.
+V Ethogram = a list of behaviors used for observing; Enrichment = activities that let animals behave naturally; Species survival plan = a program that manages breeding across zoos; Endangered = at serious risk of extinction; Keystone species = one that many others depend on; Sanctuary = a home for animals that cannot be released; Reintroduction = returning animals to the wild
+K Watching like a scientist: Every minute for ten minutes, write what the animal is doing at that moment. Write resting with eyes closed, not bored or sad.
+K Judging an exhibit: Look for choice of sun and shade, hiding places, company, things to do, and distance from crowds. Pacing may be a sign of stress, though one short visit cannot tell you the cause.
+K Asking about conservation: Find out which programs the zoo funds, where, and with what results.
+R Choose with care: Check for accreditation by the AZA or Global Federation of Animal Sanctuaries.
+R Observe three animals: Complete a ten-minute record for each.
+R Review one exhibit: Note what works and what you would improve.
+R Study a program: Learn about one species and what threatens it.
+R Reflect: Write a fair paragraph on what zoos do well and where people disagree.
+G Sketch in motion: Fill a page with thirty-second drawings of one animal.
+G Sound map: Sit still for five minutes and mark every animal sound and its direction.
+C Act for wildlife: Support one habitat project, or make a yard, balcony, or window safer for wild birds.
+E Every zebra's stripes are different, and so is every giraffe's pattern.
+E In 1987 only about two dozen California condors were left. Now there are more than five hundred, counting those in the wild.
+L Separating what you see from what you assume is a habit that improves every conversation.
+S Stay behind barriers and never feed or call to animals. Keep food packed away. Plan for heat, walking, and rest, and ask about mobility aids. Avoid places that offer photos with cubs or rides on wild animals.
+Q Which note is an observation? it is bored / *it is lying down with eyes closed / it hates the rain ! It says only what you can see.
+Q What is an ethogram? *a list of behaviors / a kind of cage / an animal's weight ! Researchers use one to record fairly.
+Q What should make you avoid an animal attraction? hidden resting spots / *photos with wild cubs / signs about diet ! Cub handling often drives poor breeding and care.
+W Ten-minute watch
++ table: Minute, What it was doing, Where, Near others? | 10
+W Exhibit review
++ table: Look for, What I found, What I would change | Shade and shelter; Hiding places; Company; Things to do; Space above and below; Distance from people
+W Conservation story
++ card: Species; Where it lives; Threats; What the program does; Results so far; How I can help | 2
+# explore-a-cave | Explore a Cave | b | 3-8 | in | destination | 10-40 | s | travel,nature,adventure | geology,observation | winter,spring,summer,autumn
+D Go underground with a guide and see what water can build in the dark.
+M Take a guided cave tour, identify five features, and learn how to protect caves and bats.
+F You went into the dark with care and came out with wonder.
+O Explain how caves form; Identify formations; Protect bats and fragile stone; Prepare for a tour
+T Sturdy shoes with grip; Light jacket; Notebook; Clothing not worn in another cave
+a caves
+B Most show caves formed as slightly acidic water dissolved limestone over hundreds of thousands of years. Stephen Bishop, an enslaved guide at Mammoth Cave in Kentucky, mapped miles of passage in the 1840s, crossed the Bottomless Pit, and named many of its features. Mammoth is now the longest known cave system in the world, with more than 420 mapped miles.
+V Stalactite = a formation that hangs from the ceiling; Stalagmite = a formation that rises from the floor; Column = where the two meet; Flowstone = sheets of mineral left by flowing water; Karst = land shaped by dissolving rock; Speleologist = a scientist who studies caves; Hibernation = a long winter rest; White-nose syndrome = a fungal disease that kills bats
+K Telling them apart: Stalactites hold tight to the ceiling. Stalagmites might reach it one day. Look for a drip above each stalagmite.
+K Reading the walls: Smooth scalloped hollows show flowing water, and their steep side points upstream. Horizontal lines may mark old water levels.
+K Protecting the cave: Skin oil can stop a formation from growing, so touch nothing. Follow the park's cleaning steps for shoes and clothing so that you do not carry fungus to bats.
+R Choose a tour: Pick a guided cave and check for stairs, tight spots, and temperature.
+R Learn how it formed: Explain it in your own words with a drawing.
+R Take the tour: Identify at least five features.
+R Learn about cave life: Study one animal that lives there.
+R Protect it: Follow the cleaning rules and share one fact about bats.
+G Grow a stalactite: Hang yarn between two jars of strong Epsom salt solution and watch for a week.
+G Dark minute: When the guide puts out the lights, listen, then write down what you noticed.
+C Bat night: Join a bat walk or count, or put up a well-designed bat house.
+E Many formations grow only about the thickness of a coin in a century.
+E Caves tend to stay close to the average yearly temperature of the land above them.
+L Understanding karst matters at home too, because water sinking through it can carry pollution to wells.
+S Go only with a licensed guide or experienced caving group, never alone. Flooding, falls, and getting lost can kill. Wear shoes with grip and hold the rails. Tell the guide about heart, breathing, or mobility concerns or fear of tight spaces. Never touch a bat, and get medical care after any contact, because rabies is deadly.
+Q Which hangs from the ceiling? stalagmite / *stalactite / column ! It holds tight.
+Q Why should you not touch formations? they are hot / *skin oil can stop them from growing / they bite ! Damage may last for centuries.
+Q Who mapped much of Mammoth Cave in the 1840s? *Stephen Bishop / Mark Twain / John Muir ! He was an enslaved guide and a skilled explorer.
+W Feature finder
++ table: Feature, Seen?, Color and size, Sketch or note | Stalactite; Stalagmite; Column; Flowstone; Soda straw; Drapery; Scallops
+W How a cave forms > Draw four stages from rain to stalactite.
++ draw: Rain, crack, hollow, and drip | 13
+W Visit notes
++ card: Cave; Temperature; Life I saw or learned about; What surprised me; How it is protected | 1
+# scenic-train-journey | Scenic Train Journey | b | 4-14 | both | destination | 20-150 | s | travel,adventure,history | trip planning,journaling | spring,summer,autumn,winter
+D Let the window do the work while the miles roll by.
+M Plan and take a train trip of at least one hour and keep a window journal of what you see.
+F You took the slow way and saw more because of it.
+O Read a rail timetable; Pack light and well; Follow a route on a map; Record a landscape in words
+T Ticket; Map of the route; Journal and pen; Snacks; Layers; Headphones
+a train travel
+B The first railroad across North America was joined at Promontory Summit, Utah, in 1869. Chinese workers did much of the most dangerous labor in the Sierra Nevada, and Irish, Black, and Mormon crews built other sections. The line also cut through the homelands of Native nations. Later, Black Pullman porters formed a union that became a powerful voice for civil rights.
+V Timetable = a list of arrivals and departures; Berth = a bed on a train; Narrow gauge = track with rails set closer together, common in mountains; Grade = how steep the track is; Trestle = a bridge held up by many short frames; Conductor = the person in charge of the train; Whistle stop = a very small station; Observation car = a car with large windows
+K Planning: Check whether trains run daily, allow extra time for connections, and find which side has the best view. Heritage railroads often sell out in autumn.
+K Following the route: Mark towns, rivers, and tunnels on a map before you go. Look for mileposts and write the time beside each.
+K Window journaling: Every fifteen minutes, write one sight, one color, and one question. Glimpses are enough.
+R Choose a ride: Pick a commuter line, long-distance train, or heritage railroad.
+R Study the line: Learn who built it and why.
+R Pack and plan: Make a one-bag list and a simple budget.
+R Take the trip: Ride for at least an hour and keep your journal.
+R Share it: Make a postcard, page, or map of the journey.
+G Whistle guide: Learn four train signals and listen for them. Two long, one short, and one long means a road crossing.
+G Dining car picnic: Pack a meal that needs no table, heat, or strong smell.
+C Car-free getaway: Reach an overnight stay using only trains, buses, and your feet.
+E Railroads pushed the United States to adopt standard time zones in 1883, because each town had been keeping its own noon.
+E Two horses' width is a popular story for how the standard track gauge began, but historians say the truth is less tidy.
+L Traveling by timetable teaches you to plan well, then let go and look around.
+S Stand behind the yellow line, and never cross or walk on tracks. Keep hands and phones inside. Hold on when walking between cars. Keep valuables and medicine with you, share your plan, and check accessibility with the railroad ahead of time.
+Q When did US railroads adopt standard time zones? 1776 / *1883 / 1950 ! Local noon times made schedules impossible.
+Q What is narrow gauge good for? high speed / *tight mountain curves / heavy city traffic ! Smaller trains can turn more sharply.
+Q What does two long, one short, one long usually signal? dinner / *a road crossing ahead / the end of the line ! Listen for it near towns.
+W Trip plan
++ table: Detail, My plan | From and to; Date and times; Cost; Best side for views; Bag; Food; Getting to the station
+W Window journal
++ table: Time, Place, One sight, One color, One question | 9
+W Route map
++ draw: The line with stations, water, bridges, and tunnels | 12
+# visit-a-state-capitol | Visit a State Capitol | b | 3-8 | in | destination | 0-40 | s | travel,history,learning | civics,architecture | winter,spring,summer,autumn
+D Tour the people's house and learn how decisions are made there.
+M Tour a state capitol, learn how a bill becomes law, and contact or meet someone who represents you.
+F You walked into the people's house and remembered that you are one of the people.
+O Name the branches and chambers; Trace a bill; Read a building's symbols; Speak up as a resident
+T Photo ID if required; Notebook; Camera; Comfortable shoes
+a state government
+B The Maryland State House in Annapolis is the oldest still in legislative use, begun in 1772. Many capitols copied the dome of the national one. Others chose their own path, such as the round New Mexico capitol, shaped after a Zia sun symbol, or the tall towers of Nebraska and Louisiana. In 1894, three women won seats in the Colorado House, the first women ever elected to a state legislature.
+V Legislature = the body that makes state laws; Chamber = one house of the legislature; Bill = a proposed law; Committee = a small group that studies bills; Veto = a refusal by the governor to sign; Rotunda = a round room under a dome; Constituent = a person represented by an elected official; Unicameral = having one chamber, as in Nebraska
+K Following a bill: It is introduced, studied in committee, voted on by each chamber, and sent to the governor. Most bills stop in committee, so that is often the best time to speak.
+K Reading a building: Look for the state seal, flowers, crops, and industries in the carving and paint. Notice whose portraits are on the walls, and whose are missing.
+K Writing to an official: Say that you are a constituent, name one issue or bill number, give a short personal reason, and make one polite request.
+R Prepare: Learn who represents you in both chambers.
+R Tour the capitol: Join a guided or self-guided tour, or use an official virtual tour if travel is not possible.
+R Watch or read: Sit in the gallery or watch a recorded session.
+R Trace a bill: Follow one real bill and note where it is now.
+R Use your voice: Write, call, or visit an official's office about something that matters to you.
+G Symbol hunt: Photograph or draw five state symbols in the building.
+G Portrait count: Tally who appears in the art and write about what you find.
+C Testify or attend: Go to a public hearing on any subject.
+E Louisiana's capitol is the tallest, with 34 floors.
+E Nebraska is the only state with a single legislative chamber.
+L Many choices about roads, schools, parks, and health are made in state capitals, where one thoughtful letter can be noticed.
+S Expect security screening and leave pocketknives at home. Check hours, tours, and access for wheelchairs. Stay aware of crowds on days with large demonstrations, and follow staff directions. This badge takes no political side.
+Q Where do most bills stop? at the governor's desk / *in committee / at the printer ! It is often the best place to comment.
+Q What does unicameral mean? *having one chamber / having no governor / having two flags ! Only Nebraska's is like this.
+Q What should a letter to an official include? threats / *one clear request and who you are / every issue at once ! Short and specific is best.
+W My representatives
++ table: Office, Name, District, How to reach them | State senate; State house or assembly; Governor; Secretary of state
+W Path of a real bill
++ table: Step, Date, What happened, How people could take part | Introduced; Committee; First chamber; Second chamber; Governor
+W My letter > Draft it here before you send it.
++ Greeting and who I am | 3
++ The issue and why it matters to me | 6
++ What I am asking for | 3
+# explore-a-farmers-market | Explore a Farmers Market | b | 2-6 | out | community | 5-40 | s | travel,cooking,social | seasonal shopping,conversation | spring,summer,autumn
+D Wander the stalls, meet the growers, and carry home something new.
+M Visit a farmers market at least twice, talk with three vendors, and cook something you have never tried.
+F You learned your region by its flavors and the people who grow them.
+O Shop by season; Ask growers good questions; Choose and store produce; Stretch a market budget
+T Reusable bags; Small bills; Cooler bag; Notebook; Shopping list with blank spaces
+a farmers markets
+B Lancaster, Pennsylvania, has held a market since the 1730s. As supermarkets spread, many markets closed. They came back after the 1970s as laws made direct sales easier, and there are now thousands across the United States. In many states, SNAP benefits can be used, and some programs double their value for fruits and vegetables.
+V Seasonal = ready at its natural time; Producer-only = a market where sellers must grow or make what they sell; Certified organic = grown under inspected federal rules; CSA = a subscription share in a farm's harvest; Heirloom = an older variety passed down by seed; Seconds = blemished produce sold at a lower price; Peak = the time of best flavor and price
+K Walking the loop first: Go around once without buying. Compare price, variety, and what several stalls have in plenty, since that is usually at its peak.
+K Asking good questions: Try, what is best today, how would you cook this, how do you handle pests, and when did you pick this?
+K Choosing and storing: Look for heavy, fragrant, and crisp. Take leafy tops off roots at home. Keep tomatoes and stone fruit on the counter until ripe. Refrigerate greens and berries unwashed.
+R Research: Find markets near you, with hours, rules, and payment types.
+R Visit twice: Go at two different times or in two seasons.
+R Meet three vendors: Learn their name, farm, and one story.
+R Try something new: Buy and cook one unfamiliar food.
+R Reflect: Record what you spent and whether it was worth it.
+G Ten-dollar supper: Build one meal for two around ten dollars of market produce.
+G Rainbow bag: Buy one item of each color and set them out for a still life before supper.
+C Market helper: Volunteer to help set up, run a children's table, or carry bags for an older shopper.
+E Produce in a supermarket often travels more than a thousand miles before you buy it.
+E Early in the day you get the best choice. Near closing you may get the best price.
+L Buying close to home teaches the rhythm of the seasons and puts names to your food.
+S Wash produce before eating. Keep meat, eggs, and cheese cold. Ask about allergens in baked goods and samples. Avoid unpasteurized juice and milk, especially when pregnant. Bring water and a hat.
+Q What does producer-only mean? *sellers grow or make what they sell / only farmers may shop / no cash ! Some markets do allow resale, so ask.
+Q What should you do before buying? *walk the whole market once / buy the first thing you see / ask for a discount ! It shows quality and price.
+Q What are seconds? extra servings / *blemished produce at a lower price / late tickets ! They are great for soup and jam.
+W Stall notes
++ table: Stall, Grower, Best item, Price, Their cooking tip | 6
+W Something new
++ card: Food; What I paid; How I cooked it; Taste; Would I buy it again | 3
+W What is in season here
++ table: Season, Fruit, Vegetables, Other foods | Spring; Summer; Autumn; Winter
+# road-trip-planner | Road Trip Planner | b | 5-20 | both | anywhere | 20-300 | e | travel,adventure,social | route planning,budgeting | spring,summer,autumn
+D Plan a road trip with good stops, a sane schedule, and room for surprises.
+M Plan a road trip in full, take it, and hand your finished plan to someone else to use.
+F You mapped the road, packed well, and left room for wonder.
+O Plan realistic driving days; Build a budget; Check a car before travel; Prepare for trouble
+T Paper map and phone map; Notebook; Car manual; Emergency kit; Cooler; Water
+B In 1909 Alice Ramsey, age 22, drove from New York to San Francisco with three friends in 59 days, on roads that were often only mud. From 1936 to 1967, the Green Book, begun by Victor Hugo Green, helped Black travelers find safe lodging, fuel, and meals in a segregated country. The open road has not been equally open to everyone.
+V Itinerary = a plan of where and when; Detour = a different way around; Scenic byway = a road chosen for its beauty or history; Buffer = extra time or money for the unexpected; Tread = the grooved part of a tire; Dead zone = an area without phone service; Fuel range = how far you can go before you must refuel or charge
+K Planning a day: Limit driving to four to six hours. Add fifteen minutes for each two hours on the road, plus time for meals and one unplanned stop.
+K Budgeting: Divide the miles by your car's miles per gallon and multiply by the fuel price, or price charging stops. Add food, lodging, entry fees, and ten percent for surprises.
+K Checking the car: Look at tire pressure and tread, fluid levels, lights, wipers, and the spare. Do it a week ahead, so there is time to fix things.
+K Planning for no signal: Download maps, carry a paper one, and leave your route with someone at home.
+R Choose a theme and route: Pick a purpose such as gardens, pie, or lighthouses.
+R Build the schedule: Include breaks, meals, and one free afternoon.
+R Make a budget: Estimate, then record what you truly spent.
+R Prepare: Check the car and pack an emergency kit.
+R Take the trip: Go for a long day or more, then share your tested plan.
+G Car kit: Pack jumper cables, first aid supplies, flashlight, blanket, snacks, water, and a paper map in one bin.
+G Soundtrack and stories: Make a playlist or choose an audiobook that fits the route.
+C Back roads only: Complete one whole day without using an interstate highway.
+E Alice Ramsey changed eleven tires on her crossing, all by hand at the side of the road.
+E Route 66 ran about 2,400 miles from Chicago to Santa Monica.
+L Balancing time, money, and energy across a trip is project planning with better scenery.
+S Never drive drowsy, distracted, or after drinking. Stop every two hours and share the driving. Check weather, fire, and road reports. Keep half a tank or a good charge in remote country. If the car breaks down, pull well off the road, turn on your hazard lights, and wait in the safest place. Trust your sense about any stop.
+Q How often should you take a driving break? *about every two hours / every eight hours / only for fuel ! It keeps you alert.
+Q What was the Green Book? a garden manual / *a guide to safe places for Black travelers / a car manual ! It was published from 1936 into the 1960s.
+Q Why carry a paper map? decoration / *phones lose signal and power / it is the law ! It also shows the wider area.
+W Trip budget
++ table: Item, Estimate, Actual | Fuel or charging; Lodging; Meals; Entry fees; Souvenirs; Surprises; Total
+W Day by day
++ table: Day, From and to, Miles, Driving time, Must see, Sleep at | 6
+W Before we go
++ check: Tire pressure and tread; Oil and washer fluid; Lights and wipers; Spare tire; Emergency kit; Maps downloaded; Route left with a friend; Medicine packed
+# visit-a-historic-home | Visit a Historic Home | b | 3-6 | in | destination | 0-35 | s | travel,history,home | observation,research | winter,spring,summer,autumn
+D Step through a doorway into another century and ask who really lived there.
+M Tour a historic home, study three objects, and tell the story of someone whose work kept the house running.
+F You stepped into the past and looked for everyone who lived there.
+O Read a house as evidence; Study an object closely; Find missing stories; Compare daily life then and now
+T Notebook; Pencil; Comfortable flat shoes; Camera if allowed
+a historic homes
+B In 1853 Ann Pamela Cunningham began a campaign to save George Washington's house, Mount Vernon. Her group of women bought it, and that success launched the preservation movement in the United States. For a long time, tours spoke mostly of owners and furniture. Many sites now tell the stories of enslaved people, servants, and Native communities as well.
+V Docent = a trained museum guide; Period room = a room set up to show a certain time; Provenance = the record of who has owned an object; Primary source = a record made at the time; Preservation = keeping something from decay; Restoration = returning something to how it looked at a certain date; Reproduction = a modern copy; Larder = a cool room for storing food
+K Looking at an object: Ask what it is made of, who made it, who used it, who cleaned it, and what replaced it. Spend three full minutes with one thing.
+K Reading rooms: Notice light, heat, water, and locks. Compare the front stairs with the back stairs. Ask how far someone had to carry each bucket.
+K Asking about sources: Ask your guide how they know. Good answers mention letters, inventories, photographs, or archaeology, and admit what is still unknown.
+R Choose a house: Read about its owners and its workers before you go.
+R Tour it: Go in person, or take a detailed official virtual tour if needed.
+R Study three objects: Fill in a record for each.
+R Tell a hidden story: Research a cook, child, servant, enslaved person, or neighbor linked with the house.
+R Compare: Describe one daily chore then and now.
+G Floor plan: Draw one floor and color the paths used by family, workers, and guests.
+G Period recipe: Cook a simple dish from a cookbook of that time.
+C My home in history: Research when your own home or street was built and who has lived there.
+E Many old kitchens stood in separate buildings to keep heat and fire away from the house.
+E In some houses, bells on wires rang with different tones, so servants knew which room was calling.
+L Asking how do we know is useful for headlines as well as house tours.
+S Do not touch objects or lean on walls. Old stairs are steep and lighting is dim, so take care and ask about step-free routes. Stories of slavery and hardship can be painful, so allow time to rest and reflect, and never pose for playful photos in such places.
+Q What did Ann Pamela Cunningham help save? the White House / *Mount Vernon / Monticello ! Her campaign helped start American preservation.
+Q What is a primary source? *a record made at the time / a recent movie / a gift shop book ! Letters and inventories are examples.
+Q What is a good question for a docent? where is the exit / *how do you know that / may I sit on the bed ! It leads to the evidence.
+W Object study
++ card: Object; Made of; Who used it; Who cared for it; What we use today | 3
+W A day in this house
++ table: Time of day, Family, Workers, Evidence | Dawn; Morning; Midday; Evening; Night
+W A story not on the main tour
++ Who this person was and what is known | 7
++ What is missing, and where I might look | 4

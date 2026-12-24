@@ -1,0 +1,470 @@
+@ sport
+# badminton | Badminton | b | 6-20 | both | community | 0-40 | s | sports,social | racket skills,footwork | winter,spring,summer,autumn
+D Learn the light touch and quick feet of the fastest racket sport.
+M Learn the basic grips and shots, play on at least five days, and finish a full game.
+F You learned to send a shuttle exactly where you wanted it to go.
+O Hold the racket with a relaxed grip; Serve legally; Hit a clear, drop, and net shot; Score a game
+T Racket; Shuttlecocks; Net or court; Non-marking court shoes; Water
+B Games with a feathered shuttle were played in ancient Greece, China, and India. British officers met a version called Poona in India, and in the 1870s it was played at Badminton House in England, which gave the sport its name. It joined the full Olympic program in 1992.
+V Shuttlecock = the feathered or nylon object you hit; Clear = a high shot to the back of the court; Drop = a soft shot that falls just past the net; Smash = a hard downward shot; Drive = a flat, fast shot; Let = a point played again; Rally = the shots between serve and point
+K Gripping: Shake hands with the racket so that the face stands on edge. Hold it loosely and squeeze only as you strike. Turn slightly and put your thumb flat on the wide bevel for a backhand.
+K Serving: In doubles, use a short, low serve with a gentle push. The whole shuttle must be struck below 1.15 meters from the floor, which is about rib height for most people, and it goes to the diagonal box.
+K Moving: Return to the middle after each shot. Take a small hop as the other player hits, then push off. Reach the net with your racket foot forward.
+K Scoring: Games go to 21, with a point on every rally. Win by two, up to a cap of 30. A match is the best of three.
+R Learn the court: Mark or find the singles and doubles lines.
+R Practice the grip and serve: Land ten good serves in a session.
+R Practice three shots: Work on the clear, drop, and net shot.
+R Play on five days: Keep a short log.
+R Finish a game: Play to 21 with proper scoring.
+G Rally ladder: With a partner, count your longest rally and try to add two each session.
+G Target drops: Lay towels near the net and aim to land shuttles on them.
+C Try doubles: Play three doubles games and learn to rotate front and back with a partner.
+E A smash by a top player has been measured at over 300 miles an hour as it leaves the racket.
+E Competition shuttles are usually made with sixteen goose or duck feathers.
+L Quick feet, soft hands, and shared laughter are all worth carrying off the court.
+S Warm up your shoulders, calves, and ankles. Wear shoes with side support. Consider eye protection in doubles, and call out for shared shots. Stop if you have pain, dizziness, or shortness of breath.
+Q How many points win a standard game? 11 / 15 / *21 ! You must win by two, up to 30.
+Q What is a clear? *a high shot to the back / a soft net shot / a missed serve ! It buys you time.
+Q Where should you go after each shot? the net / *back to the middle / the corner ! It keeps every shot in reach.
+W Label the court
++ draw: Draw the court and mark the service boxes, net, and singles and doubles lines | 12
+W Play log
++ table: Date, Who I played, Longest rally, Shot I worked on, How it felt | 8
+W Shot card
++ table: Shot, When to use it, My cue words | Clear; Drop; Net shot; Drive; Smash
+# volleyball | Volleyball | b | 8-20 | both | community | 0-40 | s | sports,social,teamwork | passing,teamwork | winter,spring,summer,autumn
+D Pass, set, and serve with a team that keeps the ball off the floor.
+M Learn to pass, set, and serve, then play in at least three friendly games.
+F You called for the ball and kept it in the air.
+O Pass with a steady platform; Set with your fingertips; Serve over the net; Rotate and talk with a team
+T Volleyball; Net or wall; Court shoes; Knee pads if you like; Water
+B William G. Morgan invented the game in 1895 at a YMCA in Holyoke, Massachusetts, as a gentler choice than basketball. He first called it mintonette. Players in the Philippines helped develop the set and spike. Volleyball entered the Olympics in 1964, and beach volleyball followed in 1996.
+V Platform = the flat surface made by your forearms; Set = a high touch that prepares an attack; Spike = a hard hit down into the other court; Dig = saving a hard-hit ball; Libero = a back-row defensive player in a different jersey; Rotation = moving one place clockwise after winning serve; Side out = winning the point when the other team served
+K Passing: Bend your knees, join your hands with thumbs side by side, and keep your arms straight and flat. Let the ball meet your forearms and lift with your legs. Your arms do not swing.
+K Setting: Make a window with your hands above your forehead. Take the ball on your finger pads, bend, and push up and out with legs and arms together.
+K Serving underhand: Hold the ball at your hip, step with the opposite foot, and strike under it with the heel of your hand. Try an overhand serve once this is reliable.
+K Playing together: Call mine early and loudly. A team has three touches, so think pass, set, and send. Turn to face a teammate who is passing and be ready to help.
+R Learn the rules: Know the lines, rotation, and three-touch rule.
+R Practice passing: Make ten controlled passes in a row with a wall or partner.
+R Practice setting and serving: Work on each for at least three sessions.
+R Play three games: Join a team, class, or group of friends.
+R Reflect: Name one way you helped the team that did not show in the score.
+G Wall work: Pass and set against a wall for ten minutes and count your best run.
+G Four-square volley: Play with four people in small squares using only passes and sets.
+C Try sand or sitting volleyball: Learn how the game changes when the floor or your position does.
+E In sitting volleyball the net is lower, and players must keep part of the torso on the floor when they touch the ball.
+E A match set goes to 25 points and must be won by two.
+L Calling for what you will take, and covering for others, is good teamwork anywhere.
+S Remove rings and warm up shoulders, knees, and ankles. Keep fingers spread and strong, and do not walk under the net. Roll loose balls away from play. Stop if a joint swells or hurts.
+Q How many touches may a team have? two / *three / five ! A block does not count as one.
+Q What moves the ball in a good pass? swinging arms / *the legs / the wrists ! The arms stay flat and quiet.
+Q Which way do teams rotate? *clockwise / counterclockwise / they do not ! It happens after winning back the serve.
+W Skill practice
++ table: Date, Passes in a row, Good sets, Good serves, Cue that helped | 7
+W Rotation map > Number the six places and show how players move.
++ draw: Court with arrows | 11
+W After the game
++ How I helped my teammates today | 4
++ How they helped me | 4
++ What I will practice next | 3
+# basketball | Basketball | b | 8-20 | both | community | 0-30 | s | sports,social,teamwork | dribbling,shooting | winter,spring,summer,autumn
+D Dribble, pass, and shoot your way into a friendly game.
+M Practice the basics on at least six days and play in one full or half-court game.
+F You put in the practice, then stepped onto the court.
+O Dribble with either hand; Make safe, sharp passes; Shoot with steady form; Play simple defense
+T Basketball; Hoop; Court shoes; Water
+B James Naismith invented basketball in 1891 in Springfield, Massachusetts, with a soccer ball and two peach baskets. Senda Berenson brought it to women at Smith College within two years. Title IX opened far more teams to girls and women in 1972, and the WNBA began play in 1997.
+V Dribble = to bounce the ball as you move; Pivot = to turn on one planted foot; Travel = to move illegally with the ball; Layup = a close shot off the backboard; Rebound = to catch a missed shot; Assist = a pass that leads to a score; Screen = standing still to block a defender's path; Zone = defending an area rather than a person
+K Dribbling: Use your finger pads, keep the ball below your waist, and look up. Protect it with your other arm and your body.
+K Shooting: Set your feet, bend your knees, put your elbow under the ball, and finish with your wrist relaxed forward. Begin three feet from the hoop and step back only when shots fall.
+K Passing: Step toward your target. A chest pass goes straight from chest to chest. A bounce pass should hit the floor about two-thirds of the way.
+K Defending: Stay low, move your feet rather than reaching, and keep yourself between your player and the hoop.
+R Learn the basic rules: Know traveling, double dribble, and fouls.
+R Practice six days: Split each session among dribbling, passing, and shooting.
+R Record your shooting: Track shots from three spots.
+R Learn layups: Practice from both sides.
+R Play a game: Join a full or half-court game.
+G Around the world: Shoot from seven spots around the basket and move on after each make.
+G Stationary dribble series: Do one minute each of right, left, crossover, and low dribbles.
+C Weak hand week: Practice only with your other hand for a week and note the change.
+E For years, someone had to climb a ladder to get the ball out of the peach basket.
+E Regulation hoops are ten feet high, the same height Naismith's baskets happened to hang.
+L Practicing small pieces and then using them under pressure works for speaking, music, and driving too.
+S Warm up and wear shoes with good grip. Check the floor for water and stray balls. Drink often. Take care landing, and rest a sore knee or ankle. Stop and get help for chest pain, faintness, or a head injury.
+Q Who brought the game to women at Smith College? *Senda Berenson / Althea Gibson / Pat Summitt ! She adapted the rules in the 1890s.
+Q What is traveling? shooting from far away / *moving illegally with the ball / passing too often ! You must dribble to move.
+Q Where should you begin shooting practice? *close to the hoop / half court / behind the hoop ! Good form comes before distance.
+W Shot chart
++ draw: Draw the court and mark makes and misses from three spots | 11
+W Practice log
++ table: Date, Dribbling, Passing, Shots made of 20, What clicked | 8
+W Know the calls
++ fill: Taking steps without dribbling is called ____ | traveling
++ fill: Turning on one planted foot is a ____ | pivot
++ fill: Catching a missed shot is a ____ | rebound
++ fill: A pass that leads to a basket is an ____ | assist
+# soccer | Soccer | b | 8-20 | out | community | 0-40 | s | sports,social,outdoors | ball control,teamwork | spring,summer,autumn
+D Learn the world's game with a ball, some grass, and a few friends.
+M Practice ball skills on at least six days and play in two friendly games of any size.
+F You learned to play the world's game at your own pace.
+O Control and pass a ball; Dribble in space; Understand positions and offside; Play fairly with others
+T Size 5 ball; Shin guards; Cleats or grippy shoes; Cones or bottles; Water
+B Kicking games are ancient, including cuju in China. The modern rules were written in England in 1863. Women's matches drew huge crowds there until the English Football Association banned them from its grounds in 1921, a ban that lasted fifty years. The first official Women's World Cup was held in 1991, and the United States won.
+V Dribble = to move the ball with small touches; First touch = how you control a ball that arrives; Offside = being too close to the goal ahead of the ball and defenders; Throw-in = a two-handed restart from the sideline; Corner kick = a restart from the corner; Through ball = a pass into space; Goal kick = a restart from the goal area
+K First touch: Watch the ball, relax your foot as it arrives, and cushion it an arm's length ahead in the direction you want to go.
+K Inside-foot pass: Plant your other foot beside the ball, turn your hip out, lock your ankle, and push through the middle of the ball.
+K Dribbling: Take small touches with the outside of your foot, look up often, and practice changing pace. Speed changes beat fancy moves.
+K Understanding offside: A player is offside if, when the ball is passed, they are in the other half and nearer the goal line than both the ball and the second-to-last defender. It counts only if they join the play.
+R Learn the field: Know the lines, restarts, and offside.
+R Practice six days: Work on touch, passing, and dribbling.
+R Practice with a partner: Complete twenty good passes in a row at ten paces.
+R Play two games: Small-sided games count.
+R Reflect: Describe a moment when you made space or helped a teammate.
+G Wall passes: Pass to a wall for ten minutes and use both feet.
+G Cone garden: Weave through eight cones, time it, and try for smoother rather than faster.
+C Watch like a coach: Follow one player without the ball for ten minutes of a match and note where they move.
+E A midfielder can cover six or seven miles in a full match.
+E Walking soccer is played in many countries and is a fine way to begin or return.
+L Looking up before you act, and moving to help, are habits that help every group.
+S Wear shin guards, warm up, and check the field for holes. Anchor goals and never climb on them. Rest and drink in the heat. Avoid heading the ball without training, and stop play for any blow to the head.
+Q When does offside matter? always / *when the player takes part in play / only at throw-ins ! Standing there is not enough.
+Q Which part of the foot gives the most accurate short pass? the toe / *the inside / the heel ! It is the widest surface.
+Q When was the first official Women's World Cup? 1930 / 1972 / *1991 ! It was played in China.
+W Touch and pass log
++ table: Date, Skill, Left foot, Right foot, Notes | 8
+W Draw the play
++ draw: Field with lines, players, and one good passing move | 12
+W Fair play notes
++ Something kind or fair that I saw | 4
++ A rule I understand better now | 3
++ A goal for my next game that is not about scoring | 3
+# softball | Softball | b | 8-20 | out | community | 0-60 | s | sports,social,outdoors | throwing,catching,batting | spring,summer
+D Play catch, learn to hit, and join a friendly game on a summer evening.
+M Practice throwing, fielding, and batting on at least five days and play in one game.
+F You stepped up to the plate and enjoyed the evening.
+O Throw and catch safely; Field a ground ball; Swing with balance; Understand innings and outs
+T Glove; Softball; Bat; Helmet for batting; Grass shoes; Water
+B Softball began indoors in Chicago in 1887, when people waiting for a football score batted a boxing glove with a stick. George Hancock wrote the first rules. During the 1940s, women's leagues filled ballparks, and the All-American Girls Professional Baseball League started with rules that were close to softball. Fastpitch joined the Olympics in 1996.
+V Inning = a turn at bat for each team; Force out = getting a runner out by touching the base they must reach; Tag up = waiting on base until a fly ball is caught; Infield = the diamond and the players around it; Slow pitch = a game with a high, soft arc; Fastpitch = a game with quick underhand pitching; Strike zone = the area where a pitch counts as a strike
+K Throwing: Turn sideways, point your glove shoulder at the target, step, and let your elbow lead. Follow through across your body.
+K Catching: Use two hands. Fingers point up above the waist and down below it. Watch the ball all the way into the glove.
+K Fielding a grounder: Set your feet wide, get low, put your glove on the ground, and cover the ball with your bare hand.
+K Batting: Stand with feet shoulder width apart and knees soft. Take a small step, turn your hips, and swing level. Start with a tee.
+R Learn the basics: Study the bases, outs, and innings.
+R Play catch: Do it on at least three days.
+R Practice fielding and batting: Use a tee or soft tosses.
+R Play a game: Join a pickup, league, or family game.
+R Thank someone: Tell a teammate one thing they did well.
+G Glove care: Clean and condition a glove and shape its pocket.
+G Tee work: Place the tee at three heights and note where each ball goes.
+C Keep score: Learn scorebook symbols and score one whole game.
+E A standard adult fastpitch ball measures twelve inches around. Some Chicago players still use a sixteen-inch ball with no gloves.
+E Fastpitch pitchers throw from only 43 feet away, which leaves a batter less than half a second.
+L Being ready while you wait for your turn is a useful kind of patience.
+S Wear a helmet to bat and run. Look around before you swing. Call for fly balls so nobody collides. Warm up your shoulder and limit hard throws. Do not play when you hear thunder, and drink water in the heat.
+Q What is a force out? *touching the base a runner must reach / a strikeout / a foul ! The runner need not be tagged.
+Q How should fingers point for a low catch? up / *down / sideways ! It lets the glove scoop.
+Q How many outs end a team's turn at bat? two / *three / six ! Then the teams change places.
+W Diamond map
++ draw: Label the bases and nine fielding positions | 12
+W Practice log
++ table: Date, Throws, Grounders, Swings, What improved | 7
+W Reading a play > What would you do as shortstop?
++ table: Situation, Where I throw, Why | Runner on first, ground ball; Bases empty, ground ball; Runner on second, fly ball; Bases loaded, ground ball
+# table-tennis | Table Tennis | b | 6-15 | in | community | 0-30 | s | sports,social | paddle control,spin | autumn,winter,spring
+D Learn quick, friendly rallies across a small table.
+M Learn the four basic strokes, play on five days, and finish a best-of-five match.
+F You learned to rally with quick eyes and a light hand.
+O Hold the paddle well; Drive and push on both sides; Serve by the rules; See and use spin
+T Paddle; Balls; Table and net; Comfortable shoes
+B English families in the 1880s made an after-dinner game with books for a net and cigar box lids for bats. Celluloid balls arrived around 1900, and the sound gave us the name ping-pong. In 1971 American players visited China, and that ping-pong diplomacy helped the two countries begin to talk again.
+V Topspin = forward spin that makes the ball dip; Backspin = reverse spin that makes the ball float and drop off the paddle; Drive = a basic attacking stroke; Push = a gentle backspin stroke; Shakehand grip = holding the paddle as in a handshake; Penhold grip = holding it like a pen; Let = a serve that clips the net and is played again
+K Ready position: Stand an arm's length back with feet wide, knees soft, and paddle in front of you.
+K Drives: Start low, brush up and forward, and finish near your forehead. Use a short swing. Aim for ten in a row before you add speed.
+K Pushing: Slide the open paddle under the ball to return backspin low over the net.
+K Serving: Rest the ball on a flat open palm, toss it up at least six inches, and strike it behind the end line so that it bounces on both sides of the net. Keep it in plain view.
+R Learn the grip and stance: Choose a grip and stay with it.
+R Practice four strokes: Do the forehand and backhand drive and push.
+R Learn a legal serve: Make ten in a row.
+R Play five days: Use a different partner at least twice.
+R Play a match: Finish a best-of-five, with games to 11.
+G Rally count: Count shared rallies rather than points for a whole session.
+G Spin spotter: Draw a dark band on a ball and watch how it turns.
+C Host a round-robin: Plan a small, friendly event where everyone plays everyone.
+E Tournament balls weigh only 2.7 grams, about the same as a penny.
+E Many clubs run sessions for people with Parkinson's disease, and researchers are studying how play may help.
+L It sharpens reaction and focus in a small room, on any budget, at nearly any age.
+S Clear the space around the table and pick up loose balls. Warm up your shoulder and wrist. Two people should fold or move a table, and fingers must stay out of the hinges.
+Q How many points win a game? *11 / 15 / 21 ! You must win by two.
+Q What does topspin do? makes the ball float / *makes the ball dip and jump forward / stops the ball ! It lets you hit harder and stay on the table.
+Q How high must the serve be tossed? not at all / *at least six inches / over the head ! The toss must be clear to see.
+W Stroke tracker
++ table: Date, Forehand in a row, Backhand in a row, Good serves of 10, Note | 7
+W Spin test
++ table: Spin, How I hit it, What the ball did, Best return | Topspin; Backspin; Sidespin; No spin
+W Match card
++ table: Game, My points, Their points, What worked | 5
+# paddleboarding | Paddleboarding | b | 4-12 | out | water | 20-100 | i | sports,outdoors | balance,water safety | summer
+D Stand up, look out, and glide over calm water.
+M Take a lesson, learn self-rescue, and complete two calm-water outings with a properly fitted life jacket.
+F You found your balance on open water.
+O Fit a life jacket and leash; Stand, stroke, and turn; Fall and climb back on; Judge wind and water
+T Board and paddle; Life jacket; Correct leash; Whistle; Sun protection; Water; Dry bag
+B People have stood to paddle for ages, from reed boats in Peru to long narrow craft in many places. The modern sport grew in Hawaii, whose people gave surfing to the world. In the 1940s and later, Waikiki beach boys paddled standing to watch their students, and surfers made it popular around 2000.
+V PFD = a personal flotation device, or life jacket; Leash = the cord that ties you to the board; Offshore wind = wind that blows away from land; Sweep stroke = a wide curved stroke for turning; J-stroke = a stroke with a small outward hook that keeps you straight; Deck pad = the soft surface you stand on; Fin = the blade underneath that keeps a straight line
+K Setting up: Set the paddle six to ten inches taller than you. The blade angles forward, away from you. Kneel at the handle in the middle of the board.
+K Standing: From your knees, place your feet where your knees were, one at a time. Keep feet hip width apart, knees soft, and eyes on the horizon.
+K Paddling: Reach forward, sink the whole blade, and stop at your feet. Your hands stack over the water. Switch sides every few strokes.
+K Falling well: Fall flat and away from the board, hold your paddle, then swim to the middle, grab the handle, kick, and slide on. Practice this close to shore.
+R Take a lesson: Learn from a qualified instructor or outfitter.
+R Pass a self-rescue check: Climb back on twice without help.
+R Learn to read conditions: Check wind, weather, water temperature, and local rules.
+R Complete two outings: Paddle at least thirty minutes each time.
+R Name your instructor: Send their name and what you practiced for confirmation.
+G Turn practice: Make a full circle each way using sweep strokes.
+G Quiet float: Kneel or sit in a sheltered cove for ten minutes and list what you hear and see.
+C Paddle and pick up: Bring back a small bag of floating litter.
+E The US Coast Guard treats a paddleboard as a vessel outside surf and swimming areas, so a life jacket is required aboard.
+E Most beginners look down, yet looking up at the shore makes balance far easier.
+L Checking conditions, planning your return, and staying calm after a fall serve you in every outdoor sport.
+S Know how to swim and wear your life jacket. Dress for the water temperature, since cold shock kills. Stay out of offshore wind. Never use an ankle leash in moving water, where it can trap you, and ask an instructor about quick-release leashes. Go with a partner, tell someone your plan, skip alcohol, and leave at the first thunder.
+Q Which wind should you avoid most? *offshore / a light onshore breeze / none ! It pushes you away from land.
+Q Where should your eyes be? on your feet / *on the horizon / on the paddle ! It steadies your body.
+Q What is dangerous in a river? a whistle / *an ankle leash that can snag / a life jacket ! Snagged leashes have drowned paddlers.
+W Float plan
++ card: Where and when; Who is with me; Weather and wind; Water temperature; Back by; Person on shore | 2
+W Skills check
++ check: Fit my life jacket; Set my paddle length; Kneel and stand; Paddle straight; Turn both ways; Fall safely; Climb back on; Kneel in wind
+W Outing log
++ table: Date and place, Wind, Minutes, What I saw, What I learned | 5
+# canoeing | Canoeing | b | 6-16 | out | water | 20-90 | i | sports,outdoors,heritage | paddling,water safety | spring,summer,autumn
+D Learn to paddle in rhythm with a partner and leave barely a ripple.
+M Take instruction, learn five strokes and a rescue, and complete two flat-water trips.
+F You learned to travel by water in one of the oldest ways there is.
+O Load and trim a canoe; Use five strokes; Share the work of bow and stern; Respond to a capsize
+T Canoe; Paddles plus a spare; Life jackets; Bailer or sponge; Whistle; Dry bag; Map
+B Canoes were built by Indigenous peoples across the world. Anishinaabe, Wabanaki, and other makers in North America still build birchbark canoes that are light, strong, and repairable in the woods. Polynesian voyagers crossed the Pacific in great double canoes, and the Hokulea has revived that navigation since the 1970s.
+V Bow = the front of the canoe; Stern = the back of the canoe; Gunwale = the top edge, said gunnel; Thwart = a crosspiece that braces the hull; Trim = how level the canoe sits; J-stroke = a stern stroke that corrects the turn; Draw = a stroke that pulls the boat sideways; Portage = carrying a canoe between waters
+K Getting in: One person steadies the boat. Step in the middle, stay low, and hold both gunwales. Kneeling makes the boat much steadier.
+K Working together: The bow paddler sets the pace and watches for rocks. The stern paddler steers. Paddle on opposite sides and switch together.
+K Five strokes: Learn the forward, back, draw, sweep, and J-stroke. For the J, finish by turning your thumb down and pushing gently away.
+K If you tip: Stay with the boat, keep upstream of it in current, and hold your paddle. Swim it to shore or climb into the swamped hull, which will usually still float.
+R Take instruction: Learn from a qualified person.
+R Practice strokes: Show each one on both sides.
+R Practice a capsize: Do it in warm, calm, shallow water with help.
+R Take two trips: Paddle at least an hour each time and try both seats.
+R Name your instructor: Send their name and the skills you showed.
+G Straight line test: Paddle toward a distant tree and count how often you have to correct.
+G Learn a knot: Tie a boat to a roof rack or dock with a trucker's hitch and a bowline.
+C Portage: Carry a canoe with a partner over a short trail and set it down safely.
+E A birchbark canoe is built from the outside in, so the bark shell comes before the ribs.
+E Many canoe makers sewed seams with split spruce root and sealed them with spruce gum.
+L Clear, kind directions in a small boat are fine practice for any partnership.
+S Everyone wears a life jacket. Know the weather and water temperature. Beginners should stay on calm water away from dams and rapids. Low dams are deadly even when they look small. Go with others, carry a whistle, bring dry clothes, and leave a float plan. No alcohol.
+Q Who mainly steers in a two-person canoe? bow / *stern / whoever is taller ! The back of the boat has more leverage.
+Q What makes a canoe steadier? standing / *kneeling low / leaning out ! It lowers the center of weight.
+Q What should you do after a capsize? swim away / *stay with the boat / stand in fast current ! A canoe floats and is easy to see.
+W Name the parts
++ draw: Draw a canoe from above and label bow, stern, gunwale, thwart, seats, and yoke | 11
+W Stroke cards
++ table: Stroke, What it does, My cue, Practiced both sides | Forward; Back; Draw; Sweep; J-stroke
+W Trip record
++ card: Water; Partner; Weather; Distance or time; Best moment; What we would change | 2
+# rock-climbing-education | Rock Climbing Education | b | 5-15 | in | community | 20-90 | i | sports,adventure | climbing movement,safety checks | winter,spring,summer,autumn
+D Learn to climb and belay safely with a qualified instructor.
+M Take an indoor climbing class, learn partner checks and belaying, and climb on at least three days.
+F You trusted your feet, your partner, and yourself.
+O Fit a harness; Complete a full partner check; Climb with your feet; Understand belaying and its limits
+T Harness; Climbing shoes; Belay device; Chalk; Stretchy clothes; Access to a staffed gym
+a climbing
+B Climbing grew from mountaineering in the 1800s. Annie Smith Peck climbed high peaks in her forties and beyond, while crowds argued about her trousers. In 1993 Lynn Hill became the first person to free climb the Nose of El Capitan. Climbing joined the Olympics at the Tokyo Games.
+V Belay = to manage the rope for a climber; Top rope = a rope anchored above the climber; Bouldering = climbing low walls over pads without a rope; Figure eight = the knot that ties the climber in; Smear = to stand on friction alone; Crux = the hardest part of a route; Beta = information about how to climb something; Route = a set path up a wall
+K Partner check: Before every climb, look and touch. Check that the harness buckles are snug, the knot is correct and dressed, the belay device is loaded properly, the carabiner is locked, and the rope end is secured.
+K Climbing with your feet: Place the inside edge or toe with care, stand up through your legs, and keep your arms fairly straight. Look for the next foothold before you reach.
+K Talking: Use the same words each time. On belay? Belay on. Climbing. Climb on. Take. Lower. Never guess.
+K Resting: Hang from a straight arm, shake out the other, and breathe before the crux.
+R Take a class: Learn in person from a qualified instructor.
+R Show a harness fit and check: Do it correctly each time.
+R Learn to belay: Practice under supervision until the gym or instructor signs you off.
+R Climb three days: Try at least six routes that suit you.
+R Name your instructor: Send their name for confirmation.
+G Quiet feet: Climb an easy route and place each foot without a sound.
+G Route reading: Sketch a route from the ground, then climb it and see what you missed.
+C Learn outdoor ethics: Read about access, closures for nesting birds, and sacred sites before you climb outside.
+E Climbing grades differ from country to country, and even from gym to gym.
+E Friction, not grip strength, holds up most beginners on a slab.
+L Checking each other's work out loud is a habit used by pilots, nurses, and builders.
+S Falls can kill. This guide cannot teach belaying. Learn in person and never belay or lead without being trained and checked. Tie back hair, take off rings, and stay clear of the area under climbers. For bouldering, learn to fall and keep pads clear. Do not climb outdoors without an experienced leader.
+Q When do you do a partner check? once a day / *before every climb / only on hard routes ! Most mistakes are simple and easy to catch.
+Q What should do most of the work? *your legs / your fingers / your neck ! Arms tire quickly.
+Q Can a book teach you to belay safely? yes / *no, you need hands-on training / only a new book ! It has to be checked in person.
+W Partner check card > Say each one out loud.
++ check: Harness snug and doubled back if needed; Knot tied, dressed, and checked; Rope through the right points; Belay device loaded; Carabiner locked; Rope end closed; Commands agreed
+W Climb log
++ table: Date, Route, Grade, How it felt, What my feet learned | 8
+W Route sketch
++ draw: Holds, rest spots, and the crux | 13
+# disc-golf | Disc Golf | b | 4-12 | out | community | 0-40 | s | sports,outdoors | throwing,course etiquette | spring,summer,autumn
+D Walk a course among the trees and throw discs into chain baskets.
+M Learn three throws, play at least three rounds, and keep honest score.
+F You walked the fairways and heard the chains sing.
+O Throw backhand and forehand; Choose among putter, midrange, and driver; Putt with confidence; Follow course courtesy
+T One putter and one midrange disc; Marker or towel; Water; Comfortable shoes; Scorecard or app
+B People tossed pie tins and lids for fun long before there were courses. In the 1970s, Ed Headrick, who had improved the Frisbee at Wham-O, designed the first permanent course in California and patented the chain basket. Many courses today are free and open to the public.
+V Drive = the first throw from the tee; Approach = a throw to get near the basket; Putt = a short throw at the basket; Hyzer = a throw with the outer edge tilted down; Anhyzer = a throw with the outer edge tilted up; Fade = the way a disc curves at the end of its flight; Par = the expected number of throws; Lie = the spot you throw from next
+K Backhand: Grip with your thumb on top and fingers curled under the rim. Reach back, keep the disc flat and close to your chest, and snap your wrist as it comes through.
+K Forehand: Lay two fingers against the inside rim, keep your elbow close, and flick. It curves the opposite way to a backhand.
+K Putting: Set your feet, look at one chain link, and send the disc on a gentle push with a finish like a handshake.
+K Choosing discs: Beginners throw farther and straighter with slow, light discs. A putter and a midrange are all you need to start.
+R Learn the rules: Read course etiquette and the order of play.
+R Practice throws: Spend two sessions in an open field.
+R Practice putting: Make ten of twenty from ten feet.
+R Play three rounds: Try at least nine holes each time.
+R Track your game: Record scores and one thing you noticed each round.
+G Yard basket: Putt into a laundry basket and move back one step at a time.
+G Three-disc challenge: Throw a putter, a midrange, and a driver from the same spot and compare.
+C Course care: Join a cleanup day, or carry out litter as you play.
+E Early players in the 1970s often used trees and lamp posts as targets.
+E Women's divisions are growing quickly, and many towns have beginner-friendly women's leagues.
+L It is a good excuse for a two-mile walk with a friend.
+S Never throw when people are in range, and shout fore if a disc heads toward someone. Watch for roots, ticks, and poison ivy. Do not wade into deep water after a disc. Share the park with walkers and wait for them. Leave the course in a thunderstorm.
+Q Which disc suits a beginner? the fastest driver / *a putter or midrange / the heaviest one ! Slower discs fly straighter at low speed.
+Q What should you shout if a disc heads toward someone? go / *fore / par ! It is a warning.
+Q What is your lie? a false score / *where your next throw starts / the tee ! You play from where the disc landed.
+W Scorecard
++ table: Hole, Par, Round 1, Round 2, Round 3 | 9
+W Flight notes
++ table: Disc, Throw, How it curved, Good for | 6
+W Course map
++ draw: One hole I love, with trees, wind, and my best line | 11
+# geocaching | Geocaching | b | 4-12 | out | anywhere | 0-15 | e | outdoors,adventure,social | GPS use,navigation | winter,spring,summer,autumn
+D Join a worldwide treasure hunt that is hiding in plain sight.
+M Find at least ten geocaches of three different types and log each one with care.
+F You followed coordinates to small secrets in ordinary places.
+O Read coordinates; Search without damage; Log and trade fairly; Notice how caches are hidden
+T Phone with a geocaching app or a GPS unit; Pen; Small trade items; Water; Good shoes
+B On May 2, 2000, the United States stopped scrambling the public GPS signal, and overnight it became about ten times more accurate. The next day, Dave Ulmer hid a bucket in the woods near Portland, Oregon, and shared the coordinates online. Millions of caches are now hidden around the world.
+V Cache = a hidden container; Coordinates = numbers that name an exact place; Latitude = distance north or south of the equator; Longitude = distance east or west of the prime meridian; Muggle = a person who does not know about the game; Swag = small trade items in a cache; Travel bug = a tagged item that moves from cache to cache; Ground zero = the spot the coordinates point to
+K Choosing a cache: Look for a low difficulty and terrain number, a recent find, and a regular size for your first few. Read the description and hints.
+K Searching: Follow the arrow to within thirty feet, then put the phone away and look. Ask where you would hide it. Look for a rock too neat, a loose pile of sticks, or something magnetic.
+K Leaving it right: Sign the paper log, trade items of equal or greater value, close the lid tightly, and put the cache back just as you found it.
+R Learn the game: Read the guidelines and set up a free account.
+R Find ten: Include at least three types, sizes, or settings.
+R Sign and log: Write a kind note online about each find.
+R Learn coordinates: Work out what each part of a latitude and longitude means.
+R Tell the story: Share a photo or short tale of your favorite, without giving away the spot.
+G Trade kit: Make a small pouch of handmade tokens to leave in caches.
+G Home hunt: Hide a note for a friend and give only coordinates and one clue.
+C Hide one: With permission and after at least twenty finds, place and look after a cache.
+E There is a geocache tag aboard the International Space Station.
+E GPS satellites orbit about 12,500 miles above Earth, and your phone needs signals from at least four.
+L It turns errands into small adventures and gives you practice with maps and coordinates.
+S Watch traffic, ledges, and weather, not only your screen. Go with someone, tell a friend where you will be, and trust your feelings about a place. Look before you reach into holes. Respect private land, cemeteries, and fragile plants. Never leave food, medicine, or weapons in a cache.
+Q What must you do with a cache after finding it? move it somewhere better / *put it back exactly as it was / take it home ! Others will follow the same coordinates.
+Q What does latitude measure? height / *distance north or south of the equator / speed ! Longitude measures east and west.
+Q What is a fair trade? *something of equal or greater value / nothing / food ! Keep the swag good for the next person.
+W Find log
++ table: Date, Cache name, Type and size, How it was hidden, Note | 10
+W Coordinates decoder > Choose three places that matter to you.
++ table: Place, Latitude, Longitude, North or south, East or west | 3
+W Clever hides > Draw a hiding place that fooled you, without the location.
++ draw: The hide | 10
+# orienteering | Orienteering | i | 6-16 | out | anywhere | 0-40 | e | outdoors,sports,learning | map reading,compass | spring,summer,autumn
+D Find your way from point to point with a map, a compass, and your own good sense.
+M Learn map and compass basics and complete two courses at a pace you enjoy.
+F You found every control with a map in your hand.
+O Orient a map; Take and follow a bearing; Choose a route; Relocate when unsure
+T Baseplate compass; Orienteering map; Whistle; Watch; Long trousers; Trail shoes
+B Orienteering began as military training in Sweden in the late 1800s. In 1919, Ernst Killander set a cross-country course for young people near Stockholm that helped create the modern sport. Today, there are forms on foot, on skis, on bicycles, and TrailO, which people with limited mobility can enjoy on equal terms.
+V Control = a marked point you must find; Control description = a small chart telling what each point sits on; Bearing = a direction measured in degrees; Handrail = a line such as a stream that you can follow; Catching feature = something big beyond your target that tells you to stop; Attack point = an easy place near a control to aim from; Contour = a line that joins points of equal height; Pace count = counting steps to measure distance
+K Orienting the map: Turn the map until its north lines match the compass needle. Then what is ahead of you is ahead on the map. Keep your thumb where you are.
+K Taking a bearing: Lay the compass edge from where you are to where you want to go. Turn the dial until its lines match map north. Hold it level, turn your body until the needle sits in its outline, and look at a landmark.
+K Counting paces: Walk 100 meters on flat ground and count each time your left foot lands. Do it three times and take the average. Uphill takes more.
+K When you are unsure: Stop. Turn the map. Ask what you last knew for certain, then go back to it if nothing fits.
+R Learn the symbols: Study colors and symbols on an orienteering map. White is open forest and green is thick.
+R Practice the compass: Take and follow ten bearings in a park.
+R Measure your pace: Find your count for 100 meters.
+R Complete two courses: Try a club event or permanent course and choose white or yellow first.
+R Review your route: Draw where you truly went and compare choices.
+G Living room map: Draw a room to scale, hide five tokens, and mark them on the map.
+G Bearing triangle: Walk 30 paces at 0, 120, and 240 degrees and see how close you come to your start.
+C Help at an event: Volunteer with a local club to set or collect controls.
+E On an orienteering map, yellow means open ground and white means woods that you can run through.
+E The orange and white marker at each control is called a kite in some countries and a flag in others.
+L Knowing how to stop, check, and choose is worth far more than speed.
+S Carry a whistle, and use three blasts for help. Know the safety bearing that leads to a road, and the course closing time. Always check in at the finish, even if you did not complete it. Wear long trousers, check for ticks, and drink water. Go with a partner until you are confident.
+Q What should you do first when you feel lost? run / *stop and turn the map to match the land / throw away the map ! Moving only makes it worse.
+Q What is a handrail? a fence for safety / *a line feature you can follow / a kind of compass ! Trails, streams, and walls all work.
+Q What does white mean on an orienteering map? snow / *open forest / private land ! It surprises almost everyone.
+W Bearing practice
++ table: From, To, Bearing, Paces, What I found | 8
+W Pace count
++ table: Ground, Try 1, Try 2, Try 3, Average for 100 meters | Flat path; Grass; Woods; Uphill
+W Route review
++ draw: Sketch the course with my route and a better one | 13
+# roller-skating | Roller Skating | b | 6-20 | both | community | 0-80 | s | sports,social,creative | balance,rhythm | spring,summer,autumn
+D Get rolling with good stops, soft knees, and a favorite song.
+M Learn to fall, stop, and glide, then skate for at least five sessions.
+F You found your balance on eight small wheels.
+O Fall and rise safely; Stop in two ways; Glide on one foot; Skate to a beat
+T Skates; Helmet; Wrist, elbow, and knee pads; Smooth ground or a rink
+B In the 1760s, inventor John Joseph Merlin is said to have rolled into a London party while playing a violin and crashed into a mirror. James Plimpton built a skate that could steer in 1863. Black skaters in cities such as Chicago, Detroit, and Atlanta created rich rink styles, and protested at rinks that kept them out. Those styles shape skate dancing today.
+V Quad = a skate with two pairs of wheels; Inline = a skate with wheels in one row; Toe stop = the rubber stopper at the front of a quad; T-stop = dragging one foot behind the other to slow down; Truck = the metal part that lets wheels turn; Edge = leaning on the inner or outer side of the wheels; Rexing = skating backward to music in a certain style
+K Falling small: Bend your knees, sit back to one side, and slide onto your pads. Curl your fingers in. To rise, come to one knee, set the other skate, and press up.
+K Starting: Stand with heels together and toes out, bend your knees, and take small steps like a duck. Let each step glide a little longer.
+K Stopping: For a plow stop, push your feet wide with toes slightly in. For a T-stop, glide on one foot and drag the other lightly behind.
+K Turning: Look where you want to go, lean gently, and let your shoulders follow your eyes.
+R Fit your gear: Check wheels, laces, and all pads.
+R Learn to fall and rise: Do it ten times on grass or carpet.
+R Learn two stops: Use both on a smooth, flat surface.
+R Skate five sessions: Add time as you feel ready.
+R Skate to music: Glide through one whole song with control.
+G One-foot glide: Mark a chalk line and see how long you can hold each side.
+G Skate care: Clean the wheels, check toe stops, and wipe the bearings dry.
+C Learn a move: Try a crossover, a turn to backward, or a simple dance step.
+E Roller skating was on the program at the 1992 Olympics, as a demonstration sport called roller hockey.
+E Softer wheels grip rough outdoor ground, and harder ones slide nicely at a rink.
+L Learning to fall well gives you the nerve to try other new things.
+S Wear a helmet and wrist guards every time. Check for cracks, sand, and water. Stay off roads and steep hills, and learn to stop first. Do not wear headphones near traffic. Ask a clinician first if you have osteoporosis, balance problems, or are pregnant.
+Q What should you learn before going down a slope? a spin / *stopping / skating backward ! Control comes first.
+Q Which way should you try to fall? stiff-armed and backward / *low and to the side / straight forward on your hands ! It protects wrists and tailbone.
+Q What are softer wheels good for? *rough outdoor ground / ice / waxed floors ! They absorb bumps.
+W Skill ladder
++ check: Fall and rise; Duck walk; Two-foot glide; Plow stop; T-stop; One-foot glide; Turn left; Turn right; Skate a whole song
+W Session log
++ table: Date, Place, Minutes, Skill, How my body felt | 7
+W My skate song list
++ table: Song, Speed, Move that fits | 7
+# ice-skating | Ice Skating | b | 6-20 | both | community | 20-90 | s | sports,social | balance,edges | autumn,winter
+D Glide, stop, and turn on the ice with steady confidence.
+M Learn to fall, stop, and glide on each foot, then skate at least five sessions.
+F You traded wobbles for glides.
+O Fit and lace skates; Fall and rise on ice; Stop with control; Glide and curve on edges
+T Skates; Gloves; Helmet; Thick trousers; Thin warm socks; Blade guards
+B Bone skates found in northern Europe are more than three thousand years old. The Dutch sharpened iron blades and skated their frozen canals. In 1902 Madge Syers entered the World Championships because no rule said she could not, and won the silver medal. Women got their own event soon after.
+V Edge = one side of the blade; Rocker = the slight curve of the blade from front to back; Toe pick = the teeth at the front of a figure skate; Snowplow stop = pushing the blades out to scrape the ice; Swizzle = drawing an hourglass with both feet; Crossover = stepping one foot over the other on a curve; Zamboni = the machine that resurfaces ice
+K Lacing: Loosen everything, tap your heel back, and lace snug over the foot and ankle, a little looser at the top. Your toes should just brush the front.
+K First steps: Bend your knees, hold your arms in front at waist height, and march in small steps. Then march twice and glide.
+K Snowplow stop: Glide with feet apart, bend, turn your toes slightly in, and push out until the blades shave some snow.
+K Swizzles: Start with heels together, let your feet drift apart, then draw your toes together. It teaches edges without lifting a foot.
+R Prepare: Get skates that fit and are sharp.
+R Learn to fall and rise: Practice at the start of two sessions.
+R Learn to stop: Show a snowplow stop on request.
+R Skate five sessions: Add one skill each time.
+R Glide: Hold a glide on each foot for three seconds.
+G Hourglass trail: Make swizzles across the rink on fresh ice and look at your tracks.
+G Skate check: Learn to dry blades, use soft guards, and tell when they need sharpening.
+C Take a class: Finish a group lesson or a set of beginner levels.
+E You skate on a very thin, slippery layer at the surface of the ice, and scientists still study just how it forms.
+E Figure ice is kept slightly warmer than hockey ice, which makes it softer and easier to grip.
+L Loosening up when you feel unsteady is good advice on ice and off it.
+S Wear a helmet while you learn, gloves always, and no loose scarves. Tuck fingers in when you fall and get up quickly. Skate with the flow. Only go on natural ice that local authorities have checked, since no ice is ever fully safe. Ask a clinician first if you have osteoporosis or balance problems, or are pregnant.
+Q How should skates be laced? loose everywhere / *snug over the foot and ankle / tight only at the toes ! Support keeps ankles steady.
+Q What does a swizzle teach? jumping / *using edges / spinning ! Both feet stay on the ice.
+Q Who won a World silver medal when no rule kept women out? Sonja Henie / *Madge Syers / Dorothy Hamill ! It was in 1902.
+W Skate fit check
++ check: Heel stays down; Toes brush the front; No pinching; Laces snug at the ankle; Blades sharp; Guards packed
+W Session log
++ table: Date, Skill, Tries, Feeling at the start, Feeling at the end | 7
+W Draw your edges > Sketch the marks that your blades leave.
++ draw: Swizzles, stops, and curves | 11
