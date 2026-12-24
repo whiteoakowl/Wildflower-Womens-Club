@@ -13,7 +13,7 @@ export async function drawPart(k: Kit, items: any[], title: string) {
         const head = () => { const ls = cols.map((t, i) => k.wrap(t, widths[i] - 12, size, 'bold')), h = Math.max(...ls.map((l) => l.length)) * size * 1.25 + 12; k.y -= h; let px = M; ls.forEach((l, i) => { box(px, k.y, widths[i], h, C.sage); l.forEach((t, j) => k.draw(t, px + 6, k.y + h - 5 - (j + 1) * size * 1.2, size, 'bold')); px += widths[i]; }); };
         k.room(110 * z); head();
         // Spread the rows down a page that would otherwise be left half empty.
-        const only = items.length === 1 && !named, h0 = only ? Math.min(46, Math.max(27 * z, (k.y - 80) / rows.length)) : 27 * z;
+        const only = items.length === 1, h0 = only ? Math.min(named ? 64 : 46, Math.max(27 * z, (k.y - 80) / rows.length)) : 27 * z;
         for (const r of rows) { const ls = r ? k.wrap(r, widths[0] - 12, size) : [], h = Math.max(h0, ls.length * size * 1.25 + 12); if (k.y - h < 62) { k.add(); head(); } k.y -= h; let px = M; widths.forEach((w) => { box(px, k.y, w, h); px += w; }); ls.forEach((t, j) => k.draw(t, M + 6, k.y + h - 5 - (j + 1) * size * 1.2, size)); }
         k.y -= 18; break;
       }

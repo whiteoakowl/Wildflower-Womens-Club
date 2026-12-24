@@ -17,7 +17,7 @@ test('event times survive daylight saving changes', () => {
 });
 test('money and web addresses', () => { assert.equal(money(1250), '$12.50'); assert.equal(slugify('  Rosé & Thyme! '), slugify('Rosé & Thyme')); assert.match(slugify('Herb Gardener'), /^herb-gardener$/); });
 test('guides are US Letter, share sheets between short sections, and impose as a booklet', async () => {
-  const d = await PDFDocument.load(await guidePdf(load, b, { title: 'Guide' }, pages)); assert.deepEqual(d.getPage(1).getSize(), { width: 612, height: 792 }); assert.equal(d.getPageCount(), 4);
+  const d = await PDFDocument.load(await guidePdf(load, b, { title: 'Guide' }, pages)); assert.deepEqual(d.getPage(1).getSize(), { width: 612, height: 792 }); assert.equal(d.getPageCount(), 3);
   const k = await PDFDocument.load(await guidePdf(load, b, { title: 'Guide' }, pages, { booklet: true })); assert.equal(k.getPageCount(), 2); assert.deepEqual(k.getPage(0).getSize(), { width: 792, height: 612 });
 });
 test('PDFs accept names and text from any alphabet, emoji, and very long words', async () => {
@@ -65,3 +65,10 @@ test('booklets come in letter, half page, and fold sizes, with a category bookle
   assert.ok((await PDFDocument.load(await categoryPdf(load, { name: 'Gardening', description: 'Grow.', color: '#4a7a35' }, [bd], new Set(), {}))).getPageCount() >= 4); assert.equal((await PDFDocument.load(await patchPdf(load, bd, { thread_colors: x.threads, production_notes: x.production_notes, diameter_mm: 76 }))).getPageCount() <= 2, true);
 });
 test('ZIP packs open in an ordinary unzip program', async () => { const d = mkdtempSync(`${tmpdir()}/zip-`), f = `${d}/a.zip`, z = zip([{ name: 'été/a.txt', data: new TextEncoder().encode('hello') }, { name: 'b.bin', data: new Uint8Array(5000).fill(7) }]); writeFileSync(f, new Uint8Array(await z.arrayBuffer())); assert.deepEqual(JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);print(json.dumps([z.testzip(),z.namelist(),z.read(z.namelist()[0]).decode()]))', f]).toString()), [null, ['été/a.txt', 'b.bin'], 'hello']); });
+
+const { withSheets } = await import('../../lib/sheets.ts'), { pagesFor, WRITE_ON } = await import('../../lib/booklets.ts'), layouts = JSON.parse(readFileSync('content/worksheets.json', 'utf8'));
+test('every original worksheet has a real layout, and a sheet an administrator wrote is kept', () => {
+  assert.equal(Object.keys(layouts).length, 141); for (const [slug, x] of Object.entries(layouts)) { assert.equal(Object.keys(x).length, 3, slug); for (const [title, parts] of Object.entries(x)) { const [p] = withSheets(slug, [{ kind: 'worksheet', title, items: [{ prompt: title, lines: 16 }] }]); assert.ok(p.items.some((i) => i.type) || p.items.length > 1 || p.items[0].prompt !== title, `${slug} ${title}`); for (const l of parts) assert.equal(partText(parsePart(partText(parsePart(l)))), partText(parsePart(l))); } }
+  const own = { kind: 'worksheet', title: 'Daily care log', items: [{ prompt: 'My own', lines: 4 }] }; assert.deepEqual(withSheets('chicken-keeper', [own]), [own]);
+});
+test('the guidebook, worksheets, and booklets do not repeat one another', () => { for (const x of shelf) { const titles = (s) => pagesFor(s, x, x.pages).filter((p) => p.kind !== 'cover').map((p) => p.title), g = pagesFor('guide', x, x.pages); assert.ok(g.every((p) => !WRITE_ON.has(p.kind))); assert.deepEqual(titles('worksheets').filter((t) => titles('guide').includes(t)), [], x.slug); assert.ok(!pagesFor('worksheets', x, x.pages).some((p) => p.kind === 'cover')); } });

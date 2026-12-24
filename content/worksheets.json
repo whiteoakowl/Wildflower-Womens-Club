@@ -1,0 +1,1894 @@
+{
+"basic-home-maintenance": {
+"Home systems map": [
+"draw: My home from above. Mark the water, gas, and electric shutoffs | 11",
+"table: System, Where it is, How to shut it off, Who to call | Water; Gas; Electric; Heating and cooling; Water heater"
+],
+"Task record": [
+"table: Date, Task, Supplies used, Time it took, Do again by | 12"
+],
+"Yearly calendar": [
+"table: Month, Indoor jobs, Outdoor jobs, Done | January; February; March; April; May; June; July; August; September; October; November; December"
+]
+},
+"closet-overhaul": {
+"Before and after": [
+"draw: Before | 9",
+"draw: After | 9",
+"Three words for how it feels now | 2"
+],
+"Donation list": [
+"table: Item, Where it is going, Date it left | 16"
+],
+"What I learned about my style": [
+"table: I reach for, Why I love it | 6",
+"table: I never wear, Why not | 6",
+"My style in one sentence | 2"
+]
+},
+"create-a-home-inventory": {
+"Room checklist": [
+"table: Room, Filmed, Listed, Receipts found, Notes | Kitchen; Living room; Bedroom; Second bedroom; Bathroom; Garage or shed; Storage; Outdoors"
+],
+"Valuables list": [
+"table: Item, Brand or maker, Serial number, Bought when, Value | 14"
+],
+"Questions for my insurer": [
+"check: What is my deductible?; Do I have replacement cost or actual cash value?; Are jewelry and collections covered?; What about flood or earthquake?; Does working from home change anything?; How soon must I report a loss?",
+"The answers I was given | 8"
+]
+},
+"declutter-a-basement": {
+"Session plan": [
+"table: Session, Date, Area, Hours, Finished | 1; 2; 3; 4; 5; 6; 7; 8"
+],
+"Keepsake decisions": [
+"table: Keepsake, Whose story it holds, Keep, Photograph, Pass on to | 12"
+],
+"Before and after": [
+"draw: Before | 9",
+"draw: After | 9",
+"table: Checked for, What I found | Damp or leaks; Cracks; Pests; Old chemicals"
+]
+},
+"deep-clean-a-room": {
+"Top-to-bottom checklist": [
+"check: Clear surfaces and floor; Ceiling corners and lights; Tops of doors and frames; Walls and switches; Curtains or blinds; Windows and sills; Furniture, including underneath; Baseboards; Vents; Floor last",
+"Places I had never cleaned before | 3"
+],
+"Products used": [
+"table: Product, Used on, Worked well?, Safety note | 10",
+"check: I never mixed bleach with ammonia or vinegar; I opened a window"
+],
+"How the room feels": [
+"table: I noticed, Before, After | Smell; Light; Sound; My mood; How long I stayed",
+"What I want to keep doing each week | 4"
+]
+},
+"functional-workspace": {
+"Workspace sketch": [
+"draw: My workspace from above. Show the window, outlets, and light | 12",
+"What each spot is for | 4"
+],
+"Comfort checklist": [
+"check: Feet flat or on a rest; Elbows near a right angle; Screen top at or just below eye level; Wrists straight; Light from the side, not behind the screen; Room to move my legs; I stand up at least once an hour",
+"table: What felt wrong, What I changed | 5"
+],
+"Two-week adjustments": [
+"table: Day, What bothered me, What I moved or added, Better? | 14"
+]
+},
+"garage-cleanout": {
+"Zone map": [
+"draw: My garage zones, seen from above | 12",
+"table: Zone, What lives there | 6"
+],
+"Hazardous waste list": [
+"table: Product, How much, Drop-off site, Date taken | 12",
+"The hours and rules for our local hazardous waste site | 3"
+],
+"Before and after": [
+"draw: Before | 9",
+"draw: After | 9",
+"table: Left the garage, Where it went | 5"
+]
+},
+"home-improvement-project": {
+"Project plan": [
+"What I want to change, and why | 3",
+"table: Step, Who, Days, Depends on, Done | 9",
+"Permits or experts I need | 3"
+],
+"Budget and actual cost": [
+"table: Item, Planned cost, Actual cost, Difference | 14",
+"Total planned, total spent, and what surprised me | 2"
+],
+"Lessons learned": [
+"table: What happened, What it taught me | 6",
+"draw: The finished project | 8"
+]
+},
+"organize-a-craft-room": {
+"Supply inventory": [
+"table: Supply, How much I have, Condition, Where it will live | 16"
+],
+"Unfinished project decisions": [
+"table: Project, Finish, Give away, Take apart for supplies, Decide by | 10"
+],
+"My next three projects": [
+"card: Project; For whom; Supplies I already have; What I still need; Start date | 3"
+]
+},
+"organize-a-storage-room": {
+"Room survey": [
+"draw: The room as it is now | 9",
+"table: Shelf or corner, What is there, How often I need it | 7"
+],
+"Box index": [
+"table: Box number, What is inside, Shelf, Keep until | 18"
+],
+"Two-minute test results": [
+"table: Item I looked for, Minutes, Where it was | 8",
+"What I changed after the test | 4"
+]
+},
+"organize-family-photographs": {
+"Naming system": [
+"My file name pattern, such as 1968-07 Lake house Ruth | 2",
+"table: Old name or box, New name | 12"
+],
+"Who is who chart": [
+"table: Name, Relation, About what years, How to recognize them | 14"
+],
+"One photograph's story": [
+"draw: Tape a copy here, or sketch it | 9",
+"table: Question, What I know | Who; Where; When; Who took it; What happened next"
+]
+},
+"pantry-makeover": {
+"Pantry inventory": [
+"table: Food, How many, Best by, Use first? | 18"
+],
+"Five-meal plan": [
+"table: Meal, From the pantry, To buy | 1; 2; 3; 4; 5",
+"What we would eat again | 3"
+],
+"Money saved": [
+"table: Item I did not have to buy, Price saved | 8",
+"table: Week, Usual grocery bill, This week | 1; 2; 3; 4"
+]
+},
+"basket-weaving": {
+"Base measurements": [
+"table: Part, Planned, Actual | Base width; Base length; Number of stakes; Stake length; Height; Rim",
+"draw: The base, with each stake numbered | 9"
+],
+"Weaving pattern": [
+"draw: My weaving pattern. Shade the squares where the weaver passes over | 11",
+"table: Row, Color or reed size, Pattern | 7"
+],
+"Where the technique comes from": [
+"The tradition, and the people who keep it | 4",
+"table: Material, Where it grows, Season it is gathered | 5",
+"A maker whose work I found | 4"
+]
+},
+"bookbinding": {
+"Structure diagram": [
+"draw: Label the text block, spine, cover boards, hinge, and endpapers | 12",
+"match: signature = a group of folded sheets sewn together; grain = the direction most paper fibers run; endpaper = the sheet that joins book to cover; bone folder = a tool for sharp creases; kettle stitch = the knot that links one signature to the next"
+],
+"Hole template": [
+"draw: My hole template, drawn at full size | 13",
+"table: Hole, Distance from the top | 5"
+],
+"Paper samples": [
+"table: Paper, Weight, Grain direction, Folds cleanly?, Ink bleeds? | 7",
+"draw: Glue or tape samples here | 6"
+]
+},
+"candle-making": {
+"Materials record": [
+"table: Candle, Wax and amount, Wick size, Fragrance percent, Pour temperature, Date | 1; 2; 3; 4; 5",
+"What I would repeat | 4"
+],
+"Burn test chart": [
+"table: Hour, Flame height, Melt pool width, Soot or smoke, Notes | 1; 2; 3; 4",
+"table: Candle, Wick size was | 3",
+"check: Wick trimmed to a quarter inch; Away from drafts and curtains; Never left alone"
+],
+"Label design": [
+"draw: My label, at full size | 9",
+"check: Name and scent; Weight; Burn within sight; Keep from children and pets; Keep away from things that catch fire"
+]
+},
+"crochet": {
+"Stitch practice notes": [
+"table: Stitch, How it is made, Looks like, Trouble spot | Chain; Single crochet; Half double; Double; Slip stitch; Magic ring"
+],
+"Gauge record": [
+"table: Yarn, Hook, Stitches in 4 inches, Rows in 4 inches, Pattern asks for | 8",
+"draw: Tape a yarn end here | 4"
+],
+"Project details": [
+"card: Project; Pattern and designer; Yarn and color; Hook; Started; Finished; Made for | 2",
+"check: Ends woven in; Blocked; Photographed"
+]
+},
+"cross-stitch": {
+"Thread key": [
+"table: Symbol, Thread color, Number, Skeins | 16"
+],
+"My original chart": [
+"draw: My original design. Rule a grid, one square to a stitch | 17",
+"table: Fabric count, Finished width, Finished height | 1"
+],
+"Progress photo notes": [
+"table: Date, Hours, What I finished, Mistakes found | 9",
+"draw: Progress photo | 7"
+]
+},
+"embroidery": {
+"Stitch sampler map": [
+"draw: Draw a circle for your hoop and map where each stitch goes | 10",
+"table: Stitch, Good for, Easy or hard | Running; Backstitch; Stem; Satin; Chain; French knot; Lazy daisy"
+],
+"Design sketch": [
+"draw: My design, at full size | 14",
+"Fabric, thread, and hoop size | 2"
+],
+"Colors used": [
+"table: Color name, Number, Where I used it, Strands | 12",
+"draw: Tape thread ends here | 5"
+]
+},
+"knitting": {
+"Swatch gauge": [
+"table: Swatch, Yarn, Needle, Stitches in 4 inches, Rows in 4 inches | 1; 2; 3; 4",
+"My pattern gauge, and which needle matches | 2",
+"draw: Pin or tape a swatch here | 6"
+],
+"Project record": [
+"card: Project; Pattern and designer; Yarn; Needles; Size; Started; Finished | 2",
+"table: Row, Change I made | 5"
+],
+"Mistakes I learned to fix": [
+"table: Mistake, How I spotted it, How I fixed it | Dropped stitch; Extra stitch; Twisted stitch; Wrong stitch; ; "
+]
+},
+"leatherworking": {
+"Pattern": [
+"draw: My pattern pieces, with measurements | 13",
+"check: Seam allowance added; Holes marked; Tested in paper first"
+],
+"Stitch practice": [
+"table: Practice line, Stitches per inch, Thread, Even?, What to change | 1; 2; 3; 4; 5",
+"draw: Trace or tape a sample | 6"
+],
+"Finishing notes": [
+"table: Finish, Coats, Dry time, Color or feel, Use it again? | 6",
+"Edges: what I tried and what worked | 5"
+]
+},
+"pottery": {
+"Form sketches": [
+"draw: Side view | 7",
+"draw: From above | 7",
+"table: Piece, Height, Width, Wall thickness | 3"
+],
+"Drying and firing notes": [
+"table: Piece, Made, Leather hard, Bone dry, Fired, Cracks or warping | 9"
+],
+"Glaze record": [
+"table: Piece, Glaze, Coats, Cone, Result | 7",
+"draw: A glaze surprise worth remembering | 5"
+]
+},
+"pressed-flowers": {
+"Specimen list": [
+"table: Flower, Date gathered, Days in press, Color kept? | 14"
+],
+"Layout sketch": [
+"draw: My layout. Move the pieces around before you glue | 15",
+"Background, frame, and glue | 2"
+],
+"Where each flower came from": [
+"table: Flower, Place, Permission or my own garden, Weather that day | 10",
+"check: I left plenty behind; Nothing protected or rare; No sprayed plants"
+]
+},
+"quilting": {
+"Block drawing with measurements": [
+"draw: My block, with every measurement | 11",
+"table: Piece, Shape, Cut size, How many | 7"
+],
+"Fabric swatches": [
+"draw: Tape or draw swatches | 9",
+"table: Fabric, Where from, Yards, Used for | 6"
+],
+"Quilt label draft": [
+"draw: My quilt label | 6",
+"table: Tell, My answer | Name of the quilt; Made by; Made for; Date; Place; Pattern; Washing advice"
+]
+},
+"sewing": {
+"Stitch samples": [
+"draw: Staple your stitch samples here | 8",
+"table: Stitch, Length, Width, Best for | Straight; Zigzag; Basting; Buttonhole; Hem"
+],
+"Pattern notes": [
+"table: Symbol or word on the pattern, What it means | 8",
+"table: Step, Note to myself | 6"
+],
+"Measurements": [
+"table: Measure, Mine, Pattern size, Ease to add | Bust or chest; Waist; Hip; Back length; Sleeve; Inseam",
+"draw: My adjustments | 7"
+]
+},
+"soap-making": {
+"Batch sheet": [
+"table: Oil or fat, Weight, Percent | 6",
+"table: Check, Number | Total oils; Lye, checked in a calculator; Water; Superfat; Temperature of oils; Temperature of lye; Date made"
+],
+"Safety setup checklist": [
+"check: Goggles; Gloves; Long sleeves; Good airflow; Children and pets out of the room; Lye added to water, never water to lye; No aluminum; Scale tested; Phone nearby; Counter cleared",
+"If something spills, I will | 4"
+],
+"Cure log": [
+"table: Week, Weight of one bar, Hardness, Smell or color, Notes | 1; 2; 3; 4; 5; 6",
+"Date these are ready to use | 1"
+]
+},
+"spinning": {
+"Fiber samples": [
+"table: Fiber, Animal or plant, Length, Feel, Easy to draft? | 6",
+"draw: Tape fiber samples here | 8"
+],
+"Twist notes": [
+"table: Singles, Spin direction, Wraps per inch, Too tight or loose | 6",
+"table: Yarn, Plies, Ply direction, Balanced? | 4"
+],
+"First and last yarn compared": [
+"draw: My first yarn | 6",
+"draw: My latest yarn | 6",
+"table: Compare, First, Latest | Thickness; Evenness; Softness; Hours"
+]
+},
+"visible-mending": {
+"Before and after notes": [
+"table: Garment, Damage, Mend I chose, Hours, Worn since? | 6",
+"draw: Before and after | 8"
+],
+"Stitch patterns": [
+"draw: Running stitch or sashiko pattern | 7",
+"draw: Woven darn | 7",
+"Threads and needles I liked | 3"
+],
+"What I learned about my clothes": [
+"table: Garment, Fiber, Where it was made, Where it wears out | 7",
+"What I will look for when I buy clothes | 4"
+]
+},
+"watercolor": {
+"Color chart": [
+"table: Paint, Full strength, Half water, Mostly water, Mixed with | 9"
+],
+"Technique squares": [
+"table: Technique, Paint a sample here | Flat wash; Graded wash; Wet into wet; Dry brush; Lifting"
+],
+"What I would try next": [
+"table: Painting, What worked, What I would change | 5",
+"draw: A small plan for the next one | 7"
+]
+},
+"weaving": {
+"Loom diagram": [
+"draw: Label warp, weft, heddle, shed, and beater | 10",
+"match: warp = the threads held tight on the loom; weft = the thread that travels across; shed = the opening the weft passes through; sett = warp threads per inch; selvage = the edge of the cloth"
+],
+"Weaving draft": [
+"draw: My draft. Shade a square where the warp is on top | 13",
+"What this pattern makes | 2"
+],
+"Yarn record": [
+"table: Yarn, Fiber, Warp or weft, Yards used, Color | 8",
+"table: Measure, On the loom, After washing | Width; Length"
+]
+},
+"woodworking": {
+"Plan and cut list": [
+"draw: My plan, with measurements | 8",
+"table: Part, Length, Width, Thickness, Wood, How many | 8"
+],
+"Joint test notes": [
+"table: Joint, Fit, Strength, What went wrong | 5",
+"draw: My best joint | 7"
+],
+"Finish samples": [
+"table: Finish, Coats, Dry time, Look, Feel | 6",
+"draw: Mark or tape finish samples | 6"
+]
+},
+"animal-shelter-volunteer": {
+"Hours log": [
+"table: Date, Hours, What I did, Who I worked with | 10",
+"Total hours | 1"
+],
+"An animal I met": [
+"draw: Portrait | 7",
+"table: About them, What I learned | Name; Age and kind; What calms them; Favorite thing; What their person should know"
+],
+"How to help from home": [
+"table: Need, How I can help, By when | Towels and blankets; Food; Sharing photos; Fostering; Laundry or crafts; Money",
+"The shelter's current wish list | 4"
+]
+},
+"community-beautification": {
+"Site sketch": [
+"draw: The site now, and what we will add | 13",
+"table: Plant or material, How many, Cost | 5"
+],
+"Permission record": [
+"table: Question, Answer | Who owns it; Who I asked; Date they agreed; Limits or rules; Buried lines checked; Insurance or permit",
+"table: Neighbor, Said yes to | 5"
+],
+"Upkeep plan": [
+"table: Job, How often, Who, Backup | Watering; Weeding; Litter; Pruning; Repairs; Winter"
+]
+},
+"community-garden-helper": {
+"Hours log": [
+"table: Date, Hours, What I did, Weather | 10",
+"Total hours | 1"
+],
+"Garden profile": [
+"table: Question, Answer | Started when; How many plots; Who gardens here; Water source; Cost of a plot; Where extra food goes",
+"draw: Map of the garden | 9"
+],
+"Skill learned": [
+"The skill, and who taught me | 2",
+"table: Step, What to watch for | 6",
+"draw: What it looks like done right | 7"
+]
+},
+"community-kindness-challenge": {
+"Twenty ideas": [
+"table: Number, Idea, For whom | 20"
+],
+"Kindness log": [
+"table: Day, What I did, How it felt | 14"
+],
+"What changed": [
+"What I notice about the people around me | 5",
+"What I notice about myself | 5",
+"table: Letter to, Sent, Reply | 3"
+]
+},
+"community-meal-helper": {
+"Service log": [
+"table: Date, My job, Meals served, Hours | 8",
+"What the kitchen needs most | 3"
+],
+"Scaled recipe": [
+"table: Ingredient, For 6, For 25, For 50 | 10",
+"table: Food safety check, Temperature or time | Hot food held; Cold food held; Poultry cooked to; Leftovers chilled within"
+],
+"A conversation I remember": [
+"Something someone told me, without their name | 6",
+"What we had in common | 4",
+"What I would ask next time | 3"
+]
+},
+"food-pantry-volunteer": {
+"Hours log": [
+"table: Date, Hours, Task, One thing I learned | 9",
+"Total hours | 1"
+],
+"What I learned": [
+"table: I used to think, Now I know | 5",
+"How the pantry protects people's privacy | 4"
+],
+"Most-needed list": [
+"table: Item, Why it helps, I can bring | 12"
+]
+},
+"little-free-library": {
+"Library visits": [
+"table: Box location, Date, Books inside, Condition, My favorite find | 3",
+"draw: The one I liked best | 9"
+],
+"Book list": [
+"table: Title, Author, For ages, Taken when | 20"
+],
+"Two-month log": [
+"table: Week, Books in, Books out, Notes left or repairs | 1; 2; 3; 4; 5; 6; 7; 8"
+]
+},
+"neighborhood-cleanup": {
+"Litter tally": [
+"table: Kind of litter, Tally, Total | Drink cans and bottles; Food wrappers; Cigarette ends; Bags; Paper; Glass; Large items; Other",
+"Bags filled and hours worked | 2"
+],
+"Before and after": [
+"draw: Before | 9",
+"draw: After | 9"
+],
+"Letter or request": [
+"table: Question, My answer | The problem; Its likely cause; Who can fix it; What I ask for; Date sent",
+"Dear | 11"
+]
+},
+"organize-a-donation-drive": {
+"Wish list": [
+"table: Item, How many, New or used, They do not need | 12",
+"Who gave me this list, and when | 1"
+],
+"Drive plan": [
+"table: Decide, Plan | Goal; Start and end dates; Drop-off places; How I will invite people; Who sorts; Delivery day; Thank-yous",
+"check: Boxes labeled; Posters up; Halfway reminder sent"
+],
+"Final report": [
+"table: Item, Goal, Collected | 8",
+"Best idea, hardest part, and who to thank | 5"
+]
+},
+"support-a-local-organization": {
+"Skills list": [
+"table: Skill, Where I learned it, Who could use it | 8",
+"Hours a month I can honestly give | 1"
+],
+"Hours log": [
+"table: Date, Hours, What I did | 12",
+"Total hours | 1"
+],
+"Impact notes": [
+"table: Ask the organization, Their answer | What changed because of this work; What would you do with ten more hours; What do people misunderstand"
+]
+},
+"teach-someone-a-skill": {
+"Lesson plan": [
+"table: Part of the lesson, What we do, Minutes | Hello and why it matters; I show; We do it together; They try alone; What went well",
+"Supplies | 3",
+"How I will know it worked | 2"
+],
+"Teaching notes": [
+"table: What I explained, What confused them, What helped | 6",
+"Questions I could not answer yet | 3"
+],
+"What I learned": [
+"About teaching | 4",
+"About the skill itself | 4",
+"About my learner's way of thinking | 4"
+]
+},
+"volunteer-at-a-local-event": {
+"Shift notes": [
+"table: Question, Answer | Event; Date and place; My job; Shift; Person in charge; What to bring; Where first aid is",
+"table: Hour, What happened | 6"
+],
+"People I met": [
+"table: First name, How we met, Something they love | 10"
+],
+"One improvement": [
+"draw: How it works now, and how it could work | 9",
+"My suggestion in three sentences | 4"
+]
+},
+"creative-sewing": {
+"Inspiration page": [
+"draw: Colors, shapes, clippings, and scraps | 16",
+"Words for the feeling I want | 2"
+],
+"Design sketch": [
+"draw: Front | 8",
+"draw: Back or inside | 7",
+"table: Part, Fabric, Closure or trim | 4"
+],
+"Test version changes": [
+"table: Problem in the test version, Change for the final | 8",
+"Fabric used for the test, and what it cost | 2"
+]
+},
+"creative-writing": {
+"Daily tally": [
+"table: Day, Minutes, Words, What I wrote about | 21"
+],
+"Draft notes": [
+"table: Form, Idea, What I liked | Poem; Very short story; Letter; Scene; Memory",
+"table: Draft, What to cut, What to add | 1; 2"
+],
+"Feedback I used": [
+"table: Reader, What they said, Keep or change | 6",
+"My favorite sentence, before and after | 4"
+]
+},
+"drawing": {
+"Twenty-day log": [
+"table: Day, Subject, Minutes, One thing I saw | 20"
+],
+"Shading practice": [
+"table: Pencil, Light, Medium, Dark | 2H; HB; 2B; 4B; 6B",
+"draw: One round object, shaded from one light | 10"
+],
+"First and last compared": [
+"draw: Day one | 9",
+"draw: Day twenty | 9",
+"What changed in how I look at things | 2"
+]
+},
+"floral-design": {
+"Design principles": [
+"table: Principle, Where I saw it, How I will use it | Balance; Proportion; Rhythm; Contrast; Harmony; Focal point"
+],
+"Three designs": [
+"draw: Design one | 6",
+"draw: Design two | 6",
+"draw: Design three | 6"
+],
+"Costing sheet": [
+"table: Flower or supply, How many, Each, Total | 11",
+"Total cost, hours, and a fair price | 3"
+]
+},
+"instrument-basics": {
+"Practice log": [
+"table: Session, Minutes, What I worked on, Next time | 20"
+],
+"Chord or note chart": [
+"draw: Draw your strings, keys, or finger holes | 10",
+"table: Chord or note, Fingers, Hard change | 8"
+],
+"Song list": [
+"table: Song, Key or level, Slow, Up to speed, Played for | 10"
+]
+},
+"music": {
+"Listening log": [
+"table: Album, Artist, Year, Track I replayed | 10",
+"The one that changed my mind | 2"
+],
+"Elements chart": [
+"table: Song, Melody, Rhythm, Harmony, Texture, Mood | 7"
+],
+"Annotated playlist": [
+"table: Order, Song, Artist, Why it belongs here | 14",
+"My playlist title | 1"
+]
+},
+"nature-journaling": {
+"Page template": [
+"table: Always write, Today | Date and time; Place; Weather; Sounds; First thing I noticed",
+"draw: Draw it at true size | 7",
+"I notice, I wonder, it reminds me of | 6"
+],
+"Five visits": [
+"table: Visit, Date and time, Weather, What was new, What was gone | 1; 2; 3; 4; 5",
+"draw: One thing I drew twice | 7"
+],
+"A question I followed": [
+"My question | 2",
+"table: Clue, Where I found it | 6",
+"My best guess, and how I could test it | 5"
+]
+},
+"painting": {
+"Color wheel": [
+"draw: My color wheel. Mix every color from three | 13",
+"table: Mix, Colors used | Orange; Green; Purple; A good brown; Shadow gray"
+],
+"Master study notes": [
+"table: Look at, What the artist did | Light source; Largest dark shape; Brushwork; Warm and cool; Where the eye goes",
+"draw: My small study | 8"
+],
+"Self-critique": [
+"table: Ask kindly, My answer | What is working; What does my eye go to first; Is the light clear; What would I leave alone; What would I repaint",
+"Title of this painting | 1"
+]
+},
+"photography": {
+"Exposure notes": [
+"table: Photo, Aperture, Shutter speed, ISO, What happened | 9",
+"fill: A wide aperture makes the background ____ | blurry",
+"fill: A slow shutter makes moving water look ____ | smooth",
+"fill: A high ISO adds ____ | grain"
+],
+"Light study": [
+"table: Light, Time, Shadows, Mood | Early morning; Noon; Window; Backlight; Shade; Golden hour",
+"draw: Diagram of my best light | 6"
+],
+"Series statement": [
+"table: Photo, What it shows, Why it stays | 8",
+"My series in fifty words | 5"
+]
+},
+"scrapbooking": {
+"Theme and page plan": [
+"Theme and who it is for | 2",
+"table: Page, Story, Photos, Keepsakes | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10"
+],
+"Layout sketches": [
+"draw: Layout one | 6",
+"draw: Layout two | 6",
+"draw: Layout three | 6"
+],
+"Captions": [
+"table: Photo, Who and when, What the picture does not show | 10"
+]
+},
+"apothecary-history": {
+"Museum notes": [
+"table: Object, Used for, About when, Would we use it now? | 8",
+"draw: One jar or tool | 7"
+],
+"Then and now chart": [
+"table: Remedy, Then: what people believed, Now: what evidence says | 6",
+"One law that made medicines safer | 3"
+],
+"My label design": [
+"draw: My label | 11",
+"match: tincture = plant steeped in alcohol; salve = a soft ointment; decoction = plant simmered in water; mortar = the bowl used for grinding; poultice = soft material laid on the skin"
+]
+},
+"botanical-identification": {
+"Flower dissection drawing": [
+"draw: Label petal, sepal, stamen, pistil, and ovary | 12",
+"table: Part, How many, Notes | Petals; Sepals; Stamens; Pistil"
+],
+"Family pattern chart": [
+"table: Family, Petals, Leaves, One I found, Where | Mint; Mustard; Rose; Aster; Pea"
+],
+"Look-alike comparison": [
+"table: Feature, Plant A, Plant B | Name; Leaf edge; Leaf arrangement; Stem; Flower; Smell; The sure sign",
+"What could go wrong if I mixed them up | 3"
+]
+},
+"botanical-journal": {
+"Entry template": [
+"table: Record, Today | Plant; Date; Place; Weather; Height; Color; Insects seen",
+"draw: The plant | 9"
+],
+"Four-week plant study": [
+"table: Week, Height, New leaves, Flowers, Change | 1; 2; 3; 4",
+"draw: Week one beside week four | 9"
+],
+"Closing reflection": [
+"What I see now that I missed at first | 6",
+"The page I am happiest with | 3",
+"What I will watch next | 4"
+]
+},
+"essential-oil-education": {
+"Label review": [
+"table: Label shows, Oil 1, Oil 2, Oil 3 | Common name; Botanical name; Country; Plant part; How it was made; Warnings; Date"
+],
+"Safety checklist": [
+"check: Never swallowed; Never used undiluted on skin; Kept from children and pets; Kept away from eyes; Checked for pregnancy and medicine cautions; Kept from flame; Stored dark and cool; I know the poison help line, 1-800-222-1222",
+"Who I would ask before using an oil | 3"
+],
+"My fact sheet": [
+"table: Fact, What I found, Source | How it is made; Plant needed for one bottle; Evidence for a claim; Main safety risk; Effect on wild plants",
+"The one thing I want people to know | 3"
+]
+},
+"herb-drying": {
+"Drying log": [
+"table: Herb, Harvested, Method, Dry on, Jar date | 12"
+],
+"Method comparison": [
+"table: Compare, Air-dried, Second method | Days or hours; Color; Smell; Flavor; Trouble; Would do again"
+],
+"My jar labels": [
+"draw: Label one | 5",
+"draw: Label two | 5",
+"draw: Label three | 5",
+"check: Name; Date dried; Where it grew"
+]
+},
+"herbal-garden": {
+"Garden design": [
+"draw: My garden from above. Mark north and the sunny side | 15",
+"Theme | 1"
+],
+"Plant profile for each herb": [
+"card: Herb; Botanical name; Sun and water; Height; How people have used it; Caution | 4"
+],
+"Month of observations": [
+"table: Date, Watered, Growth, Visitors and pests, To do | 14"
+]
+},
+"herbal-tea-maker": {
+"Tasting notes": [
+"table: Herb, Color, Smell, Taste, Goes with | 7",
+"table: Method, Water, Minutes, Strength | Infusion; Simmered"
+],
+"My blend recipe": [
+"table: Herb, Parts, What it adds | 5",
+"table: Try, Change, Result | 1; 2; 3",
+"check: I checked each herb for cautions; I know every plant for certain"
+],
+"Label design": [
+"draw: My tea label | 11",
+"check: Name; Every ingredient; How to brew; Date; Who should avoid it"
+]
+},
+"natural-dyeing": {
+"Dye notebook": [
+"table: Plant, Part, Fiber, Mordant, Hours, Color I got | 9",
+"check: A pot used only for dye; Gloves; Fresh air"
+],
+"Sample card": [
+"draw: Punch holes or tape yarn here | 11",
+"table: Sample, Plant, Mordant, Light test after two weeks | 6"
+],
+"Colors of my own garden": [
+"table: Plant, Season, Color expected, Color found | 10",
+"draw: The whole garden as stripes | 5"
+]
+},
+"natural-soap-making": {
+"Three soap designs": [
+"draw: Soap one | 5",
+"draw: Soap two | 5",
+"draw: Soap three | 5",
+"table: Soap, Base, Scent, Color, Added | 1; 2; 3"
+],
+"Ingredient labels": [
+"draw: Front label | 7",
+"table: Ingredient, Amount, Why it is there | 7"
+],
+"Feedback notes": [
+"table: Tester, Lather, Scent, Feel, Would they use it again | 7",
+"What I will change | 4"
+]
+},
+"traditional-plant-uses": {
+"Ten plant profiles": [
+"table: Plant, Used for, Which part, Which people or place | 10"
+],
+"My cordage or weaving notes": [
+"draw: Steps of my cordage or weaving | 9",
+"table: Material, Prepared how, Strength | 4"
+],
+"Whose knowledge is this?": [
+"table: Knowledge, Whose it is, How it was shared, How I give credit | 5",
+"What I should ask before I gather or copy | 4"
+]
+},
+"archery": {
+"Shot sequence notes": [
+"check: Stand; Nock; Set the hook and grip; Raise; Draw; Anchor; Aim; Release; Follow through",
+"table: Step, My cue word | 5"
+],
+"Group diagrams": [
+"draw: Session one | 6",
+"draw: Session two | 6",
+"draw: Session three | 6"
+],
+"Score sheet": [
+"table: End, Arrow 1, Arrow 2, Arrow 3, Total, Running total | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10"
+]
+},
+"bowling": {
+"Score sheet": [
+"table: Frame, Ball 1, Ball 2, Score so far | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10",
+"A strike counts ten plus your next two balls. A spare counts ten plus your next one. | 1"
+],
+"Approach notes": [
+"draw: Lane, arrows, and where I stood | 10",
+"table: Steps, Start on foot, Aim at arrow, Result | 5"
+],
+"Series record": [
+"table: Date, Game 1, Game 2, Game 3, Series, Average | 10"
+]
+},
+"cycling": {
+"ABC checklist": [
+"check: A is for air: tires firm; B is for brakes: both stop the wheel; C is for chain: clean and moving; Quick releases closed; Helmet level and snug; Lights and bell work; Seat at hip height",
+"Fixed before I rode | 3"
+],
+"Ride log": [
+"table: Ride, Date, Miles, Minutes, Weather, High point | 1; 2; 3; 4; 5; 6",
+"How I felt after | 3"
+],
+"Route map": [
+"draw: My route, with hills, busy roads, and places to stop | 15"
+]
+},
+"dance": {
+"Practice log": [
+"table: Session, Minutes, Steps, Song, What clicked | 10"
+],
+"History notes": [
+"table: Question, What I found | Where it began; Who danced it; The music; How it changed; Who keeps it alive",
+"Source | 2"
+],
+"Steps in my own shorthand": [
+"table: Count, Feet, Arms, Reminder | 12",
+"draw: Footprints | 5"
+]
+},
+"fishing-education": {
+"Rules summary": [
+"table: Fish, Season, Smallest size, Limit, Where | 5",
+"License dates and number to call with questions | 2"
+],
+"Knot diagrams": [
+"draw: Knot one, step by step | 8",
+"draw: Knot two, step by step | 8",
+"table: Knot, Best for, Held? | 2"
+],
+"Water notes": [
+"table: Look for, What I saw | Water temperature; Clarity; Plants; Insects; Shade; Current; Birds",
+"draw: Map of the spot | 7"
+]
+},
+"golf": {
+"Club guide": [
+"table: Club, Loft or number, Typical distance, I use it for | Driver; Wood or hybrid; Long iron; Middle iron; Short iron; Wedge; Putter"
+],
+"Practice notes": [
+"table: Session, Balls, Club, Contact, Direction, Tip | 9"
+],
+"Nine-hole scorecard": [
+"table: Hole, Par, Strokes, Putts, Best shot | 1; 2; 3; 4; 5; 6; 7; 8; 9",
+"Total | 1"
+]
+},
+"hiking": {
+"Five trail records": [
+"card: Trail; Date; Miles; Climb; Best view; Wildlife; Would I return? | 5"
+],
+"Packing list": [
+"check: Map and compass or charged phone; Sun protection; Extra layer; Headlamp; First aid kit; Fire starter; Knife or repair kit; Extra food; Extra water; Emergency shelter",
+"Added for this trail | 4"
+],
+"Leave No Trace pledge": [
+"table: Principle, What I will do | Plan ahead; Stay on durable ground; Pack out waste; Leave what I find; Be careful with fire; Respect wildlife; Be considerate",
+"Signed | 1"
+]
+},
+"horseback-riding": {
+"Tack diagram": [
+"draw: Label the saddle, girth, stirrup, bridle, bit, and reins | 11",
+"match: girth = the strap that holds the saddle; bit = the part in the horse's mouth; withers = the ridge between the shoulders; near side = the horse's left; cinch = a western girth"
+],
+"Lesson log": [
+"table: Lesson, Date, Horse, Gaits, What I learned | 1; 2; 3; 4; 5; 6"
+],
+"Goals for my next ride": [
+"table: Goal, One step toward it, Ask my instructor | 4",
+"What my horse was telling me | 5"
+]
+},
+"kayaking": {
+"Float plan": [
+"table: Tell someone on shore, My plan | Paddlers; Boat color; Launch and time; Route; Take out and time; Phone; Call for help if not back by",
+"table: Check, Forecast | Wind; Water temperature; Tide or flow; Storms"
+],
+"Stroke notes": [
+"table: Stroke, What it does, Smooth on left, Smooth on right | Forward; Reverse; Sweep; Draw; Brace",
+"Wet exit: what I felt and did | 4"
+],
+"Trip map": [
+"draw: My route, with launch, rest stops, wind, and hazards | 14",
+"Distance and time | 1"
+]
+},
+"outdoor-recreation": {
+"Four activity records": [
+"card: Activity; Date and place; With; Gear; Best moment | 4"
+],
+"Gear list": [
+"table: Gear, Have, Borrow, Rent, Buy | 14"
+],
+"What I want to do again": [
+"table: Activity, Fun out of ten, Cost, Again? | 4",
+"My next outing, with a date | 3"
+]
+},
+"pickleball": {
+"Rules in my own words": [
+"table: Rule, In my own words | Serve; Two-bounce rule; The kitchen; Scoring; Out balls; Switching sides",
+"draw: The court, with the kitchen shaded | 7"
+],
+"Practice log": [
+"table: Date, Serves in out of 10, Longest dink rally, Focus | 10"
+],
+"Game scores": [
+"table: Date, Partner, Opponents, Score, What worked | 8",
+"Something kind I said on the court | 2"
+]
+},
+"swimming": {
+"Goal and starting point": [
+"table: Question, Today | What I can do now; What worries me; My goal; Why it matters; Who will help",
+"check: A lifeguard or instructor is present; I know how deep the water is; I will rest when I need to"
+],
+"Lesson notes": [
+"table: Lesson, Skill, Distance or time, How it felt | 10"
+],
+"The day I did it": [
+"draw: The pool or shore that day | 7",
+"What happened | 8"
+]
+},
+"tennis": {
+"Practice log": [
+"table: Session, Forehands in 10, Backhands in 10, Serves in 10, Longest rally | 8"
+],
+"Court diagram": [
+"draw: Label baseline, service box, net, and alleys | 12",
+"fill: The score after 40 to 40 is called ____ | deuce",
+"fill: Zero is called ____ | love",
+"fill: The player who starts each point ____ | serves"
+],
+"Match notes": [
+"table: Game, Server, Score, Turning point | 9",
+"What I want to practice | 3"
+]
+},
+"yoga": {
+"Posture list": [
+"table: Posture, Stick figure, My adjustment | 12"
+],
+"Four-week log": [
+"table: Week, Day 1, Day 2, Day 3, What felt different | 1; 2; 3; 4",
+"check: I skipped or changed anything that hurt"
+],
+"My own sequence": [
+"table: Order, Posture, Breaths, Why it follows | 10"
+]
+},
+"animal-housing": {
+"Inspection checklist": [
+"check: Dry bedding; Fresh air without drafts; Room to turn and lie down; Safe floor; Clean water within reach; Shade; No sharp edges; Latches hold; Predator proof; Easy to clean",
+"table: Problem, How serious, Fix | 5"
+],
+"Scale drawing": [
+"draw: My shelter, drawn to scale | 14",
+"table: Animal, How many, Space each, Total space | 3"
+],
+"Improvement notes": [
+"draw: Before and after | 8",
+"table: Change, Cost, What the animals did | 5"
+]
+},
+"animal-nutrition": {
+"Nutrient chart": [
+"table: Nutrient, What it does, Good sources | Water; Protein; Carbohydrates; Fats; Vitamins; Minerals"
+],
+"Label comparison": [
+"table: On the label, Feed 1, Feed 2, Feed 3 | Made for; Crude protein; Fiber; Fat; First ingredient; Medicated?; Cost per pound; Use by"
+],
+"Foods to avoid": [
+"table: Food or plant, Harmful to, What it does, Source | 11",
+"Poison help number for animals near me | 1"
+]
+},
+"backyard-poultry": {
+"Comparison chart": [
+"table: Compare, Chickens, Ducks, Quail, Turkeys or guineas | Space; Noise; Eggs; Feed; Water; Cold and heat; Local rules"
+],
+"Budget": [
+"table: Cost, To start, Each month | Birds; Coop; Fencing; Feed; Bedding; Health care; Supplies; Total"
+],
+"My decision": [
+"table: For, Against | 7",
+"My decision, and the reason | 5"
+]
+},
+"chicken-keeper": {
+"Daily care log": [
+"table: Date, Feed, Fresh water, Eggs, Bedding, Notes | 16"
+],
+"Health check sheet": [
+"table: Check, Healthy looks like, Hen 1, Hen 2, Hen 3 | Eyes; Comb; Beak and breathing; Feathers; Feet and legs; Vent; Weight; Behavior"
+],
+"Coop plan or critique": [
+"draw: The coop from above, with roosts, nests, feed, and run | 9",
+"table: Needs, Has it?, Improve by | 4 square feet inside per bird; Roosts; Nest boxes; Airflow up high; Predator-proof latches; Dust bath"
+]
+},
+"farm-animal-identification": {
+"Breed cards": [
+"card: Breed; Kind of animal; Size; Color and markings; Kept for; One sure sign | 6"
+],
+"Sightings list": [
+"table: Animal, Breed, Where, Date, How I knew | 10"
+],
+"Heritage breed profile": [
+"table: Question, Answer | Breed; Where it began; What it is good at; How many are left; Who is keeping it going",
+"draw: Portrait | 9"
+]
+},
+"goat-keeping": {
+"Visit log": [
+"table: Visit, Date, Jobs, What the goats did | 6",
+"Questions for the keeper | 4"
+],
+"Health check notes": [
+"table: Check, Healthy, What I saw | Eyelid color; Coat; Appetite; Chewing cud; Droppings; Hooves; Breathing; Temperature 101.5 to 103.5 F"
+],
+"Toxic plant list": [
+"table: Plant, How to know it, Grows near me?, What it does | 11"
+]
+},
+"horse-care": {
+"Body language sketches": [
+"draw: Ears and face: relaxed | 5",
+"draw: Ears and face: worried | 5",
+"draw: Ears and face: angry | 5",
+"What the tail and feet add | 2"
+],
+"Grooming checklist": [
+"check: Safe tie or a helper; Curry comb; Stiff brush; Soft brush; Face cloth; Mane and tail; Hooves picked out; Checked legs for heat; Checked under the saddle area",
+"table: Found, Told whom | 4"
+],
+"Vital signs chart": [
+"table: Sign, Normal at rest, My reading 1, My reading 2 | Pulse: 28 to 44 a minute; Breaths: 8 to 16 a minute; Temperature: 99 to 101.5 F; Gums: pink and moist; Gut sounds: both sides"
+]
+},
+"livestock-basics": {
+"Five animal profiles": [
+"card: Animal; Kept for; Eats; Space; Lives how long; Special care | 5"
+],
+"Interview notes": [
+"table: Question, Answer | How did you start; What is the hardest season; What does a day cost; What do visitors get wrong; Would you do it again",
+"My own question | 3"
+],
+"Farm-to-home map": [
+"draw: From farm to my home, step by step | 11",
+"table: Stop, What happens, Miles | 5"
+]
+},
+"responsible-animal-care": {
+"Care profile": [
+"table: Need, This animal | Species and age; Food and amounts; Water; Exercise; Rest; Grooming; Vet and vaccines; Yearly cost"
+],
+"Emergency plan": [
+"check: Carrier or halter; Three days of food and water; Medicines; Records and photo; Recent photo of us together",
+"table: Emergency, Who takes them, Phone | Fire; Storm; I am ill; Travel"
+],
+"Before and after improvement": [
+"What I improved, and why | 3",
+"draw: Before and after | 8",
+"table: Week, What the animal did | 1; 2; 3"
+]
+},
+"complete-a-creative-challenge": {
+"My rules": [
+"table: Decide, My rule | What I will make; Size or time limit; Materials; When; What counts on a hard day; Who I will tell",
+"I promise myself | 3"
+],
+"Fourteen-day grid": [
+"table: Day, What I made, Minutes, One word | 14"
+],
+"What kept appearing": [
+"table: It kept showing up, Where, What it may mean | 6",
+"draw: The one I would make again | 7"
+]
+},
+"complete-a-personal-bucket-list": {
+"My ten": [
+"table: Number, I want to, Because | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10"
+],
+"Five with dates": [
+"table: Pick, Date, First step, Cost, With | 1; 2; 3; 4; 5"
+],
+"What each one gave me": [
+"table: Done, What it gave me | 1; 2; 3; 4; 5",
+"What goes on the new list | 4"
+]
+},
+"create-something-from-scratch": {
+"Process research": [
+"What I am making, and what I always bought before | 2",
+"table: Step, How it was done long ago, How I will do it | 6"
+],
+"First and second attempts": [
+"table: Compare, First try, Second try | Time; Materials; What failed; What I changed; Result",
+"draw: Both, side by side | 7"
+],
+"True cost": [
+"table: Cost, Amount | Materials; Tools; Energy; My hours; Store price",
+"What it is worth, in words | 4"
+]
+},
+"learn-a-traditional-skill": {
+"Teacher profile": [
+"table: Question, Answer | Name; Learned from; For how long; Why they kept going; What worries them; How they want to be credited",
+"Something they said, in their words | 4"
+],
+"Method notes": [
+"table: Step, How it is done, What my hands got wrong | 8"
+],
+"Finished example": [
+"draw: My finished example | 11",
+"Whom I will teach, and when | 3"
+]
+},
+"plan-a-themed-adventure": {
+"Theme ideas": [
+"table: Theme, Where, Food, Music or story, Excitement out of ten | 7"
+],
+"Itinerary": [
+"table: Time, Place, What we do, Backup if it rains | 9",
+"Special detail | 2"
+],
+"Adventure record": [
+"draw: A ticket, map, or photo | 9",
+"Best moment, funniest moment, and what went sideways | 6"
+]
+},
+"take-a-class-in-something-new": {
+"My question": [
+"What I most want to be able to do by the end | 3",
+"table: Class, Place, Dates, Cost, Fits me? | 5"
+],
+"Class notes": [
+"table: Session, New idea, Try at home, Question | 8"
+],
+"What I will do with it": [
+"table: When, What I will do, With whom | This week; This month; This year",
+"The five-minute lesson I will teach a friend | 6"
+]
+},
+"try-five-new-hobbies": {
+"Twenty temptations": [
+"table: Number, Hobby that tempts me, Free way to try it | 20"
+],
+"Five trials": [
+"table: Hobby, Hours, Cost, Fun, Hard, Again? | 1; 2; 3; 4; 5"
+],
+"The one I am keeping": [
+"Why this one | 4",
+"table: Next 90 days, What I will do | First 30; Second 30; Third 30"
+]
+},
+"visit-five-new-places": {
+"Map of gaps": [
+"draw: My map. Shade where I have been and circle the gaps | 15"
+],
+"Five place pages": [
+"card: Place; Date; First impression; Ate or drank; Someone I met; Keep or skip | 5"
+],
+"My recommendation": [
+"table: Best for, Place, Tip | A rainy day; A friend visiting; Being alone; Under ten dollars",
+"My recommendation, written like a postcard | 6"
+]
+},
+"the-collector": {
+"My next five badges": [
+"table: Badge, Why it calls to me, Start, Finish | 1; 2; 3; 4; 5"
+],
+"Milestone notes: 5, 10, 15, and 20": [
+"table: Milestone, Date, What I know now | 5 badges; 10 badges; 15 badges; 20 badges; 25 badges"
+],
+"The stories behind my favorites": [
+"card: Badge; Where I was; Who was there; What I will remember | 4"
+]
+},
+"the-community-heart": {
+"Groups I could call": [
+"table: Group, Phone, What they need now, Called | 8"
+],
+"My service log": [
+"table: Date, Hours, Where, What I did | 16"
+],
+"What I noticed and learned": [
+"table: I noticed, I learned, I will | 5",
+"How I will rest | 3"
+]
+},
+"the-explorer": {
+"Places within an hour of home": [
+"draw: My home in the center. Add places within an hour | 11",
+"table: Place, Minutes away, Badge it fits | 6"
+],
+"My outing planner": [
+"table: Plan, Details | Date; Going to; Badges in this trip; Leaving; Back by; Who knows; Bring; Cost"
+],
+"Notes from the road": [
+"table: Place, Date, Smelled or heard, Bring home in words | 8"
+]
+},
+"the-homesteader": {
+"My year on the homestead": [
+"table: Month, Garden, Animals, Kitchen | January; February; March; April; May; June; July; August; September; October; November; December"
+],
+"Garden and animal notes": [
+"table: Date, Weather, Planted or picked, Animals, Chores | 14"
+],
+"What I would do differently next season": [
+"table: This season, Keep, Change | Soil; Water; Seeds; Animals; Preserving; My time",
+"First job for spring | 2"
+]
+},
+"the-maker": {
+"My supply list": [
+"table: Supply, Have, Borrow from, Buy, For which badge | 14"
+],
+"Swatches, samples, and photos": [
+"draw: Swatch one | 5",
+"draw: Swatch two | 5",
+"draw: Swatch three | 5",
+"Notes | 2"
+],
+"What each project taught me": [
+"table: Project, New technique, Mistake, Lesson | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10"
+]
+},
+"the-well-rounded-wildflower": {
+"A badge for every category": [
+"table: Category, Badge I will try, Easy or bold, Done | 17"
+],
+"Categories that surprised me": [
+"table: Category, I expected, What happened | 6",
+"The biggest surprise | 3"
+],
+"How my skills connect": [
+"draw: Draw your badges as dots and join the ones that share a skill | 12",
+"The strongest line, and why | 3"
+]
+},
+"basic-financial-literacy": {
+"Money snapshot": [
+"table: What I have, Amount | 6",
+"table: What I owe, Amount, Interest rate | 6",
+"Have minus owe | 1"
+],
+"Budget": [
+"table: Category, Plan, Spent, Left | Housing; Utilities; Food; Transport; Health; Debt; Saving; Fun; Giving; Total"
+],
+"Three goals": [
+"table: Goal, Amount, By when, Each month | One year; Five years; Someday",
+"check: I checked all three free credit reports; I know my interest rates; I have a first small emergency fund goal"
+]
+},
+"basic-woodworking": {
+"Practice cuts": [
+"table: Cut, Measured, Actual, Off by, Fix | 9",
+"check: Safety glasses; Blade clear; Wood clamped; Measured twice"
+],
+"Plan and cut list": [
+"draw: My plan | 7",
+"table: Part, Length, Width, How many, Cut | 8"
+],
+"What I would change": [
+"table: Step, Went well, Next time | Cutting; Joining; Sanding; Finishing",
+"draw: Finished piece | 8"
+]
+},
+"car-care-basics": {
+"Six-point check": [
+"table: Check, How, Result, Date | Oil; Coolant; Tire pressure; Tire tread; Lights; Wipers and fluid",
+"My tire pressure from the door label | 1"
+],
+"Road kit list": [
+"check: Spare tire with air; Jack and lug wrench; Jumper cables or pack; Flashlight; Reflective triangles; First aid kit; Water and snacks; Blanket; Phone charger; Paper map; Gloves",
+"Season extras | 3"
+],
+"Maintenance record": [
+"table: Date, Miles, Work done, Cost, Next due | 14"
+]
+},
+"emergency-preparedness": {
+"Household plan": [
+"table: Plan, Our answer | Likely risks here; Safe spot at home; Meeting place nearby; Meeting place out of town; Contact in another state; Pets; Medicines; Who needs extra help"
+],
+"Kit checklist": [
+"check: One gallon of water per person per day; Three days of food; Can opener; Radio; Flashlight and batteries; First aid kit; Medicines; Copies of papers; Cash; Chargers; Blankets; Sanitation items; Pet supplies",
+"Check again on | 1"
+],
+"Drill results": [
+"table: Drill, Date, Minutes, What went wrong, Fix | Fire; Storm; Power out; Leave home"
+]
+},
+"first-aid-education": {
+"Kit checklist": [
+"check: Gloves; Assorted bandages; Gauze pads; Medical tape; Triangular bandage; Scissors; Tweezers; Antiseptic wipes; Instant cold pack; Breathing barrier; Emergency blanket; First aid guide",
+"table: Item, Expires, Replace | 5"
+],
+"Emergency card": [
+"card: Name; Emergency contact; Allergies; Medicines; Doctor; Local emergency number | 4"
+],
+"Class notes": [
+"table: Situation, First thing to do, Call for help when | Heavy bleeding; Burn; Choking; Fainting; Allergic reaction; Suspected stroke",
+"My class, teacher, and date | 2"
+]
+},
+"home-repair-basics": {
+"Tool kit list": [
+"check: Hammer; Screwdrivers; Tape measure; Adjustable wrench; Pliers; Level; Utility knife; Drill; Stud finder; Safety glasses; Plunger; Flashlight",
+"table: Still need, Borrow or buy | 5"
+],
+"Four repair records": [
+"card: Repair; Tools and parts; Steps; Cost; Would a pro have charged | 4"
+],
+"When I would call a pro": [
+"table: Job, I can do it, Call a pro, Reason | Electrical panel; Gas smell; Dripping tap; Roof; Clogged drain; Cracked tile; Load-bearing wall",
+"Trusted numbers | 3"
+]
+},
+"household-planning": {
+"Invisible work list": [
+"table: Job nobody sees, Who does it, Minutes a week, Share with | 14"
+],
+"Two-week meal plan": [
+"table: Day, Week one, Week two | Monday; Tuesday; Wednesday; Thursday; Friday; Saturday; Sunday",
+"Shopping list | 5"
+],
+"What to keep, what to drop": [
+"table: Habit, Keep, Change, Drop | 9",
+"Our next check-in | 1"
+]
+},
+"navigation": {
+"Map symbols": [
+"table: Symbol, Draw it, Meaning | 10",
+"fill: Contour lines close together mean the ground is ____ | steep",
+"fill: The red end of the needle points to magnetic ____ | north"
+],
+"Triangle walk results": [
+"table: Leg, Bearing, Paces, Notes | 1; 2; 3",
+"draw: My triangle, and how far I missed the start | 10"
+],
+"Route card": [
+"table: Leg, From, To, Bearing, Distance, Handrail or landmark | 1; 2; 3; 4; 5; 6",
+"If I am lost, I will | 3"
+]
+},
+"sewing-repairs": {
+"Mending kit list": [
+"check: Needles in three sizes; Black, white, and gray thread; Spare buttons; Scissors; Pins; Seam ripper; Hem tape; Iron-on patches; Measuring tape; Thimble",
+"Colors I wear most | 2"
+],
+"Five repairs": [
+"card: Garment; Problem; Fix; Minutes; Held after a wash? | 5"
+],
+"Stitch practice": [
+"draw: Staple or draw: running stitch, backstitch, slip stitch, whipstitch | 11",
+"table: Stitch, Best for | Running; Backstitch; Slip stitch; Whipstitch"
+]
+},
+"astronomy": {
+"Moon chart": [
+"table: Date, Time, Shade the moon, Where in the sky | 14",
+"fill: The moon is fully lit at ____ moon | full",
+"fill: It grows toward full, which is called ____ | waxing"
+],
+"Constellation sketches": [
+"draw: Constellation one | 6",
+"draw: Constellation two | 6",
+"draw: Constellation three | 6"
+],
+"Observing log": [
+"table: Date and time, Place, Sky clear?, What I saw, With | 12"
+]
+},
+"biography-reader": {
+"Timelines": [
+"table: Life one, Year, What happened | 5",
+"table: Life two, Year, What happened | 5",
+"table: Life three, Year, What happened | 5"
+],
+"Fact check": [
+"table: Claim in the book, Second source, True or not | 4",
+"table: Ask, Answer | Who wrote it; What did they want me to feel; Who is left out"
+],
+"My letter": [
+"To | 1",
+"What I admired, what troubled me, and what I would ask | 14"
+]
+},
+"classic-literature": {
+"Reading log": [
+"table: Date, Pages, What happened, Question | 14"
+],
+"Passages I kept": [
+"table: Page, Passage, Why I kept it | 7"
+],
+"Three reviews": [
+"card: Title and author; In one sentence; What has aged badly; What has not; Read it if | 3"
+]
+},
+"geography-explorer": {
+"Memory map one and two": [
+"draw: From memory, the first time | 9",
+"draw: From memory, at the end | 9"
+],
+"Region study": [
+"table: Look at, What I found | Land and water; Climate; People and languages; Work; Food; A present-day story",
+"draw: The region | 7"
+],
+"River profile": [
+"table: Mile or stop, What is there, Who depends on it | 7",
+"draw: The river from source to mouth | 7"
+]
+},
+"learn-a-language": {
+"My reason": [
+"Why this language, and who I will talk to | 4",
+"table: By week 8 I will, How I will know | 4"
+],
+"Eight-week log": [
+"table: Week, Days studied, New words, Listened to, Proud of | 1; 2; 3; 4; 5; 6; 7; 8"
+],
+"Conversation notes": [
+"table: I wanted to say, What I said, Better way | 7",
+"How long we talked | 1"
+]
+},
+"local-history": {
+"Research question and leads": [
+"My question | 2",
+"table: Lead, Where to look, Found | 8"
+],
+"Source log": [
+"table: Source, Who made it, When, First or secondhand, Trust it? | 9"
+],
+"Findings": [
+"table: I can prove, I think, I still do not know | 5",
+"The answer in five sentences | 6"
+]
+},
+"mythology-explorer": {
+"Four myth summaries": [
+"card: Myth and culture; Main figures; Problem; How it ends; What it explains | 4"
+],
+"Theme comparison": [
+"table: Theme, Culture 1, Culture 2, Alike, Different | Creation; Trickster; Flood; Underworld; Hero"
+],
+"My retelling": [
+"Who tells it now, and where | 2",
+"My retelling | 16"
+]
+},
+"natural-history": {
+"Bedrock notes": [
+"table: Rock, Age, How it formed, Where I can see it | 5",
+"draw: The layers under my feet | 8"
+],
+"Twenty species": [
+"table: Species, Kind, Date, Place | 20"
+],
+"Place biography": [
+"table: When, What this place was | Deep past; Ice age; First peoples; 1800s; My childhood; Now",
+"What may come next | 3"
+]
+},
+"poetry-appreciation": {
+"Poems read": [
+"table: Poem, Poet, One word for it | 30"
+],
+"Five by hand": [
+"table: Poem, Poet, Copied by hand, Line I love | 1; 2; 3; 4; 5",
+"The one I memorized | 1"
+],
+"My own poem": [
+"table: Start with, My notes | An object near me; What it sounds like; What it reminds me of; What I am not saying",
+"My poem | 11"
+]
+},
+"reading-journal": {
+"Entry template": [
+"table: Every entry, Notes | Title and author; Dates; Why I picked it; In one sentence; A line to keep; Someone who would love it"
+],
+"Pattern notes": [
+"table: Book, Finished, Setting, Told by, Mood | 1; 2; 3; 4; 5; 6",
+"What I keep choosing | 3"
+],
+"My next six": [
+"table: Next, Title, Why, Where to get it | 1; 2; 3; 4; 5; 6"
+]
+},
+"beekeeping": {
+"Labeled drawing of a hive": [
+"draw: Label the stand, brood box, frames, super, inner cover, and lid | 10",
+"match: queen = lays the colony's eggs; worker = a female who gathers food and tends the hive; drone = a male who mates with a queen; brood = eggs, larvae, and pupae; super = the box where honey is stored"
+],
+"Inspection notes": [
+"table: Look for, Visit 1, Visit 2 | Date and weather; Eggs seen; Queen seen; Brood pattern; Honey and pollen; Mites or disease; Temper; Done today"
+],
+"Is beekeeping right for my home?": [
+"table: Question, Yes, No, Notes | Anyone allergic; Allowed here; Sunny spot; Water nearby; Neighbors told; Two hours a week; Local mentor; Money to begin",
+"My decision | 2"
+]
+},
+"canning-and-preserving": {
+"Batch record with altitude and times": [
+"table: Food, Tested recipe from, Jar size, Altitude, Minutes, Date | 9",
+"My altitude, and how it changes the time | 1"
+],
+"Seal check": [
+"table: Jar, Lid stays down, Rim clean, Clear liquid, Keep or fridge | 14"
+],
+"Pantry shelf plan": [
+"draw: My shelf | 8",
+"table: Food, Jars, Made, Use by | 9"
+]
+},
+"composting": {
+"Greens and browns I have at home": [
+"table: Greens I have, Browns I have | 12",
+"fill: Kitchen scraps count as ____ | greens",
+"fill: Dry leaves count as ____ | browns",
+"fill: A pile that smells bad needs more air and more ____ | leaves"
+],
+"Four-week pile log": [
+"table: Week, Temperature or warmth, Damp or dry, Turned, Added, Smell | 1; 2; 3; 4"
+],
+"What I fixed": [
+"table: Problem, Cause, Fix, Worked? | Smells; Too dry; Not heating; Flies; ; "
+]
+},
+"flower-arranging": {
+"Sketch each arrangement": [
+"draw: Hand-tied bouquet | 6",
+"draw: Centerpiece | 6",
+"draw: One color or foraged | 6"
+],
+"Vase-life record": [
+"table: Day, Freshest, Fading, Water changed | 1; 2; 3; 4; 5; 6; 7",
+"What lasted longest | 2"
+],
+"Color combinations I love": [
+"table: Flowers, Colors, Mood, Season | 9",
+"draw: Swatches | 6"
+]
+},
+"flower-gardener": {
+"Bloom calendar": [
+"table: Flower, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct | 14"
+],
+"Pollinator tally": [
+"table: Date, Bees, Butterflies, Hummingbirds, Other, Favorite flower | 12"
+],
+"A drawing of my favorite flower": [
+"draw: My favorite flower, drawn from life | 15",
+"Name, color, and why | 2"
+]
+},
+"greenhouse-basics": {
+"Seven-day temperature chart": [
+"table: Day, Outside low, Inside low, Outside high, Inside high, Vented | 1; 2; 3; 4; 5; 6; 7"
+],
+"Seedling record": [
+"table: Seed, Sown, Sprouted, True leaves, Hardened off, Planted out | 10"
+],
+"What covered growing would let me do": [
+"table: Month, Outdoors now, Under cover | February; March; April; May; September; October; November",
+"draw: Where it could go | 7"
+]
+},
+"herb-gardener": {
+"Which herbs did you choose, and why?": [
+"table: Herb, Why I chose it, Sun, Water, Used for | 1; 2; 3",
+"table: I can now name, By leaf, By smell | 1; 2; 3; 4; 5"
+],
+"Sunlight and watering log, week by week": [
+"table: Week, Hours of sun, Days watered, Height, Notes | 1; 2; 3; 4; 5; 6; 7; 8"
+],
+"The recipe you made and how the herbs changed it": [
+"table: Ingredient, Amount | 8",
+"Method | 5",
+"table: Taste, Without the herb, With the herb | Smell; First bite; After"
+]
+},
+"herbal-traditions": {
+"Five herb cards": [
+"card: Herb; Where the story comes from; Story in a sentence; Folklore; What evidence says | 5"
+],
+"History, folklore, or evidence chart": [
+"table: Claim, History, Folklore, Evidence, Source | 9"
+],
+"A family tradition worth recording": [
+"table: Question, Answer | Who told me; Which plant; When it was used; How it was made; May I share it",
+"The story in their words | 7"
+]
+},
+"mushroom-education": {
+"Anatomy drawing": [
+"draw: Label cap, gills, ring, stem, cup, and mycelium | 11",
+"match: mycelium = the threads that feed the fungus; spore = a tiny cell that starts a new fungus; gills = thin plates under the cap; decomposer = something that breaks down dead matter; mycorrhiza = a partnership with plant roots"
+],
+"Five field observations": [
+"card: Date and place; Growing on; Cap; Underside; Stem; Smell | 5",
+"check: I looked and did not eat any"
+],
+"My spore print": [
+"draw: Tape your spore print here | 12",
+"table: Record, Result | Paper color; Hours; Spore color; Pattern"
+]
+},
+"plant-identification": {
+"Plant log of fifteen": [
+"table: Number, Plant, Leaf clue, Where, Two sources agree | 15"
+],
+"Leaf shape sketches": [
+"draw: Opposite | 4",
+"draw: Alternate | 4",
+"draw: Lobed | 4",
+"draw: Compound | 4",
+"draw: Toothed edge | 4"
+],
+"Plants to avoid near me": [
+"table: Plant, How to know it, Seen where, If I touch it | 3",
+"draw: One to remember | 9"
+]
+},
+"seed-saving": {
+"My seed inventory": [
+"table: Seed, Variety, Year saved, Amount, From whom | 16"
+],
+"Germination results out of ten": [
+"table: Seed, Tested on, Day first sprouted, Sprouted of 10, Percent | 9",
+"fill: Seven sprouts out of ten is ____ percent | 70"
+],
+"The story behind one variety I saved": [
+"table: Ask, Answer | Variety; First grown by; How it came to me; Why it is worth keeping; Who I will share it with",
+"draw: The packet I would design | 9"
+]
+},
+"vegetable-gardener": {
+"Sketch of my garden plan": [
+"draw: My garden from above. One square is one foot | 15",
+"Hours of sun, and which side is north | 1"
+],
+"Planting dates and first harvest dates": [
+"table: Vegetable, Planted, Sprouted, First harvest, Amount | 12"
+],
+"What I would change next season": [
+"table: Crop, Grew well, Trouble, Next season | 7",
+"My frost dates | 1"
+]
+},
+"attend-a-cultural-festival": {
+"Background notes": [
+"table: Before I go, What I learned | Whose festival; What it marks; How long it has been held; Greeting; Dress; When to put the camera away"
+],
+"Festival record": [
+"table: Sense, What I will remember | Saw; Heard; Tasted; Smelled; Joined in",
+"Someone I spoke with | 4"
+],
+"What I want to learn next": [
+"table: Question, Where I could learn it, From whom | 6",
+"One way to support the community | 3"
+]
+},
+"explore-a-historic-town": {
+"Walking map": [
+"draw: My walking map, with numbered stops | 13",
+"table: Stop, What it is | 1; 2; 3; 4; 5; 6"
+],
+"Three building studies": [
+"card: Building and date; Built for; Material; Clue it has changed; Used now for | 3",
+"draw: One doorway, roofline, or window | 7"
+],
+"The story not on the plaque": [
+"table: The plaque says, Who is missing, Where I found their story | 4",
+"The marker I would write | 5"
+]
+},
+"explore-a-state-park": {
+"Park record": [
+"table: Record, Today | Park; Date and weather; Founded; Why it was protected; Whose homeland; Trail or area; Hours",
+"draw: Map or view | 9"
+],
+"Five living things": [
+"card: Living thing; Where; How I knew; What it was doing | 5"
+],
+"Seasonal comparison": [
+"table: Compare, This season, Another season | Trees; Birds; Water; Light; People; Sounds"
+]
+},
+"explore-local-history": {
+"Five place records": [
+"card: Place; Address; Built or began; What happened here; Now | 5"
+],
+"Then and now pair": [
+"draw: Then, copied from an old picture | 9",
+"draw: Now, from the same spot | 9"
+],
+"My tour script": [
+"table: Stop, Minutes, What I will say, Question for the group | 1; 2; 3; 4; 5"
+]
+},
+"nature-photography": {
+"Shot list": [
+"check: Something tiny; A pattern; A reflection; Backlit leaf; Weather; Tracks; Motion; One color; The same view twice; A home without disturbing it",
+"table: Shot, Place, Best time | 6"
+],
+"Light study notes": [
+"table: Same subject, Time, Direction of light, Shadows, Mood | 1; 2; 3",
+"draw: Rule of thirds, tried three ways | 7"
+],
+"My ten and why": [
+"table: Photo, Why it stays | 1; 2; 3; 4; 5; 6; 7; 8; 9; 10",
+"check: I did not feed, chase, or bait wildlife"
+]
+},
+"take-a-day-trip": {
+"Trip plan": [
+"draw: My circle, with home in the middle | 7",
+"table: Time, Stop, Plan, Backup | 7"
+],
+"Budget": [
+"table: Cost, Plan, Spent | Gas or fare; Food; Entry; Parking; Treat; Total",
+"One free thing we did | 2"
+],
+"One-page guide": [
+"My title and tagline | 2",
+"table: Guide to, My pick | Get there; Eat; See; Skip; Best time; Cost; Good to know",
+"draw: Little map | 6"
+]
+},
+"visit-a-botanical-garden": {
+"Five new plants": [
+"card: Plant; From; Leaf or flower; What it needs; Clever trick | 5"
+],
+"Design sketch": [
+"draw: A design idea I could use at home | 13",
+"Why it works | 3"
+],
+"My favorite corner": [
+"draw: The corner | 9",
+"table: Sense, Here | Light; Sound; Smell; Texture"
+]
+},
+"visit-a-lighthouse": {
+"Lighthouse facts": [
+"table: Fact, Answer | Name; Built; Height; Pattern of its light; Seen from how far; Last keeper; Who cares for it now",
+"Its signal as dots and dashes | 2"
+],
+"Lens diagram": [
+"draw: How the lens bends light into one beam | 12",
+"match: Fresnel lens = rings of glass that focus light; characteristic = a light's own flash pattern; keeper = the person who tended the lamp; fog signal = a warning you can hear"
+],
+"Letter from the keeper": [
+"Date, weather, and sea | 2",
+"Dear friend | 14"
+]
+},
+"visit-a-museum": {
+"Five-object record": [
+"table: Object, Made when, Made of, Made for, Why I stopped | 1; 2; 3; 4; 5"
+],
+"Sketch": [
+"draw: One object, drawn for ten full minutes | 15",
+"What I saw only after five minutes | 2"
+],
+"The one I would bring home": [
+"The object | 1",
+"table: Ask, Answer | Where it would go; Who would I show; What would it need; Does it belong somewhere else",
+"Its story, as it would tell it | 8"
+]
+},
+"visit-a-national-park": {
+"Trip plan": [
+"table: Plan, Details | Dates; Entry and permits; Getting there; Homeland of; Ranger program; Accessible routes; Weather; Water and food; Alerts"
+],
+"Park story": [
+"table: Question, What I learned | Whose homeland; Who fought to protect it; Who was moved or left out; What threatens it; What is improving",
+"Ranger's best story | 4"
+],
+"One moment I will keep": [
+"draw: The moment | 10",
+"table: Sense, What it was | Sight; Sound; Smell; Skin"
+]
+},
+"visit-an-art-gallery": {
+"Description practice": [
+"Describe one work without saying whether you like it | 7",
+"table: Look for, I see | Line; Color; Shape; Texture; Space; Light"
+],
+"Artist notes": [
+"table: Question, Answer | Artist; Born; Works in; Influences; What they say about it; Another work",
+"Source | 2"
+],
+"My response": [
+"draw: My response, in any medium | 12",
+"table: Compare, Work A, Work B | Mood; Material; Question it asks"
+]
+}
+}

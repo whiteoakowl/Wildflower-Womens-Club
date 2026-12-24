@@ -1,5 +1,5 @@
 import { BlendMode, C, H, HALF, Kit, M, W, booklet, half, hex } from './kit';
-import { answers, pagesFor, setTitle, type SetName } from '../booklets';
+import { WRITE_ON, answers, pagesFor, setTitle, type SetName } from '../booklets';
 import { drawPart } from './parts';
 import { CLUB, MEMBER } from '../brand';
 type Loader = (src: string) => Promise<Uint8Array | null>;
@@ -12,16 +12,24 @@ const label = (i: any): string => (typeof i === 'string' ? i : i?.title ?? i?.pr
 
 const FLOW = new Set(['introduction', 'mission', 'objectives', 'materials', 'preparation', 'steps', 'education', 'activity', 'checklist', 'completion', 'vocabulary', 'safety', 'skills', 'projects', 'facts']);
 export type PageSize = 'letter' | 'half' | 'fold';
-type GuideOpts = { ink?: boolean; booklet?: boolean; set?: SetName; size?: PageSize };
+type GuideOpts = { single?: boolean; ink?: boolean; booklet?: boolean; set?: SetName; size?: PageSize };
 
-/** A guidebook, or one of the booklets made from it. Guides written before the 2027 expansion keep their first layout. */
+/** Each booklet has a cover of its own, so they are easy to tell apart. */
+const LOOK: Partial<Record<SetName, { paper: string; dark?: boolean; hint: string }>> = { activity: { paper: '#2f5d3a', dark: true, hint: 'Go and do it. One page for every step.' }, projects: { paper: '#9c4a2f', dark: true, hint: 'Plan it, make it, and remember how.' }, skills: { paper: '#2b6670', dark: true, hint: 'A little practice, often.' }, completion: { paper: '#f3dfae', hint: 'For the day you finish.' }, journal: { paper: '#e3d6ea', hint: 'My notes, in my own words.' } };
+/** A guidebook to read, worksheets to fill in, or one of the booklets. */
 export async function guidePdf(load: Loader, badge: any, guide: any, all: any[], o: GuideOpts = {}) {
-  const set = o.set ?? 'guide', pages = pagesFor(set, badge, all), rich = pages.length > 1 && (set !== 'guide' || all.some((p) => ['vocabulary', 'coloring', 'review'].includes(p.kind))), small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
+  const set = o.set ?? 'guide', pages = o.single ? all : pagesFor(set, badge, all), rich = !o.single, sheets = set === 'worksheets' || (!!o.single && WRITE_ON.has(pages[0]?.kind)), look = LOOK[set], small = o.size === 'half' || o.size === 'fold', name = rich ? `${badge.name}: ${setTitle[set]}` : guide.title;
   const k = await Kit.create(load, { title: name, footer: rich ? `${CLUB}. ${setTitle[set]}` : `${badge.name} badge guide, ${CLUB}`, ink: o.ink, text: JSON.stringify([badge.name, guide.title, pages]) });
   if (small) { k.h = HALF; k.z = 1.22; } if (rich) k.header = [badge.name, badge.category?.name].filter(Boolean).join('  |  ');
   const T = k.h, contents: [string, number][] = []; let flowing = false, toc: Kit['page'] | null = null; // short sections share a sheet instead of wasting one each
   for (const p of pages) {
     const items: any[] = Array.isArray(p.items) ? p.items : [], img = p.image_path ? `guide-images:${p.image_path}` : null;
+    if (p.kind === 'cover' && look) {
+      const dark = look.dark && !k.ink, ink = dark ? C.white : C.forest, quiet = dark ? hex('#f3ecdc') : C.ink; k.add({ bare: true }); if (!k.ink) k.page.drawRectangle({ x: 0, y: 0, width: W, height: T, color: hex(look.paper) }); k.page.drawRectangle({ x: 30, y: 30, width: W - 60, height: T - 60, borderWidth: 2, borderColor: k.col(dark ? hex('#e3c98f') : C.forest) });
+      let y = T - 120; for (const l of k.wrap(setTitle[set], W - 130, 50, 'display')) { k.center(l, y, 50, 'display', ink); y -= 54; } k.center(look.hint, y + 8, 18, 'italic', quiet); const s = Math.max(200, Math.min(410, y - 330)); if (!k.ink) k.page.drawCircle({ x: W / 2, y: y - 34 - s / 2, size: s / 2 + 8, color: hex('#fdfaf2') }); await k.art(img ?? printArt(badge), W / 2 - s / 2, y - 34 - s, s); y -= s + 92;
+      for (const l of k.wrap(badge.name, W - 130, 32, 'display')) { k.center(l, y, 32, 'display', ink); y -= 36; } k.center('Name', 74, 13, 'body', quiet); k.page.drawLine({ start: { x: W / 2 - 150, y: 94 }, end: { x: W / 2 + 150, y: 94 }, thickness: 1, color: k.col(quiet) });
+      flowing = false; if (pages.length > 7) { k.add(); toc = k.page; } continue;
+    }
     if (p.kind === 'cover') {
       k.add({ bare: true }); if (!k.ink) { k.page.drawRectangle({ x: 0, y: 0, width: W, height: T, color: hex('#fbf5e9') }); }
       k.page.drawRectangle({ x: 26, y: 26, width: W - 52, height: T - 52, borderWidth: 1.6, borderColor: k.col(C.gold) }); k.page.drawRectangle({ x: 32, y: 32, width: W - 64, height: T - 64, borderWidth: 0.6, borderColor: k.col(C.gold) });
@@ -30,18 +38,22 @@ export async function guidePdf(load: Loader, badge: any, guide: any, all: any[],
       flowing = false; k.center(rich ? 'This booklet belongs to' : 'This guide belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) });
       if (rich) { k.add(); toc = k.page; } continue;
     }
-    const flow = FLOW.has(p.kind); if (flow && flowing && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
-    contents.push([p.title || 'Certificate', k.n]); k.heading(p.title || (p.kind === 'certificate' ? 'Certificate of Achievement' : ''));
+    if (sheets) {
+      k.header = ''; k.add(); k.page.drawRectangle({ x: M, y: T - 118, width: W - M * 2, height: 72, ...(k.ink ? { borderWidth: 1.2, borderColor: C.black } : { color: C.sage }) }); await k.art(thumb(badge), W - M - 70, T - 114, 64); k.draw(badge.name, M + 14, T - 66, 11.5, 'bold', C.plum); let size = 24; while (size > 13 && k.width(p.title, 'display', size) > W - M * 2 - 110) size--; k.draw(p.title, M + 14, T - 98, size, 'display', C.forest);
+      const line = (t: string, a: number, b: number) => { k.draw(t, a, T - 144, 11, 'body', C.soft); k.page.drawLine({ start: { x: a + 36, y: T - 146 }, end: { x: b, y: T - 146 }, thickness: 0.8, color: k.col(C.soft) }); }; line('Name', M, W - M - 180); line('Date', W - M - 160, W - M); k.y = T - 162; k.header = `${badge.name}: ${p.title}`;
+    } else { const flow = FLOW.has(p.kind); if (flow && flowing && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
+    contents.push([p.title || 'Certificate', k.n]); k.heading(p.title || (p.kind === 'certificate' ? 'Certificate of Achievement' : '')); }
     if (img) await k.picture(img, W - M * 2, p.kind === 'image' ? 520 : 260);
     if (p.kind === 'certificate') { k.y -= 20; const top = k.y; k.page.drawRectangle({ x: M, y: top - 420, width: W - M * 2, height: 420, borderWidth: 2, borderColor: k.col(C.gold) }); await k.art(printArt(badge), W / 2 - 80, top - 200, 160); k.center(badge.name, top - 240, 28, 'display', C.plum, W / 2, W - M * 2 - 40); let y = top - 275; for (const l of k.wrap(p.body, W - M * 2 - 90, 13)) { k.center(l, y, 13); y -= 18; } k.center('Name', top - 385, 10, 'body', C.soft, W / 2 - 110); k.center('Date', top - 385, 10, 'body', C.soft, W / 2 + 130); k.page.drawLine({ start: { x: M + 30, y: top - 370 }, end: { x: W / 2 + 10, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); k.page.drawLine({ start: { x: W / 2 + 60, y: top - 370 }, end: { x: W - M - 30, y: top - 370 }, thickness: 0.8, color: k.col(C.soft) }); continue; }
     if (p.kind === 'mission' && p.body) { k.text(p.body, { size: 19, face: 'italic', color: C.plum, gap: 16 }); } else if (p.body) k.text(p.body);
     if (p.kind === 'steps') items.forEach((s, i) => { k.room(70 * k.z); k.y -= 6; const y = k.y; if (!k.ink) k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, color: C.forest }); else k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, borderWidth: 1.2, borderColor: C.black }); const n = String(i + 1); k.page.drawText(n, { x: M + 13 - k.width(n, 'bold', 14) / 2, y: y - 18, size: 14, color: k.ink ? C.black : C.white }); k.text(s.title ?? label(s), { size: 15, face: 'display', x: M + 38, gap: 1 }); if (s.text && s.title) k.text(s.text, { x: M + 38 }); });
     else if (p.kind === 'worksheet' || p.kind === 'journal') await drawPart(k, items, p.title);
-    else if (p.kind === 'coloring') { const src = badge.art_path?.match(/^\/patches\/([\w-]+)\.webp$/)?.[1]; const pic = src && await k.image(`/patches/color/${src}.png`); if (pic) { const s = W - M * 2; k.y -= s; k.page.drawImage(pic, { x: M, y: k.y, width: s, height: s }); k.y -= 14; } k.text('My thread colors', { face: 'bold', gap: 2 }); k.rules(2); }
+    else if (p.kind === 'coloring') { const src = badge.art_path?.match(/^\/patches\/([\w-]+)\.webp$/)?.[1]; const pic = src && await k.image(`/patches/color/${src}.png`); if (pic) { const s = Math.min(W - M * 2, k.y - 160); k.y -= s; k.page.drawImage(pic, { x: (W - s) / 2, y: k.y, width: s, height: s }); k.y -= 14; } k.text('Colors I chose', { face: 'bold', gap: 2 }); k.rules(2); }
     else if (p.kind === 'review') items.forEach((q, i) => { const os: string[] = q.options ?? []; k.room((os.length * 18 + 44) * k.z); k.text(`${i + 1}. ${q.question ?? label(q)}`, { face: 'bold', size: 13, gap: 3 }); os.forEach((x, n) => k.text(`${'ABCDEF'[n]}.  ${x}`, { x: M + 20, gap: 1 })); k.y -= 10; });
     else if (p.kind === 'reflection') for (const s of items) { k.room(130); k.text(label(s), { face: 'bold', size: 13.5, gap: 2 }); k.rules(4); }
     else if (items.some((i) => i?.title && i?.text)) for (const s of items) { const word = p.kind === 'vocabulary'; k.room(48 * k.z); k.text(s.title ?? label(s), { size: word ? 13 : 15, face: 'display', gap: 0, color: C.plum }); if (s.title) k.text(s.text, { gap: word ? 5 : 9 }); }
     else k.list(items.map(label).filter(Boolean), p.kind === 'checklist' || p.kind === 'materials' ? 'box' : 'dot');
+    if (sheets && p.kind === 'worksheet' && !answers(p) && k.y > 210 && !items.some((x) => !x?.type)) { k.text('Notes', { face: 'bold', size: 13.5, gap: 2 }); k.rules(24); }
     const key = answers(p); if (key) { k.y -= 4; k.text(key, { size: 9, color: C.soft }); }
   }
   if (toc) { const last = k.page; k.page = toc; const step = Math.min(24 * k.z, (T - 170) / contents.length), size = Math.min(12.5 * k.z, step * 0.62); let y = T - 92; k.draw('Contents', M, y, 25 * k.z, 'display', C.forest); y -= 34; for (const [t, n] of contents) { let s = t; const num = String(n); while (s.length > 4 && k.width(s, 'body', size) > W - M * 2 - 50) s = s.slice(0, -1); k.draw(s, M, y, size); k.draw(num, W - M - k.width(num, 'bold', size), y, size, 'bold'); const from = M + k.width(s, 'body', size) + 8, to = W - M - k.width(num, 'bold', size) - 8; if (to > from) k.page.drawLine({ start: { x: from, y: y + 2 }, end: { x: to, y: y + 2 }, thickness: 0.7, dashArray: [1, 4], color: k.col(C.soft) }); y -= step; } k.page = last; }

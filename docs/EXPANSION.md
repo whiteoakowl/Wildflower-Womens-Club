@@ -22,3 +22,10 @@
 ## Not checked
 - Printing on paper, and stitching. Ask the patch maker for a sew-out first.
 - The health, first aid, herbal, food, and animal guides were written with care but have not been read by a professional. Please have someone qualified read them.
+
+## Which document is which
+
+- **Guidebook**: pages to read. Pages to write on are left out (`WRITE_ON` in `lib/booklets.ts`).
+- **Worksheets**: letter-size sheets with no cover, one to a page. The first 135 badges and the six challenges were stored with a title and blank lines, so `content/worksheets.json` holds their layouts and `lib/sheets.ts` applies them. Once an administrator saves a worksheet in the guide editor, the saved one is used.
+- **Booklets**: each has its own cover, and half-page is the usual size.
+- **Thread guides** are for administrators only: Admin, Badge library, a category, Thread guide. The migration `20261226000100_thread_guides_admin_only.sql` closes the table to members as well.
