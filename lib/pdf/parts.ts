@@ -28,3 +28,7 @@ export async function drawPart(k: Kit, items: any[], title: string) {
     }
   }
 }
+/** Multiple choice questions. */
+export function drawQuestions(k: Kit, qs: { question: string; options: string[] }[]) { qs.forEach((q, i) => { const os = q.options ?? []; k.room((os.length * 18 + 44) * k.z); k.text(`${i + 1}. ${q.question}`, { face: 'bold', size: 13, gap: 3 }); os.forEach((x, n) => k.text(`${'ABCDEF'[n]}.  ${x}`, { x: M + 20, gap: 1 })); k.y -= 10; }); }
+/** The badge's patch as an outline to color in. */
+export async function drawColoring(k: Kit, badge: any) { const src = badge.art_path?.match(/^\/patches\/([\w-]+)\.webp$/)?.[1], pic = src && (await k.image(`/patches/color/${src}.png`)); if (pic) { if (k.y < 380) k.add(); const s = Math.min(W - M * 2, k.y - 160); k.y -= s; k.page.drawImage(pic, { x: (W - s) / 2, y: k.y, width: s, height: s }); k.y -= 14; } }

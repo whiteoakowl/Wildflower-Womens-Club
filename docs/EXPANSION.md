@@ -32,3 +32,15 @@
 The older booklet addresses open the worksheets. `/badges/<badge>/resources` goes to the badge page, which has the same layout for every badge, with links last.
 
 **Thread guides** are for administrators only: Admin, Badge library, a category, Thread guide. The migration `20261226000100_thread_guides_admin_only.sql` closes the table to members as well.
+
+## Editing guidebook pages
+
+Admin > Guidebooks > a badge opens the page editor. It edits every page of the guidebook and every worksheet and journal page, on a phone or a computer.
+
+- A page is a stack of pieces: text, headings, tip boxes, lists, steps, pictures, the badge patch, tables, lines, blank space, writing lines, sketch boxes, and puzzles. Each can be typed in, styled, dragged, moved with arrows, copied to another page, or deleted.
+- Pages can be added, duplicated, reordered, hidden, deleted, and put back to the original.
+- `lib/page-doc.ts` defines the format. It is stored as the only entry in `badge_guide_pages.items`, so there is no database change. A page nobody has edited keeps its first shape and is turned into pieces when it is opened.
+- `lib/page-doc-check.ts` checks every save on the server. `components/page-blocks.tsx` draws pieces on the site and `lib/pdf/blocks.ts` draws them in PDFs, so a new kind of piece needs both.
+- Some pages are written by the site for every badge, such as "Planning your activities" and the step sheets. They appear in the list too. Saving one stores this badge's own version, named by `src`, and "Go back to the original page" removes it.
+- Step, project, and practice sheets are made from the titled lists on those guidebook pages. Changing a step changes its sheet, unless that sheet has been edited itself.
+- The certificate keeps a plain form, because its wording is printed inside the certificate's design.

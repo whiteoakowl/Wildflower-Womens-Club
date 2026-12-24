@@ -12,7 +12,7 @@ async function clean(file: File, pixels = 2000): Promise<{ blob: Blob; type: str
   const g = c.getContext('2d')!; g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
   return { blob: await new Promise((ok, no) => c.toBlob((b) => (b ? ok(b) : no(new Error('We could not process that image.'))), 'image/jpeg', 0.88)), type: 'image/jpeg', ext: 'jpg' };
 }
-export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, pdf, meta, initial = [], raw, pixels }: { bucket: string; folder: string; name: string; label?: string; max?: number; pdf?: boolean; meta?: boolean; initial?: Item[]; raw?: boolean; pixels?: number }) {
+export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, pdf, meta, initial = [], raw, pixels, onDone }: { bucket: string; folder: string; name: string; label?: string; max?: number; pdf?: boolean; meta?: boolean; initial?: Item[]; raw?: boolean; pixels?: number; /** For editors that keep the pictures themselves. */ onDone?: (item: Item) => void }) {
   const [items, setItems] = useState<Item[]>(initial), [busy, setBusy] = useState(false), [error, setError] = useState(''), input = useRef<HTMLInputElement>(null);
   async function add(list: FileList | null) {
     if (!list?.length) return; setBusy(true); setError('');
@@ -26,7 +26,7 @@ export function Uploader({ bucket, folder, name, label = 'Add photos', max = 1, 
         const { error: e } = await browserDb().storage.from(bucket).upload(path, f.blob, { contentType: f.type }); if (e) throw new Error(/row-level|Unauthorized/i.test(e.message) ? 'You do not have permission to upload here.' : 'That upload did not go through. Please try again.');
         next.push({ path, name: file.name, type: f.type, preview: f.type === 'application/pdf' ? undefined : URL.createObjectURL(f.blob) });
       }
-      setItems(next);
+      if (onDone) next.forEach(onDone); else setItems(next);
     } catch (e) { setError((e as Error).message); setItems(next.length ? next : items); } finally { setBusy(false); if (input.current) input.current.value = ''; }
   }
   return <div className="grid gap-2">

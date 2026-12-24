@@ -8,7 +8,7 @@ import fontkit from '@pdf-lib/fontkit';
 export const W = 612, H = 792, M = 58;
 export const hex = (h: string): RGB => rgb(parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255);
 const C = { ink: hex('#33302b'), soft: hex('#645d52'), forest: hex('#2f5d3a'), plum: hex('#6d3a75'), line: hex('#d8c8a8'), linen: hex('#f3e9d6'), sage: hex('#dfe8d3'), gold: hex('#c39236'), butter: hex('#f9ebc8'), white: rgb(1, 1, 1), black: rgb(0, 0, 0) };
-type Face = 'display' | 'body' | 'bold' | 'script' | 'italic';
+export type Face = 'display' | 'body' | 'bold' | 'script' | 'italic';
 const FACES: Record<Face, [string, string]> = { display: ['alegreya', '700-normal'], body: ['alegreya-sans', '400-normal'], bold: ['alegreya-sans', '700-normal'], italic: ['alegreya', '400-italic'], script: ['courgette', '400-normal'] };
 const SUBSETS = ['latin', 'latin-ext', 'vietnamese', 'cyrillic', 'greek'];
 const cache = new Map<string, Promise<Buffer | null>>();

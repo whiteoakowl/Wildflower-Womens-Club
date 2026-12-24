@@ -2,7 +2,10 @@
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { action, all, bool, must, need, opt, str, UserError, uuid } from '@/lib/action';
-import { parsePart } from '@/lib/worksheet';
+import { WRITE_ON, pagesFor } from '@/lib/booklets';
+import { docOf, srcOf, TEMPLATES, toDoc } from '@/lib/page-doc';
+import { readDoc } from '@/lib/page-doc-check';
+import { withSheets } from '@/lib/sheets';
 import { requireAdmin, requireStaff } from '@/lib/auth';
 import { resource } from '@/lib/admin/resources';
 import { slugify, zonedToIso } from '@/lib/format';
@@ -67,20 +70,50 @@ export const reviewEvent = action(async (f) => { await requireStaff(); must(awai
 export const reviewOrganizer = action(async (f) => { await requireStaff(); must(await (await db()).rpc('review_organizer', { p_user: uuid(f, 'user'), p_status: str(f, 'decision'), p_note: opt(f, 'note', 1000) })); refresh(); return { ok: true, message: 'Done. The member has been told.' }; });
 
 // Guides
-/** Turns the editor's one-line-per-item text into what a guide page stores. */
-const parseItems = (kind: string, text: string[]) => {
-  const titled = (l: string) => { const [title, ...r] = l.split('|'); return { title: title.trim(), text: r.join('|').trim() }; };
-  if (['steps', 'vocabulary', 'skills', 'projects'].includes(kind)) return text.map(titled); if (kind === 'worksheet' || kind === 'journal') return text.map(parsePart);
-  if (kind === 'review') return text.map((l) => { const [question, options = '', explanation = ''] = l.split('|').map((x) => x.trim()), os = options.split(' / ').map((x) => x.trim()).filter(Boolean), c = os.findIndex((x) => x.startsWith('*')); if (os.length < 2 || c < 0) throw new UserError(`Write each question as: Question? | first answer / *right answer / third answer | Why. Check this one: ${question}`); return { question, options: os.map((x) => x.replace(/^\*/, '')), correct_index: c, explanation }; });
-  return kind === 'activity' ? text.map((l) => (l.includes(' | ') ? titled(l) : l)) : text;
-};
-export const addGuidePage = action(async (f) => { await requireAdmin(); const s = await db(), guide_id = uuid(f, 'guide'), kind = str(f, 'kind'), last = (await s.from('badge_guide_pages').select('position').eq('guide_id', guide_id).order('position', { ascending: false }).limit(1).maybeSingle()).data?.position ?? 0; const p = must(await s.from('badge_guide_pages').insert({ guide_id, kind, position: last + 1, title: str(f, 'label'), ...(kind === 'worksheet' || kind === 'journal' ? { items: [{ prompt: '', lines: 16 }] } : {}) }).select('id').single()); refresh(); redirect(`/admin/guides/${guide_id}?p=${p.id}#editor`); });
-export const saveGuidePage = action(async (f) => { await requireAdmin(); const kind = str(f, 'kind'), blank = kind === 'journal' || kind === 'worksheet', raw = lines(f, 'items'); must(await (await db()).from('badge_guide_pages').update({ title: str(f, 'title', 200), body: str(f, 'body', 20000), items: parseItems(kind, raw.length || !blank ? raw : ['|16']), image_path: opt(f, 'image_path', 300) }).eq('id', uuid(f, 'id')).select('id').single()); refresh(); return { ok: true, message: 'Page saved.' }; });
-export const deleteGuidePage = action(async (f) => { await requireAdmin(); must(await (await db()).from('badge_guide_pages').delete().eq('id', uuid(f, 'id'))); refresh(); redirect(`/admin/guides/${uuid(f, 'guide')}`); });
-export const moveGuidePage = action(async (f) => { await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), ids = (must(await s.from('badge_guide_pages').select('id').eq('guide_id', guide).order('position').order('created_at')) as any[]).map((p) => p.id), i = ids.indexOf(uuid(f, 'id')), j = i + (str(f, 'dir') === 'up' ? -1 : 1); if (i < 0 || j < 0 || j >= ids.length) return; [ids[i], ids[j]] = [ids[j], ids[i]]; const r = await s.rpc('reorder_guide_pages', { p_guide: guide, p_ids: ids }); if (r.error) must(r); refresh(); });
+const guidePages = async (s: any, guide: string) => { const g = must(await s.from('badge_guides').select('id, badge:badges(slug, name, description)').eq('id', guide).single()) as any, pages = must(await s.from('badge_guide_pages').select('*').eq('guide_id', guide).order('position').order('created_at')) as any[]; return { badge: g.badge, stored: pages, pages: withSheets(g.badge.slug, pages) as any[] }; };
+const autoPage = (pages: any[], src: string) => [...pagesFor('guide', pages, { hidden: true }), ...pagesFor('worksheets', pages, { hidden: true })].find((p) => !p.id && p.src === src);
+const reorder = async (s: any, guide: string, ids: string[]) => { const r = await s.rpc('reorder_guide_pages', { p_guide: guide, p_ids: ids }); if (r.error) must(r); };
+/** Puts the guidebook in the given order. Automatic pages in the list get a row of their own first, since only a row can hold a place. */
+async function orderGuide(s: any, guide: string, keys: string[]) {
+  const { stored, pages } = await guidePages(s, guide), now = pagesFor('guide', pages, { hidden: true }), known = keys.filter((k, i) => keys.indexOf(k) === i && now.some((p) => (p.id ?? p.src) === k)), list = [...known, ...now.map((p) => p.id ?? p.src).filter((k) => !known.includes(k))], ids: string[] = [];
+  for (const k of list) { const p = now.find((x) => (x.id ?? x.src) === k); ids.push(p.id ?? (must(await s.from('badge_guide_pages').insert({ guide_id: guide, position: stored.length + 1, kind: p.kind, title: p.title, body: '', items: [toDoc(p)] }).select('id').single()) as any).id); }
+  await reorder(s, guide, [...ids, ...stored.map((p) => p.id).filter((x) => !ids.includes(x))]); return Object.fromEntries(list.map((k, i) => [k, ids[i]])) as Record<string, string>;
+}
+/** Saves a page from the page editor. `page` is a row's id, or the name of an automatic page that has not been edited before. */
+export const savePage = action(async (f) => {
+  await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), key = need(f, 'page', 'Page', 120), doc = readDoc(String(f.get('doc') ?? '')); if (!doc) throw new UserError('Something on this page is too long or not allowed, so it was not saved. Shorten the newest change and try again.');
+  const { pages, stored } = await guidePages(s, guide), row = stored.find((p) => p.id === key || srcOf(p) === key), title = str(f, 'title', 200);
+  if (row) { const was = docOf(row); must(await s.from('badge_guide_pages').update({ title, body: '', image_path: null, items: [{ ...doc, ...(was ? { src: was.src, orig: was.orig } : { orig: { title: row.title, body: row.body, items: row.items, image_path: row.image_path } }) }] }).eq('id', row.id).select('id').single()); refresh(); return { ok: true, message: 'Page saved.', data: { id: row.id } }; }
+  const auto = autoPage(pages, key); if (!auto) throw new UserError('That page is not in this guide any more. Go back to the page list and open it again.'); let id: string;
+  if (key.startsWith('sheet:')) id = (must(await s.from('badge_guide_pages').insert({ guide_id: guide, position: stored.length + 1, kind: auto.kind, title, body: '', items: [{ ...doc, src: key }] }).select('id').single()) as any).id;
+  else { id = (await orderGuide(s, guide, pagesFor('guide', pages, { hidden: true }).map((p) => p.id ?? p.src)))[key]; must(await s.from('badge_guide_pages').update({ title, items: [{ ...doc, src: key }] }).eq('id', id).select('id').single()); }
+  refresh(); return { ok: true, message: 'Page saved.', data: { id } };
+});
+/** Adds a page after the one that is open. */
+export const addGuidePage = action(async (f) => {
+  await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), t = TEMPLATES[str(f, 'template')] ?? TEMPLATES.blank, after = str(f, 'after', 120), { pages, stored } = await guidePages(s, guide);
+  const p = must(await s.from('badge_guide_pages').insert({ guide_id: guide, kind: t.kind, position: stored.length + 1, title: str(f, 'title', 200) || t.title, items: [{ type: 'page', blocks: t.make() }] }).select('id').single());
+  const keys = pagesFor('guide', pages, { hidden: true }).map((x) => x.id ?? x.src), i = keys.indexOf(after); if (!WRITE_ON.has(t.kind) && stored.length) { const end = pages.find((x) => x.kind === 'completion')?.id, at = i >= 0 ? i + 1 : end ? keys.indexOf(end) : keys.length; keys.splice(at, 0, p.id); await orderGuide(s, guide, keys); }
+  refresh(); redirect(`/admin/guides/${guide}?p=${p.id}#editor`);
+});
+export const copyGuidePage = action(async (f) => {
+  await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), key = str(f, 'page', 120), { badge, pages, stored } = await guidePages(s, guide), p = pages.find((x) => x.id === key) ?? autoPage(pages, key); if (!p) throw new UserError('That page could not be found.'); if (p.kind === 'certificate' || p.kind === 'cover') throw new UserError('A guidebook has one cover and one certificate.');
+  const { src, orig, ...doc } = toDoc(p, badge), n = must(await s.from('badge_guide_pages').insert({ guide_id: guide, kind: p.kind === 'steps' ? 'education' : p.kind, position: stored.length + 1, title: `${p.title} (copy)`.slice(0, 200), items: [doc] }).select('id').single()); void src; void orig;
+  if (!WRITE_ON.has(p.kind)) { const keys = pagesFor('guide', pages, { hidden: true }).map((x) => x.id ?? x.src); keys.splice(keys.indexOf(key) + 1, 0, n.id); await orderGuide(s, guide, keys); } refresh(); redirect(`/admin/guides/${guide}?p=${n.id}#editor`);
+});
+/** Hides an automatic page, and deletes any other. */
+export const deleteGuidePage = action(async (f) => { await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'); must(await s.from('badge_guide_pages').delete().eq('guide_id', guide).eq('id', uuid(f, 'page'))); refresh(); redirect(`/admin/guides/${guide}`); });
+/** Puts a page back as it was before its first edit. An automatic page goes back to writing itself. */
+export const resetGuidePage = action(async (f) => {
+  await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), id = uuid(f, 'page'), row = must(await s.from('badge_guide_pages').select('*').eq('guide_id', guide).eq('id', id).single()) as any, d = docOf(row); if (!d?.orig && !d?.src) throw new UserError('This page was made in the editor, so there is no earlier version. The version history can bring back older pages.');
+  if (d.src) must(await s.from('badge_guide_pages').delete().eq('id', id)); else must(await s.from('badge_guide_pages').update(d.orig!).eq('id', id).select('id').single()); refresh(); redirect(`/admin/guides/${guide}?p=${d.src ? encodeURIComponent(d.src) : id}&v=${Date.now()}#editor`);
+});
+export const orderGuidePages = action(async (f) => { await requireAdmin(); const s = await db(), guide = uuid(f, 'guide'), keys = str(f, 'order', 20000).split(',').filter(Boolean).slice(0, 300); if (str(f, 'part') === 'guide') await orderGuide(s, guide, keys); else { const { stored } = await guidePages(s, guide), move = keys.filter((k) => stored.some((p) => p.id === k)), slots = stored.map((p) => p.id), at = slots.map((x, i) => (move.includes(x) ? i : -1)).filter((i) => i >= 0); at.forEach((slot, i) => { slots[slot] = move[i]; }); await reorder(s, guide, slots); } refresh(); });
+/** The certificate page keeps its plain form: its wording is printed inside the certificate's own design. */
+export const saveCertificatePage = action(async (f) => { await requireAdmin(); must(await (await db()).from('badge_guide_pages').update({ title: str(f, 'title', 200), body: str(f, 'body', 2000) }).eq('id', uuid(f, 'page')).eq('kind', 'certificate').select('id').single()); refresh(); return { ok: true, message: 'Page saved.' }; });
 export const saveGuide = action(async (f) => { await requireAdmin(); must(await (await db()).from('badge_guides').update({ title: need(f, 'title', 'Title', 200), access_level: str(f, 'access_level') === 'free' ? 'free' : 'member' }).eq('id', uuid(f, 'guide')).select('id').single()); refresh(); return { ok: true, message: 'Saved.' }; });
 export const publishGuide = action(async (f) => { await requireAdmin(); const on = str(f, 'publish') === 'yes', v = must(await (await db()).rpc('publish_guide', { p_guide: uuid(f, 'guide'), p_publish: on, p_note: opt(f, 'note', 300) })); refresh(); return { ok: true, message: on ? `Version ${v} is live.` : 'The guide is hidden from members.' }; });
-export const restoreGuide = action(async (f) => { await requireAdmin(); const r = await (await db()).rpc('restore_guide_version', { p_version: uuid(f, 'version') }); if (r.error) must(r); refresh(); return { ok: true, message: 'Restored. Check it, then publish.' }; });
+export const restoreGuide = action(async (f) => { await requireAdmin(); const r = await (await db()).rpc('restore_guide_version', { p_version: uuid(f, 'version') }); if (r.error) must(r); refresh(); redirect(`/admin/guides/${uuid(f, 'guide')}?restored=1&v=${Date.now()}`); });
 
 // Shop and billing
 export const updateOrder = action(async (f) => { await requireAdmin(); const status = str(f, 'status'); if (status && !['paid', 'processing', 'shipped', 'delivered', 'cancelled'].includes(status)) throw new UserError('That status is set automatically.'); const s = await db(), id = uuid(f, 'id'); if (status) must(await s.from('orders').update({ status }).eq('id', id).select('id').single()); must(await s.from('order_notes').upsert({ order_id: id, note: str(f, 'admin_note', 2000) })); refresh(); return { ok: true, message: 'Order updated.' }; });

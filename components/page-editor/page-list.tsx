@@ -1,0 +1,18 @@
+'use client';
+import Link from 'next/link';
+import { useEffect, useState, useTransition } from 'react';
+import { ArrowDown, ArrowUp, EyeOff, GripVertical } from 'lucide-react';
+import { orderGuidePages } from '@/lib/actions/admin';
+import { moved, useSort } from './sort';
+export type Entry = { key: string; name: string; hidden?: boolean; /** Pages with the same group can change places. */ group?: string };
+function Pages({ guide, part, list, cur }: { guide: string; part: 'guide' | 'worksheets'; list: Entry[]; cur?: string }) {
+  const [all, setAll] = useState(list), [error, setError] = useState(''), [, go] = useTransition(); useEffect(() => setAll(list), [list]);
+  const move = (f: number, t: number) => { const a = moved(all, f, t); if (part === 'worksheets' && all[f].group !== all[t].group) return; setAll(a); setError(''); go(async () => { const d = new FormData(); d.set('guide', guide); d.set('part', part); d.set('order', a.map((x) => x.key).join(',')); const r = await orderGuidePages(null, d).catch(() => ({ error: 'The new order was not saved. Check your connection and try again.' })); if (r?.error) { setError(r.error); setAll(list); } }); }, sort = useSort(part, move), can = (i: number, j: number) => !!all[j] && !!all[i].group && all[i].group === all[j].group;
+  return <>{error && <p role="alert" className="px-2 text-[#9b2c2c]">{error}</p>}<ol ref={sort.box} className="mt-2">{all.map((p, i) => <li key={p.key} data-sort={part} className={`flex items-center rounded-lg ${p.key === cur ? 'bg-lavender' : ''} ${sort.mark(i, all.length)}`}>{p.group ? <button type="button" aria-label={`Drag page ${i + 1}`} {...sort.handle(i)} className="grid h-9 w-7 flex-none place-items-center text-soft"><GripVertical size={16} aria-hidden /></button> : <span className="w-7 flex-none" />}<Link href={`?p=${encodeURIComponent(p.key)}#editor`} aria-current={p.key === cur ? 'page' : undefined} className={`min-w-0 grow break-words py-1.5 pr-1 ${p.hidden ? 'text-soft line-through' : ''}`}>{i + 1}. {p.name}{p.hidden && <EyeOff size={15} className="ml-1.5 inline" aria-label="Hidden" />}</Link>{(['up', 'down'] as const).map((d) => { const j = d === 'up' ? i - 1 : i + 1; return <button key={d} type="button" aria-label={`Move page ${i + 1} ${d}`} onClick={() => move(i, j)} className={`grid h-9 w-8 flex-none place-items-center text-soft hover:text-plum ${can(i, j) ? '' : 'invisible'}`}>{d === 'up' ? <ArrowUp size={16} /> : <ArrowDown size={16} />}</button>; })}</li>)}</ol></>;
+}
+export function PageList({ guide, book, sheets, rest, cur }: { guide: string; book: Entry[]; sheets: Entry[]; rest: Entry[]; cur?: string }) {
+  const [open, setOpen] = useState(false), inSheets = sheets.some((x) => x.key === cur); useEffect(() => setOpen(false), [cur]);
+  return <section className="card p-3"><button type="button" className="btn btn-quiet w-full md:hidden" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Close the page list' : 'Choose a page'}</button><div className={`${open ? 'mt-3' : 'hidden'} md:block`}><h2 className="px-2 text-[1.25rem]">Guidebook</h2><Pages guide={guide} part="guide" list={book} cur={cur} />
+    {sheets.length > 0 && <details open={inSheets} className="mt-3 border-t border-linen pt-3"><summary className="px-2 font-display text-[1.25rem] font-bold">Worksheets and journal</summary><Pages guide={guide} part="worksheets" list={sheets} cur={cur} /></details>}
+    {rest.length > 0 && <div className="mt-3 border-t border-linen pt-3"><h2 className="px-2 text-[1.25rem]">Certificate</h2><Pages guide={guide} part="worksheets" list={rest} cur={cur} /></div>}</div></section>;
+}

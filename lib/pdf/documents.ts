@@ -1,6 +1,8 @@
 import { BlendMode, C, H, HALF, Kit, M, W, booklet, half, hex } from './kit';
 import { WRITE_ON, answers, pagesFor, setTitle, type SetName } from '../booklets';
-import { drawPart } from './parts';
+import { drawColoring, drawPart, drawQuestions } from './parts';
+import { drawBlocks } from './blocks';
+import { docOf, newText } from '../page-doc';
 import { CLUB, MEMBER } from '../brand';
 type Loader = (src: string) => Promise<Uint8Array | null>;
 /** Bundled web artwork has a high-resolution print twin. */
@@ -22,26 +24,29 @@ export async function guidePdf(load: Loader, badge: any, guide: any, all: any[],
   const T = k.h, contents: [string, number][] = []; let flowing = false, toc: Kit['page'] | null = null; // short sections share a sheet instead of wasting one each
   if (rich && sheets) { k.add(); toc = k.page; }
   for (const p of pages) {
-    const items: any[] = Array.isArray(p.items) ? p.items : [], img = p.image_path ? `guide-images:${p.image_path}` : null;
+    const items: any[] = Array.isArray(p.items) ? p.items : [], img = p.image_path ? `guide-images:${p.image_path}` : null, doc = docOf(p);
     if (p.kind === 'cover') {
       k.add({ bare: true }); if (!k.ink) { k.page.drawRectangle({ x: 0, y: 0, width: W, height: T, color: hex('#fbf5e9') }); }
       k.page.drawRectangle({ x: 26, y: 26, width: W - 52, height: T - 52, borderWidth: 1.6, borderColor: k.col(C.gold) }); k.page.drawRectangle({ x: 32, y: 32, width: W - 64, height: T - 64, borderWidth: 0.6, borderColor: k.col(C.gold) });
+      if (doc) { k.y = T - 72; await drawBlocks(k, doc.blocks, badge, printArt(badge), { fit: 112, inset: 24 }); } else {
       k.center(CLUB, T - 100, 27, 'script', C.forest); k.center(rich ? setTitle[set] : 'A Wilderwyn Badge Guide', T - 126, 15, 'italic', C.soft); await k.art(img ?? printArt(badge), W / 2 - 155, T - 460, 310);
-      let y = T - 512; for (const l of k.wrap(p.title || badge.name, W - 150, 37, 'display')) { k.center(l, y, 37, 'display', C.plum); y -= 41; } for (const l of k.wrap(p.body || badge.description, W - 190, 14.5)) { if (y < 110) break; k.center(l, y, 14.5); y -= 20; }
+      let y = T - 512; for (const l of k.wrap(p.title || badge.name, W - 150, 37, 'display')) { k.center(l, y, 37, 'display', C.plum); y -= 41; } for (const l of k.wrap(p.body || badge.description, W - 190, 14.5)) { if (y < 110) break; k.center(l, y, 14.5); y -= 20; } }
       flowing = false; k.center('This guidebook belongs to', 86, 11, 'body', C.soft); k.page.drawLine({ start: { x: W / 2 - 110, y: 60 }, end: { x: W / 2 + 110, y: 60 }, thickness: 0.8, color: k.col(C.soft) });
       if (rich) { k.add(); toc = k.page; } continue;
     }
     if (sheets) {
       k.header = ''; k.add(); k.page.drawRectangle({ x: M, y: T - 118, width: W - M * 2, height: 72, ...(k.ink ? { borderWidth: 1.2, borderColor: C.black } : { color: C.sage }) }); await k.art(thumb(badge), W - M - 70, T - 114, 64); k.draw(badge.name, M + 14, T - 66, 11.5, 'bold', C.plum); let size = 24; while (size > 13 && k.width(p.title, 'display', size) > W - M * 2 - 110) size--; k.draw(p.title, M + 14, T - 98, size, 'display', C.forest);
       const line = (t: string, a: number, b: number) => { k.draw(t, a, T - 144, 11, 'body', C.soft); k.page.drawLine({ start: { x: a + 36, y: T - 146 }, end: { x: b, y: T - 146 }, thickness: 0.8, color: k.col(C.soft) }); }; line('Name', M, W - M - 180); line('Date', W - M - 160, W - M); k.y = T - 162; k.header = `${badge.name}: ${p.title}`; contents.push([p.title, k.n]);
-    } else { const flow = FLOW.has(p.kind); if (flow && flowing && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
-    contents.push([p.title, k.n]); k.heading(p.title); }
+    } else { const flow = FLOW.has(p.kind); if (flow && flowing && !doc?.fresh && k.y > (p.kind === 'steps' ? 330 : 230)) k.y -= 20; else k.add(); flowing = flow;
+    if (p.title) contents.push([p.title, k.n]);
+    if (doc && (doc.title?.align || doc.title?.color)) { if (!doc.title.hide) await drawBlocks(k, [newText(p.title, { head: true, font: 'display', size: 'xl', align: doc.title.align, color: doc.title.color ?? 'forest' })], badge, null); } else if (p.title && !doc?.title?.hide) k.heading(p.title); }
+    if (doc) { await drawBlocks(k, doc.blocks, badge, printArt(badge)); const key = answers(p); if (key) { k.y -= 4; k.text(key, { size: 9, color: C.soft }); } continue; }
     if (img) await k.picture(img, W - M * 2, p.kind === 'image' ? 520 : 260);
     if (p.kind === 'mission' && p.body) { k.text(p.body, { size: 19, face: 'italic', color: C.plum, gap: 16 }); } else if (p.body) k.text(p.body);
     if (p.kind === 'steps') items.forEach((s, i) => { k.room(70 * k.z); k.y -= 6; const y = k.y; if (!k.ink) k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, color: C.forest }); else k.page.drawCircle({ x: M + 13, y: y - 13, size: 13, borderWidth: 1.2, borderColor: C.black }); const n = String(i + 1); k.page.drawText(n, { x: M + 13 - k.width(n, 'bold', 14) / 2, y: y - 18, size: 14, color: k.ink ? C.black : C.white }); k.text(s.title ?? label(s), { size: 15, face: 'display', x: M + 38, gap: 1 }); if (s.text && s.title) k.text(s.text, { x: M + 38 }); });
     else if (p.kind === 'worksheet' || p.kind === 'journal') await drawPart(k, items, p.title);
-    else if (p.kind === 'coloring') { const src = badge.art_path?.match(/^\/patches\/([\w-]+)\.webp$/)?.[1]; const pic = src && await k.image(`/patches/color/${src}.png`); if (pic) { const s = Math.min(W - M * 2, k.y - 160); k.y -= s; k.page.drawImage(pic, { x: (W - s) / 2, y: k.y, width: s, height: s }); k.y -= 14; } k.text('Colors I chose', { face: 'bold', gap: 2 }); k.rules(2); }
-    else if (p.kind === 'review') items.forEach((q, i) => { const os: string[] = q.options ?? []; k.room((os.length * 18 + 44) * k.z); k.text(`${i + 1}. ${q.question ?? label(q)}`, { face: 'bold', size: 13, gap: 3 }); os.forEach((x, n) => k.text(`${'ABCDEF'[n]}.  ${x}`, { x: M + 20, gap: 1 })); k.y -= 10; });
+    else if (p.kind === 'coloring') { await drawColoring(k, badge); k.text('Colors I chose', { face: 'bold', gap: 2 }); k.rules(2); }
+    else if (p.kind === 'review') drawQuestions(k, items.map((q) => ({ question: q.question ?? label(q), options: q.options ?? [] })));
     else if (p.kind === 'reflection') for (const s of items) { k.room(130); k.text(label(s), { face: 'bold', size: 13.5, gap: 2 }); k.rules(4); }
     else if (items.some((i) => i?.title && i?.text)) for (const s of items) { const word = p.kind === 'vocabulary'; k.room(48 * k.z); k.text(s.title ?? label(s), { size: word ? 13 : 15, face: 'display', gap: 0, color: C.plum }); if (s.title) k.text(s.text, { gap: word ? 5 : 9 }); }
     else k.list(items.map(label).filter(Boolean), p.kind === 'checklist' || p.kind === 'materials' ? 'box' : 'dot');
