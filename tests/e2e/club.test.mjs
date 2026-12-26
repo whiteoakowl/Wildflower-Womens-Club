@@ -35,8 +35,8 @@ test('site check reports each connection without showing a key', async () => { c
 
 test('homepage: the Wilderwyn name, and a member who adds a city gets an unnamed pin', async () => {
   const m = await member('Pinned Penny'), p = await open(m), v = await open(); await p.at('/account'); await p.selectOption('[name=state_code]', 'MT'); await p.fill('[name=city]', 'missoula'); await p.press_('Save profile'); await until(async () => (await ok(service.from('profiles').select('city').eq('id', m.id).single())).city === 'missoula');
-  await v.at('/'); assert.match(await v.title(), /^Wilderwyn Club/); const pin = v.getByRole('button', { name: /^Missoula, Montana: \d+ Wildflower/ }); await pin.click(); assert.equal(await pin.getAttribute('aria-pressed'), 'true'); await v.see('Missoula, Montana');
-  const html = await v.content(); assert.ok(!html.includes('Pinned Penny')); assert.doesNotMatch(html, /Wildflower Women|Wildflower Club/); assert.deepEqual(v.problems, []);
+  await v.at('/'); assert.match(await v.title(), /^Wilderwyn Wildflower Club/); const pin = v.getByRole('button', { name: /^Missoula, Montana: \d+ Wildflower/ }); await pin.click(); assert.equal(await pin.getAttribute('aria-pressed'), 'true'); await v.see('Missoula, Montana');
+  const html = await v.content(); assert.ok(!html.includes('Pinned Penny')); assert.doesNotMatch(html, /Wildflower Women|Wilderwyn Club|(?<!Wilderwyn )Wildflower Club/); assert.deepEqual(v.problems, []);
 });
 
 test('dashboard menu: every page in its section opens, and the profile menu stays short', async () => {

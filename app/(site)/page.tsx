@@ -35,7 +35,7 @@ export default async function Home() {
       </div>
     </section>
     <div className="wrap grid gap-20 pt-16">
-      <section className="grid items-center gap-8 lg:grid-cols-[1fr_1.1fr]"><div><h2>{h.intro_title}</h2><p className="mt-3 text-[1.18rem]">{h.intro_text}</p><Link href="/about" className="link mt-4 inline-block">Meet Wilderwyn Club</Link></div>
+      <section className="grid items-center gap-8 lg:grid-cols-[1fr_1.1fr]"><div><h2>{h.intro_title}</h2><p className="mt-3 text-[1.18rem]">{h.intro_text}</p><Link href="/about" className="link mt-4 inline-block">Meet Wilderwyn Wildflower Club</Link></div>
         <ol className="grid gap-3 sm:grid-cols-3">{[['herb-gardener', 'Choose a badge', 'Pick anything that calls to you, in any order.'], ['botanical-journal', 'Do the adventure', 'Follow the guide and check off each step.'], ['level-explorer', 'Keep the patch', 'Your badge and certificate are yours for good.']].map(([art, t, d]) => <li key={t} className="card p-4 text-center"><Patch src={`/patches/${art}.webp`} name="" size={96} className="mx-auto" /><h3 className="mt-3 text-[1.15rem]">{t}</h3><p className="mt-1 text-[1rem] text-soft">{d}</p></li>)}</ol></section>
       <Section title="From the Wilderwyn Badge Collection" href="/badges" linkLabel="Browse all badges"><BadgeGrid>{b.map((x) => <BadgeCard key={x.id} badge={x} />)}</BadgeGrid></Section>
       {pins && <section><div className="mx-auto max-w-2xl text-center"><h2>Where Wildflowers grow</h2><p className="mt-2 text-[1.15rem]">{pins.length ? `${plural(growing, 'Wildflower')} in ${plural(pins.length, 'place')} across the country. Choose a pin to see where.` : 'The map is ready for its first bloom. Yours could be the one that starts it.'}</p></div>

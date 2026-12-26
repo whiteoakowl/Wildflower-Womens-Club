@@ -1,4 +1,4 @@
-# Wilderwyn Club
+# Wilderwyn Wildflower Club
 
 Explore. Learn. Create. Belong. An independent achievement club for adult women. Members are called Wilderwyn Wildflowers, or Wildflowers for short. They join on their own, pick badges, follow illustrated guides, keep a journal, and collect their work in a personal Badge Book.
 

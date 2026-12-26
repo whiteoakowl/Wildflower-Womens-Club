@@ -12,7 +12,7 @@ import { signOut } from '@/lib/actions/auth';
 /** The club's logo. A logo uploaded in Admin, Site settings, Branding takes its place. */
 export async function Brand({ className = 'h-[5rem] lg:h-[6.25rem]' }: { className?: string }) {
   const b = (await getSettings()).branding ?? {};
-  return <Link href="/" className="flex-none" aria-label={`${b.name ?? CLUB} home`}>{b.logo_path ? <img src={publicUrl('badge-artwork', b.logo_path)} alt="" className={`w-auto object-contain ${className}`} /> : <img src="/art/logo.webp" alt="" width={640} height={444} className={`w-auto mix-blend-multiply ${className}`} />}</Link>;
+  return <Link href="/" className="flex-none" aria-label={`${b.name ?? CLUB} home`}>{b.logo_path ? <img src={publicUrl('badge-artwork', b.logo_path)} alt="" className={`w-auto object-contain ${className}`} /> : <img src="/art/logo.webp?v=2" alt="" width={640} height={444} className={`w-auto mix-blend-multiply ${className}`} />}</Link>;
 }
 type Group = [string, [string, string][]];
 /** The footer's sections. The menus reuse them, so a page added here appears in every place. */
