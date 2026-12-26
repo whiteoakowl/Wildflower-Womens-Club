@@ -18,7 +18,11 @@ Everything below was run against a local copy of the Supabase services (Postgres
 - Installing the app (Chrome's own install check), its offline page, and that no private pages are saved on the device
 - A complete Netlify build, without deploying it
 
+- Protection: sign-ups only through the site, block list, posting limits, spam removal, error records, backups, and a full restore into an empty database with every record compared.
+
 ## Not tested against the real thing
+
+- The GitHub checks workflow, until its first run, and the scheduled backup on Netlify.
 
 No live accounts were available, so these need a pass on staging:
 

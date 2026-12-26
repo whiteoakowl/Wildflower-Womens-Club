@@ -16,6 +16,7 @@ Do this once for a **staging** copy, try everything there, then repeat it for **
    **Without a terminal:** on a new, empty project, paste each file in `supabase/paste` into the SQL Editor and run them in order, once each. The result is the same, and `supabase db push` still works afterwards.
 3. **Authentication > URL Configuration.** Set Site URL to your site address, and add `https://YOUR-SITE/**` to Redirect URLs.
 4. **Authentication > Sign In / Providers > Email.** Keep "Confirm email" on, and set the minimum password length to 10.
+   **Authentication > Hooks.** Add a "Before User Created" hook, choose Postgres, schema `private`, function `before_user_created`. Without it, programs can create accounts without using the sign-up page. With it on, add accounts yourself with "Create new user", because "Send invitation" is refused.
 5. **Authentication > Email Templates.** Paste each file from `supabase/templates`: `confirmation.html` into Confirm signup, `recovery.html` into Reset password, and `email_change.html` into Change email address. The links depend on these templates.
 6. **Authentication > SMTP Settings.** Connect your email provider. Supabase's built-in sender only allows a few messages an hour.
 
@@ -87,8 +88,12 @@ Listing the club in the Apple App Store or Google Play is a separate project. It
 
 ## 8. Backups, updates, and recovery
 
-- **Database:** use Supabase's daily backups, and consider point-in-time recovery. Before a large change, run `supabase db dump -f backup.sql` and `supabase db dump --data-only -f data.sql`. Keep both private, since they contain member data.
-- **Uploaded files:** database backups do not include storage. Copy the buckets separately on a schedule.
+- **Database:** the site copies its database to the private `backups` bucket every day and keeps 14 copies (Admin > Site health). They sit in the same Supabase project, so download one each month and keep it somewhere else. A paid Supabase plan adds its own daily backups, which are the better safety net.
+- **Restoring:** make a new project, run the migrations, then `node scripts/restore-backup.mjs club-….json.gz > restore.sql` and run that file with `psql`. Point Netlify at the new project when it looks right. Members choose a new password with "Forgot password".
+- **Uploaded files:** no backup includes photos and other uploads. Copy the storage buckets separately.
+- **Problems on the site** are listed in Admin > Site health, and administrators are notified once for each new one.
+- **Checks:** GitHub runs every test on each push. Netlify runs the quick checks before each build, and if one fails the version already online stays up.
+- **Updates:** Dependabot opens a pull request each week. Merge it when its checks are green.
 - **Bad deploy:** in Netlify, open Deploys and publish an earlier one. This does not undo database migrations.
 - **Changing the database:** add a new file with `supabase migration new NAME`. Do not edit migrations that have already run. Try it on staging first.
 - **A leaked key:** replace it at the provider, update Netlify, and deploy again.

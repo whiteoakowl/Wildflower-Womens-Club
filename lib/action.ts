@@ -1,5 +1,6 @@
 import 'server-only';
 import { unstable_rethrow } from 'next/navigation';
+import { report } from '@/lib/report';
 
 export type ActionState = { ok?: boolean; message?: string; error?: string; data?: any } | null;
 /** An error whose message is safe and useful to show a member. */
@@ -25,7 +26,7 @@ export function action(fn: (form: FormData) => Promise<ActionState | void>) {
     try { return (await fn(form)) ?? { ok: true }; } catch (e) {
       unstable_rethrow(e);
       if (e instanceof UserError) return { error: e.message };
-      console.error('Action failed', e); return { error: 'Something went wrong on our side. Please try again.' };
+      console.error('Action failed', e); await report(e, 'Saving a form'); return { error: 'Something went wrong on our side. Please try again.' };
     }
   };
 }

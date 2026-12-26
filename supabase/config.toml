@@ -21,7 +21,11 @@ minimum_password_length = 10
 
 [auth.email]
 enable_signup = true
-enable_confirmations = true
+enable_confirmations = false # local only, so tests can join without a mailbox. Keep it ON for the real site
+
+[auth.hook.before_user_created]
+enabled = true
+uri = "pg-functions://postgres/private/before_user_created"
 
 [storage]
 file_size_limit = "50MiB"

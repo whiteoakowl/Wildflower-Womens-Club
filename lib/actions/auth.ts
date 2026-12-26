@@ -3,6 +3,8 @@ import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { action, bool, need, safeNext, str, UserError } from '@/lib/action';
 import { db } from '@/lib/supabase/server';
+import { isHuman } from '@/lib/human';
+import { serviceDb } from '@/lib/supabase/admin';
 import { throttle } from '@/lib/throttle';
 import { SITE_URL, SUPABASE_ANON_KEY, SUPABASE_URL } from '@/lib/env';
 import { settingsFault } from '@/lib/supabase/settings';
@@ -15,11 +17,15 @@ export const signUp = action(async (f) => {
   if (name.length < 2) throw new UserError('Your display name needs at least two characters.');
   if (!bool(f, 'adult')) throw new UserError('You must be at least 18 to join.');
   if (!bool(f, 'terms')) throw new UserError('Please agree to the terms and community guidelines.');
-  const pass = password(f); await throttle('signup');
-  const { data, error } = await (await db()).auth.signUp({ email, password: pass, options: { data: { display_name: name, adult_confirmed: 'true' }, emailRedirectTo: `${SITE_URL}/auth/confirm?next=/dashboard` } });
+  const pass = password(f), sent = { ok: true, message: `Check ${email} for a link to confirm your account. It can take a minute or two.` };
+  if (!isHuman(f)) return sent;
+  await throttle('signup', 6, 3600);
+  // Supabase only accepts new accounts that carry a ticket, so the checks above cannot be skipped.
+  const t = await serviceDb().rpc('signup_ticket', { p_email: email }); if (t.error?.code === 'P0001') throw new UserError(t.error.message);
+  const { data, error } = await (await db()).auth.signUp({ email, password: pass, options: { data: { display_name: name, adult_confirmed: 'true', ticket: t.data ?? undefined }, emailRedirectTo: `${SITE_URL}/auth/confirm?next=/dashboard` } });
   if (error) throw new UserError(error.status === 429 ? 'Too many attempts. Please wait a few minutes.' : error.code === 'user_already_exists' ? 'If that address can be registered, a confirmation email is on its way.' : error.message);
   if (data.session) redirect('/dashboard');
-  return { ok: true, message: `Check ${email} for a link to confirm your account. It can take a minute or two.` };
+  return sent;
 });
 /** A refused key or unreachable server is a setup problem. Blaming the password would send people the wrong way. */
 const signInFault = (e: { status?: number; code?: string; message: string }) => { console.error('Sign in failed', e.status, e.code, e.message); return e.code === 'user_banned' ? 'This account cannot sign in. Please contact us.' : `The site could not reach the sign-in service. Your password may be fine. For the site owner: ${settingsFault(SUPABASE_URL, SUPABASE_ANON_KEY, e)}`; };

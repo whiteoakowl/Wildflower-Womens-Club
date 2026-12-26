@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import type Stripe from 'stripe';
+import { report } from '@/lib/report';
 import { serviceDb } from '@/lib/supabase/admin';
 import { stripe, stripeReady, syncSubscription } from '@/lib/stripe';
 export const runtime = 'nodejs'; export const dynamic = 'force-dynamic';
@@ -12,7 +13,7 @@ export async function POST(req: Request) {
   const db = serviceDb(), claim = await db.rpc('claim_stripe_event', { p_id: event.id, p_type: event.type }); if (claim.error) return NextResponse.json({ error: 'Try again' }, { status: 500 });
   if (!claim.data) return NextResponse.json({ received: true, duplicate: true });
   try { await handle(event); await db.from('stripe_events').update({ status: 'processed', processed_at: new Date().toISOString() }).eq('id', event.id); return NextResponse.json({ received: true }); }
-  catch (e) { console.error('Webhook failed', event.id, event.type, e); await db.from('stripe_events').update({ status: 'failed', error: String((e as Error).message).slice(0, 500) }).eq('id', event.id); return NextResponse.json({ error: 'Will retry' }, { status: 500 }); }
+  catch (e) { console.error('Webhook failed', event.id, event.type, e); await db.from('stripe_events').update({ status: 'failed', error: String((e as Error).message).slice(0, 500) }).eq('id', event.id); await report(e, `Stripe message, ${event.type}`); return NextResponse.json({ error: 'Will retry' }, { status: 500 }); }
 }
 async function rpc(name: string, args: Record<string, unknown>) { const { error } = await serviceDb().rpc(name, args); if (error) throw new Error(`${name}: ${error.message}`); }
 

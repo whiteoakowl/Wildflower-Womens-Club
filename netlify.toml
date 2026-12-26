@@ -1,5 +1,6 @@
+# If a check fails, the build stops and the version already online stays up.
 [build]
-  command = "npm run build"
+  command = "npm run check && npm run build"
   publish = ".next"
 
 [build.environment]

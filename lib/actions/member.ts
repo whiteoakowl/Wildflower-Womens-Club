@@ -6,13 +6,15 @@ import { getViewer, requireViewer } from '@/lib/auth';
 import { db } from '@/lib/supabase/server';
 import { serviceDb } from '@/lib/supabase/admin';
 import { stripe, stripeReady } from '@/lib/stripe';
+import { isHuman } from '@/lib/human';
 import { throttle } from '@/lib/throttle';
 import { NOTIFY_KINDS, DASHBOARD_CARDS } from '@/lib/member-options';
 const own = (id: string, p: string | null) => { if (p && (!p.startsWith(id + '/') || p.includes('..'))) throw new UserError('That file could not be used.'); return p; };
 
 export const sendContact = action(async (f) => {
-  if (str(f, 'website')) return { ok: true, message: 'Thank you. We will reply by email.' };
+  if (!isHuman(f)) return { ok: true, message: 'Thank you. We will reply by email.' };
   const email = need(f, 'email', 'Email', 200); if (!/^\S+@\S+\.\S+$/.test(email)) throw new UserError('Please enter a valid email address.');
+  if ((str(f, 'message').match(/https?:\/\/|www\./gi) ?? []).length > 2) throw new UserError('Please use no more than two links.');
   await throttle('contact', 4, 3600); const v = await getViewer();
   must(await serviceDb().from('contact_messages').insert({ user_id: v?.id ?? null, name: need(f, 'name', 'Name', 100), email, topic: str(f, 'topic', 40) || 'general', message: need(f, 'message', 'Message', 5000) }));
   return { ok: true, message: 'Thank you. Your message has reached our team, and we will reply by email.' };

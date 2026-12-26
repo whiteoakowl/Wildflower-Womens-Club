@@ -1,12 +1,12 @@
-import { createHash, timingSafeEqual } from 'node:crypto';
 import { NextResponse } from 'next/server';
+import { fromSchedule } from '@/lib/cron';
 import { dispatchEmail } from '@/lib/email';
+import { report } from '@/lib/report';
 import { serviceDb } from '@/lib/supabase/admin';
 export const runtime = 'nodejs'; export const dynamic = 'force-dynamic';
-const h = (s: string) => createHash('sha256').update(s).digest();
-/** Called every few minutes by netlify/functions/scheduled.mts. Queues meetup reminders, then sends waiting email. */
+/** Called every few minutes by netlify/functions/scheduled.mts. Queues meetup reminders, sends waiting email, and tidies up. */
 export async function POST(req: Request) {
-  const secret = process.env.CRON_SECRET; if (!secret || !timingSafeEqual(h(req.headers.get('authorization') ?? ''), h(`Bearer ${secret}`))) return NextResponse.json({ error: 'Not allowed' }, { status: 401 });
-  const { data: reminders, error } = await serviceDb().rpc('queue_event_reminders'); if (error) return NextResponse.json({ error: 'Reminders failed' }, { status: 500 });
-  return NextResponse.json({ reminders, ...(await dispatchEmail()) });
+  if (!fromSchedule(req)) return NextResponse.json({ error: 'Not allowed' }, { status: 401 });
+  const db = serviceDb(), { data: reminders, error } = await db.rpc('queue_event_reminders'); if (error) { await report(error.message, 'Meetup reminders'); return NextResponse.json({ error: 'Reminders failed' }, { status: 500 }); }
+  await db.rpc('housekeeping'); return NextResponse.json({ reminders, ...(await dispatchEmail()) });
 }
