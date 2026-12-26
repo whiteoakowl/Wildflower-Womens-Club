@@ -36,7 +36,8 @@ export const updateNotify = action(async (f) => {
 });
 export const updateDashboard = action(async (f) => {
   const v = await requireViewer(), show = new Set(all(f, 'show'));
-  must(await (await db()).from('user_preferences').update({ dashboard: { hidden: DASHBOARD_CARDS.map(([k]) => k).filter((k) => !show.has(k)) } }).eq('user_id', v.id)); revalidatePath('/dashboard'); return { ok: true, message: 'Your dashboard is updated.' };
+  const { data: was } = await (await db()).from('user_preferences').select('dashboard').eq('user_id', v.id).single();
+  must(await (await db()).from('user_preferences').update({ dashboard: { ...was?.dashboard, hidden: DASHBOARD_CARDS.map(([k]) => k).filter((k) => !show.has(k)) } }).eq('user_id', v.id)); revalidatePath('/dashboard'); return { ok: true, message: 'Your dashboard is updated.' };
 });
 export const updateBook = action(async (f) => {
   const v = await requireViewer(), pick = (k: string, o: string[]) => (o.includes(str(f, k)) ? str(f, k) : o[0]);
@@ -96,3 +97,5 @@ export const deleteAccount = action(async (f) => {
 async function removeFolder(admin: ReturnType<typeof serviceDb>, bucket: string, prefix: string) {
   for (;;) { const { data } = await admin.storage.from(bucket).list(prefix, { limit: 500 }); if (!data?.length) return; const { error } = await admin.storage.from(bucket).remove(data.map((o) => `${prefix}/${o.name}`)); if (error) throw new Error(error.message); if (data.length < 500) return; }
 }
+/** The first sign-in offer to install the app has been answered, so it is not shown again. */
+export async function closeAppOffer() { const v = await requireViewer(), s = await db(), { data } = await s.from('user_preferences').select('dashboard').eq('user_id', v.id).single(); if (data && !data.dashboard?.app_offer) must(await s.from('user_preferences').update({ dashboard: { ...data.dashboard, app_offer: 'answered' } }).eq('user_id', v.id)); }

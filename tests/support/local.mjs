@@ -12,10 +12,10 @@ export const service = createClient(URL_, process.env.SUPABASE_SERVICE_ROLE_KEY,
 export const PASSWORD = 'wildflower-test-1';
 const made = [];
 /** A signed-in test account. role: 'admin' | 'moderator'. paid: gives an active subscription the way the webhook would. */
-export async function member(name = 'Test Member', { role, paid } = {}) {
+export async function member(name = 'Test Member', { role, paid, first } = {}) {
   const email = `t-${randomUUID().slice(0, 12)}@example.test`;
   const { data, error } = await service.auth.admin.createUser({ email, password: PASSWORD, email_confirm: true, user_metadata: { display_name: name, adult_confirmed: 'true' } }); if (error) throw error;
-  const id = data.user.id; made.push(id); if (role) await ok(service.from('user_roles').insert({ user_id: id, role })); if (paid) await subscribe(id);
+  const id = data.user.id; made.push(id); if (role) await ok(service.from('user_roles').insert({ user_id: id, role })); if (paid) await subscribe(id); if (!first) await ok(service.from('user_preferences').update({ dashboard: { app_offer: 'answered' } }).eq('user_id', id)); // `first`: has not yet seen the first sign-in offer
   const db = anon(), s = await db.auth.signInWithPassword({ email, password: PASSWORD }); if (s.error) throw s.error; return { id, email, db, name };
 }
 export async function subscribe(id, status = 'active', sub = `sub_test_${id.slice(0, 8)}`, slug = 'monthly') {
