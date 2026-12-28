@@ -33,6 +33,8 @@ jobs:
         run: |
           supabase status -o env --override-name api.url=NEXT_PUBLIC_SUPABASE_URL --override-name auth.anon_key=NEXT_PUBLIC_SUPABASE_ANON_KEY --override-name auth.service_role_key=SUPABASE_SERVICE_ROLE_KEY | grep -E '^(NEXT_PUBLIC_SUPABASE_URL|NEXT_PUBLIC_SUPABASE_ANON_KEY|SUPABASE_SERVICE_ROLE_KEY)=' > .env.local
           echo 'NEXT_PUBLIC_SITE_URL=http://localhost:3000' >> .env.local
+      - name: Database advice (must find nothing)
+        run: test -z "$(psql postgresql://postgres:postgres@127.0.0.1:54322/postgres -At -f scripts/db-lint.sql | tee /dev/stderr)"
       - run: npm run test:db
       - run: npm run build
       - run: npm install --no-save playwright && npx playwright install --with-deps chromium

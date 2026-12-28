@@ -1,0 +1,5 @@
+-- Must return no rows. The same checks as Supabase's advisors: views that skip access rules, links without an index, and more than one rule per action.
+select 'view skips access rules' as problem, relname::text as item from pg_class where relnamespace = 'public'::regnamespace and relkind = 'v' and not coalesce(reloptions @> array['security_invoker=true'], false)
+union all select 'link without an index', conrelid::regclass || ' ' || conname from pg_constraint c where contype = 'f' and connamespace = 'public'::regnamespace and not exists (select 1 from pg_index i where i.indrelid = c.conrelid and i.indpred is null and (string_to_array(i.indkey::text, ' ')::int2[])[1:cardinality(c.conkey)] @> c.conkey)
+union all select 'several rules for one action', tablename || ' ' || r || ' ' || a from pg_policies, unnest(roles) r, unnest(case cmd when 'ALL' then array['SELECT','INSERT','UPDATE','DELETE'] else array[cmd] end) a where schemaname = 'public' group by tablename, r, a having count(*) > 1
+union all select 'no access rules', relname from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r' and not relrowsecurity;
