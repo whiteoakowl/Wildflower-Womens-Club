@@ -3,9 +3,11 @@ import { apiKey, isSecret, projectUrl } from './lib/supabase/settings';
 const supabase = projectUrl(process.env.NEXT_PUBLIC_SUPABASE_URL);
 if (isSecret(apiKey(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY))) throw new Error('NEXT_PUBLIC_SUPABASE_ANON_KEY holds a SECRET Supabase key, which would be sent to every visitor. Use the anon or publishable key, and replace the secret key in Supabase if this was ever deployed.');
 const dev = process.env.NODE_ENV !== 'production';
+// The optional robot check on sign-in and sign-up comes from Cloudflare.
+const robot = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ? ' https://challenges.cloudflare.com' : '';
 const csp = [
   "default-src 'self'", `img-src 'self' data: blob: ${supabase}`, `connect-src 'self' ${supabase} ${dev ? 'ws:' : ''}`,
-  `script-src 'self' 'unsafe-inline' ${dev ? "'unsafe-eval'" : ''}`, "style-src 'self' 'unsafe-inline'", "font-src 'self'", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'",
+  `script-src 'self' 'unsafe-inline'${robot} ${dev ? "'unsafe-eval'" : ''}`, "style-src 'self' 'unsafe-inline'", "font-src 'self'", `frame-src 'self'${robot}`, "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'",
   "form-action 'self' https://checkout.stripe.com https://billing.stripe.com",
 ].join('; ');
 const config: NextConfig = {

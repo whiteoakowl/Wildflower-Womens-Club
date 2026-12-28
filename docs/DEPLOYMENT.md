@@ -36,7 +36,15 @@ Do this once for a **staging** copy, try everything there, then repeat it for **
 | `STRIPE_AUTOMATIC_TAX` | `true` once Stripe Tax is set up | No |
 | `RESEND_API_KEY` | Club emails | **Yes** |
 | `EMAIL_FROM` | Sender, such as `Wilderwyn Wildflower Club <hello@yourclub.com>` | No |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Optional robot check on sign-in and sign-up (see below) | No |
 | `CRON_SECRET` | Scheduled jobs. Any long random string (`openssl rand -hex 32`) | **Yes** |
+
+   Give every value to the **Production** context only, and mark the secret ones "Contains secret values". Then a preview or another branch can never reach the real database. A practice site gets its own values.
+
+**Robot check (recommended).** The site limits password tries for each account and each address. A program can still talk to Supabase directly, so let Supabase ask for proof too:
+   1. In Cloudflare (free), open Turnstile, add a widget for your site address, and copy its site key and secret key.
+   2. Put the site key in Netlify as `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and deploy.
+   3. **Only after that deploy is live,** in Supabase open Authentication > Attack Protection, turn on CAPTCHA protection, choose Turnstile, and paste the secret key. Turned on earlier, nobody can sign in.
 
 3. Deploy, then add your domain. Netlify provides HTTPS, which the installable app requires.
 

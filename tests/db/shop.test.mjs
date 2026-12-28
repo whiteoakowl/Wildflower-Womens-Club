@@ -19,3 +19,7 @@ test('one patch product per published badge', async () => {
   await ok(admin.db.rpc('create_patch_products', { p_price_cents: 700, p_quantity: 4 })); await ok(admin.db.rpc('create_patch_products', { p_price_cents: 700, p_quantity: 4 }));
   const now = await all(), fresh = now.filter((p) => !had.has(p.id)); assert.equal(new Set(now.map((p) => p.badge_id)).size, now.length); assert.ok(fresh.every((p) => p.status === 'draft')); for (let i = 0; i < fresh.length; i += 100) await ok(service.from('products').delete().in('id', fresh.slice(i, i + 100).map((p) => p.id)));
 });
+test('the same checkout request makes one order, even twice at the same moment, and a failed try can be repeated', async () => {
+  const v = await ok(service.from('product_variants').select('id, product:products!product_variants_product_id_fkey!inner(is_bundle, status)').eq('is_active', true).not('price_cents', 'is', null).eq('product.status', 'active').eq('product.is_bundle', false).limit(1).single()), key = crypto.randomUUID(), go = () => ok(service.rpc('create_order_once', { p_user: m.id, p_email: m.email, p_items: [{ variant_id: v.id, quantity: 1 }], p_key: key }));
+  const [x, y] = await Promise.all([go(), go()]); assert.equal(x.id, y.id); assert.deepEqual([x.is_new, y.is_new].sort(), [false, true]); await ok(service.rpc('expire_order', { p_order: x.id })); const z = await go(); assert.ok(z.is_new && z.id !== x.id); await ok(service.rpc('expire_order', { p_order: z.id }));
+});

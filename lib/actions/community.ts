@@ -47,11 +47,7 @@ export const saveMeetup = action(async (f) => {
   const photo = opt(f, 'photo_path'); if (photo && !photo.startsWith(v.id + '/') && !v.isStaff) throw new UserError('That photo could not be used.');
   const row = { title: need(f, 'title', 'Title', 140), description: need(f, 'description', 'Description', 6000), kind: str(f, 'kind'), starts_at, ends_at, timezone: tz, is_online: online, venue_name: opt(f, 'venue_name', 140), state_code: opt(f, 'state_code', 2), city: opt(f, 'city', 80), capacity: cap > 0 ? cap : null, photo_path: photo, status: str(f, 'as') === 'draft' ? 'draft' : 'pending' };
   if (row.title.length < 4 || row.description.length < 10) throw new UserError('Please add a fuller title and description.');
-  let id: string;
-  if (existing) { id = uuid(f, 'id'); const { status, ...rest } = row, cur = must(await s.from('events').select('status').eq('id', id).single()).status; must(await s.from('events').update(['draft', 'rejected'].includes(cur) ? row : rest).eq('id', id).select('id').single()); }
-  else { id = crypto.randomUUID(); must(await s.from('events').insert({ ...row, id, organizer_id: v.id, ...(v.isStaff && row.status !== 'draft' ? { status: 'published' } : {}) })); }
-  const priv = { address: opt(f, 'address', 300), online_url: url, notes: opt(f, 'notes', 2000) };
-  const has = must(await s.from('event_private_details').update(priv).eq('event_id', id).select('event_id')) as any[]; if (!has.length) must(await s.from('event_private_details').insert({ event_id: id, ...priv }));
+  const id = must(await s.rpc('save_meetup', { p_id: existing ? uuid(f, 'id') : null, p_row: { ...row, ...(!existing && v.isStaff && row.status !== 'draft' ? { status: 'published' } : {}) }, p_private: { address: opt(f, 'address', 300), online_url: url, notes: opt(f, 'notes', 2000) } })) as string;
   revalidatePath('/events', 'layout'); redirect(`/events/organize/${id}?saved=1`);
 });
 export const cancelMeetup = action(async (f) => { await requireViewer(); must(await (await db()).rpc('cancel_event', { p_event: uuid(f, 'event'), p_reason: need(f, 'reason', 'A short reason', 1000) })); revalidatePath('/events', 'layout'); return { ok: true, message: 'The event is cancelled and guests have been told.' }; });

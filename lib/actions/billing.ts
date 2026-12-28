@@ -65,7 +65,16 @@ export const updateCart = action(async (f) => {
   const variant = uuid(f, 'variant'), qty = parseInt(str(f, 'quantity'), 10) || 0;
   await writeCart((await readCart()).map((l) => (l.v === variant ? { ...l, q: Math.min(50, qty) } : l)).filter((l) => l.q > 0)); revalidatePath('/', 'layout');
 });
-export const checkout = action(async () => {
+/** The same press of the button arrived twice: go to the checkout page the first one opened. */
+async function openCheckout(id: string): Promise<string> {
+  for (let i = 0; i < 12; i++) {
+    const { data: o } = await serviceDb().from('orders').select('status, stripe_checkout_session_id').eq('id', id).single(); if (o?.status === 'expired') break; if (o && o.status !== 'pending') return `/account/orders?placed=${id}`;
+    if (o?.stripe_checkout_session_id) return (await pay(() => stripe().checkout.sessions.retrieve(o.stripe_checkout_session_id))).url ?? '/account/orders';
+    await new Promise((r) => setTimeout(r, 500));
+  }
+  throw new UserError('Your checkout did not open. Please try again.');
+}
+export const checkout = action(async (f) => {
   const v = await requireViewer('/cart'); await throttle('checkout', 20);
   const cart = await readCart(); if (!cart.length) throw new UserError('Your cart is empty.');
   stripe(); // fail before reserving stock when payments are off
@@ -74,7 +83,9 @@ export const checkout = action(async () => {
   const personal = new Set((vars ?? []).filter((x: any) => x.product?.is_personalized).map((x) => x.id)), ships = (vars ?? []).some((x: any) => x.product?.requires_shipping);
   const book = personal.size ? (await supabase.from('user_preferences').select('badge_book').eq('user_id', v.id).single()).data?.badge_book : null;
   // The database looks up every price and reserves the stock.
-  const orderId: string = must(await admin.rpc('create_order', { p_user: v.id, p_email: v.email, p_items: cart.map((l) => ({ variant_id: l.v, quantity: l.q, customization: personal.has(l.v) ? { badge_book: book } : null })) }));
+  const order: { id: string; is_new: boolean } = must(await admin.rpc('create_order_once', { p_key: uuid(f, 'request'), p_user: v.id, p_email: v.email, p_items: cart.map((l) => ({ variant_id: l.v, quantity: l.q, customization: personal.has(l.v) ? { badge_book: book } : null })) }));
+  const orderId = order.id;
+  if (!order.is_new) { const first = await openCheckout(orderId); await writeCart([]); redirect(first); }
   let url: string;
   try {
     const { data: items } = await admin.from('order_items').select('*, product:products(images)').eq('order_id', orderId), total = items!.reduce((n, i) => n + i.unit_price_cents * i.quantity, 0);

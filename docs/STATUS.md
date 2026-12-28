@@ -19,6 +19,7 @@ Everything below was run against a local copy of the Supabase services (Postgres
 - A complete Netlify build, without deploying it
 
 - Protection: sign-ups only through the site, block list, posting limits, spam removal, error records, backups, and a full restore into an empty database with every record compared.
+- Access: suspension ends open sessions and staff powers at once, sign-in tries are limited per account and per address, moderators never read private profile details, meetups and order updates save whole, and one checkout request makes one order.
 
 ## Not tested against the real thing
 

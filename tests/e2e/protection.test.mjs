@@ -25,3 +25,18 @@ test('site health: a problem shows up, is marked fixed, and a backup is made and
 test('staff can remove a spam account in one step', async () => {
   const mod = await member('Mod', { role: 'moderator' }), s = await member('Spam seller'), p = await open(mod, visitor()); await p.at(`/admin/members/${s.id}`); await p.press_('Remove as spam'); await p.see(/Suspended until/); assert.equal((await ok(service.from('profiles').select('suspended_reason').eq('id', s.id).single())).suspended_reason, 'Spam');
 });
+test('signing in: wrong passwords pause one account from every address, and other people are not affected', async () => {
+  const m = await member('Guess Me'), other = await member('Bystander'), go = async (email, pass) => { const p = await open(undefined, visitor()); await p.at('/login'); await p.fill('[name=email]', email); await p.fill('[name=password]', pass); await p.press_('Log in'); return p; };
+  for (let i = 0; i < 10; i++) { const p = await go(m.email, 'wrong-password'); await p.see(/do not match/); await p.context().close(); }
+  await (await go(m.email, PASSWORD)).see(/paused for a few minutes/); await (await go(other.email, PASSWORD)).waitForURL('**/dashboard');
+});
+test('suspending someone signs them out of every page, and they cannot come back until it is lifted', async () => {
+  const mod = await member('Mod', { role: 'moderator' }), m = await member('Gone'), at = visitor(), p = await open(m, at), a = await open(mod, visitor()); await p.at('/dashboard'); assert.ok(p.url().endsWith('/dashboard'));
+  await a.at(`/admin/members/${m.id}`); await a.fill('[name=reason]', 'Testing'); await a.press_('Suspend'); await a.see(/Suspended until/);
+  await p.at('/badges/kayaking/guide'); await p.at('/dashboard'); assert.match(p.url(), /\/login/); await p.fill('[name=email]', m.email); await p.fill('[name=password]', PASSWORD); await p.press_('Log in'); await p.see(/cannot sign in/);
+  await a.press_('Lift suspension'); await a.getByText(/Suspended until/).waitFor({ state: 'detached' }); await p.fill('[name=password]', PASSWORD); await p.press_('Log in'); await p.waitForURL('**/dashboard'); assert.deepEqual([...p.problems, ...a.problems], []);
+});
+test('moderators can still see names on reports, submissions, meetups, and the member list', async () => {
+  const mod = await member('Mod', { role: 'moderator' }), c = await member('Reported Rae'), r = await member('Reporter Ro'); const rep = await ok(service.from('forum_reports').insert({ reporter_id: r.id, member_id: c.id, reason: 'spam' }).select('id').single()), p = await open(mod, visitor());
+  await p.at('/admin/reports'); await p.see('Reported Rae'); await p.see(/Reporter Ro/); await p.at('/admin/members?q=Reported'); await p.see('Reported Rae'); for (const x of ['submissions', 'meetups']) { await p.at('/admin/' + x); assert.ok(p.url().endsWith(x)); } await service.from('forum_reports').delete().eq('id', rep.id); assert.deepEqual(p.problems, []);
+});
