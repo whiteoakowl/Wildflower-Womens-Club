@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v6
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with: { version: latest }
       # A throwaway database on this runner. Nothing here can reach the real one.
       - run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector,realtime,supavisor
