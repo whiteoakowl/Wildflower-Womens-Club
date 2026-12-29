@@ -14,7 +14,7 @@
     "art": "node scripts/art/render.mjs",
     "seed:build": "node scripts/build-seed.mjs && node scripts/build-paste.mjs",
     "test": "node --test tests/unit/*.test.mjs",
-    "test:db": "node --test tests/db/*.test.mjs",
+    "test:db": "node --test $(ls tests/db/*.test.mjs | grep -v backup) && node --test tests/db/backup.test.mjs",
     "test:e2e": "node tests/e2e/run.mjs",
     "passport:build": "node scripts/build-passport.mjs",
     "art:passport": "node scripts/art/render-passport.mjs",

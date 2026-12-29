@@ -1,13 +1,15 @@
 // Turns a downloaded backup into SQL that puts everything back into a project where the migrations have run.
-// Usage: node scripts/restore-backup.mjs club-….json.gz > restore.sql, then psql "CONNECTION STRING" -v ON_ERROR_STOP=1 -f restore.sql
+// Usage: node scripts/restore-backup.mjs wilderwyn-backup-….jsonl.gz > restore.sql (name every file when the backup has more than one), then psql "CONNECTION STRING" -v ON_ERROR_STOP=1 -f restore.sql
 // It REPLACES what those tables hold, so run it on a new project, look around, and only then point the site at it.
-// Members sign in again by choosing a new password with "Forgot password". Photos and other uploads are not in the backup.
+// Members sign in again by choosing a new password with "Forgot password". Photos and other uploads are put back by scripts/restore-files.mjs.
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-const b = JSON.parse(gunzipSync(readFileSync(process.argv[2]))); if (b.format !== 1) throw new Error('This is not a club backup.');
+const files = process.argv.slice(2).map((f) => ({ f, text: gunzipSync(readFileSync(f)).toString('utf8') })); if (!files.length) throw new Error('Name the backup file.'); let b;
+if (files[0].text.startsWith('{"t":')) { b = { at: Date.now(), tables: {} }; for (const { text } of files) for (const l of text.split('\n').filter(Boolean)) { const x = JSON.parse(l); if (x.rows.length !== x.n) throw new Error(`${x.t}: some rows are missing.`); (b.tables[x.t] ??= []).push(...x.rows); } if (!b.tables['auth.users'] || !b.tables.user_roles) throw new Error('Part of the backup is missing. Name every file.'); }
+else { b = JSON.parse(files[0].text); if (b.format !== 1) throw new Error('This is not a club backup.'); }
 const id = (s) => { if (!/^[a-z_][a-z0-9_]*$/.test(s)) throw new Error(`Unexpected name: ${s}`); return `"${s}"`; }, lit = (v) => `'${JSON.stringify(v).replace(/'/g, "''")}'`;
 const out = process.stdout, names = Object.keys(b.tables).filter((t) => t !== 'auth.users');
-out.write(`-- Backup from ${new Date(b.at).toISOString()}\nbegin;\nset local standard_conforming_strings = on;\nset local session_replication_role = replica;\ntruncate ${names.map((t) => `public.${id(t)}`).join(', ')} cascade;\n`);
+out.write(`-- Club backup, prepared ${new Date(b.at).toISOString()}\nbegin;\nset local standard_conforming_strings = on;\nset local session_replication_role = replica;\ntruncate ${names.map((t) => `public.${id(t)}`).join(', ')} cascade;\n`);
 const chunk = (rows, n = 500) => Array.from({ length: Math.ceil(rows.length / n) }, (_, i) => rows.slice(i * n, i * n + n));
 for (const rows of chunk(b.tables['auth.users'])) out.write(`with r as (select * from jsonb_populate_recordset(null::auth.users, ${lit(rows)}::jsonb)), u as (
   insert into auth.users(instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, recovery_token, email_change, email_change_token_new)

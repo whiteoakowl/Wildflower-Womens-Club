@@ -6,7 +6,7 @@ import { WRITE_ON, pagesFor } from '@/lib/booklets';
 import { docOf, srcOf, TEMPLATES, toDoc } from '@/lib/page-doc';
 import { readDoc } from '@/lib/page-doc-check';
 import { withSheets } from '@/lib/sheets';
-import { makeBackup } from '@/lib/backup';
+import { describe, runBackups } from '@/lib/backup';
 import { requireAdmin, requireStaff } from '@/lib/auth';
 import { resource } from '@/lib/admin/resources';
 import { slugify, zonedToIso } from '@/lib/format';
@@ -138,7 +138,9 @@ export const stopPromo = action(async (f) => { await requireAdmin(); await pay((
 
 // Site
 export const clearError = action(async (f) => { await requireAdmin(); must(await (await db()).from('site_errors').update({ resolved_at: new Date().toISOString() }).eq('id', uuid(f, 'id'))); refresh(); });
-export const backUpNow = action(async () => { await requireAdmin(); const b = await makeBackup(); revalidatePath('/admin/health'); return { ok: true, message: `Saved. ${b.rows.toLocaleString()} records were copied.` }; });
+const byHand = (start: 'backup' | 'practice') => action(async () => { await requireAdmin(); const r = await runBackups({ start, byHand: true, budget: 35_000 }); revalidatePath('/admin/health'); if (r?.status === 'failed') throw new UserError(describe(r, start)); return { ok: true, message: r && r.kind !== start ? 'Another run was still unfinished, so that one was carried on first. Press the button again.' : describe(r, start) }; });
+export const backUpNow = byHand('backup');
+export const practiceNow = byHand('practice');
 export const closeMessage = action(async (f) => { await requireAdmin(); must(await (await db()).from('contact_messages').update({ status: str(f, 'status') === 'open' ? 'open' : 'closed' }).eq('id', uuid(f, 'id'))); refresh(); });
 const set = async (key: string, patch: any) => { const s = await db(), cur = (await s.from('site_settings').select('value').eq('key', key).maybeSingle()).data?.value ?? {}; must(await s.from('site_settings').upsert({ key, value: { ...cur, ...patch }, is_public: true })); refresh(); return { ok: true, message: 'Saved.' }; };
 export const saveBranding = action(async (f) => { await requireAdmin(); const colors = Object.fromEntries(['forest', 'plum', 'cream', 'gold'].map((k) => { const c = str(f, k); if (!/^#[0-9a-f]{6}$/i.test(c)) throw new UserError('Choose a color for each.'); return [k, c]; })); return set('branding', { name: need(f, 'name', 'Name', 80), tagline: str(f, 'tagline', 200), concept: str(f, 'concept', 200), logo_path: opt(f, 'logo_path', 300), colors }); });

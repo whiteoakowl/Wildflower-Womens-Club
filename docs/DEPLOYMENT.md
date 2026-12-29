@@ -96,9 +96,10 @@ Listing the club in the Apple App Store or Google Play is a separate project. It
 
 ## 8. Backups, updates, and recovery
 
-- **Database:** the site copies its database to the private `backups` bucket every day and keeps 14 copies (Admin > Site health). They sit in the same Supabase project, so download one each month and keep it somewhere else. A paid Supabase plan adds its own daily backups, which are the better safety net.
-- **Restoring:** make a new project, run the migrations, then `node scripts/restore-backup.mjs club-….json.gz > restore.sql` and run that file with `psql`. Point Netlify at the new project when it looks right. Members choose a new password with "Forgot password".
-- **Uploaded files:** no backup includes photos and other uploads. Copy the storage buckets separately.
+- **Database:** every day the site copies every table to the private `backups` bucket, reads each file back, and compares its checksum and row counts. It keeps 30 days, and the first of each month for a year (Admin > Site health). New tables are included by themselves. A run that needs longer than one call is carried on every ten minutes. Once a month it loads the newest copy into locked practice tables, compares every row, and removes them. The copies sit in the same Supabase project, so download one each month and keep it somewhere else.
+- **Reports:** set `BCC_QUALITY_KEY_ID` and `BCC_QUALITY_SECRET` in Netlify, as secrets, to report each run to the Command Center. The answer is shown in Admin > Site health; 202 means accepted.
+- **Restoring:** make a new project, run the migrations, then `node scripts/restore-backup.mjs wilderwyn-backup-….jsonl.gz > restore.sql` and run that file with `psql`. Point Netlify at the new project when it looks right. Members choose a new password with "Forgot password".
+- **Uploaded files:** each photo or document is copied once to the same bucket, but is not in the download. `scripts/restore-files.mjs` puts missing files back.
 - **Problems on the site** are listed in Admin > Site health, and administrators are notified once for each new one.
 - **Checks:** GitHub runs every test on each push. Netlify runs the quick checks before each build, and if one fails the version already online stays up.
 - **Updates:** Dependabot opens a pull request each week. Merge it when its checks are green.
